@@ -1,0 +1,36 @@
+{
+  "wada": {
+    "board": {
+      "boards": [
+        {
+          "key": "rebirth-all",
+          "title": "Перерождения",
+          "columns": [
+            {
+              "name": "Игрок",
+              "size": 35
+            },
+            {
+              "name": "Перерождение",
+              "size": 35
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "leaderboard": {
+      "leaderboards": [
+        {
+          "hiddenPlayers": "${simulator.leaderboard.hiddenPlayers}",
+          "statisticPeriod": "ALL",
+          "criterion": "rebirth",
+          "entriesLimit": 100,
+          "updateInterval": "${simulator.leaderboard.updateInterval}",
+          "boardKey": "rebirth-all"
+        }
+      ]
+    }
+  }
+}
