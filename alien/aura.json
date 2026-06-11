@@ -1,0 +1,68 @@
+{
+  "simulator": {
+    "aura": {
+      "auras": [
+        {
+          "name": "flame_aura",
+          "displayName": "Flame Aura",
+          "description": "A warm aura that increases damage.",
+          "rarity": "RARE",
+          "stats": {
+            "count": {
+              "min": 1,
+              "max": 2
+            },
+            "stats": [
+              {
+                "type": "flat",
+                "name": "damage",
+                "value": {
+                  "min": 2.0,
+                  "max": 6.0
+                }
+              },
+              {
+                "type": "percent",
+                "name": "crit_chance",
+                "value": {
+                  "min": 0.03,
+                  "max": 0.08
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "frost_aura",
+          "displayName": "Frost Aura",
+          "description": "A cold aura that improves defense.",
+          "rarity": "EPIC",
+          "stats": {
+            "count": {
+              "min": 1,
+              "max": 3
+            },
+            "stats": [
+              {
+                "type": "flat",
+                "name": "armor",
+                "value": {
+                  "min": 5.0,
+                  "max": 12.0
+                }
+              },
+              {
+                "type": "percent",
+                "name": "damage_reduction",
+                "value": {
+                  "min": 0.04,
+                  "max": 0.1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
