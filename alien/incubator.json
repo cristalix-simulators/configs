@@ -14,9 +14,10 @@
     "tycoonPlate": {
       "tycoonPlates": [
         {
-          "location": "egg-seller-npc",
+          "location": "sell-zone",
           "label": "Продать все",
-          "hitboxHeight": 3,
+          "hitboxHeight": 2.5,
+          "size": [2.5, 2.5, 2.5],
           "metadata": {
             "sell-zone": true
           }
@@ -26,6 +27,10 @@
   },
   "simulator": {
     "incubator": {
+      "startingIncubators": {
+        "test": 10
+      },
+
       "incubators": [
         {
           "id": "base-incubator",
