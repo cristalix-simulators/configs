@@ -1,0 +1,670 @@
+{
+  "wada": {
+    "addons": {
+      "donateMenu": {
+        "currencies": [
+          {
+            "key": "donate",
+            "emoji": "",
+            "tooltip": "Донат-валюта"
+          }
+        ],
+        "categories": [
+          {
+            "name": "Подписка",
+            "items": [
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 29
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/subscription.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Подписка Alien Plus на 1 сутки",
+                "name": "simulator.donate.subscription-1d.name",
+                "key": "subscription-1d"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 149
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/subscription.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Подписка Alien Plus на 7 дней",
+                "name": "simulator.donate.subscription-7d.name",
+                "key": "subscription-7d"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 499
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/subscription.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Подписка Alien Plus на 30 дней",
+                "name": "simulator.donate.subscription-30d.name",
+                "key": "subscription-30d"
+              }
+            ]
+          },
+          {
+            "name": "Бустеры",
+            "items": [
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 299
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/booster-pack.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка набора глобальных бустеров x%s",
+                "name": "simulator.donate.global-booster-pack.name",
+                "key": "global-booster-pack"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 249
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/booster-pack.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка набора личных бустеров x%s",
+                "name": "simulator.donate.local-booster-pack.name",
+                "key": "local-booster-pack"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 99
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/profit-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s глобальных бустеров прибыли",
+                "name": "simulator.donate.global-profit-booster.name",
+                "key": "global-profit-booster"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 79
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/profit-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s личных бустеров прибыли",
+                "name": "simulator.donate.local-profit-booster.name",
+                "key": "local-profit-booster"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 99
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/production-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s глобальных бустеров скорости производства",
+                "name": "simulator.donate.global-production-booster.name",
+                "key": "global-production-booster"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 79
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/production-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s личных бустеров скорости производства",
+                "name": "simulator.donate.local-production-booster.name",
+                "key": "local-production-booster"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 99
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/luck-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s глобальных бустеров удачи",
+                "name": "simulator.donate.global-luck-booster.name",
+                "key": "global-luck-booster"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 79
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/luck-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s личных бустеров удачи",
+                "name": "simulator.donate.local-luck-booster.name",
+                "key": "local-luck-booster"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 99
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/mineral-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s глобальных бустеров минералов",
+                "name": "simulator.donate.global-mineral-booster.name",
+                "key": "global-mineral-booster"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 79
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/mineral-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s личных бустеров минералов",
+                "name": "simulator.donate.local-mineral-booster.name",
+                "key": "local-mineral-booster"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 99
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/ore-respawn-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s глобальных бустеров респавна руды",
+                "name": "simulator.donate.global-ore-respawn-booster.name",
+                "key": "global-ore-respawn-booster"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 79
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/ore-respawn-booster.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s личных бустеров респавна руды",
+                "name": "simulator.donate.local-ore-respawn-booster.name",
+                "key": "local-ore-respawn-booster"
+              }
+            ]
+          },
+          {
+            "name": "Питомцы/НЛО",
+            "items": [
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 69,
+                      "5": 319
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/ufo-pet-loot-box.png",
+                "amount": {
+                  "amounts": [
+                    1,
+                    5
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Лутбокс с питомцами НЛО x%s",
+                "name": "simulator.donate.ufo-pet-loot-box.name",
+                "key": "ufo-pet-loot-box"
+              }
+            ]
+          },
+          {
+            "name": "Ключи",
+            "items": [
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 99,
+                      "5": 449
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/aura-key.png",
+                "amount": {
+                  "amounts": [
+                    1,
+                    5
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s ключей от аур",
+                "name": "simulator.donate.aura-key.name",
+                "key": "aura-key"
+              }
+            ]
+          },
+          {
+            "name": "Батлпасс",
+            "items": [
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 599
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/battle-pass.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка премиум батлпасса",
+                "name": "simulator.donate.premium-battle-pass.name",
+                "key": "premium-battle-pass"
+              }
+            ]
+          },
+          {
+            "name": "Удобства",
+            "items": [
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 349
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/jetpack.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка джетпака",
+                "name": "simulator.donate.jetpack.name",
+                "key": "jetpack"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 249
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/fast-teleport.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка функции быстрого телепорта",
+                "name": "simulator.donate.fast-teleport.name",
+                "key": "fast-teleport"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 349
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/auto-sell.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка функции автоматической продажи",
+                "name": "simulator.donate.auto-sell.name",
+                "key": "auto-sell"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 349
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/fast-open.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка быстрого открытия кейсов",
+                "name": "simulator.donate.fast-open.name",
+                "key": "fast-open"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 349
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/auto-open.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка автоматического открытия кейсов",
+                "name": "simulator.donate.auto-open.name",
+                "key": "auto-open"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 449
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/x5-open.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка открытия 5 кейсов одновременно",
+                "name": "simulator.donate.x5-open.name",
+                "key": "x5-open"
+              }
+            ]
+          },
+          {
+            "name": "Наборы",
+            "items": [
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 199
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/starter-pack.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка стартового набора",
+                "name": "simulator.donate.starter-pack.name",
+                "key": "starter-pack"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 499
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/advanced-pack.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка продвинутого набора",
+                "name": "simulator.donate.advanced-pack.name",
+                "key": "advanced-pack"
+              }
+            ]
+          },
+          {
+            "name": "Валюта",
+            "items": [
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 19
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/money-bag-small.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s маленьких мешков с деньгами",
+                "name": "simulator.donate.money-bag-small.name",
+                "key": "money-bag-small"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 49
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/money-bag-medium.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s средних мешков с деньгами",
+                "name": "simulator.donate.money-bag-medium.name",
+                "key": "money-bag-medium"
+              },
+              {
+                "price": {
+                  "type": "dynamic",
+                  "price": {
+                    "donate": {
+                      "1": 89
+                    }
+                  }
+                },
+                "discount": "${simulator.donate.globalDiscount:0}",
+                "image": "${simulator.storage}/resources/textures/donate/money-bag-large.png",
+                "amount": {
+                  "amounts": [
+                    1
+                  ],
+                  "type": "dropDown"
+                },
+                "description": "Покупка %s больших мешков с деньгами",
+                "name": "simulator.donate.money-bag-large.name",
+                "key": "money-bag-large"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
