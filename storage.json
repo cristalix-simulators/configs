@@ -1,15 +1,19 @@
 {
-  "simulator": {
-    "version": "1.0.0",
-    "storage": "https://storage.c7x.dev/matswuuu/simulators/v${simulator.version}",
-    "assetStorage": "https://storage.c7x.dev/matswuuu/simulators/dev/alien"
-  },
   "profiles": {
     "dev": {
       "simulator": {
-        "assetStorage": "https://storage.c7x.dev/matswuuu/simulators/dev/alien"
+        "storage": "https://storage.c7x.dev/matswuuu/simulators/dev"
+      }
+    },
+    "test": {
+      "simulator": {
+        "storage": "https://storage.c7x.dev/matswuuu/simulators/test"
+      }
+    },
+    "prod": {
+      "simulator": {
+        "storage": "https://storage.c7x.dev/matswuuu/simulators/prod"
       }
     }
   }
 }
-
