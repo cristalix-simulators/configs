@@ -87,48 +87,6 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
-                        "1": 299
-                      }
-                    }
-                  },
-                  "discount": "${simulator.donate.globalDiscount:0}",
-                  "image": "${simulator.storage}/resources/textures/donate/booster-pack.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Покупка набора глобальных бустеров x%s",
-                  "name": "simulator.donate.global-booster-pack.name",
-                  "key": "global-booster-pack"
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": 249
-                      }
-                    }
-                  },
-                  "discount": "${simulator.donate.globalDiscount:0}",
-                  "image": "${simulator.storage}/resources/textures/donate/booster-pack.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Покупка набора личных бустеров x%s",
-                  "name": "simulator.donate.local-booster-pack.name",
-                  "key": "local-booster-pack"
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
                         "1": 99
                       }
                     }
@@ -337,89 +295,7 @@
               ]
             },
             {
-              "name": "Питомцы/НЛО",
-              "items": [
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": 69,
-                        "5": 319
-                      }
-                    }
-                  },
-                  "discount": "${simulator.donate.globalDiscount:0}",
-                  "image": "${simulator.storage}/resources/textures/donate/ufo-pet-loot-box.png",
-                  "amount": {
-                    "amounts": [
-                      1,
-                      5
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Лутбокс с питомцами НЛО x%s",
-                  "name": "simulator.donate.ufo-pet-loot-box.name",
-                  "key": "ufo-pet-loot-box"
-                }
-              ]
-            },
-            {
-              "name": "Ключи",
-              "items": [
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": 99,
-                        "5": 449
-                      }
-                    }
-                  },
-                  "discount": "${simulator.donate.globalDiscount:0}",
-                  "image": "${simulator.storage}/resources/textures/donate/aura-key.png",
-                  "amount": {
-                    "amounts": [
-                      1,
-                      5
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Покупка %s ключей от аур",
-                  "name": "simulator.donate.aura-key.name",
-                  "key": "aura-key"
-                }
-              ]
-            },
-            {
-              "name": "Батлпасс",
-              "items": [
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": 599
-                      }
-                    }
-                  },
-                  "discount": "${simulator.donate.globalDiscount:0}",
-                  "image": "${simulator.storage}/resources/textures/donate/battle-pass.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Покупка премиум батлпасса",
-                  "name": "simulator.donate.premium-battle-pass.name",
-                  "key": "premium-battle-pass"
-                }
-              ]
-            },
-            {
-              "name": "Удобства",
+              "name": "Разное",
               "items": [
                 {
                   "price": {
@@ -557,6 +433,48 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
+                        "1": 299
+                      }
+                    }
+                  },
+                  "discount": "${simulator.donate.globalDiscount:0}",
+                  "image": "${simulator.storage}/resources/textures/donate/booster-pack.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Набор глобальных бустеров: прибыль, скорость производства, удача, минералы и респавн руды. Бусты работают для всех игроков на сервере.",
+                  "name": "simulator.donate.global-booster-pack.name",
+                  "key": "global-booster-pack"
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": 249
+                      }
+                    }
+                  },
+                  "discount": "${simulator.donate.globalDiscount:0}",
+                  "image": "${simulator.storage}/resources/textures/donate/booster-pack.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Набор личных бустеров: прибыль, скорость производства, удача, минералы и респавн руды. Бусты усиливают только вашу игру.",
+                  "name": "simulator.donate.local-booster-pack.name",
+                  "key": "local-booster-pack"
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
                         "1": 199
                       }
                     }
@@ -569,7 +487,7 @@
                     ],
                     "type": "dropDown"
                   },
-                  "description": "Покупка стартового набора",
+                  "description": "Стартовый набор для мягкого старта: немного денег, обычное яйцо пришельца, короткий личный бустер прибыли и ускорение производства. Набор ускоряет начало, но не пропускает основную игру.",
                   "name": "simulator.donate.starter-pack.name",
                   "key": "starter-pack"
                 },
@@ -590,7 +508,7 @@
                     ],
                     "type": "dropDown"
                   },
-                  "description": "Покупка продвинутого набора",
+                  "description": "Продвинутый набор для быстрого разгона: больше денег, лутбокс питомца НЛО, ключ от аур, набор личных бустеров и полезные удобства. Набор ускоряет развитие, но не закрывает весь progression.",
                   "name": "simulator.donate.advanced-pack.name",
                   "key": "advanced-pack"
                 }
