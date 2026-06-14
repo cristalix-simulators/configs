@@ -1,6 +1,15 @@
 {
   "simulator": {
     "version": "1.0.0",
-    "storage": "https://storage.c7x.dev/matswuuu/simulators/v${simulator.version}"
+    "storage": "https://storage.c7x.dev/matswuuu/simulators/v${simulator.version}",
+    "assetStorage": "https://storage.c7x.dev/matswuuu/simulators/dev/alien"
+  },
+  "profiles": {
+    "dev": {
+      "simulator": {
+        "assetStorage": "https://storage.c7x.dev/matswuuu/simulators/dev/alien"
+      }
+    }
   }
 }
+
