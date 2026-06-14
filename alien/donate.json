@@ -4,12 +4,296 @@
       "globalDiscount": 0,
       "products": [
         {
-          "id": "test",
+          "id": "subscription-1d",
           "price": {
-            "1": 10
+            "1": 29
           },
+          "allowBonuses": true,
+          "invoiceDescription": "subscription-1d",
+          "category": "SUBSCRIPTION",
+          "humanDescription": "Подписка Alien Plus на 1 сутки"
+        },
+        {
+          "id": "subscription-7d",
+          "price": {
+            "1": 149
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "subscription-7d",
+          "category": "SUBSCRIPTION",
+          "humanDescription": "Подписка Alien Plus на 7 дней"
+        },
+        {
+          "id": "subscription-30d",
+          "price": {
+            "1": 499
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "subscription-30d",
+          "category": "SUBSCRIPTION",
+          "humanDescription": "Подписка Alien Plus на 30 дней"
+        },
+        {
+          "id": "global-booster-pack",
+          "price": {
+            "1": 299
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "global-booster-pack-%s",
           "category": "BOOSTER",
-          "humanDescription": "Тест"
+          "humanDescription": "Покупка набора глобальных бустеров x%s"
+        },
+        {
+          "id": "local-booster-pack",
+          "price": {
+            "1": 249
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "local-booster-pack-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка набора личных бустеров x%s"
+        },
+        {
+          "id": "global-profit-booster",
+          "price": {
+            "1": 99
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "global-profit-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s глобальных бустеров прибыли"
+        },
+        {
+          "id": "local-profit-booster",
+          "price": {
+            "1": 79
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "local-profit-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s личных бустеров прибыли"
+        },
+        {
+          "id": "global-production-booster",
+          "price": {
+            "1": 99
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "global-production-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s глобальных бустеров скорости производства"
+        },
+        {
+          "id": "local-production-booster",
+          "price": {
+            "1": 79
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "local-production-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s личных бустеров скорости производства"
+        },
+        {
+          "id": "global-luck-booster",
+          "price": {
+            "1": 99
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "global-luck-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s глобальных бустеров удачи"
+        },
+        {
+          "id": "local-luck-booster",
+          "price": {
+            "1": 79
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "local-luck-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s личных бустеров удачи"
+        },
+        {
+          "id": "global-mineral-booster",
+          "price": {
+            "1": 99
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "global-mineral-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s глобальных бустеров минералов"
+        },
+        {
+          "id": "local-mineral-booster",
+          "price": {
+            "1": 79
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "local-mineral-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s личных бустеров минералов"
+        },
+        {
+          "id": "global-ore-respawn-booster",
+          "price": {
+            "1": 99
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "global-ore-respawn-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s глобальных бустеров респавна руды"
+        },
+        {
+          "id": "local-ore-respawn-booster",
+          "price": {
+            "1": 79
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "local-ore-respawn-booster-%s",
+          "category": "BOOSTER",
+          "humanDescription": "Покупка %s личных бустеров респавна руды"
+        },
+        {
+          "id": "ufo-pet-loot-box",
+          "price": {
+            "1": 69,
+            "5": 319
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "ufo-pet-loot-box-%s",
+          "category": "LOOT_BOX",
+          "humanDescription": "Лутбокс с питомцами НЛО x%s"
+        },
+        {
+          "id": "aura-key",
+          "price": {
+            "1": 99,
+            "5": 449
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "aura-key-%s",
+          "category": "GAME_ITEM",
+          "humanDescription": "Покупка %s ключей от аур"
+        },
+        {
+          "id": "premium-battle-pass",
+          "price": {
+            "1": 599
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "premium-battle-pass",
+          "category": "BATTLE_PASS",
+          "humanDescription": "Покупка премиум батлпасса"
+        },
+        {
+          "id": "jetpack",
+          "price": {
+            "1": 349
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "jetpack",
+          "category": "GAME_ITEM",
+          "humanDescription": "Покупка джетпака"
+        },
+        {
+          "id": "fast-teleport",
+          "price": {
+            "1": 249
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "fast-teleport",
+          "category": "GAME_ITEM",
+          "humanDescription": "Покупка функции быстрого телепорта"
+        },
+        {
+          "id": "auto-sell",
+          "price": {
+            "1": 349
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "auto-sell",
+          "category": "GAME_ITEM",
+          "humanDescription": "Покупка функции автоматической продажи"
+        },
+        {
+          "id": "fast-open",
+          "price": {
+            "1": 349
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "fast-open",
+          "category": "GAME_ITEM",
+          "humanDescription": "Покупка быстрого открытия кейсов"
+        },
+        {
+          "id": "auto-open",
+          "price": {
+            "1": 349
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "auto-open",
+          "category": "GAME_ITEM",
+          "humanDescription": "Покупка автоматического открытия кейсов"
+        },
+        {
+          "id": "x5-open",
+          "price": {
+            "1": 449
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "x5-open",
+          "category": "GAME_ITEM",
+          "humanDescription": "Покупка открытия 5 кейсов одновременно"
+        },
+        {
+          "id": "starter-pack",
+          "price": {
+            "1": 199
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "starter-pack",
+          "category": "GAME_ITEM",
+          "humanDescription": "Покупка стартового набора"
+        },
+        {
+          "id": "advanced-pack",
+          "price": {
+            "1": 499
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "advanced-pack",
+          "category": "GAME_ITEM",
+          "humanDescription": "Покупка продвинутого набора"
+        },
+        {
+          "id": "money-bag-small",
+          "price": {
+            "1": 19
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "money-bag-small-%s",
+          "category": "GAME_CURRENCY",
+          "humanDescription": "Покупка %s маленьких мешков с деньгами"
+        },
+        {
+          "id": "money-bag-medium",
+          "price": {
+            "1": 49
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "money-bag-medium-%s",
+          "category": "GAME_CURRENCY",
+          "humanDescription": "Покупка %s средних мешков с деньгами"
+        },
+        {
+          "id": "money-bag-large",
+          "price": {
+            "1": 89
+          },
+          "allowBonuses": true,
+          "invoiceDescription": "money-bag-large-%s",
+          "category": "GAME_CURRENCY",
+          "humanDescription": "Покупка %s больших мешков с деньгами"
         }
       ]
     }
