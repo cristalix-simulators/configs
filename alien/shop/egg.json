@@ -1,0 +1,38 @@
+{
+  "wada": {
+    "npc": {
+      "npcs": [
+        {
+          "location": "egg-seller-npc",
+          "customName": "яйца",
+          "metadata": {
+            "shop": "egg-shop"
+          }
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "shop": {
+      "shops": [
+        {
+          "id": "egg-shop",
+          "displayName": "Магазин яиц",
+          "categories": [
+            {
+              "displayName": "Яйца",
+              "products": [
+                {
+                  "name": "base-egg",
+                  "price": {
+                    "money": 100
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
