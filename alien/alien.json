@@ -1,0 +1,38 @@
+{
+  "simulator": {
+    "alien": {
+      "aliensInventoryLimit": 100,
+      "aliens": [
+        {
+          "name": "1",
+          "displayName": "1",
+          "rarity": "COMMON",
+          "stats": {
+            "count": {
+              "min": 1,
+              "max": 2
+            },
+            "stats": [
+              {
+                "type": "flat",
+                "name": "damage",
+                "value": {
+                  "min": 2.0,
+                  "max": 6.0
+                }
+              },
+              {
+                "type": "percent",
+                "name": "crit_chance",
+                "value": {
+                  "min": 0.03,
+                  "max": 0.08
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
