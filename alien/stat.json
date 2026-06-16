@@ -1,48 +1,90 @@
-﻿{
+{
   "simulator": {
     "stat": {
       "stats": [
         {
           "type": "flat",
           "name": "money",
-          "displayName": "Прибыль",
-          "description": "Прибыль пришельцев."
+          "displayName": "Деньги",
+          "description": "Деньги игрока."
         },
         {
           "type": "flat",
           "name": "productionIntervalTicks",
           "displayName": "Интервал производства",
-          "description": "Интервал производства."
+          "description": "Количество тиков между производством."
         },
         {
           "type": "flat",
           "name": "productionAmount",
-          "displayName": "Объем производства",
-          "description": "Объем производства."
+          "displayName": "Доход в тик",
+          "description": "Количество материала или монет за тик производства."
         },
         {
           "type": "percent",
           "name": "productionSpeed",
           "displayName": "Скорость производства",
-          "description": "Скорость производства."
+          "description": "Процентный модификатор скорости производства."
+        },
+        {
+          "type": "flat",
+          "name": "storageCapacity",
+          "displayName": "Вместимость",
+          "description": "Максимум накопленного материала."
+        },
+        {
+          "type": "percent",
+          "name": "doubleChance",
+          "displayName": "Шанс x2",
+          "description": "Вероятность удвоить доход за тик."
         },
         {
           "type": "percent",
           "name": "evolutionChance",
           "displayName": "Шанс эволюции",
-          "description": "Шанс эволюции."
+          "description": "Вероятность получить эволюцию при выращивании или открытии яйца."
         },
         {
           "type": "percent",
           "name": "luck",
           "displayName": "Удача",
-          "description": "Общая удача."
+          "description": "Шанс получить более редкий или сильный результат при проке эволюции."
+        },
+        {
+          "type": "percent",
+          "name": "eventChance",
+          "displayName": "Шанс события",
+          "description": "Вероятность триггернуть случайное событие."
+        },
+        {
+          "type": "flat",
+          "name": "eggPrice",
+          "displayName": "Цена яйца",
+          "description": "Базовая стоимость покупки яйца у NPC."
+        },
+        {
+          "type": "flat",
+          "name": "sellPrice",
+          "displayName": "Цена продажи",
+          "description": "Цена продажи инопланетянина."
+        },
+        {
+          "type": "flat",
+          "name": "maxEvolutions",
+          "displayName": "Максимум эволюций",
+          "description": "Максимальное количество эволюций, доступное по редкости яйца."
+        },
+        {
+          "type": "flat",
+          "name": "tier",
+          "displayName": "Тир",
+          "description": "Тир инопланетянина от 1 до 20."
         },
         {
           "type": "percent",
           "name": "incomeMultiplier",
           "displayName": "Множитель дохода",
-          "description": "Множитель дохода."
+          "description": "Процентный модификатор дохода."
         },
         {
           "type": "percent",
@@ -54,7 +96,79 @@
           "type": "percent",
           "name": "recyclerEfficiency",
           "displayName": "Эффективность переработки",
-          "description": "Эффективность переработки."
+          "description": "Эффективность переработки минералов."
+        },
+        {
+          "type": "flat",
+          "name": "recyclerCapacity",
+          "displayName": "Вместимость переработчика",
+          "description": "Вместимость материала в переработчике."
+        },
+        {
+          "type": "percent",
+          "name": "skipProductionTickChance",
+          "displayName": "Шанс пропуска тика",
+          "description": "Шанс пропустить тик производства."
+        },
+        {
+          "type": "percent",
+          "name": "materialProductionSpeed",
+          "displayName": "Скорость производства материала",
+          "description": "Процентный модификатор скорости производства материала."
+        },
+        {
+          "type": "percent",
+          "name": "doubleMineralDropChance",
+          "displayName": "Шанс x2 минерала",
+          "description": "Шанс получить x2 минерала при добыче."
+        },
+        {
+          "type": "percent",
+          "name": "mineralAmount",
+          "displayName": "Количество минерала",
+          "description": "Количество добываемого минерала."
+        },
+        {
+          "type": "percent",
+          "name": "randomEventNegativeEffectReduction",
+          "displayName": "Снижение негатива событий",
+          "description": "Снижение негативных эффектов случайных событий."
+        },
+        {
+          "type": "percent",
+          "name": "randomEventRewardMultiplier",
+          "displayName": "Награды событий",
+          "description": "Множитель наград со случайных событий."
+        },
+        {
+          "type": "percent",
+          "name": "randomEventNegativeEffectMultiplier",
+          "displayName": "Усиление негатива событий",
+          "description": "Усиление негативных случайных событий."
+        },
+        {
+          "type": "percent",
+          "name": "randomEventPositiveRewardMultiplier",
+          "displayName": "Награды положительных событий",
+          "description": "Множитель наград с положительных событий."
+        },
+        {
+          "type": "percent",
+          "name": "alienAllIncomeMultiplier",
+          "displayName": "Все доходы инопланетянина",
+          "description": "Множитель всех доходов инопланетянина."
+        },
+        {
+          "type": "percent",
+          "name": "alienBaseStats",
+          "displayName": "Базовые статы инопланетянина",
+          "description": "Множитель базовых статов инопланетянина."
+        },
+        {
+          "type": "percent",
+          "name": "mergeBonus",
+          "displayName": "Бонус мерджа",
+          "description": "Бонус при мердже."
         }
       ]
     }
