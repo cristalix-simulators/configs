@@ -5,109 +5,30 @@
         {
           "name": "base-egg",
           "displayName": "Начальное яйцо",
-          "description": "Обычное яйцо пришельца для стартовой планеты.",
+          "description": "База базовая",
           "modelDisplay": {
-            "path": "alien-simulator:models/common_alien_egg.model"
+            "path": "bedrock/rat.model"
           },
           "rarity": "COMMON",
-          "planetId": "moon_outpost",
-          "tierAfterGrowth": 1,
-          "source": "NPC",
-          "growDuration": "pt5m",
-          "hatchTimeSeconds": 300,
-          "price": {
-            "money": 100
-          },
-          "stock": {
-            "min": 1,
-            "max": 3,
-            "refreshSeconds": 600,
-            "scope": "REALM"
-          },
-          "purchaseTarget": "EGG_STORAGE",
-          "alienPool": [
-            "moon_worker_common"
-          ],
-          "maxEvolutions": 1,
+          "growDuration": "pt5s",
           "statsRange": {
-            "count": 7,
+            "count": {
+              "min": 1,
+              "max": 1
+            },
             "stats": [
               {
                 "type": "flat",
-                "name": "productionIntervalTicks",
+                "name": "money",
                 "value": {
-                  "min": 20,
-                  "max": 20
-                }
-              },
-              {
-                "type": "flat",
-                "name": "productionAmount",
-                "value": {
-                  "min": 1,
+                  "min": 0,
                   "max": 1
-                }
-              },
-              {
-                "type": "flat",
-                "name": "storageCapacity",
-                "value": {
-                  "min": 100,
-                  "max": 100
-                }
-              },
-              {
-                "type": "percent",
-                "name": "doubleChance",
-                "value": {
-                  "min": 0,
-                  "max": 0
-                }
-              },
-              {
-                "type": "percent",
-                "name": "evolutionChance",
-                "value": {
-                  "min": 0.05,
-                  "max": 0.05
-                }
-              },
-              {
-                "type": "percent",
-                "name": "luck",
-                "value": {
-                  "min": 0,
-                  "max": 0
-                }
-              },
-              {
-                "type": "percent",
-                "name": "eventChance",
-                "value": {
-                  "min": 0,
-                  "max": 0
                 }
               }
             ]
           },
           "evolutions": [
-            "greed",
-            "extraction",
-            "vessel",
-            "depleted",
-            "unstable-matrix",
-            "resonance",
-            "crystalline",
-            "impulsive",
-            "fragile",
-            "clogged",
-            "adaptive",
-            "fortune",
-            "catalyst",
-            "event-curse",
-            "turbulence",
-            "quasar",
-            "genetic"
+            "a"
           ]
         }
       ]

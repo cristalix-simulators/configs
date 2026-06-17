@@ -16,15 +16,23 @@
   },
   "simulator": {
     "incubator": {
-      "startingIncubators": {
-        "test": 10
+      "initialSlots": {
+        "test": {
+          "base-incubator": 10
+        }
       },
 
-      "incubators": [
+      "slots": [
         {
           "id": "base-incubator",
           "modelDisplay": {
-
+            "path": "bedrock/rat.model"
+          }
+        },
+        {
+          "id": "don-incubator",
+          "modelDisplay": {
+            "path": "bedrock/rat.model"
           }
         }
       ]
