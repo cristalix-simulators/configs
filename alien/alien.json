@@ -4,29 +4,320 @@
       "aliensInventoryLimit": 100,
       "aliens": [
         {
-          "name": "1",
-          "displayName": "1",
+          "name": "base-alien",
+          "displayName": "Лунный сборщик",
+          "modelDisplay": {
+            "path": "bedrock/alien/alien_common_1.model"
+          },
           "rarity": "COMMON",
           "stats": {
             "count": {
-              "min": 1,
-              "max": 2
+              "min": 6,
+              "max": 6
             },
             "stats": [
               {
                 "type": "flat",
-                "name": "damage",
+                "name": "productionIntervalTicks",
                 "value": {
-                  "min": 2.0,
-                  "max": 6.0
+                  "min": 20,
+                  "max": 24
+                }
+              },
+              {
+                "type": "flat",
+                "name": "productionAmount",
+                "value": {
+                  "min": 1,
+                  "max": 2
                 }
               },
               {
                 "type": "percent",
-                "name": "crit_chance",
+                "name": "doubleChance",
+                "value": {
+                  "min": 0.0,
+                  "max": 0.03
+                }
+              },
+              {
+                "type": "percent",
+                "name": "luck",
+                "value": {
+                  "min": 0.0,
+                  "max": 0.02
+                }
+              },
+              {
+                "type": "percent",
+                "name": "incomeMultiplier",
+                "value": {
+                  "min": 0.0,
+                  "max": 0.05
+                }
+              },
+              {
+                "type": "flat",
+                "name": "sellPrice",
+                "value": {
+                  "min": 40,
+                  "max": 60
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "rare-alien",
+          "displayName": "Кратерный добытчик",
+          "modelDisplay": {
+            "path": "bedrock/alien/alien_rare_1.model"
+          },
+          "rarity": "RARE",
+          "stats": {
+            "count": {
+              "min": 6,
+              "max": 6
+            },
+            "stats": [
+              {
+                "type": "flat",
+                "name": "productionIntervalTicks",
+                "value": {
+                  "min": 16,
+                  "max": 20
+                }
+              },
+              {
+                "type": "flat",
+                "name": "productionAmount",
+                "value": {
+                  "min": 2,
+                  "max": 3
+                }
+              },
+              {
+                "type": "percent",
+                "name": "doubleChance",
                 "value": {
                   "min": 0.03,
                   "max": 0.08
+                }
+              },
+              {
+                "type": "percent",
+                "name": "luck",
+                "value": {
+                  "min": 0.02,
+                  "max": 0.05
+                }
+              },
+              {
+                "type": "percent",
+                "name": "incomeMultiplier",
+                "value": {
+                  "min": 0.05,
+                  "max": 0.12
+                }
+              },
+              {
+                "type": "flat",
+                "name": "sellPrice",
+                "value": {
+                  "min": 120,
+                  "max": 180
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "epic-alien",
+          "displayName": "Марсианский инженер",
+          "modelDisplay": {
+            "path": "bedrock/alien/alien_epic_1.model"
+          },
+          "rarity": "EPIC",
+          "stats": {
+            "count": {
+              "min": 6,
+              "max": 6
+            },
+            "stats": [
+              {
+                "type": "flat",
+                "name": "productionIntervalTicks",
+                "value": {
+                  "min": 12,
+                  "max": 16
+                }
+              },
+              {
+                "type": "flat",
+                "name": "productionAmount",
+                "value": {
+                  "min": 4,
+                  "max": 6
+                }
+              },
+              {
+                "type": "percent",
+                "name": "doubleChance",
+                "value": {
+                  "min": 0.08,
+                  "max": 0.15
+                }
+              },
+              {
+                "type": "percent",
+                "name": "luck",
+                "value": {
+                  "min": 0.05,
+                  "max": 0.09
+                }
+              },
+              {
+                "type": "percent",
+                "name": "incomeMultiplier",
+                "value": {
+                  "min": 0.12,
+                  "max": 0.22
+                }
+              },
+              {
+                "type": "flat",
+                "name": "sellPrice",
+                "value": {
+                  "min": 400,
+                  "max": 650
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "legendary-alien",
+          "displayName": "Орбитальный архонт",
+          "modelDisplay": {
+            "path": "bedrock/alien/alien_legendary_1.model"
+          },
+          "rarity": "LEGENDARY",
+          "stats": {
+            "count": {
+              "min": 6,
+              "max": 6
+            },
+            "stats": [
+              {
+                "type": "flat",
+                "name": "productionIntervalTicks",
+                "value": {
+                  "min": 8,
+                  "max": 12
+                }
+              },
+              {
+                "type": "flat",
+                "name": "productionAmount",
+                "value": {
+                  "min": 8,
+                  "max": 12
+                }
+              },
+              {
+                "type": "percent",
+                "name": "doubleChance",
+                "value": {
+                  "min": 0.15,
+                  "max": 0.25
+                }
+              },
+              {
+                "type": "percent",
+                "name": "luck",
+                "value": {
+                  "min": 0.09,
+                  "max": 0.15
+                }
+              },
+              {
+                "type": "percent",
+                "name": "incomeMultiplier",
+                "value": {
+                  "min": 0.22,
+                  "max": 0.38
+                }
+              },
+              {
+                "type": "flat",
+                "name": "sellPrice",
+                "value": {
+                  "min": 1200,
+                  "max": 1900
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "mythic-alien",
+          "displayName": "Ксено-квант",
+          "modelDisplay": {
+            "path": "bedrock/alien/alien_mythic_1.model"
+          },
+          "rarity": "MYTHIC",
+          "stats": {
+            "count": {
+              "min": 6,
+              "max": 6
+            },
+            "stats": [
+              {
+                "type": "flat",
+                "name": "productionIntervalTicks",
+                "value": {
+                  "min": 5,
+                  "max": 8
+                }
+              },
+              {
+                "type": "flat",
+                "name": "productionAmount",
+                "value": {
+                  "min": 14,
+                  "max": 20
+                }
+              },
+              {
+                "type": "percent",
+                "name": "doubleChance",
+                "value": {
+                  "min": 0.25,
+                  "max": 0.38
+                }
+              },
+              {
+                "type": "percent",
+                "name": "luck",
+                "value": {
+                  "min": 0.15,
+                  "max": 0.24
+                }
+              },
+              {
+                "type": "percent",
+                "name": "incomeMultiplier",
+                "value": {
+                  "min": 0.38,
+                  "max": 0.6
+                }
+              },
+              {
+                "type": "flat",
+                "name": "sellPrice",
+                "value": {
+                  "min": 3200,
+                  "max": 5000
                 }
               }
             ]
