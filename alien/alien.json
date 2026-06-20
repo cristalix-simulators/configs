@@ -5,7 +5,7 @@
       "autoGrowerAliensLimit": 200,
       "aliens": [
         {
-          "name": "base-alien",
+          "name": "common-alien",
           "displayName": "Лунный сборщик",
           "modelDisplay": {
             "path": "bedrock/alien/alien_common.model",
@@ -38,7 +38,7 @@
                 "type": "percent",
                 "name": "doubleChance",
                 "value": {
-                  "min": 0.0,
+                  "min": 0,
                   "max": 0.03
                 }
               },
@@ -46,7 +46,7 @@
                 "type": "percent",
                 "name": "luck",
                 "value": {
-                  "min": 0.0,
+                  "min": 0,
                   "max": 0.02
                 }
               },
@@ -54,7 +54,7 @@
                 "type": "percent",
                 "name": "incomeMultiplier",
                 "value": {
-                  "min": 0.0,
+                  "min": 0,
                   "max": 0.05
                 }
               },
@@ -324,6 +324,71 @@
                 "value": {
                   "min": 3200,
                   "max": 5000
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "unusual-alien",
+          "displayName": "Аномальный пришелец",
+          "modelDisplay": {
+            "path": "bedrock/alien/alien_unusual.model",
+            "texturePath": "texture"
+          },
+          "rarity": "UNUSUAL",
+          "stats": {
+            "count": {
+              "min": 6,
+              "max": 6
+            },
+            "stats": [
+              {
+                "type": "flat",
+                "name": "productionIntervalTicks",
+                "value": {
+                  "min": 3,
+                  "max": 5
+                }
+              },
+              {
+                "type": "flat",
+                "name": "productionAmount",
+                "value": {
+                  "min": 24,
+                  "max": 34
+                }
+              },
+              {
+                "type": "percent",
+                "name": "doubleChance",
+                "value": {
+                  "min": 0.4,
+                  "max": 0.55
+                }
+              },
+              {
+                "type": "percent",
+                "name": "luck",
+                "value": {
+                  "min": 0.26,
+                  "max": 0.36
+                }
+              },
+              {
+                "type": "percent",
+                "name": "incomeMultiplier",
+                "value": {
+                  "min": 0.65,
+                  "max": 0.9
+                }
+              },
+              {
+                "type": "flat",
+                "name": "sellPrice",
+                "value": {
+                  "min": 7000,
+                  "max": 11000
                 }
               }
             ]
