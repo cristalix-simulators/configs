@@ -316,6 +316,27 @@
                     "type": "dropDown"
                   },
                   "description": "Покупка джетпака",
+                  "name": "Авто-выращиватель",
+                  "key": "auto-grower"
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": 349
+                      }
+                    }
+                  },
+                  "discount": "${simulator.donate.globalDiscount:0}",
+                  "image": "${simulator.storage}/resources/textures/donate/jetpack.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Покупка джетпака",
                   "name": "simulator.donate.jetpack.name",
                   "key": "jetpack"
                 },
