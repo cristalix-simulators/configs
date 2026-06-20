@@ -636,58 +636,58 @@
           ],
           "palette": {
             "menuScrollHandleColor": [
-              122,
-              190,
+              92,
+              154,
               255,
-              255
+              210
             ],
             "menuScrollBarColor": [
-              9,
-              18,
-              38,
-              255
+              7,
+              13,
+              29,
+              160
             ],
             "categoryScrollColor": [
-              80,
-              145,
-              255,
-              128
+              12,
+              24,
+              52,
+              35
             ],
             "categoryScrollOutlineColor": [
-              136,
-              188,
-              255,
-              128
+              12,
+              24,
+              52,
+              35
             ],
             "categoryButtonDefaultColor": [
-              10,
-              20,
-              43,
-              255
+              34,
+              66,
+              130,
+              250
             ],
             "categoryButtonHoverColor": [
-              55,
-              112,
+              62,
+              118,
               220,
               255
             ],
             "categoryButtonActiveColor": [
-              104,
-              168,
+              86,
+              155,
               255,
               255
             ],
             "categoryButtonDisabledColor": [
-              38,
-              49,
+              35,
+              48,
               78,
-              255
+              220
             ],
             "bannerTextBackgroundColor": [
               5,
               10,
               26,
-              255
+              190
             ],
             "bannerOutlineColor": [
               255,
@@ -696,50 +696,50 @@
               255
             ],
             "bannerButtonDefaultColor": [
-              30,
-              80,
-              170,
+              45,
+              103,
+              205,
               255
             ],
             "bannerButtonHoverColor": [
-              105,
-              175,
+              102,
+              170,
               255,
               255
             ],
             "bannerButtonActiveColor": [
-              50,
-              115,
-              230,
+              68,
+              135,
+              255,
               255
             ],
             "bannerButtonDisabledColor": [
-              38,
-              52,
-              82,
-              255
+              37,
+              58,
+              92,
+              235
             ],
             "itemBackgroundColor": [
               7,
               15,
               34,
-              255
+              225
             ],
             "itemOutlineColor": [
-              76,
-              135,
-              245,
+              92,
+              154,
+              255,
               255
             ],
             "itemHoverBackgroundColor": [
               13,
               28,
               62,
-              255
+              230
             ],
             "itemHoverOutlineColor": [
-              145,
-              200,
+              158,
+              205,
               255,
               255
             ],
@@ -747,7 +747,7 @@
               5,
               11,
               28,
-              255
+              225
             ],
             "modalDividerColor": [
               75,
@@ -756,46 +756,46 @@
               255
             ],
             "modalScrollHandleColor": [
-              122,
-              190,
+              92,
+              154,
               255,
-              255
+              210
             ],
             "modalScrollBarColor": [
-              9,
-              18,
-              38,
-              255
+              7,
+              13,
+              29,
+              160
             ],
             "dropdownColor": [
               10,
               22,
               50,
-              255
+              220
             ],
             "contentItemBackgroundColor": [
               7,
               16,
               37,
-              255
+              220
             ],
             "amountButtonDefaultColor": [
-              25,
-              41,
-              75,
-              255
+              18,
+              34,
+              68,
+              245
             ],
             "amountButtonHoverColor": [
-              43,
-              67,
-              112,
+              54,
+              96,
+              160,
               255
             ],
             "amountFailBaseColor": [
-              30,
-              38,
-              62,
-              255
+              18,
+              34,
+              68,
+              245
             ],
             "amountFailColor": [
               238,
@@ -804,52 +804,52 @@
               255
             ],
             "buyButtonDefaultColor": [
-              55,
-              115,
-              210,
+              66,
+              136,
+              255,
               255
             ],
             "buyButtonHoverColor": [
-              95,
-              150,
-              230,
+              125,
+              188,
+              255,
               255
             ],
             "buyButtonActiveColor": [
-              38,
-              88,
-              180,
+              43,
+              103,
+              220,
               255
             ],
             "buyButtonDisabledColor": [
-              37,
-              66,
-              109,
-              255
+              38,
+              68,
+              112,
+              235
             ],
             "topUpButtonDefaultColor": [
-              42,
-              130,
-              170,
+              58,
+              142,
+              220,
               255
             ],
             "topUpButtonHoverColor": [
-              70,
-              165,
-              205,
+              105,
+              185,
+              245,
               255
             ],
             "topUpButtonActiveColor": [
-              30,
-              102,
-              142,
+              38,
+              108,
+              180,
               255
             ],
             "topUpButtonDisabledColor": [
               34,
               70,
-              92,
-              255
+              100,
+              235
             ],
             "unavailableButtonDefaultColor": [
               208,
@@ -900,28 +900,28 @@
               255
             ],
             "confirmButtonDefaultColor": [
-              55,
-              115,
-              210,
+              66,
+              136,
+              255,
               255
             ],
             "confirmButtonHoverColor": [
-              95,
-              150,
-              230,
+              125,
+              188,
+              255,
               255
             ],
             "confirmButtonActiveColor": [
-              38,
-              88,
-              180,
+              43,
+              103,
+              220,
               255
             ],
             "confirmButtonDisabledColor": [
-              37,
-              66,
-              109,
-              255
+              38,
+              68,
+              112,
+              235
             ],
             "cancelButtonDefaultColor": [
               208,
@@ -959,7 +959,78 @@
               26,
               255
             ]
-          }
+          },
+          "special": [
+            {
+              "clazz": "special",
+              "price": {
+                "type": "dynamic",
+                "price": {
+                  "donate": {
+                    "1": 499
+                  }
+                }
+              },
+              "discount": "${simulator.donate.globalDiscount:0}",
+              "image": "${simulator.storage}/resources/textures/donate/advanced-pack.png",
+              "amount": {
+                "amounts": [
+                  1
+                ],
+                "type": "dropDown"
+              },
+              "description": "Продвинутый набор для быстрого разгона: больше денег, лутбокс питомца НЛО, ключ от аур, набор личных бустеров и полезные удобства. Набор ускоряет развитие, но не закрывает весь progression.",
+              "name": "simulator.donate.advanced-pack.name",
+              "key": "advanced-pack",
+              "bannerImage": "${simulator.storage}/alien/alien_banner_big.png"
+            },
+            {
+              "clazz": "special",
+              "price": {
+                "type": "dynamic",
+                "price": {
+                  "donate": {
+                    "1": 499
+                  }
+                }
+              },
+              "discount": "${simulator.donate.globalDiscount:0}",
+              "image": "${simulator.storage}/resources/textures/donate/subscription.png",
+              "amount": {
+                "amounts": [
+                  1
+                ],
+                "type": "dropDown"
+              },
+              "description": "Подписка Alien Plus на 30 дней",
+              "name": "simulator.donate.subscription-30d.name",
+              "key": "subscription-30d",
+              "bannerImage": "${simulator.storage}/alien/alien_banner_small_1.png"
+            },
+            {
+              "clazz": "special",
+              "price": {
+                "type": "dynamic",
+                "price": {
+                  "donate": {
+                    "1": 299
+                  }
+                }
+              },
+              "discount": "${simulator.donate.globalDiscount:0}",
+              "image": "${simulator.storage}/resources/textures/donate/booster-pack.png",
+              "amount": {
+                "amounts": [
+                  1
+                ],
+                "type": "dropDown"
+              },
+              "description": "Набор глобальных бустеров: прибыль, скорость производства, удача, минералы и респавн руды. Бусты работают для всех игроков на сервере.",
+              "name": "simulator.donate.global-booster-pack.name",
+              "key": "global-booster-pack",
+              "bannerImage": "${simulator.storage}/alien/alien_banner_small_2.png"
+            }
+          ]
         }
       }
     }
