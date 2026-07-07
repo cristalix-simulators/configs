@@ -1,5 +1,26 @@
 {
   "simulator": {
+    "resource": {
+      "resources": [
+        {
+          "name": "evolution_material",
+          "displayName": "надо название придумать",
+          "description": "надо придумать",
+          "textureDisplay": {
+            "path": ""
+          }
+        },
+
+        {
+          "name": "coal_item",
+          "displayName": "",
+          "description": "",
+          "textureDisplay": {
+            "path": ""
+          }
+        }
+      ]
+    },
     "ore": {
       "ores": [
         {
@@ -7,7 +28,10 @@
           "displayName": "Астралит",
           "health": 3,
           "respawnInterval": "pt15m",
-          "hardness": 0.25
+          "hardness": 0.25,
+          "loot": {
+            "evolution_material": 1
+          }
         },
         {
           "name": "iron",
