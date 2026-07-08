@@ -3,20 +3,48 @@
     "resource": {
       "resources": [
         {
-          "name": "evolution_material",
-          "displayName": "надо название придумать",
-          "description": "надо придумать",
-          "textureDisplay": {
-            "path": ""
+          "name": "mysterious_green_crystal",
+          "displayName": "Астралит",
+          "description": "Таинственный кристалл Астралита.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture"
           }
         },
-
         {
-          "name": "raw-coal-ore",
-          "displayName": "coal",
-          "description": "coal",
-          "textureDisplay": {
-            "path": ""
+          "name": "mysterious_purple_crystal",
+          "displayName": "Плазмит",
+          "description": "Таинственный кристалл Плазмита.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture_2"
+          }
+        },
+        {
+          "name": "mysterious_red_crystal",
+          "displayName": "Ураний",
+          "description": "Таинственный кристалл Урания.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture_3"
+          }
+        },
+        {
+          "name": "mysterious_white_crystal",
+          "displayName": "Аномалит",
+          "description": "Таинственный кристалл Аномалита.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture_4"
+          }
+        },
+        {
+          "name": "mysterious_yellow_crystal",
+          "displayName": "Нейтрониум",
+          "description": "Таинственный кристалл Нейтрониума.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture_5"
           }
         }
       ]
@@ -24,53 +52,53 @@
     "ore": {
       "ores": [
         {
-          "name": "coal",
+          "name": "green_crystal",
           "displayName": "Астралит",
           "health": 3,
           "respawnInterval": "pt15m",
           "hardness": 0.25,
           "loot": {
-            "raw-coal-ore": 1
+            "mysterious_green_crystal": 1
           }
         },
         {
-          "name": "iron",
+          "name": "purple_crystal",
           "displayName": "Плазмит",
           "health": 5,
           "respawnInterval": "pt15m",
           "hardness": 0.4,
           "loot": {
-            "raw-coal-ore": 1
+            "mysterious_purple_crystal": 1
           }
         },
         {
-          "name": "gold",
+          "name": "red_crystal",
           "displayName": "Ураний",
           "health": 8,
           "respawnInterval": "pt15m",
           "hardness": 0.6,
           "loot": {
-            "raw-coal-ore": 1
+            "mysterious_red_crystal": 1
           }
         },
         {
-          "name": "diamond",
+          "name": "white_crystal",
           "displayName": "Аномалит",
           "health": 12,
           "respawnInterval": "pt15m",
           "hardness": 0.8,
           "loot": {
-            "raw-coal-ore": 1
+            "mysterious_white_crystal": 1
           }
         },
         {
-          "name": "emerald",
+          "name": "yellow_crystal",
           "displayName": "Нейтрониум",
           "health": 16,
           "respawnInterval": "pt15m",
           "hardness": 1.0,
           "loot": {
-            "raw-coal-ore": 1
+            "mysterious_yellow_crystal": 1
           }
         }
       ]
