@@ -98,12 +98,34 @@
         {
           "name": "default-pickaxe",
           "displayName": "Высокотехнологичный инопланетный бур с искусственным интеллектом",
-          "radius": 0
+          "radius": 0,
+          "itemDisplay": {
+            "itemStack": {
+              "material": "IRON_PICKAXE",
+              "amount": 1,
+              "durability": 0,
+              "unbreakable": true,
+              "lore": [
+                "Добывает один выбранный блок руды."
+              ]
+            }
+          }
         },
         {
           "name": "donate-pickaxe",
           "displayName": "Высокотехнологичный инопланетный бур из темной материи с квантовым ядром ",
-          "radius": 3
+          "radius": 3,
+          "itemDisplay": {
+            "itemStack": {
+              "material": "DIAMOND_PICKAXE",
+              "amount": 1,
+              "durability": 0,
+              "unbreakable": true,
+              "lore": [
+                "Добывает руду в области 3x3 вокруг выбранного блока."
+              ]
+            }
+          }
         }
       ],
       "ufos": [
