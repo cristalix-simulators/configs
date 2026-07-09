@@ -13,6 +13,65 @@
           ],
           "categories": [
             {
+              "name": "НЛО/Шахта",
+              "items": [
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": 399
+                      }
+                    }
+                  },
+                  "discount": "${simulator.donate.globalDiscount:0}",
+                  "image": "${simulator.storage}/resources/textures/donate/ufo-ore-miner.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Донатное НЛО помогает собирать руду в шахте и работает только в доступных игроку зонах.",
+                  "name": "Донатное НЛО",
+                  "key": "ufo-ore-miner",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": 299
+                      }
+                    }
+                  },
+                  "discount": "${simulator.donate.globalDiscount:0}",
+                  "image": "${simulator.storage}/resources/textures/donate/donate-pickaxe.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Донатная кирка добывает валидные рудные блоки в области 3x3 вокруг выбранного блока и дает небольшой бонус к добыче.",
+                  "name": "Донатная кирка",
+                  "key": "donate-pickaxe",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
+                }
+              ]
+            },
+            {
               "name": "Подписка",
               "items": [
                 {
