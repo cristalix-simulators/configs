@@ -68,6 +68,60 @@
                     48,
                     255
                   ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": 399
+                      }
+                    }
+                  },
+                  "discount": "${simulator.donate.globalDiscount:0}",
+                  "image": "${simulator.storage}/resources/textures/donate/fast-teleport.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Возможность открывать шахту, объединение, инкубатор, события и другие локации из любой точки",
+                  "name": "Удалённый доступ",
+                  "key": "remote-location-access",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": 499
+                      }
+                    }
+                  },
+                  "discount": "${simulator.donate.globalDiscount:0}",
+                  "image": "${simulator.storage}/resources/textures/donate/luck-booster.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Позволяет выбрать и запустить событие для всех игроков на сервере",
+                  "name": "Запуск события",
+                  "key": "event-start",
+                  "rarityColor": [
+                    255,
+                    214,
+                    92,
+                    255
+                  ]
                 }
               ]
             },
@@ -734,6 +788,33 @@
                     255,
                     214,
                     92,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": 599
+                      }
+                    }
+                  },
+                  "discount": "${simulator.donate.globalDiscount:0}",
+                  "image": "${simulator.storage}/resources/textures/donate/donate-pickaxe.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Включает в себя донатную кирку, НЛО для сбора руды и личный бустер минералов",
+                  "name": "Набор шахтёра",
+                  "key": "miner-pack",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
                     255
                   ]
                 }
