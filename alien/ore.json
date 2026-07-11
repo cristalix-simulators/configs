@@ -51,7 +51,7 @@
           "name": "green-crystal",
           "displayName": "Астралит",
           "health": 3,
-          "respawnInterval": "pt15m",
+          "respawnInterval": "pt5s",
           "hardness": 0.25,
           "loot": {
             "mysterious-green-crystal": 1
@@ -60,7 +60,7 @@
           "name": "purple-crystal",
           "displayName": "Плазмит",
           "health": 5,
-          "respawnInterval": "pt15m",
+          "respawnInterval": "pt5s",
           "hardness": 0.4,
           "loot": {
             "mysterious-purple-crystal": 1
@@ -69,7 +69,7 @@
           "name": "red-crystal",
           "displayName": "Ураний",
           "health": 8,
-          "respawnInterval": "pt15m",
+          "respawnInterval": "pt5s",
           "hardness": 0.6,
           "loot": {
             "mysterious-red-crystal": 1
@@ -78,7 +78,7 @@
           "name": "white-crystal",
           "displayName": "Аномалит",
           "health": 12,
-          "respawnInterval": "pt15m",
+          "respawnInterval": "pt5s",
           "hardness": 0.8,
           "loot": {
             "mysterious-white-crystal": 1
@@ -87,7 +87,7 @@
           "name": "yellow-crystal",
           "displayName": "Нейтрониум",
           "health": 16,
-          "respawnInterval": "pt15m",
+          "respawnInterval": "pt5s",
           "hardness": 1.0,
           "loot": {
             "mysterious-yellow-crystal": 1
@@ -98,36 +98,24 @@
         {
           "name": "default-pickaxe",
           "displayName": "Высокотехнологичный инопланетный бур с искусственным интеллектом",
-          "radius": 0,
           "itemDisplay": {
             "itemStack": {
               "material": "IRON_PICKAXE",
-              "nbt": {
-                "sim_pickaxe": "pickaxe"
-              },
-              "unbreakable": true,
-              "lore": [
-                "Добывает один выбранный блок руды."
-              ]
+              "unbreakable": true
             }
-          }
+          },
+          "radius": 0
         },
         {
           "name": "donate-pickaxe",
-          "displayName": "Высокотехнологичный инопланетный бур из темной материи с квантовым ядром ",
-          "radius": 3,
+          "displayName": "Высокотехнологичный инопланетный бур из темной материи с квантовым ядром",
           "itemDisplay": {
             "itemStack": {
               "material": "DIAMOND_PICKAXE",
-              "nbt": {
-                "sim_pickaxe": "donate_pickaxe"
-              },
-              "unbreakable": true,
-              "lore": [
-                "Добывает руду в области 3x3 вокруг выбранного блока."
-              ]
+              "unbreakable": true
             }
-          }
+          },
+          "radius": 3
         }
       ],
       "ufos": [
