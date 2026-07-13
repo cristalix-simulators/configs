@@ -1,50 +1,20 @@
 {
-  "simulator": {
-    "resource": {
-      "resources": [
+  "wada": {
+    "tycoonPlate": {
+      "tycoonPlates": [
         {
-          "name": "mysterious-green-crystal",
-          "displayName": "Астралит",
-          "description": "Таинственный кристалл Астралита.",
-          "modelDisplay": {
-            "path": "bedrock/crystals/mysterious_crystal.model",
-            "texturePath": "texture"
-          }
-        }, {
-          "name": "mysterious-purple-crystal",
-          "displayName": "Плазмит",
-          "description": "Таинственный кристалл Плазмита.",
-          "modelDisplay": {
-            "path": "bedrock/crystals/mysterious_crystal.model",
-            "texturePath": "texture_2"
-          }
-        }, {
-          "name": "mysterious-red-crystal",
-          "displayName": "Ураний",
-          "description": "Таинственный кристалл Урания.",
-          "modelDisplay": {
-            "path": "bedrock/crystals/mysterious_crystal.model",
-            "texturePath": "texture_3"
-          }
-        }, {
-          "name": "mysterious-white-crystal",
-          "displayName": "Аномалит",
-          "description": "Таинственный кристалл Аномалита.",
-          "modelDisplay": {
-            "path": "bedrock/crystals/mysterious_crystal.model",
-            "texturePath": "texture_4"
-          }
-        }, {
-          "name": "mysterious-yellow-crystal",
-          "displayName": "Нейтрониум",
-          "description": "Таинственный кристалл Нейтрониума.",
-          "modelDisplay": {
-            "path": "bedrock/crystals/mysterious_crystal.model",
-            "texturePath": "texture_5"
+          "location": "ore-input-plate",
+          "label": "Сдать руду",
+          "hitboxHeight": 2,
+          "size": [2, 2, 2],
+          "metadata": {
+            "ore-input-zone": true
           }
         }
       ]
-    },
+    }
+  },
+  "simulator": {
     "ore": {
       "ores": [
         {
@@ -89,6 +59,49 @@
           }
         }
       ],
+      "rawOres": [
+        {
+          "name": "mysterious-green-crystal",
+          "displayName": "Астралит",
+          "description": "Таинственный кристалл Астралита.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture"
+          }
+        }, {
+          "name": "mysterious-purple-crystal",
+          "displayName": "Плазмит",
+          "description": "Таинственный кристалл Плазмита.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture_2"
+          }
+        }, {
+          "name": "mysterious-red-crystal",
+          "displayName": "Ураний",
+          "description": "Таинственный кристалл Урания.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture_3"
+          }
+        }, {
+          "name": "mysterious-white-crystal",
+          "displayName": "Аномалит",
+          "description": "Таинственный кристалл Аномалита.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture_4"
+          }
+        }, {
+          "name": "mysterious-yellow-crystal",
+          "displayName": "Нейтрониум",
+          "description": "Таинственный кристалл Нейтрониума.",
+          "modelDisplay": {
+            "path": "bedrock/crystals/mysterious_crystal.model",
+            "texturePath": "texture_5"
+          }
+        }
+      ],
       "pickaxes": [
         {
           "name": "default-pickaxe",
@@ -104,8 +117,7 @@
             }
           },
           "radius": 0
-        },
-        {
+        }, {
           "name": "donate-pickaxe",
           "displayName": "Высокотехнологичный инопланетный бур из темной материи с квантовым ядром",
           "itemDisplay": {
@@ -126,7 +138,22 @@
           "name": "ufo",
           "displayName": "НЛО"
         }
-      ]
+      ],
+      "recycler": {
+        "recipes": [
+          {
+            "inputItemName": "mysterious-green-crystal",
+            "outputItemName": "asdf",
+            "processDuration": "pt3s"
+          }
+        ],
+        "bars": [
+          {
+            "size": [3, 1],
+            "location": "recycler-bar-1"
+          }
+        ]
+      }
     }
   }
 }
