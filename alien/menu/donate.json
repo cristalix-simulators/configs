@@ -79,6 +79,33 @@
                     }
                   },
                   "discount": "${simulator.donate.globalDiscount:0}",
+                  "image": "${simulator.storage}/resources/textures/donate/production-booster.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Переработчик продолжает обрабатывать загруженную руду, пока вы не в сети",
+                  "name": "Офлайн-переработка",
+                  "key": "offline-recycler",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": 399
+                      }
+                    }
+                  },
+                  "discount": "${simulator.donate.globalDiscount:0}",
                   "image": "${simulator.storage}/resources/textures/donate/fast-teleport.png",
                   "amount": {
                     "amounts": [
