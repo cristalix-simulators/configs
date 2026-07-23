@@ -1,4 +1,14 @@
 {
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-aura-0",
+          "text": "asdfasd %price%"
+        }
+      ]
+    }
+  },
   "simulator": {
     "lootBox": {
       "lootBoxes": [
@@ -6,6 +16,7 @@
           "id": "aura-0",
           "displayName": "Ауры",
           "modelDisplay": {
+            "versionNbt": "bedrockModel",
             "path": "bedrock/chest/chest_aura.model"
           },
           "price": {
@@ -25,7 +36,9 @@
               "gameObjectId": "aura-0",
               "probability": 0.3
             }
-          ]
+          ],
+          "location": "asdf",
+          "textKey": "loot-box-aura-0"
         },
         {
           "id": "pet-0",
