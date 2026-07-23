@@ -6,7 +6,7 @@
           "id": "aura-0",
           "displayName": "Ауры",
           "modelDisplay": {
-            "path": "bedrock/alien/brainrot_bombardino_cocodrilo.model"
+            "path": "bedrock/chest/chest_aura.model"
           },
           "price": {
             "donate": {
@@ -23,6 +23,56 @@
           "items": [
             {
               "gameObjectId": "aura-0",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "id": "pet-0",
+          "displayName": "Питомцы",
+          "modelDisplay": {
+            "path": "bedrock/chest/chest_pet.model"
+          },
+          "price": {
+            "donate": {
+              "1": 10,
+              "3": 25,
+              "5": 40
+            },
+            "money": {
+              "1": 1000,
+              "3": 3000,
+              "5": 5000
+            }
+          },
+          "items": [
+            {
+              "gameObjectId": "pet-0",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "id": "dpet-0",
+          "displayName": "Донатные питомцы",
+          "modelDisplay": {
+            "path": "bedrock/chest/chest_dpet.model"
+          },
+          "price": {
+            "donate": {
+              "1": 10,
+              "3": 25,
+              "5": 40
+            },
+            "money": {
+              "1": 1000,
+              "3": 3000,
+              "5": 5000
+            }
+          },
+          "items": [
+            {
+              "gameObjectId": "dpet-0",
               "probability": 0.3
             }
           ]
