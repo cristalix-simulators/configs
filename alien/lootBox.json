@@ -22,6 +22,10 @@
   },
   "simulator": {
     "lootBox": {
+      "displayName": {
+        "aura": "Ауры",
+        "pet": "Питомцы"
+      },
       "text": {
         "aura": "Кейс с аурами\n%price%",
         "pet": "Кейс с питомцами\n%price%"
@@ -29,7 +33,7 @@
       "lootBoxes": [
         {
           "id": "aura-0",
-          "displayName": "Ауры",
+          "displayName": "${simulator.lootBox.displayName.aura}",
           "itemDisplay": {
             "itemStack": {
               "material": "CLAY_BALL",
@@ -55,7 +59,7 @@
         },
         {
           "id": "pet-0",
-          "displayName": "Питомцы",
+          "displayName": "${simulator.lootBox.displayName.pet}",
           "itemDisplay": {
             "itemStack": {
               "material": "CLAY_BALL",
@@ -81,7 +85,7 @@
         },
         {
           "id": "donate-pet-0",
-          "displayName": "Донатные питомцы",
+          "displayName": "${simulator.lootBox.displayName.pet}",
           "itemDisplay": {
             "itemStack": {
               "material": "CLAY_BALL",
