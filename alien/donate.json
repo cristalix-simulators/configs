@@ -3,6 +3,7 @@
     "donate": {
       "globalDiscount": 0,
       "prices": {
+        "don-incubator": 999,
         "auto-grower": 999,
         "subscription-1d": 49,
         "subscription-7d": 249,
@@ -43,6 +44,15 @@
         "money-bag-large": 119
       },
       "products": [
+        {
+          "id": "don-incubator",
+          "price": {
+            "1": "${simulator.donate.prices.don-incubator}"
+          },
+          "category": "GAME_ITEM",
+          "humanDescription": "Дополнительный инкубатор"
+        },
+
         {
           "id": "auto-grower",
           "price": {
