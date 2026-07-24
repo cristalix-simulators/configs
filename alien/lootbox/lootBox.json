@@ -13,20 +13,35 @@
       "pet": {
         "text": "Кейс с питомцами\n%price%",
         "title": "Питомцы",
-        "modelDisplay": {
-          "path": "bedrock/chest/chest_pet.model"
+        "itemDisplay": {
+          "itemStack": {
+            "material": "CLAY_BALL",
+            "nbt": {
+              "aliensimulator": "icechest"
+            }
+          }
         }
       },
       "donatePet": {
-        "modelDisplay": {
-          "path": "bedrock/chest/chest_dpet.model"
+        "itemDisplay": {
+          "itemStack": {
+            "material": "CLAY_BALL",
+            "nbt": {
+              "aliensimulator": "lavachest"
+            }
+          }
         }
       },
       "aura": {
         "text": "Кейс с аурами\n%price%",
         "title": "Ауры",
-        "modelDisplay": {
-          "path": "bedrock/chest/chest_aura.model"
+        "itemDisplay": {
+          "itemStack": {
+            "material": "CLAY_BALL",
+            "nbt": {
+              "aliensimulator": "lovechest"
+            }
+          }
         }
       }
     }
