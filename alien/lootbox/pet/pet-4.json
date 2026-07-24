@@ -16,7 +16,14 @@
         {
           "id": "pet-4",
 
-          "itemDisplay": "${simulator.lootBox.pet.itemDisplay}",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_pet"
+              }
+            }
+          },
           "location": "lb-pet-4",
           "textKey": "loot-box-pet-4",
 

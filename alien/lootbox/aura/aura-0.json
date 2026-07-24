@@ -16,7 +16,14 @@
         {
           "id": "aura-0",
 
-          "itemDisplay": "${simulator.lootBox.aura.itemDisplay}",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_aura"
+              }
+            }
+          },
           "location": "lb-aura-0",
           "textKey": "loot-box-aura-0",
 

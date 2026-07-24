@@ -16,7 +16,14 @@
         {
           "id": "donate-pet-3",
 
-          "itemDisplay": "${simulator.lootBox.donatePet.itemDisplay}",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_dpet"
+              }
+            }
+          },
           "location": "lb-donate-pet-3",
           "textKey": "loot-box-donate-pet-3",
 
