@@ -5,7 +5,7 @@
         {
           "key": "loot-box-pet-0",
           "location": "t-pet-0",
-          "text": "Кейс с питомцами\n%price%"
+          "text": "${simulator.lootBox.pet.text}"
         }
       ]
     }
@@ -15,7 +15,7 @@
       "lootBoxes": [
         {
           "id": "pet-0",
-          "displayName": "Питомцы",
+
           "itemDisplay": {
             "itemStack": {
               "material": "CLAY_BALL",
@@ -24,6 +24,9 @@
               }
             }
           },
+          "location": "lb-pet-0",
+          "textKey": "loot-box-pet-0",
+
           "currency": "money",
           "price": {
             "1": 1000,
@@ -80,8 +83,12 @@
               "probability": 0.01
             }
           ],
-          "location": "lb-pet-0",
-          "textKey": "loot-box-pet-0"
+          "settings": {
+            "title": "${simulator.lootBox.pet.title}",
+            "enableBan": "${simulator.lootBox.settings.enableBan}",
+            "rollSpeeds": "${simulator.lootBox.settings.rollSpeeds}",
+            "counts": "${simulator.lootBox.settings.counts}"
+          }
         }
       ]
     }
