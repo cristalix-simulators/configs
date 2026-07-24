@@ -2,11 +2,51 @@
   "simulator": {
     "donate": {
       "globalDiscount": 0,
+      "prices": {
+        "auto-grower": 999,
+        "subscription-1d": 49,
+        "subscription-7d": 249,
+        "subscription-30d": 799,
+        "global-booster-pack": 1199,
+        "local-booster-pack": 799,
+        "global-profit-booster": 299,
+        "local-profit-booster": 199,
+        "global-production-booster": 299,
+        "local-production-booster": 199,
+        "global-luck-booster": 299,
+        "local-luck-booster": 199,
+        "global-mineral-booster": 299,
+        "local-mineral-booster": 199,
+        "global-ore-respawn-booster": 299,
+        "local-ore-respawn-booster": 199,
+        "ufo-pet-loot-box": 99,
+        "ufo-pet-loot-box-x5": 449,
+        "ufo": 899,
+        "donate-pickaxe": 599,
+        "offline-recycler": 799,
+        "aura-key": 149,
+        "aura-key-x5": 649,
+        "premium-battle-pass": 999,
+        "jetpack": 449,
+        "fast-teleport": 499,
+        "auto-sell": 899,
+        "loot-box-fast-open": 549,
+        "loot-box-auto-open": 699,
+        "loot-box-x5-open": 449,
+        "starter-pack": 499,
+        "advanced-pack": 1199,
+        "remote-location-access": 599,
+        "miner-pack": 1399,
+        "event-start": 699,
+        "money-bag-small": 29,
+        "money-bag-medium": 69,
+        "money-bag-large": 119
+      },
       "products": [
         {
           "id": "auto-grower",
           "price": {
-            "1": 999
+            "1": "${simulator.donate.prices.auto-grower}"
           },
           "category": "OTHER",
           "humanDescription": "Авто-выращиватель"
@@ -15,7 +55,7 @@
         {
           "id": "subscription-1d",
           "price": {
-            "1": 49
+            "1": "${simulator.donate.prices.subscription-1d}"
           },
           "category": "SUBSCRIPTION",
           "humanDescription": "Подписка Alien Plus на 1 сутки"
@@ -23,7 +63,7 @@
         {
           "id": "subscription-7d",
           "price": {
-            "1": 249
+            "1": "${simulator.donate.prices.subscription-7d}"
           },
           "category": "SUBSCRIPTION",
           "humanDescription": "Подписка Alien Plus на 7 дней"
@@ -31,7 +71,7 @@
         {
           "id": "subscription-30d",
           "price": {
-            "1": 799
+            "1": "${simulator.donate.prices.subscription-30d}"
           },
           "category": "SUBSCRIPTION",
           "humanDescription": "Подписка Alien Plus на 30 дней"
@@ -39,7 +79,7 @@
         {
           "id": "global-booster-pack",
           "price": {
-            "1": 1199
+            "1": "${simulator.donate.prices.global-booster-pack}"
           },
           "category": "BOOSTER",
           "humanDescription": "Набор глобальных бустеров: прибыль, скорость производства, удача, минералы и респавн руды. Бусты работают для всех игроков на сервере"
@@ -47,7 +87,7 @@
         {
           "id": "local-booster-pack",
           "price": {
-            "1": 799
+            "1": "${simulator.donate.prices.local-booster-pack}"
           },
           "category": "BOOSTER",
           "humanDescription": "Набор личных бустеров: прибыль, скорость производства, удача, минералы и респавн руды. Бусты усиливают только вашу игру"
@@ -55,7 +95,7 @@
         {
           "id": "global-profit-booster",
           "price": {
-            "1": 299
+            "1": "${simulator.donate.prices.global-profit-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s глобальных бустеров прибыли"
@@ -63,7 +103,7 @@
         {
           "id": "local-profit-booster",
           "price": {
-            "1": 199
+            "1": "${simulator.donate.prices.local-profit-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s личных бустеров прибыли"
@@ -71,7 +111,7 @@
         {
           "id": "global-production-booster",
           "price": {
-            "1": 299
+            "1": "${simulator.donate.prices.global-production-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s глобальных бустеров скорости производства"
@@ -79,7 +119,7 @@
         {
           "id": "local-production-booster",
           "price": {
-            "1": 199
+            "1": "${simulator.donate.prices.local-production-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s личных бустеров скорости производства"
@@ -87,7 +127,7 @@
         {
           "id": "global-luck-booster",
           "price": {
-            "1": 299
+            "1": "${simulator.donate.prices.global-luck-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s глобальных бустеров удачи"
@@ -95,7 +135,7 @@
         {
           "id": "local-luck-booster",
           "price": {
-            "1": 199
+            "1": "${simulator.donate.prices.local-luck-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s личных бустеров удачи"
@@ -103,7 +143,7 @@
         {
           "id": "global-mineral-booster",
           "price": {
-            "1": 299
+            "1": "${simulator.donate.prices.global-mineral-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s глобальных бустеров минералов"
@@ -111,7 +151,7 @@
         {
           "id": "local-mineral-booster",
           "price": {
-            "1": 199
+            "1": "${simulator.donate.prices.local-mineral-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s личных бустеров минералов"
@@ -119,7 +159,7 @@
         {
           "id": "global-ore-respawn-booster",
           "price": {
-            "1": 299
+            "1": "${simulator.donate.prices.global-ore-respawn-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s глобальных бустеров респавна руды"
@@ -127,7 +167,7 @@
         {
           "id": "local-ore-respawn-booster",
           "price": {
-            "1": 199
+            "1": "${simulator.donate.prices.local-ore-respawn-booster}"
           },
           "category": "BOOSTER",
           "humanDescription": "Покупка %s личных бустеров респавна руды"
@@ -135,8 +175,8 @@
         {
           "id": "ufo-pet-loot-box",
           "price": {
-            "1": 99,
-            "5": 449
+            "1": "${simulator.donate.prices.ufo-pet-loot-box}",
+            "5": "${simulator.donate.prices.ufo-pet-loot-box-x5}"
           },
           "category": "LOOT_BOX",
           "humanDescription": "Лутбокс с питомцами НЛО x%s"
@@ -144,7 +184,7 @@
         {
           "id": "ufo",
           "price": {
-            "1": 899
+            "1": "${simulator.donate.prices.ufo}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Донатное НЛО для автоматического сбора руды в шахте"
@@ -152,7 +192,7 @@
         {
           "id": "donate-pickaxe",
           "price": {
-            "1": 599
+            "1": "${simulator.donate.prices.donate-pickaxe}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Донатная кирка для шахты с добычей руды радиусом 3x3"
@@ -160,7 +200,7 @@
         {
           "id": "offline-recycler",
           "price": {
-            "1": 799
+            "1": "${simulator.donate.prices.offline-recycler}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Офлайн-переработка загруженной руды, пока игрок не находится на сервере"
@@ -168,8 +208,8 @@
         {
           "id": "aura-key",
           "price": {
-            "1": 149,
-            "5": 649
+            "1": "${simulator.donate.prices.aura-key}",
+            "5": "${simulator.donate.prices.aura-key-x5}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Покупка %s ключей от аур"
@@ -177,7 +217,7 @@
         {
           "id": "premium-battle-pass",
           "price": {
-            "1": 999
+            "1": "${simulator.donate.prices.premium-battle-pass}"
           },
           "category": "BATTLE_PASS",
           "humanDescription": "Покупка премиум батлпасса"
@@ -185,7 +225,7 @@
         {
           "id": "jetpack",
           "price": {
-            "1": 449
+            "1": "${simulator.donate.prices.jetpack}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Покупка джетпака"
@@ -193,7 +233,7 @@
         {
           "id": "fast-teleport",
           "price": {
-            "1": 499
+            "1": "${simulator.donate.prices.fast-teleport}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Покупка функции быстрого телепорта"
@@ -201,7 +241,7 @@
         {
           "id": "auto-sell",
           "price": {
-            "1": 899
+            "1": "${simulator.donate.prices.auto-sell}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Покупка функции автоматической продажи"
@@ -209,7 +249,7 @@
         {
           "id": "loot-box-fast-open",
           "price": {
-            "1": 549
+            "1": "${simulator.donate.prices.loot-box-fast-open}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Покупка быстрого открытия кейсов"
@@ -217,7 +257,7 @@
         {
           "id": "loot-box-auto-open",
           "price": {
-            "1": 699
+            "1": "${simulator.donate.prices.loot-box-auto-open}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Покупка автоматического открытия кейсов"
@@ -225,7 +265,7 @@
         {
           "id": "loot-box-x5-open",
           "price": {
-            "1": 449
+            "1": "${simulator.donate.prices.loot-box-x5-open}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Покупка открытия 5 кейсов одновременно"
@@ -233,7 +273,7 @@
         {
           "id": "starter-pack",
           "price": {
-            "1": 499
+            "1": "${simulator.donate.prices.starter-pack}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Стартовый набор для мягкого старта: немного денег, обычное яйцо пришельца, короткий личный бустер прибыли и ускорение производства. Набор ускоряет начало, но не пропускает основную игру"
@@ -241,7 +281,7 @@
         {
           "id": "advanced-pack",
           "price": {
-            "1": 1199
+            "1": "${simulator.donate.prices.advanced-pack}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Продвинутый набор для быстрого разгона: больше денег, лутбокс питомца НЛО, ключ от аур, набор личных бустеров и полезные удобства. Набор ускоряет развитие, но не закрывает весь progression"
@@ -249,7 +289,7 @@
         {
           "id": "remote-location-access",
           "price": {
-            "1": 599
+            "1": "${simulator.donate.prices.remote-location-access}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Удалённый доступ к шахте, объединению, инкубатору, событиям и другим локациям"
@@ -257,7 +297,7 @@
         {
           "id": "miner-pack",
           "price": {
-            "1": 1399
+            "1": "${simulator.donate.prices.miner-pack}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Набор шахтёра с донатной киркой, НЛО и личным бустером минералов"
@@ -265,7 +305,7 @@
         {
           "id": "event-start",
           "price": {
-            "1": 699
+            "1": "${simulator.donate.prices.event-start}"
           },
           "category": "GAME_ITEM",
           "humanDescription": "Запуск выбранного события для всех игроков"
@@ -273,7 +313,7 @@
         {
           "id": "money-bag-small",
           "price": {
-            "1": 29
+            "1": "${simulator.donate.prices.money-bag-small}"
           },
           "category": "GAME_CURRENCY",
           "humanDescription": "Покупка %s маленьких мешков с деньгами"
@@ -281,7 +321,7 @@
         {
           "id": "money-bag-medium",
           "price": {
-            "1": 69
+            "1": "${simulator.donate.prices.money-bag-medium}"
           },
           "category": "GAME_CURRENCY",
           "humanDescription": "Покупка %s средних мешков с деньгами"
@@ -289,7 +329,7 @@
         {
           "id": "money-bag-large",
           "price": {
-            "1": 119
+            "1": "${simulator.donate.prices.money-bag-large}"
           },
           "category": "GAME_CURRENCY",
           "humanDescription": "Покупка %s больших мешков с деньгами"
