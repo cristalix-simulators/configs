@@ -5,27 +5,35 @@
         {
           "key": "loot-box-aura-0",
           "location": "t-aura-0",
-          "text": "Цена %price%"
+          "text": "${simulator.lootBox.text.aura}"
         },
         {
           "key": "loot-box-pet-0",
           "location": "t-pet-0",
-          "text": "Цена %price%"
+          "text": "${simulator.lootBox.text.pet}"
         },
         {
           "key": "loot-box-donate-pet-0",
           "location": "t-donate-pet-0",
-          "text": "Цена %price%"
+          "text": "${simulator.lootBox.text.pet}"
         }
       ]
     }
   },
   "simulator": {
     "lootBox": {
+      "displayName": {
+        "aura": "Ауры",
+        "pet": "Питомцы"
+      },
+      "text": {
+        "aura": "Кейс с аурами\n%price%",
+        "pet": "Кейс с питомцами\n%price%"
+      },
       "lootBoxes": [
         {
           "id": "aura-0",
-          "displayName": "Ауры",
+          "displayName": "${simulator.lootBox.displayName.aura}",
           "itemDisplay": {
             "itemStack": {
               "material": "CLAY_BALL",
@@ -34,19 +42,13 @@
               }
             }
           },
+          "currency": "money",
           "price": {
-            "donate": {
-              "1": 10,
-              "3": 25,
-              "5": 40
-            },
-            "money": {
-              "1": 1000,
-              "3": 3000,
-              "5": 5000
-            }
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
           },
-          "items": [
+          "rewards": [
             {
               "gameObjectId": "aura-0",
               "probability": 0.3
@@ -57,7 +59,7 @@
         },
         {
           "id": "pet-0",
-          "displayName": "Питомцы",
+          "displayName": "${simulator.lootBox.displayName.pet}",
           "itemDisplay": {
             "itemStack": {
               "material": "CLAY_BALL",
@@ -66,19 +68,13 @@
               }
             }
           },
+          "currency": "money",
           "price": {
-            "donate": {
-              "1": 10,
-              "3": 25,
-              "5": 40
-            },
-            "money": {
-              "1": 1000,
-              "3": 3000,
-              "5": 5000
-            }
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
           },
-          "items": [
+          "rewards": [
             {
               "gameObjectId": "pet-0",
               "probability": 0.3
@@ -89,7 +85,7 @@
         },
         {
           "id": "donate-pet-0",
-          "displayName": "Донатные питомцы",
+          "displayName": "${simulator.lootBox.displayName.pet}",
           "itemDisplay": {
             "itemStack": {
               "material": "CLAY_BALL",
@@ -98,19 +94,13 @@
               }
             }
           },
+          "currency": "donate",
           "price": {
-            "donate": {
-              "1": 10,
-              "3": 25,
-              "5": 40
-            },
-            "money": {
-              "1": 1000,
-              "3": 3000,
-              "5": 5000
-            }
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
           },
-          "items": [
+          "rewards": [
             {
               "gameObjectId": "donate-pet-0",
               "probability": 0.3
