@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-pet-4",
+          "location": "t-pet-4",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "pet-4",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_pet"
+              }
+            }
+          },
+          "currency": "money",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "prismarine_slime",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "twin_shard",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "citrine_chick",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "aquamarine_sprite",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "amethyst_specter",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "quartz_hound",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "spectrum_shard",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "diamond_sentinel",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "prism_crown",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "cosmic_quartz",
+              "probability": 0.03
+            },
+            {
+              "gameObjectId": "geode_core",
+              "probability": 0.02
+            },
+            {
+              "gameObjectId": "golden_geode",
+              "probability": 0.01
+            }
+          ],
+          "location": "lb-pet-4",
+          "textKey": "loot-box-pet-4"
+        }
+      ]
+    }
+  }
+}

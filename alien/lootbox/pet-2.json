@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-pet-2",
+          "location": "t-pet-2",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "pet-2",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_pet"
+              }
+            }
+          },
+          "currency": "money",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "acid_slime",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "bog_ooze",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "rust_ooze",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "swamp_maw",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "hazmat_slime",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "berry_mutant",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "bog_hopper",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "sulfur_cube",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "frog_alchemist",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "mutant_gel",
+              "probability": 0.03
+            },
+            {
+              "gameObjectId": "toxic_abomination",
+              "probability": 0.02
+            },
+            {
+              "gameObjectId": "croak_king",
+              "probability": 0.01
+            }
+          ],
+          "location": "lb-pet-2",
+          "textKey": "loot-box-pet-2"
+        }
+      ]
+    }
+  }
+}

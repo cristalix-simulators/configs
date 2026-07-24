@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-donate-pet-1",
+          "location": "t-donate-pet-1",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "donate-pet-1",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_dpet"
+              }
+            }
+          },
+          "currency": "donate",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "dust_blob",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "ruin_grub",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "dust_mite",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "rust_pebble",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "survey_drone",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "rose_martian",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "ruin_shapeshifter",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "sporeling",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "crimson_seer",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "rift_martian",
+              "probability": 0.06
+            },
+            {
+              "gameObjectId": "ancient_sentinel",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "psionic_larva",
+              "probability": 0.03
+            }
+          ],
+          "location": "lb-donate-pet-1",
+          "textKey": "loot-box-donate-pet-1"
+        }
+      ]
+    }
+  }
+}

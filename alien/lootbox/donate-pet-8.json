@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-donate-pet-8",
+          "location": "t-donate-pet-8",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "donate-pet-8",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_dpet"
+              }
+            }
+          },
+          "currency": "donate",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "ancient_pebble",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "rune_skull",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "stone_idol",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "ash_watcher",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "obsidian_seer",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "ruin_acolyte",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "obsidian_mask",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "void_lynx",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "pale_oracle",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "rift_bat",
+              "probability": 0.06
+            },
+            {
+              "gameObjectId": "core_devourer",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "core_keeper",
+              "probability": 0.03
+            }
+          ],
+          "location": "lb-donate-pet-8",
+          "textKey": "loot-box-donate-pet-8"
+        }
+      ]
+    }
+  }
+}

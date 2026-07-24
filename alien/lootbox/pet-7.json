@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-pet-7",
+          "location": "t-pet-7",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "pet-7",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_pet"
+              }
+            }
+          },
+          "currency": "money",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "street_bot",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "cyan_drone",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "pixel_duck",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "orange_byte",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "neon_visor",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "split_circuit",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "red_glitch",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "shadow_pixel",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "neon_totem",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "scarlet_mask",
+              "probability": 0.03
+            },
+            {
+              "gameObjectId": "synth_skull",
+              "probability": 0.02
+            },
+            {
+              "gameObjectId": "hollow_mask",
+              "probability": 0.01
+            }
+          ],
+          "location": "lb-pet-7",
+          "textKey": "loot-box-pet-7"
+        }
+      ]
+    }
+  }
+}

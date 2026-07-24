@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-pet-6",
+          "location": "t-pet-6",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "pet-6",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_pet"
+              }
+            }
+          },
+          "currency": "money",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "spore_grub",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "hive_worker",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "burrow_grub",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "drone_cocoon",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "ember_mantis",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "nectar_mimic",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "hive_raptor",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "azure_beetle",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "royal_cell",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "chitin_oracle",
+              "probability": 0.03
+            },
+            {
+              "gameObjectId": "brood_sovereign",
+              "probability": 0.02
+            },
+            {
+              "gameObjectId": "amber_broodmother",
+              "probability": 0.01
+            }
+          ],
+          "location": "lb-pet-6",
+          "textKey": "loot-box-pet-6"
+        }
+      ]
+    }
+  }
+}

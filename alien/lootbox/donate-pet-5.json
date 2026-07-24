@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-donate-pet-5",
+          "location": "t-donate-pet-5",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "donate-pet-5",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_dpet"
+              }
+            }
+          },
+          "currency": "donate",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "maintenance_blob",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "bronze_bot",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "service_terminal",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "cargo_drone",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "monitor_drone",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "tv_unit",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "reactor_monitor",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "magenta_drone",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "security_automaton",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "armored_automaton",
+              "probability": 0.06
+            },
+            {
+              "gameObjectId": "golden_cyclops",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "berserker_chassis",
+              "probability": 0.03
+            }
+          ],
+          "location": "lb-donate-pet-5",
+          "textKey": "loot-box-donate-pet-5"
+        }
+      ]
+    }
+  }
+}

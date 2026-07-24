@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-donate-pet-3",
+          "location": "t-donate-pet-3",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "donate-pet-3",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_dpet"
+              }
+            }
+          },
+          "currency": "donate",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "frost_penguin",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "frost_sprite",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "snowcap_pebble",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "polar_owl",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "snow_specter",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "frost_panda",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "black_ice_shade",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "ice_ogre",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "frosthorn",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "glacier_elemental",
+              "probability": 0.06
+            },
+            {
+              "gameObjectId": "cryo_core",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "aurora_star",
+              "probability": 0.03
+            }
+          ],
+          "location": "lb-donate-pet-3",
+          "textKey": "loot-box-donate-pet-3"
+        }
+      ]
+    }
+  }
+}

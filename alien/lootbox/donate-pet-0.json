@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-donate-pet-0",
+          "location": "t-donate-pet-0",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "donate-pet-0",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_dpet"
+              }
+            }
+          },
+          "currency": "donate",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "lunar_fennec",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "moon_sprite",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "orbit_imp",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "starless_wisp",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "eclipse_cub",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "dark_comet",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "moonshade",
+              "probability": 0.1
+            },
+            {
+              "gameObjectId": "nebula_slime",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "aurora_specter",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "void_rover",
+              "probability": 0.06
+            },
+            {
+              "gameObjectId": "lunar_invader",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "red_eye_singularity",
+              "probability": 0.03
+            }
+          ],
+          "location": "lb-donate-pet-0",
+          "textKey": "loot-box-donate-pet-0"
+        }
+      ]
+    }
+  }
+}

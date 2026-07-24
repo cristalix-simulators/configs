@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-pet-5",
+          "location": "t-pet-5",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "pet-5",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_pet"
+              }
+            }
+          },
+          "currency": "money",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "maintenance_blob",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "bronze_bot",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "service_terminal",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "cargo_drone",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "monitor_drone",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "tv_unit",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "reactor_monitor",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "magenta_drone",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "security_automaton",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "armored_automaton",
+              "probability": 0.03
+            },
+            {
+              "gameObjectId": "golden_cyclops",
+              "probability": 0.02
+            },
+            {
+              "gameObjectId": "berserker_chassis",
+              "probability": 0.01
+            }
+          ],
+          "location": "lb-pet-5",
+          "textKey": "loot-box-pet-5"
+        }
+      ]
+    }
+  }
+}

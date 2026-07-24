@@ -1,0 +1,89 @@
+{
+  "wada": {
+    "worldText": {
+      "worldTexts": [
+        {
+          "key": "loot-box-pet-8",
+          "location": "t-pet-8",
+          "text": "Кейс с питомцами\n%price%"
+        }
+      ]
+    }
+  },
+  "simulator": {
+    "lootBox": {
+      "lootBoxes": [
+        {
+          "id": "pet-8",
+          "displayName": "Питомцы",
+          "itemDisplay": {
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "aliensimulator": "chest_pet"
+              }
+            }
+          },
+          "currency": "money",
+          "price": {
+            "1": 1000,
+            "3": 3000,
+            "5": 5000
+          },
+          "rewards": [
+            {
+              "gameObjectId": "ancient_pebble",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "rune_skull",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "stone_idol",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "ash_watcher",
+              "probability": 0.15
+            },
+            {
+              "gameObjectId": "obsidian_seer",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "ruin_acolyte",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "obsidian_mask",
+              "probability": 0.08
+            },
+            {
+              "gameObjectId": "void_lynx",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "pale_oracle",
+              "probability": 0.05
+            },
+            {
+              "gameObjectId": "rift_bat",
+              "probability": 0.03
+            },
+            {
+              "gameObjectId": "core_devourer",
+              "probability": 0.02
+            },
+            {
+              "gameObjectId": "core_keeper",
+              "probability": 0.01
+            }
+          ],
+          "location": "lb-pet-8",
+          "textKey": "loot-box-pet-8"
+        }
+      ]
+    }
+  }
+}
