@@ -5,7 +5,7 @@
         {
           "key": "loot-box-aura-0",
           "location": "t-aura-0",
-          "text": "Кейс с аурами\n%price%"
+          "text": "${simulator.lootBox.aura.text}"
         }
       ]
     }
@@ -15,7 +15,7 @@
       "lootBoxes": [
         {
           "id": "aura-0",
-          "displayName": "Ауры",
+
           "itemDisplay": {
             "itemStack": {
               "material": "CLAY_BALL",
@@ -24,6 +24,9 @@
               }
             }
           },
+          "location": "lb-aura-0",
+          "textKey": "loot-box-aura-0",
+
           "currency": "money",
           "price": {
             "1": 1000,
@@ -152,8 +155,12 @@
               "probability": 0.005
             }
           ],
-          "location": "lb-aura-0",
-          "textKey": "loot-box-aura-0"
+          "settings": {
+            "title": "${simulator.lootBox.aura.title}",
+            "enableBan": "${simulator.lootBox.settings.enableBan}",
+            "rollSpeeds": "${simulator.lootBox.settings.rollSpeeds}",
+            "counts": "${simulator.lootBox.settings.counts}"
+          }
         }
       ]
     }
