@@ -3,6 +3,47 @@
     "lootBox": {
       "settings": {
         "enableBan": true,
+        "options": [
+          {
+            "type": "speed-roll",
+            "id": "speed-roll-default",
+            "speed": "DEFAULT"
+          },
+          {
+            "type": "speed-roll",
+            "id": "speed-roll-fast",
+            "modalType": "CONFIRMATION",
+            "unavailableText": "Вы уверены, что хотите купить \"\" за %price%?",
+            "speed": "FAST"
+          },
+          {
+            "type": "speed-roll",
+            "id": "speed-roll-auto",
+            "modalType": "CONFIRMATION",
+            "unavailableText": "Вы уверены, что хотите купить \"\" за %price%?",
+            "speed": "AUTO"
+          },
+
+          {
+            "type": "multiple-open",
+            "id": "multiple-open-1",
+            "count": 1
+          },
+          {
+            "type": "multiple-open",
+            "id": "multiple-open-3",
+            "modalType": "ERROR",
+            "unavailableText": "бла бла онли за квест",
+            "count": 3
+          },
+          {
+            "type": "multiple-open",
+            "id": "multiple-open-5",
+            "modalType": "CONFIRMATION",
+            "unavailableText": "Вы уверены, что хотите купить \"\" за %price%?",
+            "count": 5
+          }
+        ],
         "rollSpeeds": [
           "DEFAULT",
           "FAST",
