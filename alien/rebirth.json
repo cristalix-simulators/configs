@@ -6,7 +6,10 @@
           "location": "rebirth-npc",
           "modelResourcePath": "bedrock/npc/npc_rebirth.model",
           "modelVersion": "bedrockModel2",
-          "customName": "¨4ccfb0Азума\n§9<Перерождение>"
+          "customName": "¨4ccfb0Азума\n§9<Перерождение>",
+          "metadata": {
+            "rebirth-menu": true
+          }
         }
       ]
     }
@@ -16,53 +19,23 @@
       "levels": [
         {
           "rebirth": 1,
-          "resourceRequirements": {},
-          "questRequirements": []
-        },
-        {
-          "rebirth": 2,
-          "resourceRequirements": {},
-          "questRequirements": []
-        },
-        {
-          "rebirth": 3,
-          "resourceRequirements": {},
-          "questRequirements": []
-        },
-        {
-          "rebirth": 4,
-          "resourceRequirements": {},
-          "questRequirements": []
-        },
-        {
-          "rebirth": 5,
-          "resourceRequirements": {},
-          "questRequirements": []
-        },
-        {
-          "rebirth": 6,
-          "resourceRequirements": {},
-          "questRequirements": []
-        },
-        {
-          "rebirth": 7,
-          "resourceRequirements": {},
-          "questRequirements": []
-        },
-        {
-          "rebirth": 8,
-          "resourceRequirements": {},
-          "questRequirements": []
-        },
-        {
-          "rebirth": 9,
-          "resourceRequirements": {},
-          "questRequirements": []
-        },
-        {
-          "rebirth": 10,
-          "resourceRequirements": {},
-          "questRequirements": []
+          "mainRequirement":             {
+            "type": "resource",
+            "resourceName": "money",
+            "value": 10000
+          },
+          "requirements": [
+          ],
+          "upgrades": [
+            {
+              "type": "stat",
+              "stat": {
+                "type": "percent",
+                "name": "money",
+                "value": 100
+              }
+            }
+          ]
         }
       ]
     }
