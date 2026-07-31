@@ -3,13 +3,27 @@
     "resource": {
       "resources": [
         {
+          "name": "donate",
+          "displayName": "Донат-валюта",
+          "description": "Донат-валюта",
+          "textureDisplay": {
+            "path": "simulator:textures/resource/money.png"
+          },
+          "textDisplay": {
+            "text": "\uE03A"
+          },
+          "shortFormat": false
+        },
+        {
           "name": "money",
           "displayName": "Деньги",
           "description": "Основная валюта симулятора. Используется для покупки яиц, кирок и открытия лутбоксов.",
           "textureDisplay": {
             "path": "simulator:textures/resource/money.png"
           },
-          "emoji": "\uE03F"
+          "textDisplay": {
+            "text": "\uE03F"
+          }
         },
         {
           "name": "ethereum",
@@ -18,7 +32,9 @@
           "textureDisplay": {
             "path": "simulator:textures/resource/ethereum.png"
           },
-          "emoji": "\uE1D1"
+          "textDisplay": {
+            "text": "\uE1D1"
+          }
         }
       ],
       "initialResources": {
