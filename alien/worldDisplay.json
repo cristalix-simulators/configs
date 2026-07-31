@@ -2,7 +2,76 @@
   "simulator": {
     "visual": {
       "worldDisplay": {
-        "displays": []
+        "displays": [
+          {
+            "location": "sub-dis",
+            "display": {
+              "type": "texture",
+              "path": "simulator:textures/resource/ethereum.png",
+              "size": [
+                32,
+                32
+              ]
+            }
+            },
+          {
+            "location": "inc-don-dis",
+            "display": {
+              "type": "texture",
+              "path": "simulator:textures/resource/ethereum.png",
+              "size": [
+                32,
+                32
+              ]
+            }
+          },          {
+            "location": "inc-don-dis",
+            "display": {
+              "type": "texture",
+              "path": "simulator:textures/resource/ethereum.png",
+              "size": [
+                32,
+                32
+              ]
+            }
+          },          {
+            "location": "inc-don-dis",
+            "display": {
+              "type": "texture",
+              "path": "simulator:textures/resource/ethereum.png",
+              "size": [
+                32,
+                32
+              ]
+            }
+          },
+
+
+
+          {
+            "location": "sub-dis",
+            "display": {
+              "type": "bukkit-item",
+              "itemStack": {
+                "material": "DIAMOND_PICKAXE",
+                "nbt": {
+                  "sim_pickaxe": "donate_pickaxe",
+                  "NoEquipped": "1",
+                  "CanDestroy": [
+                    "minecraft:green_crystal_block",
+                    "minecraft:purple_crystal_block",
+                    "minecraft:red_crystal_block",
+                    "minecraft:white_crystal_block",
+                    "minecraft:yellow_crystal_block"
+                  ]
+                },
+                "unbreakable": true
+              }
+            },
+            "size": [32, 32, 3],
+            "scale": 5
+          }
+        ]
       }
     }
   }
