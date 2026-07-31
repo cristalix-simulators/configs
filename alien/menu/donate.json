@@ -206,7 +206,7 @@
             },
             {
               "name": "Бустеры",
-              "items": [
+"items": [
                 {
                   "price": {
                     "type": "dynamic",
@@ -230,32 +230,6 @@
                     76,
                     135,
                     245,
-                    255
-                  ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": "${simulator.donate.prices.local-profit-booster}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/profit-booster.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Бустер, увеличивающий получаемую прибыль. Действует только на применившего",
-                  "name": "Личный бустер прибыли",
-                  "key": "local-profit-booster",
-                  "rarityColor": [
-                    120,
-                    150,
-                    185,
                     255
                   ]
                 },
@@ -290,32 +264,6 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
-                        "1": "${simulator.donate.prices.local-production-booster}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/production-booster.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Бустер, увеличивающий скорость производства. Действует только на применившего",
-                  "name": "Личный бустер производства",
-                  "key": "local-production-booster",
-                  "rarityColor": [
-                    120,
-                    150,
-                    185,
-                    255
-                  ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
                         "1": "${simulator.donate.prices.global-luck-booster}"
                       }
                     }
@@ -334,32 +282,6 @@
                     158,
                     105,
                     255,
-                    255
-                  ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": "${simulator.donate.prices.local-luck-booster}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/luck-booster.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Бустер, увеличивающий удачу. Действует только на применившего",
-                  "name": "Личный бустер удачи",
-                  "key": "local-luck-booster",
-                  "rarityColor": [
-                    76,
-                    135,
-                    245,
                     255
                   ]
                 },
@@ -394,32 +316,6 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
-                        "1": "${simulator.donate.prices.local-mineral-booster}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/mineral-booster.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Бустер, увеличивающий количество получаемых минералов. Действует только на применившего",
-                  "name": "Личный бустер минералов",
-                  "key": "local-mineral-booster",
-                  "rarityColor": [
-                    120,
-                    150,
-                    185,
-                    255
-                  ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
                         "1": "${simulator.donate.prices.global-ore-respawn-booster}"
                       }
                     }
@@ -438,6 +334,110 @@
                     158,
                     105,
                     255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.local-profit-booster}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/profit-booster.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Бустер, увеличивающий получаемую прибыль. Действует только на применившего",
+                  "name": "Личный бустер прибыли",
+                  "key": "local-profit-booster",
+                  "rarityColor": [
+                    120,
+                    150,
+                    185,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.local-production-booster}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/production-booster.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Бустер, увеличивающий скорость производства. Действует только на применившего",
+                  "name": "Личный бустер производства",
+                  "key": "local-production-booster",
+                  "rarityColor": [
+                    120,
+                    150,
+                    185,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.local-luck-booster}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/luck-booster.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Бустер, увеличивающий удачу. Действует только на применившего",
+                  "name": "Личный бустер удачи",
+                  "key": "local-luck-booster",
+                  "rarityColor": [
+                    76,
+                    135,
+                    245,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.local-mineral-booster}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/mineral-booster.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Бустер, увеличивающий количество получаемых минералов. Действует только на применившего",
+                  "name": "Личный бустер минералов",
+                  "key": "local-mineral-booster",
+                  "rarityColor": [
+                    120,
+                    150,
+                    185,
                     255
                   ]
                 },
