@@ -3,26 +3,35 @@
     "visual": {
       "worldDisplay": {
         "displays": [
-//          {
-//            "location": "sub-dis",
-//            "display": {
-//              "type": "texture",
-//              "path": "simulator:textures/resource/ethereum.png"
-//            },
-//            "size": [32, 32]
-//          }
-
-//          {
-//            "location": "sub-dis",
-//            "display": {
-//              "type": "model",
-//              "path": "bedrock/crystals/green_crystal.model"
-//            },
-//            "size": [32, 32]
-//          }
-
+          {
+            "location": "inc-don-dis",
+            "display": {
+              "type": "model",
+              "path": "bedrock/incubator/incubator_platform.model"
+            },
+            "size": [32, 32, 3],
+            "scale": 5
+          },
+          {
+            "location": "auto-gr-dis",
+            "display": {
+              "type": "texture",
+              "path": "simulator:textures/resource/ethereum.png"
+            },
+            "size": [32, 32, 3],
+            "scale": 5
+          },
           {
             "location": "sub-dis",
+            "display": {
+              "type": "texture",
+              "path": "simulator:textures/resource/ethereum.png"
+            },
+            "size": [32, 32, 3],
+            "scale": 5
+          },
+          {
+            "location": "pickaxe-dis",
             "display": {
               "type": "bukkit-item",
               "itemStack": {
@@ -40,6 +49,15 @@
                 },
                 "unbreakable": true
               }
+            },
+            "size": [32, 32, 3],
+            "scale": 5
+          },
+          {
+            "location": "off-rec-dis",
+            "display": {
+              "type": "texture",
+              "path": "simulator:textures/resource/ethereum.png"
             },
             "size": [32, 32, 3],
             "scale": 5
