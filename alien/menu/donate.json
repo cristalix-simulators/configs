@@ -201,6 +201,32 @@
                     255,
                     255
                   ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.subscription-30d}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/subscription.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Подписка Alien Plus, открывающая все преимущества подписки на 30 дней",
+                  "name": "Alien Plus на 30 дней",
+                  "key": "subscription-30d",
+                  "rarityColor": [
+                    190,
+                    86,
+                    170,
+                    255
+                  ]
                 }
               ]
             },
@@ -503,6 +529,136 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
+                        "1": "${simulator.donate.prices.cargo-module}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/pet_slot.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "+50 слотов для яиц и +50 слотов для питомцев",
+                  "name": "Грузовой модуль",
+                  "key": "cargo-module",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.offline-income}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/offline-recycler.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "База продолжает приносить доход, пока вы не в сети",
+                  "name": "Офлайн-заработок",
+                  "key": "offline-income",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.pet-slot-1}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/pet_slot.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "+1 активный слот питомца",
+                  "name": "Слот питомца I",
+                  "key": "pet-slot-1",
+                  "rarityColor": [
+                    76,
+                    135,
+                    245,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.pet-slot-2}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/pet_slot.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "+1 активный слот питомца",
+                  "name": "Слот питомца II",
+                  "key": "pet-slot-2",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.evolution-cleanser}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/rezonit.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Сбрасывает выбранную эволюцию питомца и позволяет выбрать новую",
+                  "name": "Очиститель эволюции",
+                  "key": "evolution-cleanser",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
                         "1": "${simulator.donate.prices.jetpack}"
                       }
                     }
@@ -521,32 +677,6 @@
                     158,
                     105,
                     255,
-                    255
-                  ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": "${simulator.donate.prices.fast-teleport}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/fasttp.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Возможность телепортироваться быстрее",
-                  "name": "Быстрая телепортация",
-                  "key": "fast-teleport",
-                  "rarityColor": [
-                    76,
-                    135,
-                    245,
                     255
                   ]
                 },
@@ -1257,34 +1387,6 @@
                 118,
                 35,
                 45
-              ]
-            },
-            {
-              "clazz": "special",
-              "price": {
-                "type": "dynamic",
-                "price": {
-                  "donate": {
-                    "1": "${simulator.donate.prices.subscription-30d}"
-                  }
-                }
-              },
-              "image": "${simulator.storage}/alien/donate/subscription.png",
-              "amount": {
-                "amounts": [
-                  1
-                ],
-                "type": "dropDown"
-              },
-              "description": "Подписка Alien Plus, открывающая все преимущества подписки на 30 дней",
-              "name": "Alien Plus на 30 дней",
-              "key": "subscription-30d",
-              "bannerImage": "${simulator.storage}/alien/donate/alien_banner_small_1.png",
-              "rarityColor": [
-                190,
-                86,
-                170,
-                220
               ]
             }
           ]

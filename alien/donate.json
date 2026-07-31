@@ -17,6 +17,11 @@
       "prices": {
         "don-incubator": 999,
         "auto-grower": 999,
+        "cargo-module": 399,
+        "offline-income": 699,
+        "pet-slot-1": 499,
+        "pet-slot-2": 499,
+        "evolution-cleanser": 99,
         "subscription-1d": 49,
         "subscription-7d": 249,
         "subscription-30d": 799,
@@ -39,7 +44,6 @@
         "aura-key-x5": 649,
         "premium-battle-pass": 999,
         "jetpack": 449,
-        "fast-teleport": 499,
         "auto-sell": 899,
         "loot-box-fast-open": 549,
         "loot-box-auto-open": 699,
@@ -72,6 +76,46 @@
           },
           "category": "OTHER",
           "humanDescription": "Авто-выращиватель"
+        },
+        {
+          "id": "cargo-module",
+          "price": {
+            "1": "${simulator.donate.prices.cargo-module}"
+          },
+          "category": "GAME_ITEM",
+          "humanDescription": "+50 слотов для яиц и +50 слотов для питомцев"
+        },
+        {
+          "id": "offline-income",
+          "price": {
+            "1": "${simulator.donate.prices.offline-income}"
+          },
+          "category": "GAME_ITEM",
+          "humanDescription": "Заработок за время вне сервера по текущей производительности базы"
+        },
+        {
+          "id": "pet-slot-1",
+          "price": {
+            "1": "${simulator.donate.prices.pet-slot-1}"
+          },
+          "category": "GAME_ITEM",
+          "humanDescription": "Первый дополнительный активный слот питомца"
+        },
+        {
+          "id": "pet-slot-2",
+          "price": {
+            "1": "${simulator.donate.prices.pet-slot-2}"
+          },
+          "category": "GAME_ITEM",
+          "humanDescription": "Второй дополнительный активный слот питомца"
+        },
+        {
+          "id": "evolution-cleanser",
+          "price": {
+            "1": "${simulator.donate.prices.evolution-cleanser}"
+          },
+          "category": "GAME_ITEM",
+          "humanDescription": "Сброс выбранной эволюции питомца с возможностью выбрать новую"
         },
 
         {
@@ -242,14 +286,6 @@
           },
           "category": "GAME_ITEM",
           "humanDescription": "Джетпак"
-        },
-        {
-          "id": "fast-teleport",
-          "price": {
-            "1": "${simulator.donate.prices.fast-teleport}"
-          },
-          "category": "GAME_ITEM",
-          "humanDescription": "Функция быстрого телепорта"
         },
         {
           "id": "auto-sell",
