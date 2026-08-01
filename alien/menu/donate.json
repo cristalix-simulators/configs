@@ -118,26 +118,109 @@
                     255,
                     255
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "name": "События",
+              "items": [
                 {
                   "price": {
                     "type": "dynamic",
                     "price": {
                       "donate": {
-                        "1": "${simulator.donate.prices.event-start}"
+                        "1": "${simulator.donate.prices.event-start-meteor-shower}"
                       }
                     }
                   },
-                  "image": "${simulator.storage}/alien/donate/event-start.png",
+                  "image": "${simulator.storage}/alien/event/meteor-shower.png",
                   "amount": {
                     "amounts": [
                       1
                     ],
                     "type": "dropDown"
                   },
-                  "description": "Позволяет выбрать и запустить событие для всех игроков на сервере",
-                  "name": "Запуск события",
-                  "key": "event-start",
+                  "description": "Запуск события «Метеоритный дождь» для всех игроков на сервере",
+                  "name": "Метеоритный дождь",
+                  "key": "event-start-meteor-shower",
+                  "rarityColor": [
+                    255,
+                    214,
+                    92,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.event-start-galactic-boss}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/event/galactic-boss.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Запуск события «Галактический босс» для всех игроков на сервере",
+                  "name": "Галактический босс",
+                  "key": "event-start-galactic-boss",
+                  "rarityColor": [
+                    255,
+                    214,
+                    92,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.event-start-egg-rescue}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/event/egg-rescue.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Запуск события «Спасение яиц» для всех игроков на сервере",
+                  "name": "Спасение яиц",
+                  "key": "event-start-egg-rescue",
+                  "rarityColor": [
+                    255,
+                    214,
+                    92,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.event-start-star-expedition}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/event/star-expedition.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Запуск события «Звёздная экспедиция» для всех игроков на сервере",
+                  "name": "Звёздная экспедиция",
+                  "key": "event-start-star-expedition",
                   "rarityColor": [
                     255,
                     214,
