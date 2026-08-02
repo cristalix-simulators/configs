@@ -1,0 +1,77 @@
+{
+  "wada": {
+    "upgradeTree": {
+      "trees": [
+        {
+          "key": "main_tree",
+          "coloredLines": true,
+          "multiWayMode": false,
+          "elements": [
+            {
+              "id": 1,
+              "size": 1.5,
+              "pos": {
+                "x": -100.0,
+                "y": 80.0,
+                "z": 0.0
+              },
+              "color": "#FFAA00",
+              "description": "First upgrade",
+              "texture": "textures/ui/tree_node.png",
+              "parents": [],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": true
+            },
+            {
+              "id": 2,
+              "size": 1.0,
+              "pos": {
+                "x": -90.0,
+                "y": 90.0,
+                "z": 0.0
+              },
+              "color": "RED",
+              "description": "Second upgrade",
+              "icon": {
+                "type": "default",
+                "material": "DIAMOND_SWORD",
+                "amount": 1,
+                "displayName": "§aUpgrade Sword",
+                "lore": ["§7Increases damage"],
+                "enchantments": [
+                  {
+                    "name": "DAMAGE_ALL",
+                    "level": 5,
+                    "force": true
+                  }
+                ],
+                "itemFlags": ["HIDE_ENCHANTS"],
+                "nbt": {
+                  "custom": "value",
+                  "level": 3,
+                  "flags": [1, 2]
+                }
+              },
+              "parents": [1],
+              "anyParentUpgrade": true,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 3,
+              "size": 1.2,
+              "pos": {
+                "x": -80.0,
+                "y": 70.0,
+                "z": 0.0
+              },
+              "color": [255, 0, 0],
+              "description": "Third upgrade",
+              "texture": "textures/ui/tree_node_2.png",
+              "parents": [1, 2]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
