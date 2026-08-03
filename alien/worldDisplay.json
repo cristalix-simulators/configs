@@ -85,24 +85,13 @@
           {
             "location": "pickaxe-dis",
             "display": {
-              "type": "bukkit-item",
-              "itemStack": {
-                "material": "DIAMOND_PICKAXE",
-                "nbt": {
-                  "sim_pickaxe": "donate_pickaxe",
-                  "NoEquipped": "1",
-                  "CanDestroy": [
-                    "minecraft:green_crystal_block",
-                    "minecraft:purple_crystal_block",
-                    "minecraft:red_crystal_block",
-                    "minecraft:white_crystal_block",
-                    "minecraft:yellow_crystal_block"
-                  ]
-                },
-                "unbreakable": true
-              }
+              "type": "model",
+              "path": "bedrock/pickaxe/donate_pickaxe.model"
             },
-            "size": [32, 32, 3]
+            "size": [
+              32,
+              32
+            ]
           }
         ]
       }
