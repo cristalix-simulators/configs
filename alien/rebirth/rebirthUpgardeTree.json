@@ -143,6 +143,156 @@
               "availableIfNoParents": false
             },
             {
+              "id": 109,
+              "size": 64,
+              "pos": {
+                "x": 720.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bНакопитель II\n§7Дополнительно увеличивает вместимость переработчика",
+              "texture": "simulator:textures/stat/recycler-capacity.png",
+              "parents": [108],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 110,
+              "size": 64,
+              "pos": {
+                "x": 860.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bБогатая добыча II\n§7Дополнительно увеличивает количество добываемых минералов",
+              "texture": "simulator:textures/stat/mineral-amount.png",
+              "parents": [109],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 111,
+              "size": 64,
+              "pos": {
+                "x": 1000.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bКристальный резонанс II\n§7Дополнительно повышает шанс получить двойной минерал",
+              "texture": "simulator:textures/stat/double-mineral-drop-chance.png",
+              "parents": [110],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 112,
+              "size": 64,
+              "pos": {
+                "x": 1140.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bПоток материала II\n§7Дополнительно повышает скорость производства материала",
+              "texture": "simulator:textures/stat/material-production-speed.png",
+              "parents": [111],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 113,
+              "size": 64,
+              "pos": {
+                "x": 1280.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bПереработка III\n§7Ещё сильнее повышает скорость переработки руды",
+              "texture": "simulator:textures/stat/recycler-speed.png",
+              "parents": [112],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 114,
+              "size": 64,
+              "pos": {
+                "x": 1420.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bЧистая переработка III\n§7Ещё сильнее повышает эффективность переработки руды",
+              "texture": "simulator:textures/stat/recycler-efficiency.png",
+              "parents": [113],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 115,
+              "size": 64,
+              "pos": {
+                "x": 1560.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bНакопитель III\n§7Ещё сильнее увеличивает вместимость переработчика",
+              "texture": "simulator:textures/stat/recycler-capacity.png",
+              "parents": [114],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 116,
+              "size": 64,
+              "pos": {
+                "x": 1700.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bБогатая добыча III\n§7Ещё сильнее увеличивает количество добываемых минералов",
+              "texture": "simulator:textures/stat/mineral-amount.png",
+              "parents": [115],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 117,
+              "size": 64,
+              "pos": {
+                "x": 1840.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bКристальный резонанс III\n§7Ещё сильнее повышает шанс получить двойной минерал",
+              "texture": "simulator:textures/stat/double-mineral-drop-chance.png",
+              "parents": [116],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 118,
+              "size": 64,
+              "pos": {
+                "x": 1980.0,
+                "y": -240.0,
+                "z": 0.0
+              },
+              "color": "#38BDF8",
+              "description": "§bПоток материала III\n§7Ещё сильнее повышает скорость производства материала",
+              "texture": "simulator:textures/stat/material-production-speed.png",
+              "parents": [117],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
               "id": 201,
               "size": 64,
               "pos": {
@@ -259,6 +409,156 @@
               "description": "§dВыгодная продажа I\n§7Повышает стоимость продажи пришельцев",
               "texture": "simulator:textures/stat/sell-price.png",
               "parents": [207],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 209,
+              "size": 64,
+              "pos": {
+                "x": 720.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dПроизводство II\n§7Дополнительно увеличивает доход пришельцев за тик",
+              "texture": "simulator:textures/stat/production-amount.png",
+              "parents": [208],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 210,
+              "size": 64,
+              "pos": {
+                "x": 860.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dТемп производства II\n§7Дополнительно повышает скорость производства пришельцев",
+              "texture": "simulator:textures/stat/production-speed.png",
+              "parents": [209],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 211,
+              "size": 64,
+              "pos": {
+                "x": 1000.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dРасширенное хранилище II\n§7Дополнительно увеличивает вместимость материалов пришельцев",
+              "texture": "simulator:textures/stat/storage-capacity.png",
+              "parents": [210],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 212,
+              "size": 64,
+              "pos": {
+                "x": 1140.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dДвойная выработка II\n§7Дополнительно повышает шанс удвоить доход за тик",
+              "texture": "simulator:textures/stat/double-chance.png",
+              "parents": [211],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 213,
+              "size": 64,
+              "pos": {
+                "x": 1280.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dЭволюционный импульс II\n§7Дополнительно повышает шанс эволюции при выращивании яйца",
+              "texture": "simulator:textures/stat/evolution-chance.png",
+              "parents": [212],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 214,
+              "size": 64,
+              "pos": {
+                "x": 1420.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dГенетическая удача II\n§7Дополнительно повышает удачу при получении эволюции",
+              "texture": "simulator:textures/stat/luck.png",
+              "parents": [213],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 215,
+              "size": 64,
+              "pos": {
+                "x": 1560.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dВыгодная закупка II\n§7Дополнительно снижает стоимость покупки яиц",
+              "texture": "simulator:textures/stat/egg-price.png",
+              "parents": [214],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 216,
+              "size": 64,
+              "pos": {
+                "x": 1700.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dВыгодная продажа II\n§7Дополнительно повышает стоимость продажи пришельцев",
+              "texture": "simulator:textures/stat/sell-price.png",
+              "parents": [215],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 217,
+              "size": 64,
+              "pos": {
+                "x": 1840.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dУсиленный геном\n§7Повышает базовые статы пришельцев",
+              "texture": "simulator:textures/stat/alien-base-stats.png",
+              "parents": [216],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 218,
+              "size": 64,
+              "pos": {
+                "x": 1980.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "#A855F7",
+              "description": "§dКолониальный синтез\n§7Повышает бонус при объединении пришельцев",
+              "texture": "simulator:textures/stat/merge-bonus.png",
+              "parents": [217],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -383,6 +683,156 @@
               "availableIfNoParents": false
             },
             {
+              "id": 309,
+              "size": 64,
+              "pos": {
+                "x": 720.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Положительный резонанс II\n§7Дополнительно увеличивает награды положительных событий",
+              "texture": "simulator:textures/stat/random-event-positive-reward-multiplier.png",
+              "parents": [308],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 310,
+              "size": 64,
+              "pos": {
+                "x": 860.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Стабилизация II\n§7Дополнительно ослабляет негативные случайные события",
+              "texture": "simulator:textures/stat/random-event-negative-effect-multiplier.png",
+              "parents": [309],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 311,
+              "size": 64,
+              "pos": {
+                "x": 1000.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Частота событий III\n§7Ещё сильнее повышает шанс случайного события",
+              "texture": "simulator:textures/stat/event-chance.png",
+              "parents": [310],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 312,
+              "size": 64,
+              "pos": {
+                "x": 1140.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Фортуна событий III\n§7Ещё сильнее увеличивает награды случайных событий",
+              "texture": "simulator:textures/stat/random-event-reward-multiplier.png",
+              "parents": [311],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 313,
+              "size": 64,
+              "pos": {
+                "x": 1280.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Адаптация III\n§7Ещё сильнее снижает негативные эффекты событий",
+              "texture": "simulator:textures/stat/random-event-negative-effect-reduction.png",
+              "parents": [312],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 314,
+              "size": 64,
+              "pos": {
+                "x": 1420.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Положительный резонанс III\n§7Ещё сильнее увеличивает награды положительных событий",
+              "texture": "simulator:textures/stat/random-event-positive-reward-multiplier.png",
+              "parents": [313],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 315,
+              "size": 64,
+              "pos": {
+                "x": 1560.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Стабилизация III\n§7Ещё сильнее ослабляет негативные случайные события",
+              "texture": "simulator:textures/stat/random-event-negative-effect-multiplier.png",
+              "parents": [314],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 316,
+              "size": 64,
+              "pos": {
+                "x": 1700.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Частота событий IV\n§7Дополнительно повышает шанс появления случайного события",
+              "texture": "simulator:textures/stat/event-chance.png",
+              "parents": [315],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 317,
+              "size": 64,
+              "pos": {
+                "x": 1840.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Фортуна событий IV\n§7Дополнительно увеличивает награды случайных событий",
+              "texture": "simulator:textures/stat/random-event-reward-multiplier.png",
+              "parents": [316],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
+              "id": 318,
+              "size": 64,
+              "pos": {
+                "x": 1980.0,
+                "y": 240.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Адаптация IV\n§7Дополнительно снижает негативные эффекты событий",
+              "texture": "simulator:textures/stat/random-event-negative-effect-reduction.png",
+              "parents": [317],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
               "id": 401,
               "size": 64,
               "pos": {
@@ -446,14 +896,14 @@
               "id": 405,
               "size": 64,
               "pos": {
-                "x": 760.0,
+                "x": 2160.0,
                 "y": 0.0,
                 "z": 0.0
               },
               "color": "#FACC15",
               "description": "§eКосмическое превосходство\n§7Повышает все доходы пришельцев",
               "texture": "simulator:textures/stat/alien-all-income-multiplier.png",
-              "parents": [108, 208, 308],
+              "parents": [118, 218, 318],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             }
