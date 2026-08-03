@@ -24,10 +24,10 @@
             },
             {
               "id": 101,
-              "size": 64,
+              "size": 80,
               "pos": {
-                "x": -40.0,
-                "y": -96.0,
+                "x": 0.0,
+                "y": -136.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
@@ -41,8 +41,8 @@
               "id": 102,
               "size": 64,
               "pos": {
-                "x": 40.0,
-                "y": -152.0,
+                "x": -104.0,
+                "y": -232.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
@@ -56,8 +56,8 @@
               "id": 103,
               "size": 64,
               "pos": {
-                "x": -40.0,
-                "y": -208.0,
+                "x": -168.0,
+                "y": -344.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
@@ -71,8 +71,8 @@
               "id": 104,
               "size": 64,
               "pos": {
-                "x": 40.0,
-                "y": -264.0,
+                "x": -104.0,
+                "y": -464.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
@@ -86,14 +86,14 @@
               "id": 105,
               "size": 64,
               "pos": {
-                "x": -40.0,
-                "y": -320.0,
+                "x": 0.0,
+                "y": -248.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
               "description": "§bКристальный резонанс I\n§7Повышает шанс получить двойной минерал",
               "texture": "simulator:textures/stat/double-mineral-drop-chance.png",
-              "parents": [104],
+              "parents": [101],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -101,7 +101,7 @@
               "id": 106,
               "size": 64,
               "pos": {
-                "x": 40.0,
+                "x": 0.0,
                 "y": -376.0,
                 "z": 0.0
               },
@@ -116,8 +116,8 @@
               "id": 107,
               "size": 64,
               "pos": {
-                "x": -40.0,
-                "y": -432.0,
+                "x": 0.0,
+                "y": -504.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
@@ -131,14 +131,14 @@
               "id": 108,
               "size": 64,
               "pos": {
-                "x": 40.0,
-                "y": -488.0,
+                "x": 104.0,
+                "y": -232.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
               "description": "§bЧистая переработка II\n§7Дополнительно повышает эффективность переработки руды",
               "texture": "simulator:textures/stat/recycler-efficiency.png",
-              "parents": [107],
+              "parents": [101],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -146,8 +146,8 @@
               "id": 109,
               "size": 64,
               "pos": {
-                "x": -40.0,
-                "y": -544.0,
+                "x": 168.0,
+                "y": -344.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
@@ -161,8 +161,8 @@
               "id": 110,
               "size": 64,
               "pos": {
-                "x": 40.0,
-                "y": -600.0,
+                "x": 104.0,
+                "y": -464.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
@@ -176,14 +176,14 @@
               "id": 111,
               "size": 64,
               "pos": {
-                "x": -40.0,
-                "y": -656.0,
+                "x": -56.0,
+                "y": -608.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
               "description": "§bКристальный резонанс II\n§7Дополнительно повышает шанс получить двойной минерал",
               "texture": "simulator:textures/stat/double-mineral-drop-chance.png",
-              "parents": [110],
+              "parents": [104, 107],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -191,14 +191,14 @@
               "id": 112,
               "size": 64,
               "pos": {
-                "x": 40.0,
-                "y": -712.0,
+                "x": 56.0,
+                "y": -608.0,
                 "z": 0.0
               },
               "color": "#38BDF8",
               "description": "§bПоток материала II\n§7Дополнительно повышает скорость производства материала",
               "texture": "simulator:textures/stat/material-production-speed.png",
-              "parents": [111],
+              "parents": [107, 110],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -207,22 +207,22 @@
               "size": 96,
               "pos": {
                 "x": 0.0,
-                "y": -832.0,
+                "y": -736.0,
                 "z": 0.0
               },
               "color": "#FACC15",
               "description": "§eЯдро шахты\n§7Повышает скорость производства материалов",
               "texture": "simulator:textures/stat/material-production-speed.png",
-              "parents": [112],
+              "parents": [111, 112],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
             {
               "id": 201,
-              "size": 64,
+              "size": 80,
               "pos": {
-                "x": -64.0,
-                "y": 76.0,
+                "x": -128.0,
+                "y": 96.0,
                 "z": 0.0
               },
               "color": "#A855F7",
@@ -236,8 +236,8 @@
               "id": 202,
               "size": 64,
               "pos": {
-                "x": -152.0,
-                "y": 52.0,
+                "x": -240.0,
+                "y": 160.0,
                 "z": 0.0
               },
               "color": "#A855F7",
@@ -251,8 +251,8 @@
               "id": 203,
               "size": 64,
               "pos": {
-                "x": -176.0,
-                "y": 140.0,
+                "x": -336.0,
+                "y": 80.0,
                 "z": 0.0
               },
               "color": "#A855F7",
@@ -266,8 +266,8 @@
               "id": 204,
               "size": 64,
               "pos": {
-                "x": -264.0,
-                "y": 116.0,
+                "x": -456.0,
+                "y": 96.0,
                 "z": 0.0
               },
               "color": "#A855F7",
@@ -281,8 +281,8 @@
               "id": 205,
               "size": 64,
               "pos": {
-                "x": -288.0,
-                "y": 204.0,
+                "x": -552.0,
+                "y": 160.0,
                 "z": 0.0
               },
               "color": "#A855F7",
@@ -296,14 +296,14 @@
               "id": 206,
               "size": 64,
               "pos": {
-                "x": -376.0,
-                "y": 180.0,
+                "x": -352.0,
+                "y": 176.0,
                 "z": 0.0
               },
               "color": "#A855F7",
               "description": "§dГенетическая удача I\n§7Повышает удачу при получении эволюции",
               "texture": "simulator:textures/stat/luck.png",
-              "parents": [205],
+              "parents": [202],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -311,8 +311,8 @@
               "id": 207,
               "size": 64,
               "pos": {
-                "x": -400.0,
-                "y": 268.0,
+                "x": -464.0,
+                "y": 240.0,
                 "z": 0.0
               },
               "color": "#A855F7",
@@ -326,8 +326,8 @@
               "id": 208,
               "size": 64,
               "pos": {
-                "x": -488.0,
-                "y": 244.0,
+                "x": -576.0,
+                "y": 288.0,
                 "z": 0.0
               },
               "color": "#A855F7",
@@ -341,14 +341,14 @@
               "id": 209,
               "size": 64,
               "pos": {
-                "x": -512.0,
-                "y": 332.0,
+                "x": -304.0,
+                "y": 272.0,
                 "z": 0.0
               },
               "color": "#A855F7",
               "description": "§dПроизводство II\n§7Дополнительно увеличивает доход пришельцев за тик",
               "texture": "simulator:textures/stat/production-amount.png",
-              "parents": [208],
+              "parents": [202],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -356,8 +356,8 @@
               "id": 210,
               "size": 64,
               "pos": {
-                "x": -600.0,
-                "y": 308.0,
+                "x": -400.0,
+                "y": 368.0,
                 "z": 0.0
               },
               "color": "#A855F7",
@@ -371,8 +371,8 @@
               "id": 211,
               "size": 64,
               "pos": {
-                "x": -624.0,
-                "y": 396.0,
+                "x": -512.0,
+                "y": 400.0,
                 "z": 0.0
               },
               "color": "#A855F7",
@@ -386,14 +386,14 @@
               "id": 212,
               "size": 64,
               "pos": {
-                "x": -712.0,
-                "y": 372.0,
+                "x": -680.0,
+                "y": 320.0,
                 "z": 0.0
               },
               "color": "#A855F7",
               "description": "§dДвойная выработка II\n§7Дополнительно повышает шанс удвоить доход за тик",
               "texture": "simulator:textures/stat/double-chance.png",
-              "parents": [211],
+              "parents": [205, 208, 211],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -402,7 +402,7 @@
               "size": 96,
               "pos": {
                 "x": -816.0,
-                "y": 432.0,
+                "y": 384.0,
                 "z": 0.0
               },
               "color": "#FACC15",
@@ -414,10 +414,10 @@
             },
             {
               "id": 301,
-              "size": 64,
+              "size": 80,
               "pos": {
-                "x": 64.0,
-                "y": 76.0,
+                "x": 128.0,
+                "y": 96.0,
                 "z": 0.0
               },
               "color": "#F97316",
@@ -431,8 +431,8 @@
               "id": 302,
               "size": 64,
               "pos": {
-                "x": 152.0,
-                "y": 52.0,
+                "x": 240.0,
+                "y": 160.0,
                 "z": 0.0
               },
               "color": "#F97316",
@@ -446,8 +446,8 @@
               "id": 303,
               "size": 64,
               "pos": {
-                "x": 176.0,
-                "y": 140.0,
+                "x": 336.0,
+                "y": 80.0,
                 "z": 0.0
               },
               "color": "#F97316",
@@ -461,8 +461,8 @@
               "id": 304,
               "size": 64,
               "pos": {
-                "x": 264.0,
-                "y": 116.0,
+                "x": 456.0,
+                "y": 96.0,
                 "z": 0.0
               },
               "color": "#F97316",
@@ -476,8 +476,8 @@
               "id": 305,
               "size": 64,
               "pos": {
-                "x": 288.0,
-                "y": 204.0,
+                "x": 552.0,
+                "y": 160.0,
                 "z": 0.0
               },
               "color": "#F97316",
@@ -491,14 +491,14 @@
               "id": 306,
               "size": 64,
               "pos": {
-                "x": 376.0,
-                "y": 180.0,
+                "x": 304.0,
+                "y": 272.0,
                 "z": 0.0
               },
               "color": "#F97316",
               "description": "§6Частота событий II\n§7Дополнительно повышает шанс случайного события",
               "texture": "simulator:textures/stat/event-chance.png",
-              "parents": [305],
+              "parents": [302],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -507,7 +507,7 @@
               "size": 64,
               "pos": {
                 "x": 400.0,
-                "y": 268.0,
+                "y": 368.0,
                 "z": 0.0
               },
               "color": "#F97316",
@@ -521,8 +521,8 @@
               "id": 308,
               "size": 64,
               "pos": {
-                "x": 488.0,
-                "y": 244.0,
+                "x": 512.0,
+                "y": 400.0,
                 "z": 0.0
               },
               "color": "#F97316",
@@ -536,14 +536,14 @@
               "id": 309,
               "size": 64,
               "pos": {
-                "x": 512.0,
-                "y": 332.0,
+                "x": 352.0,
+                "y": 176.0,
                 "z": 0.0
               },
               "color": "#F97316",
               "description": "§6Положительный резонанс II\n§7Дополнительно увеличивает награды положительных событий",
               "texture": "simulator:textures/stat/random-event-positive-reward-multiplier.png",
-              "parents": [308],
+              "parents": [302],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -551,8 +551,8 @@
               "id": 310,
               "size": 64,
               "pos": {
-                "x": 600.0,
-                "y": 308.0,
+                "x": 464.0,
+                "y": 240.0,
                 "z": 0.0
               },
               "color": "#F97316",
@@ -566,14 +566,14 @@
               "id": 311,
               "size": 64,
               "pos": {
-                "x": 624.0,
-                "y": 396.0,
+                "x": 640.0,
+                "y": 288.0,
                 "z": 0.0
               },
               "color": "#F97316",
               "description": "§6Частота событий III\n§7Ещё сильнее повышает шанс случайного события",
               "texture": "simulator:textures/stat/event-chance.png",
-              "parents": [310],
+              "parents": [305, 308, 310],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -581,8 +581,8 @@
               "id": 312,
               "size": 64,
               "pos": {
-                "x": 712.0,
-                "y": 372.0,
+                "x": 720.0,
+                "y": 336.0,
                 "z": 0.0
               },
               "color": "#F97316",
@@ -596,8 +596,8 @@
               "id": 318,
               "size": 96,
               "pos": {
-                "x": 816.0,
-                "y": 432.0,
+                "x": 832.0,
+                "y": 400.0,
                 "z": 0.0
               },
               "color": "#FACC15",
@@ -609,16 +609,16 @@
             },
             {
               "id": 403,
-              "size": 64,
+              "size": 80,
               "pos": {
                 "x": 0.0,
-                "y": 216.0,
+                "y": 272.0,
                 "z": 0.0
               },
               "color": "#EC4899",
               "description": "§dАдаптивная генетика\n§7Повышает базовые статы пришельцев",
               "texture": "simulator:textures/stat/alien-base-stats.png",
-              "parents": [203, 303],
+              "parents": [202, 302],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             },
@@ -627,13 +627,13 @@
               "size": 112,
               "pos": {
                 "x": 0.0,
-                "y": -984.0,
+                "y": 432.0,
                 "z": 0.0
               },
               "color": "#FACC15",
               "description": "§eКосмическое превосходство\n§7Повышает все доходы пришельцев",
               "texture": "simulator:textures/stat/alien-all-income-multiplier.png",
-              "parents": [118, 218, 318],
+              "parents": [403],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             }
