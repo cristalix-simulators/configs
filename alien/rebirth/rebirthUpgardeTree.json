@@ -593,6 +593,21 @@
               "availableIfNoParents": false
             },
             {
+              "id": 313,
+              "size": 64,
+              "pos": {
+                "x": 208.0,
+                "y": 416.0,
+                "z": 0.0
+              },
+              "color": "#F97316",
+              "description": "§6Синхронизация событий\n§7Увеличивает награды положительных случайных событий",
+              "texture": "simulator:textures/stat/random-event-positive-reward-multiplier.png",
+              "parents": [306],
+              "anyParentUpgrade": false,
+              "availableIfNoParents": false
+            },
+            {
               "id": 318,
               "size": 96,
               "pos": {
@@ -633,7 +648,7 @@
               "color": "#FACC15",
               "description": "§eКосмическое превосходство\n§7Повышает все доходы пришельцев",
               "texture": "simulator:textures/stat/alien-all-income-multiplier.png",
-              "parents": [403],
+              "parents": [403, 313],
               "anyParentUpgrade": false,
               "availableIfNoParents": false
             }
