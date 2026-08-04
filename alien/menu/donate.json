@@ -155,7 +155,7 @@
                     "type": "dropDown"
                   },
                   "description": "Мгновенно обновляет всю руду в шахте",
-                  "name": "Заряд восстановления",
+                  "name": "Восстановление шахты",
                   "key": "ore-refresh-charge",
                   "rarityColor": [
                     158,
@@ -857,6 +857,58 @@
                     255,
                     145,
                     48,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.evolution-selector}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/evolution-purifier.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Позволяет выбрать эволюцию пришельца",
+                  "name": "Выбор эволюции",
+                  "key": "evolution-selector",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.best-pet-sorter}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/pet_slot.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Сортирует питомцев по характеристикам и выбирает лучших",
+                  "name": "Сортировщик лучших питомцев",
+                  "key": "best-pet-sorter",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
                     255
                   ]
                 },
