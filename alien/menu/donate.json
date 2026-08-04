@@ -117,6 +117,84 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
+                        "1": "${simulator.donate.prices.mineral-doubler}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/mineral-booster.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "50% шанс получить 2 минерала при добыче",
+                  "name": "Удвоитель минералов",
+                  "key": "mineral-doubler",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.ore-refresh-charge}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/ore-respawn-booster.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Мгновенно обновляет всю руду в шахте",
+                  "name": "Заряд восстановления",
+                  "key": "ore-refresh-charge",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.mineral-box}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/rezonit.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Содержит 5 случайных минералов",
+                  "name": "Ящик минералов",
+                  "key": "mineral-box",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
                         "1": "${simulator.donate.prices.remote-location-access}"
                       }
                     }
