@@ -787,6 +787,58 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
+                        "1": "${simulator.donate.prices.upgrade-tree-point}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/mine_upgrade.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Добавляет 1 очко для прокачки дерева улучшений",
+                  "name": "Очко дерева улучшений",
+                  "key": "upgrade-tree-point",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.upgrade-tree-reset}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/mine_upgrade.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Сбрасывает дерево улучшений",
+                  "name": "Сброс дерева улучшений",
+                  "key": "upgrade-tree-reset",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
                         "1": "${simulator.donate.prices.jetpack}"
                       }
                     }
