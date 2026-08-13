@@ -60,6 +60,11 @@
           "base-incubator": 10
         }
       },
+      "factorySlots": {
+        "1": {
+          "base-factory": 10
+        }
+      },
 
       "slots": [
         {
@@ -78,8 +83,15 @@
         },
 
         {
-          "id": "base-al-inc",
-          "allowedPlaceTypes": ["egg"],
+          "id": "base-factory",
+          "allowedPlaceTypes": ["alien"],
+          "modelDisplay": {
+            "path": "bedrock/incubator/incubator_platform.model"
+          }
+        },
+        {
+          "id": "don-factory",
+          "allowedPlaceTypes": ["alien"],
           "modelDisplay": {
             "path": "bedrock/incubator/incubator_platform.model"
           }
