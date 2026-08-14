@@ -12,7 +12,7 @@
           }
         },
         {
-          "type": "flat",
+          "type": "percent",
           "name": "production-amount",
           "displayName": "Доход в тик",
           "description": "Количество материала или монет за тик производства",
@@ -244,6 +244,13 @@
           "textureDisplay": {
             "path": "simulator:textures/stat/merge-bonus.png"
           }
+        }
+      ],
+      "defaultStats": [
+        {
+          "type": "percent",
+          "name": "production-amount",
+          "value": 1
         }
       ]
     }
