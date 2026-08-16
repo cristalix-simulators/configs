@@ -31,9 +31,22 @@
     "event": {
       "events": [
         {
+          "type": "meteor-shower",
           "id": "meteor-shower",
           "displayName": "Метеоритный дождь",
           "description": "Добывайте особые кристаллы на метеоритной локации и набирайте очки, чтобы занять место в общем рейтинге",
+          "minPlayers": 1,
+          "maxPlayers": 1,
+          "worlds": [
+            {
+              "map": {
+                "group": "",
+                "name": ""
+              },
+              "constantTime": 0
+            }
+          ],
+
           "previewTexture": "${simulator.storage}/alien/event/meteor-shower.png",
           "time": [
             "01:00",
@@ -54,9 +67,12 @@
           ]
         },
         {
+          "type": "galactic-boss",
           "id": "galactic-boss",
           "displayName": "Галактический босс",
           "description": "Совместно атакуйте огромного босса-гидру с помощью лазертагов и набирайте очки за нанесённый урон",
+          "minPlayers": 1,
+          "maxPlayers": 1,
           "previewTexture": "${simulator.storage}/alien/event/galactic-boss.png",
           "time": [
             "02:30",
@@ -77,9 +93,12 @@
           ]
         },
         {
+          "type": "egg-rescue",
           "id": "egg-rescue",
           "displayName": "Спасение яиц",
           "description": "Собирайте яйца пришельцев у разбившихся кораблей и по одному доставляйте их в аварийные инкубаторы",
+          "minPlayers": 1,
+          "maxPlayers": 1,
           "previewTexture": "${simulator.storage}/alien/event/egg-rescue.png",
           "time": [
             "05:30",
@@ -100,9 +119,12 @@
           ]
         },
         {
+          "type": "star-expedition",
           "id": "star-expedition",
           "displayName": "Звёздная экспедиция",
           "description": "Уничтожайте пришельцев, появляющихся из упавших кораблей на секретной локации, и набирайте очки для общего рейтинга",
+          "minPlayers": 1,
+          "maxPlayers": 1,
           "previewTexture": "${simulator.storage}/alien/event/star-expedition.png",
           "time": [
             "04:00",
