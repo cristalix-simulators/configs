@@ -8,15 +8,16 @@
   },
   "profiles": {
     "dev": {
-
+      "lobbyFallback": "YASQ-TEST-1"
     },
     "test": {
-
+      "lobbyFallback": "TEST-9000"
     },
     "prod": {
       "core": {
         "realm": {
-          "groupName": "Симулятор Пришельцев"
+          "groupName": "Симулятор Пришельцев",
+          "lobbyFallback": "YASQ-1"
         }
       }
     }
