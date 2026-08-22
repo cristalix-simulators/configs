@@ -5,21 +5,87 @@
         "entity": {
           "entities": [
             {
-              "id": "r-alien-1",
+              "id": "egg-thief",
               "spawnPoint": "r-entity",
-              "respawnInterval": "PT30S",
+              "respawnInterval": "PT20S",
               "type": "ZOMBIE",
-              "name": "Разведчик пришелец",
-              "displayName": "Разведчик пришелец",
+              "name": "Похититель яиц",
+              "displayName": "Похититель яиц",
               "maxHealth": 100,
-              "damage": 10,
-              "movementSpeed": 0.3,
-              "knockbackResistance": 0.5,
+              "damage": 8,
+              "movementSpeed": 0.36,
+              "knockbackResistance": 0.3,
+              "abilities": [
+                {
+                  "type": "EGG_STEAL",
+                  "cooldown": "PT8S",
+                  "searchRadius": 8.0,
+                  "movementSpeedMultiplier": 1.35
+                }
+              ],
               "modelDisplay": {
                 "path": "bedrock/alien/alien_common.model",
                 "texturePath": "texture1",
                 "scale": 1.0,
                 "baseSize": 1.8,
+                "pos": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0]
+              }
+            },
+            {
+              "id": "acid-spitter",
+              "spawnPoint": "r-entity",
+              "respawnInterval": "PT25S",
+              "type": "ZOMBIE",
+              "name": "Кислотный плевун",
+              "displayName": "Кислотный плевун",
+              "maxHealth": 130,
+              "damage": 10,
+              "movementSpeed": 0.28,
+              "knockbackResistance": 0.4,
+              "abilities": [
+                {
+                  "type": "ACID_SPIT",
+                  "cooldown": "PT6S",
+                  "range": 12.0,
+                  "damage": 6,
+                  "slowDuration": "PT2S",
+                  "slowMultiplier": 0.6
+                }
+              ],
+              "modelDisplay": {
+                "path": "bedrock/alien/alien_unusual.model",
+                "texturePath": "texture1",
+                "scale": 1.05,
+                "baseSize": 1.8,
+                "pos": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0]
+              }
+            },
+            {
+              "id": "nest-guardian",
+              "spawnPoint": "r-entity",
+              "respawnInterval": "PT35S",
+              "type": "ZOMBIE",
+              "name": "Страж кладки",
+              "displayName": "Страж кладки",
+              "maxHealth": 220,
+              "damage": 14,
+              "movementSpeed": 0.24,
+              "knockbackResistance": 0.8,
+              "abilities": [
+                {
+                  "type": "LOW_HEALTH_SHIELD",
+                  "healthThreshold": 0.4,
+                  "duration": "PT4S",
+                  "cooldown": "PT15S"
+                }
+              ],
+              "modelDisplay": {
+                "path": "bedrock/alien/alien_rare.model",
+                "texturePath": "texture1",
+                "scale": 1.2,
+                "baseSize": 2.0,
                 "pos": [0.0, 0.0, 0.0],
                 "rotation": [0.0, 0.0, 0.0]
               }
