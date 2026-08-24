@@ -676,7 +676,7 @@
               ]
             },
             {
-              "name": "Разное",
+              "name": "Автоматизация",
               "items": [
                 {
                   "price": {
@@ -755,7 +755,12 @@
                     255,
                     255
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "name": "Питомцы",
+              "items": [
                 {
                   "price": {
                     "type": "dynamic",
@@ -911,33 +916,12 @@
                     255,
                     255
                   ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": "${simulator.donate.prices.upgrade-tree-point}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/progression/upgrade-tree-point.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Добавляет 1 очко для прокачки дерева улучшений",
-                  "name": "Очко дерева улучшений",
-                  "key": "upgrade-tree-point",
-                  "rarityColor": [
-                    255,
-                    145,
-                    48,
-                    255
-                  ]
-                },
+                }
+              ]
+            },
+            {
+              "name": "Удобства",
+              "items": [
                 {
                   "price": {
                     "type": "dynamic",
@@ -1093,32 +1077,6 @@
                     48,
                     255
                   ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": "${simulator.donate.prices.rezonit}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/currency/rezonit.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Редкий инопланетный минерал для пробуждения питомцев",
-                  "name": "Резонит",
-                  "key": "rezonit",
-                  "rarityColor": [
-                    158,
-                    105,
-                    255,
-                    255
-                  ]
                 }
               ]
             },
@@ -1239,6 +1197,32 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
+                        "1": "${simulator.donate.prices.rezonit}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/currency/rezonit.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Редкий инопланетный минерал для пробуждения питомцев",
+                  "name": "Резонит",
+                  "key": "rezonit",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
                         "1": "${simulator.donate.prices.money-bag-small}"
                       }
                     }
@@ -1323,7 +1307,7 @@
               "title": "Наборы для быстрого старта",
               "description": "Стартовый и продвинутый наборы",
               "clickAction": "OPEN_CATEGORY",
-              "clickValue": 3
+              "clickValue": 7
             },
             {
               "tags": [],
@@ -1332,7 +1316,7 @@
               "title": "Alien Plus",
               "description": "Подписка на 1, 7 или 30 дней",
               "clickAction": "OPEN_CATEGORY",
-              "clickValue": 0
+              "clickValue": 2
             },
             {
               "tags": [],
@@ -1341,7 +1325,7 @@
               "title": "Бустеры и ресурсы",
               "description": "Глобальные и личные бустеры, ресурсы и предметы",
               "clickAction": "OPEN_CATEGORY",
-              "clickValue": 3
+              "clickValue": 7
             }
           ],
           "palette": {
@@ -1691,12 +1675,68 @@
               "description": "Включает в себя деньги, лутбокс питомца НЛО, ключ от аур, набор личных бустеров и дополнительные возможности",
               "name": "Продвинутый набор",
               "key": "advanced-pack",
-              "bannerImage": "${simulator.storage}/alien/donate/banners/alien_banner_small_2.png",
+              "bannerImage": "${simulator.storage}/alien/donate/banners/alien_banner_big.png",
               "rarityColor": [
                 255,
                 118,
                 35,
                 45
+              ]
+            },
+            {
+              "clazz": "special",
+              "price": {
+                "type": "dynamic",
+                "price": {
+                  "donate": {
+                    "1": "${simulator.donate.prices.subscription-30d}"
+                  }
+                }
+              },
+              "image": "${simulator.storage}/alien/donate/packs/subscription.png",
+              "amount": {
+                "amounts": [
+                  1
+                ],
+                "type": "dropDown"
+              },
+              "description": "Подписка Alien Plus, открывающая все преимущества подписки на 30 дней",
+              "name": "Alien Plus на 30 дней",
+              "key": "subscription-30d",
+              "bannerImage": "${simulator.storage}/alien/donate/banners/alien_banner_small_1.png",
+              "rarityColor": [
+                190,
+                86,
+                170,
+                255
+              ]
+            },
+            {
+              "clazz": "special",
+              "price": {
+                "type": "dynamic",
+                "price": {
+                  "donate": {
+                    "1": "${simulator.donate.prices.global-booster-pack}"
+                  }
+                }
+              },
+              "image": "${simulator.storage}/alien/donate/boosters/booster_bundle.png",
+              "amount": {
+                "amounts": [
+                  1
+                ],
+                "type": "dropDown"
+              },
+              "description": "Включает в себя глобальные бустеры прибыли, производства, удачи, минералов и появления руды",
+              "name": "Набор глобальных бустеров",
+              "key": "global-booster-pack",
+              "bannerImage": "${simulator.storage}/alien/donate/banners/alien_banner_small_2.png",
+              "rarityColor": [
+                255,
+                145,
+                48,
+                255
               ]
             }
           ]
