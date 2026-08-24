@@ -215,6 +215,32 @@
                     255,
                     255
                   ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.miner-pack}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/mine/mine_upgrade.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Включает в себя донатную кирку, НЛО для сбора руды и личный бустер минералов",
+                  "name": "Набор шахтёра",
+                  "key": "miner-pack",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
                 }
               ]
             },
@@ -412,7 +438,7 @@
             },
             {
               "name": "Бустеры",
-"items": [
+              "items": [
                 {
                   "price": {
                     "type": "dynamic",
@@ -672,31 +698,26 @@
                     245,
                     255
                   ]
-                }
-              ]
-            },
-            {
-              "name": "Автоматизация",
-              "items": [
+                },
                 {
                   "price": {
                     "type": "dynamic",
                     "price": {
                       "donate": {
-                        "1": "${simulator.donate.prices.auto-grower}"
+                        "1": "${simulator.donate.prices.global-booster-pack}"
                       }
                     }
                   },
-                  "image": "${simulator.storage}/alien/donate/automation/auto-grower-v2.png",
+                  "image": "${simulator.storage}/alien/donate/boosters/booster_bundle.png",
                   "amount": {
                     "amounts": [
                       1
                     ],
                     "type": "dropDown"
                   },
-                  "description": "Возможность автоматически выращивать пришельцев на базе",
-                  "name": "Авто-выращиватель",
-                  "key": "auto-grower",
+                  "description": "Включает в себя глобальные бустеры прибыли, производства, удачи, минералов и появления руды",
+                  "name": "Набор глобальных бустеров",
+                  "key": "global-booster-pack",
                   "rarityColor": [
                     255,
                     145,
@@ -709,20 +730,20 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
-                        "1": "${simulator.donate.prices.offline-income}"
+                        "1": "${simulator.donate.prices.local-booster-pack}"
                       }
                     }
                   },
-                  "image": "${simulator.storage}/alien/donate/automation/offline-earnings.png",
+                  "image": "${simulator.storage}/alien/donate/boosters/booster_bundle.png",
                   "amount": {
                     "amounts": [
                       1
                     ],
                     "type": "dropDown"
                   },
-                  "description": "База продолжает приносить доход, пока вы не в сети",
-                  "name": "Офлайн-заработок",
-                  "key": "offline-income",
+                  "description": "Включает в себя личные бустеры прибыли, производства, удачи, минералов и появления руды",
+                  "name": "Набор личных бустеров",
+                  "key": "local-booster-pack",
                   "rarityColor": [
                     158,
                     105,
@@ -896,6 +917,58 @@
             {
               "name": "Разное",
               "items": [
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.auto-grower}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/automation/auto-grower-v2.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Возможность автоматически выращивать пришельцев на базе",
+                  "name": "Авто-выращиватель",
+                  "key": "auto-grower",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.offline-income}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/automation/offline-earnings.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "База продолжает приносить доход, пока вы не в сети",
+                  "name": "Офлайн-заработок",
+                  "key": "offline-income",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
                 {
                   "price": {
                     "type": "dynamic",
@@ -1114,58 +1187,6 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
-                        "1": "${simulator.donate.prices.global-booster-pack}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/boosters/booster_bundle.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Включает в себя глобальные бустеры прибыли, производства, удачи, минералов и появления руды",
-                  "name": "Набор глобальных бустеров",
-                  "key": "global-booster-pack",
-                  "rarityColor": [
-                    255,
-                    145,
-                    48,
-                    255
-                  ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": "${simulator.donate.prices.local-booster-pack}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/boosters/booster_bundle.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Включает в себя личные бустеры прибыли, производства, удачи, минералов и появления руды",
-                  "name": "Набор личных бустеров",
-                  "key": "local-booster-pack",
-                  "rarityColor": [
-                    158,
-                    105,
-                    255,
-                    255
-                  ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
                         "1": "${simulator.donate.prices.starter-pack}"
                       }
                     }
@@ -1184,32 +1205,6 @@
                     76,
                     135,
                     245,
-                    255
-                  ]
-                },
-                {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": "${simulator.donate.prices.miner-pack}"
-                      }
-                    }
-                  },
-                  "image": "${simulator.storage}/alien/donate/mine/mine_upgrade.png",
-                  "amount": {
-                    "amounts": [
-                      1
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "Включает в себя донатную кирку, НЛО для сбора руды и личный бустер минералов",
-                  "name": "Набор шахтёра",
-                  "key": "miner-pack",
-                  "rarityColor": [
-                    255,
-                    145,
-                    48,
                     255
                   ]
                 }
@@ -1307,7 +1302,7 @@
               "title": "Наборы для быстрого старта",
               "description": "Стартовый и продвинутый наборы",
               "clickAction": "OPEN_CATEGORY",
-              "clickValue": 7
+              "clickValue": 6
             },
             {
               "tags": [],
@@ -1325,7 +1320,7 @@
               "title": "Бустеры и ресурсы",
               "description": "Глобальные и личные бустеры, ресурсы и предметы",
               "clickAction": "OPEN_CATEGORY",
-              "clickValue": 7
+              "clickValue": 6
             }
           ],
           "palette": {
@@ -1689,27 +1684,27 @@
                 "type": "dynamic",
                 "price": {
                   "donate": {
-                    "1": "${simulator.donate.prices.subscription-30d}"
+                    "1": "${simulator.donate.prices.starter-pack}"
                   }
                 }
               },
-              "image": "${simulator.storage}/alien/donate/packs/subscription.png",
+              "image": "${simulator.storage}/alien/donate/packs/starter-pack.png",
               "amount": {
                 "amounts": [
                   1
                 ],
                 "type": "dropDown"
               },
-              "description": "Подписка Alien Plus, открывающая все преимущества подписки на 30 дней",
-              "name": "Alien Plus на 30 дней",
-              "key": "subscription-30d",
-              "bannerImage": "${simulator.storage}/alien/donate/banners/alien_banner_small_1.png",
+              "description": "Включает в себя деньги, обычное яйцо пришельца, личный бустер прибыли и ускорение производства",
+              "name": "Стартовый набор",
+              "key": "starter-pack",
               "rarityColor": [
-                190,
-                86,
-                170,
+                76,
+                135,
+                245,
                 255
-              ]
+              ],
+              "bannerImage": "${simulator.storage}/alien/donate/banners/alien_banner_small_1.png"
             }
           ]
         }
