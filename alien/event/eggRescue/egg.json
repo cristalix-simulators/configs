@@ -35,12 +35,15 @@
                 ]
               },
               "itemStack": {
-                "material": "PAPER",
+                "material": "CLAY_BALL",
                 "amount": 1,
                 "displayName": "Обычное яйцо",
                 "lore": [
                   "Обычное яйцо. Даёт 10 поинтов"
-                ]
+                ],
+                "nbt": {
+                  "aliensimulator": "egg_common"
+                }
               }
             },
             {
@@ -59,12 +62,15 @@
                 ]
               },
               "itemStack": {
-                "material": "PAPER",
+                "material": "CLAY_BALL",
                 "amount": 1,
                 "displayName": "Редкое яйцо",
                 "lore": [
                   "Редкое яйцо. Даёт 50 поинтов"
-                ]
+                ],
+                "nbt": {
+                  "aliensimulator": "egg_rare"
+                }
               }
             },
             {
@@ -83,13 +89,16 @@
                 ]
               },
               "itemStack": {
-                "material": "PAPER",
+                "material": "CLAY_BALL",
                 "amount": 1,
                 "displayName": "Легендарное яйцо",
                 "lore": [
                   "Легендарное яйцо. Даёт 100 поинтов",
                   "Очень редкое!"
                 ],
+                "nbt": {
+                  "aliensimulator": "egg_legendary"
+                },
                 "enchantments": [
                   {
                     "name": "DURABILITY",
