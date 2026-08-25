@@ -1,0 +1,97 @@
+{
+  "simulator": {
+    "event": {
+      "starExpedition": {
+        "entity": {
+          "entities": [
+            {
+              "id": "space-scout",
+              "spawnPoint": "r-entity",
+              "respawnInterval": "PT20S",
+              "type": "ZOMBIE",
+              "name": "Космический разведчик",
+              "displayName": "Космический разведчик",
+              "maxHealth": 140,
+              "damage": 11,
+              "movementSpeed": 0.4,
+              "knockbackResistance": 0.35,
+              "abilities": [
+                {
+                  "type": "TELEPORT_BEHIND_TARGET",
+                  "cooldown": "PT6S",
+                  "range": 10.0,
+                  "distanceBehindTarget": 1.5
+                }
+              ],
+              "modelDisplay": {
+                "path": "bedrock/alien/alien_unusual.model",
+                "texturePath": "texture1",
+                "scale": 1.0,
+                "baseSize": 1.8,
+                "pos": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0]
+              }
+            },
+            {
+              "id": "phase-hunter",
+              "spawnPoint": "r-entity",
+              "respawnInterval": "PT30S",
+              "type": "ZOMBIE",
+              "name": "Фазовый охотник",
+              "displayName": "Фазовый охотник",
+              "maxHealth": 240,
+              "damage": 16,
+              "movementSpeed": 0.32,
+              "knockbackResistance": 0.55,
+              "abilities": [
+                {
+                  "type": "SPEED_ON_DAMAGE",
+                  "cooldown": "PT8S",
+                  "duration": "PT3S",
+                  "speedMultiplier": 1.6
+                }
+              ],
+              "modelDisplay": {
+                "path": "bedrock/alien/scp-096.model",
+                "texturePath": "texture1",
+                "scale": 1.05,
+                "baseSize": 2.0,
+                "pos": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0]
+              }
+            },
+            {
+              "id": "artifact-guardian",
+              "spawnPoint": "r-entity",
+              "respawnInterval": "PT40S",
+              "type": "ZOMBIE",
+              "name": "Хранитель артефакта",
+              "displayName": "Хранитель артефакта",
+              "maxHealth": 420,
+              "damage": 20,
+              "movementSpeed": 0.25,
+              "knockbackResistance": 0.9,
+              "abilities": [
+                {
+                  "type": "SLOW_FIELD",
+                  "cooldown": "PT10S",
+                  "radius": 6.0,
+                  "duration": "PT4S",
+                  "slowMultiplier": 0.55
+                }
+              ],
+              "modelDisplay": {
+                "path": "bedrock/alien/alien_mythic.model",
+                "texturePath": "texture1",
+                "scale": 1.4,
+                "baseSize": 2.3,
+                "pos": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
