@@ -4,35 +4,1244 @@
       "bees": [
         {
           "name": "basic",
-          "displayName": "Обычная пчела",
-          "description": "Верная помощница на полях.",
-          "type": "BASIC",
+          "displayName": "Бесцветная пчела «Basic»",
+          "description": "Тип: BASIC. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
           "rarity": "COMMON",
-          "abilities": ["honey_gift"],
+          "type": "BASIC",
+          "damage": 1.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 20.0,
+          "abilities": {},
+          "giftedBonus": {
+            "POLLEN": {
+              "name": "POLLEN",
+              "type": "percentage",
+              "multiplier": 1.2
+            }
+          },
           "textureDisplay": {
             "path": "simulator:textures/bee/basic.png"
           }
         },
         {
           "name": "bomber",
-          "displayName": "Пчела-бомбардир",
-          "description": "Взрывает цветы пыльцой.",
-          "type": "BOMBER",
+          "displayName": "Бесцветная пчела «Bomber»",
+          "description": "Тип: BOMBER. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
           "rarity": "RARE",
-          "abilities": ["pollen_rush"],
+          "type": "BOMBER",
+          "damage": 2.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 30.0,
+          "abilities": {
+            "buzz-bomb": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "BOMB_POLLEN": {
+              "name": "BOMB_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.15
+            }
+          },
           "textureDisplay": {
             "path": "simulator:textures/bee/bomber.png"
           }
         },
         {
-          "name": "diamond",
-          "displayName": "Алмазная пчела",
-          "description": "Редкая и очень трудолюбивая.",
-          "type": "DIAMOND",
+          "name": "brave",
+          "displayName": "Бесцветная пчела «Brave»",
+          "description": "Тип: BRAVE. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "RARE",
+          "type": "BRAVE",
+          "damage": 5.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 50.0,
+          "abilities": {},
+          "giftedBonus": {
+            "BEE_ATTACK": {
+              "name": "BEE_ATTACK",
+              "type": "percentage",
+              "multiplier": 1.1
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/brave.png"
+          }
+        },
+        {
+          "name": "bumble",
+          "displayName": "Синяя пчела «Bumble»",
+          "description": "Тип: BUMBLE. Собирает 4 пыльцы за подход.",
+          "color": "BLUE",
+          "rarity": "RARE",
+          "type": "BUMBLE",
+          "damage": 1.0,
+          "gatherAmount": 4.0,
+          "productionAmount": 25.0,
+          "abilities": {
+            "blue-bomb": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "CAPACITY_MULTIPLIER": {
+              "name": "CAPACITY_MULTIPLIER",
+              "type": "percentage",
+              "multiplier": 1.1
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/bumble.png"
+          }
+        },
+        {
+          "name": "cool",
+          "displayName": "Синяя пчела «Cool»",
+          "description": "Тип: COOL. Собирает 3 пыльцы за подход.",
+          "color": "BLUE",
+          "rarity": "RARE",
+          "type": "COOL",
+          "damage": 2.0,
+          "gatherAmount": 3.0,
+          "productionAmount": 30.0,
+          "abilities": {
+            "blue-boost": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "BLUE_POLLEN": {
+              "name": "BLUE_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.15
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/cool.png"
+          }
+        },
+        {
+          "name": "hasty",
+          "displayName": "Бесцветная пчела «Hasty»",
+          "description": "Тип: HASTY. Собирает 3 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "RARE",
+          "type": "HASTY",
+          "damage": 1.0,
+          "gatherAmount": 3.0,
+          "productionAmount": 25.0,
+          "abilities": {
+            "haste": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "MOVE_SPEED": {
+              "name": "MOVE_SPEED",
+              "type": "percentage",
+              "multiplier": 1.025
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/hasty.png"
+          }
+        },
+        {
+          "name": "looker",
+          "displayName": "Бесцветная пчела «Looker»",
+          "description": "Тип: LOOKER. Собирает 3 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "RARE",
+          "type": "LOOKER",
+          "damage": 1.0,
+          "gatherAmount": 3.0,
+          "productionAmount": 40.0,
+          "abilities": {
+            "focus": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "CRITICAL_POWER": {
+              "name": "CRITICAL_POWER",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/looker.png"
+          }
+        },
+        {
+          "name": "red",
+          "displayName": "Красная пчела «Red»",
+          "description": "Тип: RED. Собирает 3 пыльцы за подход.",
+          "color": "RED",
+          "rarity": "RARE",
+          "type": "RED",
+          "damage": 1.0,
+          "gatherAmount": 3.0,
+          "productionAmount": 25.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "red-boost": {
+              "probability": 1.0,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "RED_POLLEN": {
+              "name": "RED_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.15
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/red.png"
+          }
+        },
+        {
+          "name": "rascal",
+          "displayName": "Красная пчела «Rascal»",
+          "description": "Тип: RASCAL. Собирает 2 пыльцы за подход.",
+          "color": "RED",
+          "rarity": "RARE",
+          "type": "RASCAL",
+          "damage": 3.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 20.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "red-bomb": {
+              "probability": 0.5,
+              "gifted": false
+            },
+            "red-boost": {
+              "probability": 0.5,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "BOMB_POLLEN": {
+              "name": "BOMB_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/rascal.png"
+          }
+        },
+        {
+          "name": "stubborn",
+          "displayName": "Бесцветная пчела «Stubborn»",
+          "description": "Тип: STUBBORN. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "RARE",
+          "type": "STUBBORN",
+          "damage": 2.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 25.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "pollen-mark": {
+              "probability": 1.0,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "BOMB_POLLEN": {
+              "name": "BOMB_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/stubborn.png"
+          }
+        },
+        {
+          "name": "bubble",
+          "displayName": "Синяя пчела «Bubble»",
+          "description": "Тип: BUBBLE. Собирает 2 пыльцы за подход.",
+          "color": "BLUE",
           "rarity": "EPIC",
-          "abilities": ["honey_gift", "pollen_rush"],
+          "type": "BUBBLE",
+          "damage": 3.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 40.0,
+          "abilities": {
+            "blue-bomb": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "BLUE_POLLEN": {
+              "name": "BLUE_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.1
+            },
+            "BUBBLE_POLLEN": {
+              "name": "BUBBLE_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/bubble.png"
+          }
+        },
+        {
+          "name": "bucko",
+          "displayName": "Синяя пчела «Bucko»",
+          "description": "Тип: BUCKO. Собирает 4 пыльцы за подход.",
+          "color": "BLUE",
+          "rarity": "EPIC",
+          "type": "BUCKO",
+          "damage": 5.0,
+          "gatherAmount": 4.0,
+          "productionAmount": 25.0,
+          "abilities": {
+            "blue-boost": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "BLUE_FIELD_CAPACITY": {
+              "name": "BLUE_FIELD_CAPACITY",
+              "type": "percentage",
+              "multiplier": 1.2
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/bucko.png"
+          }
+        },
+        {
+          "name": "commander",
+          "displayName": "Бесцветная пчела «Commander»",
+          "description": "Тип: COMMANDER. Собирает 4 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "EPIC",
+          "type": "COMMANDER",
+          "damage": 4.0,
+          "gatherAmount": 4.0,
+          "productionAmount": 20.0,
+          "abilities": {
+            "buzz-bomb": {
+              "probability": 0.4,
+              "gifted": false
+            },
+            "focus": {
+              "probability": 0.6,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "CRITICAL_CHANCE": {
+              "name": "CRITICAL_CHANCE",
+              "type": "percentage",
+              "multiplier": 1.03
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/commander.png"
+          }
+        },
+        {
+          "name": "demo",
+          "displayName": "Бесцветная пчела «Demo»",
+          "description": "Тип: DEMO. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "EPIC",
+          "type": "DEMO",
+          "damage": 3.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 50.0,
+          "abilities": {
+            "buzz-bomb-plus": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "BOMB_POLLEN": {
+              "name": "BOMB_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.15
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/demo.png"
+          }
+        },
+        {
+          "name": "exhausted",
+          "displayName": "Бесцветная пчела «Exhausted»",
+          "description": "Тип: EXHAUSTED. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "EPIC",
+          "type": "EXHAUSTED",
+          "damage": 1.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 60.0,
+          "abilities": {
+            "buzz-bomb": {
+              "probability": 0.4,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "token-link": {
+              "probability": 0.6,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "WHITE_FIELD_CAPACITY": {
+              "name": "WHITE_FIELD_CAPACITY",
+              "type": "percentage",
+              "multiplier": 1.2
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/exhausted.png"
+          }
+        },
+        {
+          "name": "fire",
+          "displayName": "Красная пчела «Fire»",
+          "description": "Тип: FIRE. Собирает 2 пыльцы за подход.",
+          "color": "RED",
+          "rarity": "EPIC",
+          "type": "FIRE",
+          "damage": 4.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 20.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "red-bomb-plus": {
+              "probability": 1.0,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "FLAME_POLLEN": {
+              "name": "FLAME_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.25
+            },
+            "RED_POLLEN": {
+              "name": "RED_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.1
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/fire.png"
+          }
+        },
+        {
+          "name": "frosty",
+          "displayName": "Синяя пчела «Frosty»",
+          "description": "Тип: FROSTY. Собирает 2 пыльцы за подход.",
+          "color": "BLUE",
+          "rarity": "EPIC",
+          "type": "FROSTY",
+          "damage": 1.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 20.0,
+          "abilities": {
+            "blue-bomb-plus": {
+              "probability": 0.2,
+              "gifted": false
+            },
+            "blue-boost": {
+              "probability": 0.8,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "BOMB_POLLEN": {
+              "name": "BOMB_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/frosty.png"
+          }
+        },
+        {
+          "name": "honey",
+          "displayName": "Бесцветная пчела «Honey»",
+          "description": "Тип: HONEY. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "EPIC",
+          "type": "HONEY",
+          "damage": 1.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 140.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "pollen-mark": {
+              "probability": 1.0,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "HONEY_PER_POLLEN": {
+              "name": "HONEY_PER_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.03
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/honey.png"
+          }
+        },
+        {
+          "name": "rage",
+          "displayName": "Красная пчела «Rage»",
+          "description": "Тип: RAGE. Собирает 2 пыльцы за подход.",
+          "color": "RED",
+          "rarity": "EPIC",
+          "type": "RAGE",
+          "damage": 4.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 20.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "rage": {
+              "probability": 0.9,
+              "gifted": false
+            },
+            "token-link": {
+              "probability": 1.0,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "BEE_ATTACK": {
+              "name": "BEE_ATTACK",
+              "type": "percentage",
+              "multiplier": 1.1
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/rage.png"
+          }
+        },
+        {
+          "name": "riley",
+          "displayName": "Красная пчела «Riley»",
+          "description": "Тип: RILEY. Собирает 2 пыльцы за подход.",
+          "color": "RED",
+          "rarity": "EPIC",
+          "type": "RILEY",
+          "damage": 5.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 35.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "red-boost": {
+              "probability": 1.0,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "RED_FIELD_CAPACITY": {
+              "name": "RED_FIELD_CAPACITY",
+              "type": "percentage",
+              "multiplier": 1.2
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/riley.png"
+          }
+        },
+        {
+          "name": "shocked",
+          "displayName": "Бесцветная пчела «Shocked»",
+          "description": "Тип: SHOCKED. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "EPIC",
+          "type": "SHOCKED",
+          "damage": 2.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 40.0,
+          "abilities": {
+            "haste": {
+              "probability": 0.3,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "token-link": {
+              "probability": 0.7,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "WHITE_POLLEN": {
+              "name": "WHITE_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/shocked.png"
+          }
+        },
+        {
+          "name": "baby",
+          "displayName": "Бесцветная пчела «Baby»",
+          "description": "Тип: BABY. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "LEGENDARY",
+          "type": "BABY",
+          "damage": 0.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 16.0,
+          "abilities": {
+            "baby-love": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "LOOT_LUCK": {
+              "name": "LOOT_LUCK",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/baby.png"
+          }
+        },
+        {
+          "name": "carpenter",
+          "displayName": "Бесцветная пчела «Carpenter»",
+          "description": "Тип: CARPENTER. Собирает 3 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "LEGENDARY",
+          "type": "CARPENTER",
+          "damage": 5.0,
+          "gatherAmount": 3.0,
+          "productionAmount": 30.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "pollen-mark": {
+              "probability": 1.0,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "TOOL_POLLEN": {
+              "name": "TOOL_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/carpenter.png"
+          }
+        },
+        {
+          "name": "demon",
+          "displayName": "Красная пчела «Demon»",
+          "description": "Тип: DEMON. Собирает 9 пыльцы за подход.",
+          "color": "RED",
+          "rarity": "LEGENDARY",
+          "type": "DEMON",
+          "damage": 8.0,
+          "gatherAmount": 9.0,
+          "productionAmount": 15.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "red-bomb": {
+              "probability": 0.65,
+              "gifted": false
+            },
+            "red-bomb-plus": {
+              "probability": 0.35,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "INSTANT_BOMB_CONVERSION": {
+              "name": "INSTANT_BOMB_CONVERSION",
+              "type": "percentage",
+              "multiplier": 1.15
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/demon.png"
+          }
+        },
+        {
+          "name": "diamond",
+          "displayName": "Синяя пчела «Diamond»",
+          "description": "Тип: DIAMOND. Собирает 2 пыльцы за подход.",
+          "color": "BLUE",
+          "rarity": "LEGENDARY",
+          "type": "DIAMOND",
+          "damage": 1.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 250.0,
+          "abilities": {
+            "blue-bomb": {
+              "probability": 0.7,
+              "gifted": false
+            },
+            "blue-boost": {
+              "probability": 0.3,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "CONVERT_RATE": {
+              "name": "CONVERT_RATE",
+              "type": "percentage",
+              "multiplier": 1.2
+            }
+          },
           "textureDisplay": {
             "path": "simulator:textures/bee/diamond.png"
+          }
+        },
+        {
+          "name": "lion",
+          "displayName": "Бесцветная пчела «Lion»",
+          "description": "Тип: LION. Собирает 5 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "LEGENDARY",
+          "type": "LION",
+          "damage": 8.0,
+          "gatherAmount": 5.0,
+          "productionAmount": 80.0,
+          "abilities": {
+            "buzz-bomb-plus": {
+              "probability": 0.8,
+              "gifted": false
+            },
+            "haste": {
+              "probability": 0.2,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "BEE_COLORLESS_ATTACK": {
+              "name": "BEE_COLORLESS_ATTACK",
+              "type": "percentage",
+              "multiplier": 1.2
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/lion.png"
+          }
+        },
+        {
+          "name": "music",
+          "displayName": "Бесцветная пчела «Music»",
+          "description": "Тип: MUSIC. Собирает 4 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "LEGENDARY",
+          "type": "MUSIC",
+          "damage": 1.0,
+          "gatherAmount": 4.0,
+          "productionAmount": 60.0,
+          "abilities": {
+            "focus": {
+              "probability": 0.15,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "melody": {
+              "probability": 0.6,
+              "gifted": false
+            },
+            "token-link": {
+              "probability": 0.15,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "BEE_POLLEN": {
+              "name": "BEE_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/music.png"
+          }
+        },
+        {
+          "name": "ninja",
+          "displayName": "Синяя пчела «Ninja»",
+          "description": "Тип: NINJA. Собирает 5 пыльцы за подход.",
+          "color": "BLUE",
+          "rarity": "LEGENDARY",
+          "type": "NINJA",
+          "damage": 4.0,
+          "gatherAmount": 5.0,
+          "productionAmount": 40.0,
+          "abilities": {
+            "blue-bomb-plus": {
+              "probability": 0.35,
+              "gifted": false
+            },
+            "haste": {
+              "probability": 0.65,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "MOVE_SPEED": {
+              "name": "MOVE_SPEED",
+              "type": "percentage",
+              "multiplier": 1.045
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/ninja.png"
+          }
+        },
+        {
+          "name": "shy",
+          "displayName": "Красная пчела «Shy»",
+          "description": "Тип: SHY. Собирает 5 пыльцы за подход.",
+          "color": "RED",
+          "rarity": "LEGENDARY",
+          "type": "SHY",
+          "damage": 2.0,
+          "gatherAmount": 5.0,
+          "productionAmount": 60.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "red-bomb": {
+              "probability": 0.4,
+              "gifted": false
+            },
+            "red-boost": {
+              "probability": 0.6,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "BEE_POLLEN": {
+              "name": "BEE_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/shy.png"
+          }
+        },
+        {
+          "name": "vector",
+          "displayName": "Бесцветная пчела «Vector»",
+          "description": "Тип: VECTOR. Собирает 3 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "MYTHIC",
+          "type": "VECTOR",
+          "damage": 5.0,
+          "gatherAmount": 3.0,
+          "productionAmount": 52.0,
+          "abilities": {
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "triangulation": {
+              "probability": 1.0,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "TOOL_POLLEN": {
+              "name": "TOOL_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.5
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/vector.png"
+          }
+        },
+        {
+          "name": "bear",
+          "displayName": "Бесцветная пчела «Bear»",
+          "description": "Тип: BEAR. Собирает 10 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "EVENT",
+          "type": "BEAR",
+          "damage": 5.0,
+          "gatherAmount": 10.0,
+          "productionAmount": 100.0,
+          "abilities": {
+            "black-bear-morph": {
+              "probability": 0.3,
+              "gifted": false
+            },
+            "brown-bear-morph": {
+              "probability": 0.3,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "panda-bear-morph": {
+              "probability": 0.5,
+              "gifted": false
+            },
+            "polar-bear-morph": {
+              "probability": 0.5,
+              "gifted": false
+            },
+            "science-bear-morph": {
+              "probability": 0.3,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "POLLEN": {
+              "name": "POLLEN",
+              "type": "percentage",
+              "multiplier": 1.1
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/bear.png"
+          }
+        },
+        {
+          "name": "gummy",
+          "displayName": "Бесцветная пчела «Gummy»",
+          "description": "Тип: GUMMY. Собирает 2 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "EVENT",
+          "type": "GUMMY",
+          "damage": 3.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 200.0,
+          "abilities": {
+            "glob": {
+              "probability": 0.6,
+              "gifted": false
+            },
+            "gumdrop-barrage": {
+              "probability": 0.4,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "HONEY_PER_POLLEN": {
+              "name": "HONEY_PER_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.05
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/gummy.png"
+          }
+        },
+        {
+          "name": "photon",
+          "displayName": "Бесцветная пчела «Photon»",
+          "description": "Тип: PHOTON. Собирает 10 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "EVENT",
+          "type": "PHOTON",
+          "damage": 3.0,
+          "gatherAmount": 10.0,
+          "productionAmount": 120.0,
+          "abilities": {
+            "beam-storm": {
+              "probability": 0.8,
+              "gifted": false
+            },
+            "haste": {
+              "probability": 0.2,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "INSTANT_CONVERSION": {
+              "name": "INSTANT_CONVERSION",
+              "type": "percentage",
+              "multiplier": 1.05
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/photon.png"
+          }
+        },
+        {
+          "name": "vicious",
+          "displayName": "Синяя пчела «Vicious»",
+          "description": "Тип: VICIOUS. Собирает 2 пыльцы за подход.",
+          "color": "BLUE",
+          "rarity": "EVENT",
+          "type": "VICIOUS",
+          "damage": 8.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 20.0,
+          "abilities": {
+            "impale": {
+              "probability": 0.6,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            },
+            "shooting-spike": {
+              "probability": 0.4,
+              "gifted": false
+            }
+          },
+          "giftedBonus": {
+            "MOB_RESPAWN_TIME": {
+              "name": "MOB_RESPAWN_TIME",
+              "type": "percentage",
+              "multiplier": 1.0
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/vicious.png"
+          }
+        },
+        {
+          "name": "flower",
+          "displayName": "Бесцветная пчела «Flower»",
+          "description": "Тип: FLOWER. Собирает 8 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "EVENT",
+          "type": "FLOWER",
+          "damage": 3.0,
+          "gatherAmount": 8.0,
+          "productionAmount": 40.0,
+          "abilities": {
+            "flower-tsunami": {
+              "probability": 1.0,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "BLUE_POLLEN": {
+              "name": "BLUE_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.1
+            },
+            "RED_POLLEN": {
+              "name": "RED_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.1
+            },
+            "WHITE_POLLEN": {
+              "name": "WHITE_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.1
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/flower.png"
+          }
+        },
+        {
+          "name": "love",
+          "displayName": "Красная пчела «Love»",
+          "description": "Тип: LOVE. Собирает 2 пыльцы за подход.",
+          "color": "RED",
+          "rarity": "SECRET",
+          "type": "LOVE",
+          "damage": 2.0,
+          "gatherAmount": 2.0,
+          "productionAmount": 30.0,
+          "abilities": {
+            "baby-love": {
+              "probability": 0.3,
+              "gifted": false
+            },
+            "heart-wave": {
+              "probability": 0.7,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "BLUE_POLLEN": {
+              "name": "BLUE_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.05
+            },
+            "RED_POLLEN": {
+              "name": "RED_POLLEN",
+              "type": "percentage",
+              "multiplier": 1.05
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/love.png"
+          }
+        },
+        {
+          "name": "easter",
+          "displayName": "Бесцветная пчела «Easter»",
+          "description": "Тип: EASTER. Собирает 5 пыльцы за подход.",
+          "color": "COLORLESS",
+          "rarity": "SECRET",
+          "type": "EASTER",
+          "damage": 3.0,
+          "gatherAmount": 5.0,
+          "productionAmount": 30.0,
+          "abilities": {
+            "easter-bunny": {
+              "probability": 0.55,
+              "gifted": false
+            },
+            "haste": {
+              "probability": 0.45,
+              "gifted": false
+            },
+            "inspire": {
+              "probability": 0.5,
+              "gifted": true
+            }
+          },
+          "giftedBonus": {
+            "LOOT_LUCK": {
+              "name": "LOOT_LUCK",
+              "type": "percentage",
+              "multiplier": 1.25
+            }
+          },
+          "textureDisplay": {
+            "path": "simulator:textures/bee/easter.png"
           }
         }
       ]
