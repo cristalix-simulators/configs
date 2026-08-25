@@ -4,34 +4,1891 @@
       "baseAttackDamage": 10,
       "mobs": [
         {
-          "name": "ant",
-          "displayName": "Муравей",
+          "name": "cavebear",
+          "displayName": "Cavebear Lv.12",
+          "level": 12,
+          "maxHp": 1800.0,
+          "damage": 1000.0,
+          "speed": 0.2,
+          "respawnCooldown": 43200,
+          "spawnArea": "cavebear",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 250,
+              "max": 250,
+              "probability": 1.0
+            },
+            {
+              "name": "moon-charm",
+              "type": "ITEM",
+              "min": 1,
+              "max": 8,
+              "probability": 1.0
+            },
+            {
+              "name": "red-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 4,
+              "probability": 1.0
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 4,
+              "probability": 1.0
+            },
+            {
+              "name": "enzyme",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.5
+            },
+            {
+              "name": "oil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.5
+            },
+            {
+              "name": "glue",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.3
+            },
+            {
+              "name": "ticket",
+              "type": "ITEM",
+              "min": 1,
+              "max": 10,
+              "probability": 0.35
+            },
+            {
+              "name": "star-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "green-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.25
+            },
+            {
+              "name": "green-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.25
+            },
+            {
+              "name": "green-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.25
+            },
+            {
+              "name": "green-shadowgem",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.25
+            },
+            {
+              "name": "cyan-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.25
+            },
+            {
+              "name": "cyan-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.25
+            },
+            {
+              "name": "cyan-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.25
+            },
+            {
+              "name": "cyan-shadowgem",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.25
+            }
+          ]
+        },
+        {
+          "name": "kingbeetle",
+          "displayName": "Kingbeetle Lv.10",
+          "level": 10,
+          "maxHp": 600.0,
+          "damage": 40.0,
+          "speed": 0.35,
+          "respawnCooldown": 21600,
+          "spawnArea": "kingbeetle",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 150,
+              "max": 150,
+              "probability": 1.0
+            },
+            {
+              "name": "moon-charm",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 1.0
+            },
+            {
+              "name": "red-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 1.0
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 1.0
+            },
+            {
+              "name": "enzyme",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.5
+            },
+            {
+              "name": "oil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.5
+            },
+            {
+              "name": "glue",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "ticket",
+              "type": "ITEM",
+              "min": 1,
+              "max": 10,
+              "probability": 0.3
+            },
+            {
+              "name": "king-beetle-amulet",
+              "type": "AMULET",
+              "min": 1,
+              "max": 1,
+              "probability": 0.25
+            },
+            {
+              "name": "brown-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.5
+            },
+            {
+              "name": "brown-moonveil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.5
+            },
+            {
+              "name": "brown-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.5
+            },
+            {
+              "name": "brown-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.5
+            },
+            {
+              "name": "cyan-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "cyan-moonveil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "cyan-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "cyan-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            }
+          ]
+        },
+        {
+          "name": "ladybug%1",
+          "displayName": "Ladybug",
+          "level": 1,
+          "maxHp": 35.0,
+          "damage": 10.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "mushroom",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "strawberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.45
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.3
+            },
+            {
+              "name": "red-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "red-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-moonveil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "ladybug%2",
+          "displayName": "Ladybug Lv.2",
+          "level": 2,
+          "maxHp": 35.0,
+          "damage": 10.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "clover",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "strawberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.45
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.3
+            },
+            {
+              "name": "red-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "red-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "ladybug%3",
+          "displayName": "Ladybug Lv.2",
+          "level": 2,
+          "maxHp": 35.0,
+          "damage": 10.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "strawberry",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "strawberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.45
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.3
+            },
+            {
+              "name": "red-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "red-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-shadowgem",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "ladybug%4",
+          "displayName": "Ladybug Lv.3",
+          "level": 3,
+          "maxHp": 35.0,
+          "damage": 10.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "strawberry",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "strawberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.45
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.3
+            },
+            {
+              "name": "red-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "red-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "mantis%1",
+          "displayName": "Mantis Lv.4",
+          "level": 4,
+          "maxHp": 165.0,
+          "damage": 20.0,
+          "speed": 0.3,
+          "respawnCooldown": 1200,
+          "spawnArea": "pineapple",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 5,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 10,
+              "probability": 1.0
+            },
+            {
+              "name": "blueberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 7,
+              "probability": 1.0
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.7
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 4,
+              "probability": 0.6
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "blue-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-moonveil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "mantis%2",
+          "displayName": "Mantis Lv.5",
+          "level": 5,
+          "maxHp": 165.0,
+          "damage": 20.0,
+          "speed": 0.3,
+          "respawnCooldown": 1200,
+          "spawnArea": "pinetree",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 5,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 10,
+              "probability": 1.0
+            },
+            {
+              "name": "blueberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 7,
+              "probability": 1.0
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.7
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 4,
+              "probability": 0.6
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "blue-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "mantis%3",
+          "displayName": "Mantis Lv.6",
+          "level": 6,
+          "maxHp": 165.0,
+          "damage": 20.0,
+          "speed": 0.3,
+          "respawnCooldown": 1200,
+          "spawnArea": "pinetree",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 5,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 10,
+              "probability": 1.0
+            },
+            {
+              "name": "blueberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 7,
+              "probability": 1.0
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.7
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 4,
+              "probability": 0.6
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "blue-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-shadowgem",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "rhino_beetle%1",
+          "displayName": "Rhino Beetle",
+          "level": 1,
+          "maxHp": 35.0,
+          "damage": 10.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "blueflower",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "blueberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.45
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "blue-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-moonveil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "rhino_beetle%2",
+          "displayName": "Rhino Beetle Lv.2",
+          "level": 2,
+          "maxHp": 35.0,
+          "damage": 10.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "clover",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "blueberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.45
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "blue-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "rhino_beetle%3",
+          "displayName": "Rhino Beetle Lv.2",
+          "level": 2,
+          "maxHp": 35.0,
+          "damage": 10.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "bamboo",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "blueberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.45
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "blue-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-shadowgem",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "rhino_beetle%4",
+          "displayName": "Rhino Beetle Lv.3",
+          "level": 3,
+          "maxHp": 35.0,
+          "damage": 10.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "bamboo",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "blueberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.45
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "blue-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "rhino_beetle%5",
+          "displayName": "Rhino Beetle Lv.5",
+          "level": 5,
+          "maxHp": 35.0,
+          "damage": 10.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "pineapple",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "blueberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.45
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 2,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.05
+            },
+            {
+              "name": "blue-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "blue-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "scorpion%1",
+          "displayName": "Scorpion Lv.5",
+          "level": 5,
+          "maxHp": 220.0,
+          "damage": 25.0,
+          "speed": 0.3,
+          "respawnCooldown": 1200,
+          "spawnArea": "rose",
+          "pollenReward": 0.0,
+          "honeyReward": 1000.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 5,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 10,
+              "probability": 1.0
+            },
+            {
+              "name": "strawberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 7,
+              "probability": 1.0
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.7
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 4,
+              "probability": 0.6
+            },
+            {
+              "name": "red-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "red-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-moonveil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "scorpion%2",
+          "displayName": "Scorpion Lv.6",
+          "level": 6,
+          "maxHp": 220.0,
+          "damage": 25.0,
+          "speed": 0.3,
+          "respawnCooldown": 1200,
+          "spawnArea": "rose",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 5,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 10,
+              "probability": 1.0
+            },
+            {
+              "name": "strawberry",
+              "type": "ITEM",
+              "min": 1,
+              "max": 7,
+              "probability": 1.0
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.7
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 4,
+              "probability": 0.6
+            },
+            {
+              "name": "red-extract",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "red-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "red-shadowgem",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "stumpsnail",
+          "displayName": "Stumpsnail Lv.6",
+          "level": 6,
+          "maxHp": 2000000000.0,
+          "damage": 30.0,
+          "speed": 0.0,
+          "respawnCooldown": 57600,
+          "spawnArea": "stumpsnail",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 1000,
+              "max": 1000,
+              "probability": 1.0
+            },
+            {
+              "name": "slime",
+              "type": "ITEM",
+              "min": 3,
+              "max": 3,
+              "probability": 1.0
+            },
+            {
+              "name": "ticket",
+              "type": "ITEM",
+              "min": 200,
+              "max": 200,
+              "probability": 1.0
+            },
+            {
+              "name": "gumdrops",
+              "type": "ITEM",
+              "min": 100,
+              "max": 700,
+              "probability": 0.7
+            },
+            {
+              "name": "diamond-egg",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.5
+            },
+            {
+              "name": "bronze-shell-amulet",
+              "type": "AMULET",
+              "min": 1,
+              "max": 1,
+              "probability": 1.0
+            },
+            {
+              "name": "silver-shell-amulet",
+              "type": "AMULET",
+              "min": 1,
+              "max": 1,
+              "probability": 0.65
+            },
+            {
+              "name": "gold-shell-amulet",
+              "type": "AMULET",
+              "min": 1,
+              "max": 1,
+              "probability": 0.35
+            },
+            {
+              "name": "diamond-shell-amulet",
+              "type": "AMULET",
+              "min": 1,
+              "max": 1,
+              "probability": 0.2
+            },
+            {
+              "name": "emerald-shell-amulet",
+              "type": "AMULET",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "white-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.6
+            },
+            {
+              "name": "white-moonveil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.6
+            },
+            {
+              "name": "white-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.6
+            },
+            {
+              "name": "white-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.6
+            },
+            {
+              "name": "white-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.6
+            },
+            {
+              "name": "white-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.6
+            },
+            {
+              "name": "white-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.6
+            },
+            {
+              "name": "white-shadowgem",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.6
+            }
+          ]
+        },
+        {
+          "name": "spider%1",
+          "displayName": "Spider Lv.4",
+          "level": 4,
+          "maxHp": 60.0,
+          "damage": 20.0,
+          "speed": 0.3,
+          "respawnCooldown": 600,
+          "spawnArea": "spider",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 5,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 1.0
+            },
+            {
+              "name": "sunflower-seed",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.6
+            },
+            {
+              "name": "pineapple",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.6
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.3
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "ticket",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.1
+            },
+            {
+              "name": "stinger",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.05
+            },
+            {
+              "name": "white-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "white-moonveil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "white-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "white-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "white-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "white-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "white-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            },
+            {
+              "name": "white-shadowgem",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "name": "werewolf%1",
+          "displayName": "Werewolf Lv.7",
+          "level": 7,
+          "maxHp": 150.0,
+          "damage": 35.0,
+          "speed": 0.3,
+          "respawnCooldown": 1200,
+          "spawnArea": "cactus",
+          "pollenReward": 0.0,
+          "honeyReward": 0.0,
+          "rewards": [
+            {
+              "name": "BATTLE_POINTS",
+              "type": "LEADERBOARD_DATA",
+              "min": 20,
+              "max": 20,
+              "probability": 1.0
+            },
+            {
+              "name": "treat",
+              "type": "ITEM",
+              "min": 1,
+              "max": 15,
+              "probability": 1.0
+            },
+            {
+              "name": "sunflower-seed",
+              "type": "ITEM",
+              "min": 1,
+              "max": 6,
+              "probability": 0.6
+            },
+            {
+              "name": "pineapple",
+              "type": "ITEM",
+              "min": 1,
+              "max": 6,
+              "probability": 0.6
+            },
+            {
+              "name": "royal-jelly",
+              "type": "ITEM",
+              "min": 1,
+              "max": 6,
+              "probability": 0.3
+            },
+            {
+              "name": "magic-bean",
+              "type": "ITEM",
+              "min": 1,
+              "max": 3,
+              "probability": 0.1
+            },
+            {
+              "name": "ticket",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.2
+            },
+            {
+              "name": "stinger",
+              "type": "ITEM",
+              "min": 1,
+              "max": 5,
+              "probability": 0.6
+            },
+            {
+              "name": "brown-frostfang",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "brown-blazeglass",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "brown-stormcore",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "brown-shadowgem",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "green-starshard",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "green-moonveil",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "green-voidstone",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            },
+            {
+              "name": "green-dawnspire",
+              "type": "ITEM",
+              "min": 1,
+              "max": 1,
+              "probability": 0.1
+            }
+          ]
+        },
+        {
+          "name": "regular-ant",
+          "displayName": "Обычный муравей",
+          "level": 1,
           "maxHp": 80,
-          "damage": 3,
-          "pollenReward": 300
-        },
-        {
-          "name": "ladybug",
-          "displayName": "Божья коровка",
-          "maxHp": 100,
-          "damage": 2,
-          "pollenReward": 500
-        },
-        {
-          "name": "rhino-beetle",
-          "displayName": "Жук-носорог",
-          "maxHp": 250,
           "damage": 5,
-          "pollenReward": 1500,
-          "honeyReward": 100
+          "pollenReward": 300,
+          "rewards": []
         },
         {
-          "name": "mantis",
-          "displayName": "Богомол",
-          "maxHp": 600,
+          "name": "flying-ant",
+          "displayName": "Летающий муравей",
+          "level": 2,
+          "maxHp": 60,
+          "damage": 4,
+          "pollenReward": 350,
+          "rewards": []
+        },
+        {
+          "name": "fire-ant",
+          "displayName": "Огненный муравей",
+          "level": 3,
+          "maxHp": 120,
+          "damage": 8,
+          "pollenReward": 500,
+          "rewards": []
+        },
+        {
+          "name": "army-ant",
+          "displayName": "Муравей-солдат",
+          "level": 4,
+          "maxHp": 150,
           "damage": 10,
-          "pollenReward": 4000,
-          "honeyReward": 500
+          "pollenReward": 700,
+          "rewards": []
+        },
+        {
+          "name": "giant-ant",
+          "displayName": "Гигантский муравей",
+          "level": 5,
+          "maxHp": 400,
+          "damage": 15,
+          "pollenReward": 1500,
+          "honeyReward": 200,
+          "rewards": []
         }
       ]
     }
