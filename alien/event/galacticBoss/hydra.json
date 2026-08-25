@@ -1,0 +1,83 @@
+{
+  "simulator": {
+    "event": {
+      "galacticBoss": {
+        "hydra": {
+          "displayName": "Галактическая гидра",
+          "entityType": "MAGMA_CUBE",
+          "hitboxSize": 5,
+          "maxHealth": 2500,
+          "modelDisplay": {
+            "path": "bedrock/alien/hydra/hydra.model",
+            "texturePath": "texture1",
+            "scale": 3.0,
+            "baseSize": 6.0,
+            "pos": [0.0, 0.0, 0.0],
+            "rotation": [0.0, 0.0, 0.0]
+          },
+          "spawnAnimation": "spawn",
+          "spawnDuration": "PT14S",
+          "invulnerableDuration": "PT8S",
+          "leftHeadOffset": { "x": -1.6, "y": 3.5, "z": -1.0 },
+          "midHeadOffset": { "x": 0.0, "y": 4.5, "z": -1.5 },
+          "rightHeadOffset": { "x": 1.6, "y": 3.5, "z": -1.0 },
+          "attackPauseMinTicks": 80,
+          "attackPauseMaxTicks": 100,
+          "phase2Threshold": 0.75,
+          "comboDelayTicks": 40,
+          "comboCooldownTicks": 600,
+          "atomic": {
+            "warningTicks": 50,
+            "radius": 3.5,
+            "damage": 14
+          },
+          "railgun": {
+            "warningTicks": 20,
+            "width": 1.6,
+            "range": 60,
+            "damage": 18
+          },
+          "missile": {
+            "minCount": 5,
+            "maxCount": 7,
+            "speed": 0.55,
+            "turnRate": 0.12,
+            "directDamage": 16,
+            "splashDamage": 10,
+            "splashRadius": 3.5,
+            "launchIntervalTicks": 10,
+            "lifetimeTicks": 160
+          },
+          "vacuum": {
+            "durationTicks": 120,
+            "radius": 9,
+            "pullStrength": 0.35,
+            "coreRadius": 2.5,
+            "coreDamagePerSecond": 8
+          },
+          "crossBeam": {
+            "warningTicks": 30,
+            "beamPauseTicks": 25,
+            "width": 1.8,
+            "range": 70,
+            "damage": 16
+          },
+          "summon": {
+            "minCount": 3,
+            "maxCount": 5,
+            "parasiteType": "SILVERFISH",
+            "parasiteMaxHealth": 40,
+            "parasiteDamage": 6,
+            "parasiteMovementSpeed": 0.4,
+            "damageReduction": 0.3,
+            "cooldownTicks": 1200
+          },
+          "reward": {
+            "participationPoints": 10,
+            "topPlaceBonuses": [50, 30, 20]
+          }
+        }
+      }
+    }
+  }
+}

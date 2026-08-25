@@ -1,0 +1,31 @@
+{
+	"beeswarm": {
+		"quest": {
+			"giver": [
+				{
+					"questKey": "easter-bunny",
+					"type": "sequenced",
+					"quests": [
+						{
+							"reward": [
+								{
+									"name": "certain-egg-easter",
+									"type": "ITEM",
+									"min": 1,
+									"max": 1
+								}
+							],
+							"requirements": {
+								"COLLECT_ANY_POLLEN_FROM_FIELD": {
+									"dandelion": 250000,
+									"sunflower": 250000,
+									"spider": 250000
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	}
+}

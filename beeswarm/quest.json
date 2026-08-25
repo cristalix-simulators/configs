@@ -1,0 +1,118 @@
+{
+  "beeswarm": {
+    "quest": {
+      "quests": [
+        {
+          "id": "first-pollen",
+          "displayName": "Первый сбор",
+          "description": "Соберите первую пыльцу с цветов.",
+          "branch": "start",
+          "order": 1,
+          "requirements": [
+            { "type": "collect_pollen", "target": 100 }
+          ],
+          "honeyReward": 250
+        },
+        {
+          "id": "pollen-master",
+          "displayName": "Мастер пыльцы",
+          "description": "Соберите 10 000 пыльцы.",
+          "branch": "start",
+          "order": 2,
+          "requirements": [
+            { "type": "collect_pollen", "target": 10000 }
+          ],
+          "honeyReward": 2000
+        },
+        {
+          "id": "beekeeper",
+          "displayName": "Пчеловод",
+          "description": "Разместите пчелу в улье.",
+          "branch": "hive",
+          "order": 1,
+          "requirements": [
+            { "type": "place_bee", "target": 1 }
+          ],
+          "honeyReward": 500
+        },
+        {
+          "id": "honey-tycoon",
+          "displayName": "Медовый магнат",
+          "description": "Заработайте 25 000 мёда конвертацией.",
+          "branch": "hive",
+          "order": 2,
+          "requirements": [
+            { "type": "gain_honey", "target": 25000 }
+          ],
+          "honeyReward": 5000
+        },
+        {
+          "id": "sunflower-fan",
+          "displayName": "Любитель подсолнухов",
+          "description": "Соберите 5 000 пыльцы на подсолнуховой поляне.",
+          "branch": "fields",
+          "order": 1,
+          "requirements": [
+            { "type": "collect_pollen:sunflower", "target": 5000 }
+          ],
+          "honeyReward": 1500
+        },
+        {
+          "id": "ability-adept",
+          "displayName": "Знаток способностей",
+          "description": "Активируйте 25 способностей пчёл.",
+          "branch": "fields",
+          "order": 2,
+          "requirements": [
+            { "type": "use_ability", "target": 25 }
+          ],
+          "honeyReward": 2500
+        },
+        {
+          "id": "breeder",
+          "displayName": "Селекционер",
+          "description": "Вылупите 3 пчелы из яиц.",
+          "branch": "items",
+          "order": 1,
+          "requirements": [
+            { "type": "hatch_egg", "target": 3 }
+          ],
+          "honeyReward": 1000
+        },
+        {
+          "id": "bee-trainer",
+          "displayName": "Дрессировщик",
+          "description": "Поднимите уровень пчёл угощениями 5 раз.",
+          "branch": "items",
+          "order": 2,
+          "requirements": [
+            { "type": "raise_bee_level", "target": 5 }
+          ],
+          "honeyReward": 2000
+        },
+        {
+          "id": "shopaholic",
+          "displayName": "Шопоголик",
+          "description": "Купите 10 товаров в магазине.",
+          "branch": "items",
+          "order": 3,
+          "requirements": [
+            { "type": "buy_product", "target": 10 }
+          ],
+          "honeyReward": 3000
+        },
+        {
+          "id": "bug-hunter",
+          "displayName": "Охотник на жуков",
+          "description": "Победите 5 мобов на полях.",
+          "branch": "combat",
+          "order": 1,
+          "requirements": [
+            { "type": "defeat_mob", "target": 5 }
+          ],
+          "honeyReward": 1500
+        }
+      ]
+    }
+  }
+}

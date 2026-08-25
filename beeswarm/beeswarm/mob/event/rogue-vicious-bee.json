@@ -1,0 +1,51 @@
+{
+	"beeswarm": {
+		"mob": {
+			"rogue-vicious-bee": {
+				"spawnFields": [
+					"clover",
+					"spider",
+					"cactus",
+					"rose",
+					"mountain"
+				],
+				"entity": {
+					"width": 0.6,
+					"height": 2.3,
+					"speed": 0.3,
+					"modelPath": "bedrock/entity/rogue-vicious-bee.zip",
+					"boundingBox": [
+						0,
+						0,
+						0,
+						1,
+						1.2,
+						1
+					],
+					"gifted-chance": 0.2,
+					"founder-reward-percent": 0.1,
+					"reward": [
+						{
+							"name": "stinger",
+							"type": "ITEM",
+							"min": 1,
+							"max": 8
+						}
+					],
+					"gifted-reward": [
+						{
+							"name": "stinger",
+							"type": "ITEM",
+							"min": 3,
+							"max": 15
+						}
+					]
+				},
+				"spike-damage": 25,
+				"spike-amount": 70,
+				"spike-appear-delay": "3s",
+				"spike-lifetime": "2s"
+			}
+		}
+	}
+}

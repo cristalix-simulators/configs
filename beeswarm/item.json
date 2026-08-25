@@ -1,0 +1,43 @@
+{
+  "beeswarm": {
+    "item": {
+      "eggs": [
+        {
+          "name": "basic-egg",
+          "displayName": "Обычное яйцо",
+          "description": "Вылупляется случайная пчела.",
+          "rarity": "COMMON",
+          "beePool": ["basic", "bomber"],
+          "textureDisplay": {
+            "path": "simulator:textures/item/egg/basic.png"
+          }
+        }
+      ],
+      "jellies": [
+        {
+          "name": "blue-jelly",
+          "displayName": "Синее желе",
+          "description": "Изменяет тип пчелы на случайный из пула.",
+          "rarity": "RARE",
+          "targetTypePool": ["BUBBLE", "COOL", "SHY"],
+          "textureDisplay": {
+            "path": "simulator:textures/item/jelly/blue.png"
+          }
+        }
+      ],
+      "treats": [
+        {
+          "name": "sunflower-treat",
+          "displayName": "Подсолнечное угощение",
+          "description": "Повышает уровень пчелы на 1 (макс. 10).",
+          "rarity": "COMMON",
+          "levelsPerUse": 1,
+          "maxBeeLevel": 10,
+          "textureDisplay": {
+            "path": "simulator:textures/item/treat/sunflower.png"
+          }
+        }
+      ]
+    }
+  }
+}

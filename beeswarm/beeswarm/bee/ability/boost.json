@@ -1,0 +1,142 @@
+{
+	"hive": {
+		"bee": {
+			"abilities": {
+				"white-boost": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.boost.BoostAbility",
+					"name": "white-boost",
+					"type": "POLLEN",
+					"duration": 15,
+					"maxAmount": 10,
+					"buffs": {
+						"WHITE_POLLEN": {
+							"name": "WHITE_POLLEN",
+							"type": "percentage",
+							"value": 0.2
+						}
+					}
+				},
+				"red-boost": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.boost.BoostAbility",
+					"name": "red-boost",
+					"type": "POLLEN",
+					"duration": 15,
+					"maxAmount": 10,
+					"buffs": {
+						"RED_POLLEN": {
+							"name": "RED_POLLEN",
+							"type": "percentage",
+							"value": 0.2
+						}
+					}
+				},
+				"blue-boost": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.boost.BoostAbility",
+					"name": "blue-boost",
+					"type": "POLLEN",
+					"duration": 15,
+					"maxAmount": 10,
+					"buffs": {
+						"BLUE_POLLEN": {
+							"name": "BLUE_POLLEN",
+							"type": "percentage",
+							"value": 0.2
+						}
+					}
+				},
+				"haste": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.boost.BoostAbility",
+					"name": "haste",
+					"sound": "haste",
+					"type": "POLLEN",
+					"duration": 20,
+					"maxAmount": 10,
+					"buffs": {
+						"MOVE_SPEED": {
+							"name": "MOVE_SPEED",
+							"type": "percentage",
+							"value": 0.015
+						}
+					}
+				},
+				"baby-love": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.boost.BoostAbility",
+					"name": "baby-love",
+					"type": "POLLEN",
+					"duration": 30,
+					"maxAmount": 1,
+					"buffs": {
+						"POLLEN": {
+							"name": "POLLEN",
+							"type": "percentage",
+							"value": 1
+						},
+						"LOOT_LUCK": {
+							"name": "LOOT_LUCK",
+							"type": "percentage",
+							"value": 0.25
+						}
+					}
+				},
+				"focus": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.boost.BoostAbility",
+					"name": "focus",
+					"sound": "focus",
+					"type": "OTHER",
+					"duration": 20,
+					"maxAmount": 10,
+					"buffs": {
+						"CRITICAL_CHANCE": {
+							"name": "CRITICAL_CHANCE",
+							"type": "percentage",
+							"value": 0.03
+						}
+					}
+				},
+				"rage": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.boost.BoostAbility",
+					"name": "rage",
+					"type": "ATTACK",
+					"duration": 45,
+					"maxAmount": 3,
+					"buffs": {
+						"BEE_ATTACK": {
+							"name": "BEE_ATTACK",
+							"type": "percentage",
+							"value": 0.2
+						}
+					}
+				},
+				"melody": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.boost.BoostAbility",
+					"name": "melody",
+					"sound": "melody",
+					"type": "OTHER",
+					"duration": 30,
+					"maxAmount": 1,
+					"buffs": {
+						"CRITICAL_POWER": {
+							"name": "CRITICAL_POWER",
+							"type": "percentage",
+							"value": 1
+						}
+					}
+				},
+				"inspire": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.boost.BoostAbility",
+					"name": "inspire",
+					"type": "POLLEN",
+					"duration": 6,
+					"maxAmount": 50,
+					"buffs": {
+						"POLLEN": {
+							"name": "POLLEN",
+							"type": "percentage",
+							"value": 1
+						}
+					}
+				}
+			}
+		}
+	}
+}

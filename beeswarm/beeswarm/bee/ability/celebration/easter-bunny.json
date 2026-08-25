@@ -1,0 +1,63 @@
+{
+	"hive": {
+		"bee": {
+			"abilities": {
+				"easter-bunny": {
+					"class": "dev.matswuuu.beeswarm.hive.bee.ability.easterbunny.EasterBunnyAbility",
+					"name": "easter-bunny",
+					"type": "POLLEN",
+					"radius": 4,
+					"lifetime": 10000,
+					"lifetimePerLevel": 500,
+					"bunnies": [
+						{
+							"type": "BROWN",
+							"buffs": {
+								"POLLEN": {
+									"name": "POLLEN",
+									"type": "percentage",
+									"value": 0.5
+								},
+								"BEE_POLLEN": {
+									"name": "BEE_POLLEN",
+									"type": "percentage",
+									"value": 0.5
+								}
+							}
+						},
+						{
+							"type": "BLACK",
+							"buffs": {
+								"BOMB_POLLEN": {
+									"name": "BOMB_POLLEN",
+									"type": "percentage",
+									"value": 0.5
+								},
+								"MOVE_SPEED": {
+									"name": "MOVE_SPEED",
+									"type": "percentage",
+									"value": 0.2
+								}
+							}
+						},
+						{
+							"type": "GOLD",
+							"buffs": {
+								"INSTANT_CONVERSION": {
+									"name": "INSTANT_CONVERSION",
+									"type": "percentage",
+									"value": 0.05
+								},
+								"HONEY_PER_POLLEN": {
+									"name": "HONEY_PER_POLLEN",
+									"type": "percentage",
+									"value": 0.03
+								}
+							}
+						}
+					]
+				}
+			}
+		}
+	}
+}

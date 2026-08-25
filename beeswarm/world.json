@@ -1,0 +1,71 @@
+{
+  "simulator": {
+    "world": {
+      "startingWorldId": "main",
+      "worlds": [
+        {
+          "id": "main",
+          "displayName": "Пчелиная поляна",
+          "description": "Родные поля, полные цветов и пыльцы.",
+          "previewTexture": { "path": "simulator:textures/world/main.png" },
+          "constantTime": 2000,
+          "map": { "group": "BeeswarmSimulator", "name": "main" }
+        },
+        {
+          "id": "rose",
+          "displayName": "Розовый сад",
+          "description": "Сад из роз, где пыльца гуще, а мобы злее.",
+          "previewTexture": { "path": "simulator:textures/world/rose.png" },
+          "constantTime": 4000,
+          "map": { "group": "BeeswarmSimulator", "name": "rose" }
+        }
+      ]
+    }
+  },
+  "wada": {
+    "npc": {
+      "npcs": [
+        {
+          "location": "npc-shop",
+          "modelResourcePath": "bedrock/npc/npc_location.model",
+          "modelVersion": "bedrockModel2",
+          "currentModelAnimationId": "animation.ac.bob",
+          "customName": "§6Медовик\n§9<Магазин>",
+          "metadata": { "shop-menu": true }
+        },
+        {
+          "location": "npc-hive",
+          "modelResourcePath": "bedrock/npc/npc_location.model",
+          "modelVersion": "bedrockModel2",
+          "currentModelAnimationId": "animation.ac.bob",
+          "customName": "§eМатка Улья\n§9<Улей>",
+          "metadata": { "hive-menu": true }
+        },
+        {
+          "location": "npc-quests",
+          "modelResourcePath": "bedrock/npc/npc_location.model",
+          "modelVersion": "bedrockModel2",
+          "currentModelAnimationId": "animation.ac.bob",
+          "customName": "§aПчеловод-староста\n§9<Квесты>",
+          "metadata": { "quests-menu": true }
+        },
+        {
+          "location": "npc-battlepass",
+          "modelResourcePath": "bedrock/npc/npc_location.model",
+          "modelVersion": "bedrockModel2",
+          "currentModelAnimationId": "animation.ac.bob",
+          "customName": "§5Хранитель пропуска\n§9<Боевой пропуск>",
+          "metadata": { "battlepass-menu": true }
+        },
+        {
+          "location": "npc-worlds",
+          "modelResourcePath": "bedrock/npc/npc_location.model",
+          "modelVersion": "bedrockModel2",
+          "currentModelAnimationId": "animation.ac.bob",
+          "customName": "§bПроводник\n§9<Локации>",
+          "metadata": { "teleport-world-menu": true }
+        }
+      ]
+    }
+  }
+}

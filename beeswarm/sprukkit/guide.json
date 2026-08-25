@@ -1,0 +1,194 @@
+{
+	"sprukkit": {
+		"guide": {
+			"enable": true,
+			"settings": {
+				"order": [
+					"introduction",
+					"hive",
+					"pollen-and-honey",
+					"bee-conversion",
+					"shop",
+					"egg",
+					"enemy-mob",
+					"quest",
+					"world",
+					"badge"
+				],
+				"stages": {
+					"introduction": {
+						"npcKey": "guide-npc-intro",
+						"dialog": {
+							"texts": [
+								"beeswarm.guide.introduction.dialog.0",
+								"beeswarm.guide.introduction.dialog.1",
+								"beeswarm.guide.introduction.dialog.2"
+							]
+						},
+						"requirements": {
+							"go-to-hive": {
+								"type": "zone",
+								"description": "beeswarm.guide.introduction.requirement.go-to-hive",
+								"targetZone": "hide-area-1"
+							}
+						}
+					},
+					"hive": {
+						"npcKey": "guide-npc-hive",
+						"tutorialId": 1,
+						"dialog": {
+							"texts": [
+								"beeswarm.guide.hive.dialog.0",
+								"beeswarm.guide.hive.dialog.1",
+								"beeswarm.guide.hive.dialog.2"
+							]
+						},
+						"requirements": {
+							"get-first-bee": {
+								"type": "boolean",
+								"description": "beeswarm.guide.hive.requirement.get-first-bee"
+							}
+						}
+					},
+					"pollen-and-honey": {
+						"npcKey": "guide-npc-pah",
+						"tutorialId": "pollen-and-honey",
+						"dialog": {
+							"texts": [
+								"beeswarm.guide.pollen-and-honey.dialog.0",
+								"beeswarm.guide.pollen-and-honey.dialog.1",
+								"beeswarm.guide.pollen-and-honey.dialog.2"
+							]
+						},
+						"requirements": {
+							"collect-pollen": {
+								"type": "number",
+								"description": "beeswarm.guide.pollen-and-honey.requirement.collect-pollen",
+								"value": 100
+							}
+						}
+					},
+					"bee-conversion": {
+						"npcKey": "guide-npc-conv",
+						"tutorialId": "bee-conversion",
+						"dialog": {
+							"texts": [
+								"beeswarm.guide.bee-conversion.dialog.0",
+								"beeswarm.guide.bee-conversion.dialog.1"
+							]
+						},
+						"requirements": {
+							"convert-honey": {
+								"type": "number",
+								"description": "beeswarm.guide.bee-conversion.requirement.convert-honey",
+								"value": 100
+							}
+						}
+					},
+					"shop": {
+						"npcKey": "guide-npc-shop",
+						"tutorialId": 1,
+						"dialog": {
+							"texts": [
+								"beeswarm.guide.shop.dialog.0",
+								"beeswarm.guide.shop.dialog.1"
+							]
+						},
+						"requirements": {
+							"buy-item": {
+								"type": "boolean",
+								"description": "beeswarm.guide.shop.requirement.buy-item"
+							}
+						}
+					},
+					"egg": {
+						"npcKey": "guide-npc-egg",
+						"tutorialId": 1,
+						"dialog": {
+							"texts": [
+								"beeswarm.guide.egg.dialog.0"
+							]
+						},
+						"requirements": {
+							"buy-egg": {
+								"type": "boolean",
+								"description": "beeswarm.guide.egg.requirement.buy-egg"
+							}
+						}
+					},
+					"enemy-mob": {
+						"npcKey": "guide-npc-mob",
+						"tutorialId": 1,
+						"dialog": {
+							"texts": [
+								"beeswarm.guide.enemy-mob.dialog.0",
+								"beeswarm.guide.enemy-mob.dialog.1",
+								"beeswarm.guide.enemy-mob.dialog.2"
+							]
+						},
+						"requirements": {
+							"kill-ladybug": {
+								"type": "number",
+								"description": "beeswarm.guide.enemy-mob.requirement.kill-ladybug",
+								"value": 1,
+								"showSteps": true
+							},
+							"kill-rhino-beetle": {
+								"type": "number",
+								"description": "beeswarm.guide.enemy-mob.requirement.kill-rhino-beetle",
+								"value": 1,
+								"showSteps": true
+							}
+						}
+					},
+					"quest": {
+						"npcKey": "guide-npc-quest",
+						"tutorialId": "quest",
+						"dialog": {
+							"texts": [
+								"beeswarm.guide.quest.dialog.0",
+								"beeswarm.guide.quest.dialog.1",
+								"beeswarm.guide.quest.dialog.2",
+								"beeswarm.guide.quest.dialog.3"
+							]
+						},
+						"requirements": {
+							"complete-quest": {
+								"type": "boolean",
+								"description": "beeswarm.guide.quest.requirement.complete-quest"
+							}
+						}
+					},
+					"world": {
+						"tutorialId": "world",
+						"requirements": {
+							"teleport-to-world": {
+								"type": "boolean",
+								"description": "beeswarm.guide.world.requirement.teleport-to-world"
+							}
+						}
+					},
+					"badge": {
+						"tutorialId": "badge",
+						"requirements": {
+							"complete-badge": {
+								"type": "boolean",
+								"description": "beeswarm.guide.badge.requirement.complete-badge"
+							}
+						}
+					},
+					"last": {
+						"dialog": {
+							"texts": [
+								"beeswarm.guide.last.dialog.0",
+								"beeswarm.guide.last.dialog.1",
+								"beeswarm.guide.last.dialog.2",
+								"beeswarm.guide.last.dialog.3"
+							]
+						}
+					}
+				}
+			}
+		}
+	}
+}

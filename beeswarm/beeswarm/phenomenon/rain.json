@@ -1,0 +1,36 @@
+{
+	"beeswarm": {
+		"phenomenon": {
+			"rain": {
+				"duration": "10m",
+				"conflicting-phenomenons": [
+					"draught"
+				],
+				"bubble-spawn-probability-multiplier": 1.8,
+				"effect": {
+					"id": "rain",
+					"texture": "rain",
+					"localized-name": "beeswarm.phenomenon.rain.name",
+					"buffs": {
+						"BUBBLE_POLLEN": {
+							"name": "BUBBLE_POLLEN",
+							"type": "percentage",
+							"multiplier": 2
+						},
+						"INSTANT_BLUE_CONVERSION": {
+							"name": "INSTANT_BLUE_CONVERSION",
+							"type": "percentage",
+							"value": 0.05
+						},
+						"INSTANT_BUBBLE_CONVERSION": {
+							"name": "INSTANT_BUBBLE_CONVERSION",
+							"type": "percentage",
+							"value": 0.1
+						}
+					},
+					"duration": "10m"
+				}
+			}
+		}
+	}
+}

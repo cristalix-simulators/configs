@@ -1,0 +1,299 @@
+{
+	"sprukkit": {
+		"wada": {
+			"menu": {
+				"tutorial": {
+					"enabled": true,
+					"settings": {
+						"sections": [
+							{
+								"sectionName": "beeswarm.tutorial.section.core.name",
+								"sectionDescription": "beeswarm.tutorial.section.core.description",
+								"topics": [
+									{
+										"id": "pollen-and-honey",
+										"title": "beeswarm.tutorial.pollen-and-honey.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/pollen-and-honey.png",
+												"subtitle": "beeswarm.tutorial.pollen-and-honey.page.0.subtitle",
+												"text": "$i18n(beeswarm.tutorial.pollen-and-honey.page.0.text)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/pollen-and-honey.png",
+												"subtitle": "beeswarm.tutorial.pollen-and-honey.page.1.subtitle",
+												"text": "$i18n(beeswarm.tutorial.pollen-and-honey.page.1.text)\n"
+											}
+										]
+									},
+									{
+										"id": "inventory",
+										"title": "beeswarm.tutorial.inventory.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/inventory.png",
+												"text": "$i18n(beeswarm.tutorial.inventory.page.0.text)\n"
+											}
+										]
+									},
+									{
+										"id": "world",
+										"title": "beeswarm.tutorial.world.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/world.png",
+												"text": "$i18n(beeswarm.tutorial.world.page.0.text)\n"
+											}
+										]
+									},
+									{
+										"id": "quest",
+										"title": "beeswarm.tutorial.quest.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/quest.png",
+												"text": "$i18n(beeswarm.tutorial.quest.page.0.text)\n"
+											}
+										]
+									},
+									{
+										"id": "badge",
+										"title": "beeswarm.tutorial.badge.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/badge.png",
+												"text": "$i18n(beeswarm.tutorial.badge.page.0.text)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/badge.png",
+												"subtitle": "beeswarm.tutorial.badge.page.1.subtitle",
+												"text": "$i18n(beeswarm.tutorial.badge.page.1.text)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/badge.png",
+												"subtitle": "beeswarm.tutorial.badge.page.2.subtitle",
+												"text": "$i18n(beeswarm.tutorial.badge.page.2.text)\n"
+											}
+										]
+									},
+									{
+										"id": "flame",
+										"title": "beeswarm.tutorial.flame.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/flame.png",
+												"text": "$i18n(beeswarm.tutorial.flame.page.0.text:\n  #{(${beeswarm.flame.gather-spawn-probability} * 100).intValue()},\n  ${beeswarm.flame.patches-collect},\n  ${beeswarm.flame.pollen-per-color.RED},\n  ${beeswarm.flame.pollen-per-color.BLUE},\n  ${beeswarm.flame.pollen-per-color.WHITE},\n  #{(${beeswarm.flame.red-bee-multiplier} * 100).intValue()},\n  #{(${beeswarm.flame.gifted-red-bee-multiplier} * 100).intValue()},\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.flame.lifetime}')}\n)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/flame.png",
+												"text": "$i18n(beeswarm.tutorial.flame.page.1.text:\n  ${beeswarm.flame.flame-heat.maxAmount},\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.flame.flame-heat.duration}')}\n)\n"
+											}
+										]
+									},
+									{
+										"id": "bubble",
+										"title": "beeswarm.tutorial.bubble.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/bubble.png",
+												"text": "$i18n(beeswarm.tutorial.bubble.page.0.text:\n  #{(${beeswarm.bubble.gather-spawn-probability} * 100).intValue()},\n  ${beeswarm.bubble.patches-collect},\n  ${beeswarm.bubble.pollen-per-color.RED},\n  ${beeswarm.bubble.pollen-per-color.BLUE},\n  ${beeswarm.bubble.pollen-per-color.WHITE},\n  #{(${beeswarm.bubble.bee-level-multiplier} * 100).intValue()},\n  #{(${beeswarm.bubble.gifted-blue-bee-multiplier} * 100).intValue()},\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.bubble.lifetime}')}\n)\n"
+											}
+										]
+									},
+									{
+										"id": "walking-passives",
+										"title": "beeswarm.tutorial.walking-passives.title",
+										"pages": [
+											{
+												"subtitle": "beeswarm.tutorial.walking-passives.page.0.subtitle",
+												"text": "$i18n(beeswarm.tutorial.walking-passives.page.0.text)\n"
+											},
+											{
+												"subtitle": "beeswarm.tutorial.walking-passives.page.1.subtitle",
+												"text": "$i18n(beeswarm.tutorial.walking-passives.page.1.text)\n"
+											},
+											{
+												"subtitle": "beeswarm.tutorial.walking-passives.page.2.subtitle",
+												"text": "$i18n(beeswarm.tutorial.walking-passives.page.2.text)\n"
+											}
+										]
+									},
+									{
+										"id": "goo-slime-phenomenon",
+										"title": "beeswarm.tutorial.goo-slime-phenomenon.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/phenomenon/goo-slime.png",
+												"text": "$i18n(beeswarm.tutorial.goo-slime-phenomenon.page.0.text:\n  #{(${beeswarm.phenomenon.probability.goo-slime} * 100).intValue()},\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.phenomenon.goo-slime.duration}')},\n  #{(${beeswarm.phenomenon.goo-slime.field-percentage} * 100).intValue()},\n  ${beeswarm.phenomenon.goo-slime.per-field-amount-range.min},\n  ${beeswarm.phenomenon.goo-slime.per-field-amount-range.max},\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.phenomenon.goo-slime.goo-duration}')}\n)\n"
+											}
+										]
+									},
+									{
+										"id": "natural-phenomenon",
+										"title": "beeswarm.tutorial.natural-phenomenon.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/phenomenon/rain.png",
+												"subtitle": "beeswarm.tutorial.natural-phenomenon.page.0.subtitle",
+												"text": "$i18n(beeswarm.tutorial.natural-phenomenon.page.0.text:\n  #{(${beeswarm.phenomenon.probability.rain} * 100).intValue()},\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.phenomenon.rain.duration}')},\n  #{${beeswarm.phenomenon.rain.bubble-spawn-probability-multiplier}}\n)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/phenomenon/snow.png",
+												"subtitle": "beeswarm.tutorial.natural-phenomenon.page.1.subtitle",
+												"text": "$i18n(beeswarm.tutorial.natural-phenomenon.page.1.text:\n  #{(${beeswarm.phenomenon.probability.snow} * 100).intValue()},\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.phenomenon.snow.duration}')}\n)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/core/phenomenon/draught.png",
+												"subtitle": "beeswarm.tutorial.natural-phenomenon.page.2.subtitle",
+												"text": "$i18n(beeswarm.tutorial.natural-phenomenon.page.2.text:\n  #{(${beeswarm.phenomenon.probability.rain} * 100).intValue()},\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.phenomenon.draught.duration}')},\n  #{${beeswarm.phenomenon.draught.flame-lifetime-multiplier}}\n)\n"
+											}
+										]
+									}
+								]
+							},
+							{
+								"sectionName": "beeswarm.tutorial.section.bee.name",
+								"sectionDescription": "beeswarm.tutorial.section.bee.description",
+								"topics": [
+									{
+										"id": "bee",
+										"title": "beeswarm.tutorial.bee.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee.png",
+												"text": "$i18n(beeswarm.tutorial.bee.page.0.text)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee.png",
+												"text": "$i18n(beeswarm.tutorial.bee.page.1.text)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee.png",
+												"text": "$i18n(beeswarm.tutorial.bee.page.2.text)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee.png",
+												"text": "$i18n(beeswarm.tutorial.bee.page.3.text)\n"
+											}
+										]
+									},
+									{
+										"id": "bee-stats",
+										"title": "beeswarm.tutorial.bee-stats.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee-stats.png",
+												"text": "$i18n(beeswarm.tutorial.bee-stats.page.0.text)\n"
+											}
+										]
+									},
+									{
+										"id": "bee-type",
+										"title": "beeswarm.tutorial.bee-type.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee-type.png",
+												"text": "$i18n(beeswarm.tutorial.bee-type.page.0.text)\n"
+											}
+										]
+									},
+									{
+										"id": "bee-gather",
+										"title": "beeswarm.tutorial.bee-gather.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee-gather.png",
+												"text": "$i18n(beeswarm.tutorial.bee-gather.page.0.text)\n"
+											}
+										]
+									},
+									{
+										"id": "bee-conversion",
+										"title": "beeswarm.tutorial.bee-conversion.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee-conversion.png",
+												"text": "$i18n(beeswarm.tutorial.bee-conversion.page.0.text)\n"
+											}
+										]
+									},
+									{
+										"id": "bee-abilities",
+										"title": "beeswarm.tutorial.bee-abilities.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee-abilities.png",
+												"text": "$i18n(beeswarm.tutorial.bee-abilities.page.0.text)\n"
+											}
+										]
+									},
+									{
+										"id": "bee-attack",
+										"title": "beeswarm.tutorial.bee-attack.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/bee/bee-attack.png",
+												"text": "$i18n(beeswarm.tutorial.bee-attack.page.0.text)\n"
+											}
+										]
+									}
+								]
+							},
+							{
+								"sectionName": "beeswarm.tutorial.section.item.name",
+								"sectionDescription": "beeswarm.tutorial.section.item.description",
+								"topics": [
+									{
+										"id": "item-modifier",
+										"title": "beeswarm.tutorial.item-modifier.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/item/item-modifier.png",
+												"text": "$i18n(beeswarm.tutorial.item-modifier.page.0.text)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/item/item-modifier.png",
+												"text": "$i18n(beeswarm.tutorial.item-modifier.page.1.text)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/item/item-modifier.png",
+												"text": "$i18n(beeswarm.tutorial.item-modifier.page.2.text)\n"
+											}
+										]
+									}
+								]
+							},
+							{
+								"sectionName": "beeswarm.tutorial.section.mob.name",
+								"sectionDescription": "beeswarm.tutorial.section.mob.description",
+								"topics": [
+									{
+										"id": "rogue-vicious-bee",
+										"title": "beeswarm.tutorial.rogue-vicious-bee.title",
+										"pages": [
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/mob/summon-spike.png",
+												"subtitle": "beeswarm.tutorial.rogue-vicious-bee.page.0.subtitle",
+												"text": "$i18n(beeswarm.tutorial.rogue-vicious-bee.page.0.text)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/mob/damage-spike.png",
+												"subtitle": "beeswarm.tutorial.rogue-vicious-bee.page.1.subtitle",
+												"text": "$i18n(beeswarm.tutorial.rogue-vicious-bee.page.1.text:\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.mob.rogue-vicious-bee.spike-appear-delay}')},\n  #{T(dev.matswuuu.sprukkit.util.TimeFormatter).parse('${beeswarm.mob.rogue-vicious-bee.spike-lifetime}')},\n  ${beeswarm.mob.rogue-vicious-bee.spike-damage}\n)\n"
+											},
+											{
+												"image": "https://storage.c7x.dev/matswuuu/beeswarm/v${beeswarm.version}/resources/tutorial/mob/rogue-vicious-bee.png",
+												"subtitle": "beeswarm.tutorial.rogue-vicious-bee.page.2.subtitle",
+												"text": "$i18n(beeswarm.tutorial.rogue-vicious-bee.page.2.text:\n  #{(${beeswarm.mob.rogue-vicious-bee.entity.founder-reward-percent} * 100).intValue()}\n)\n"
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				}
+			}
+		}
+	}
+}

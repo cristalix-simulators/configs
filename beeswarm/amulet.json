@@ -1,0 +1,48 @@
+{
+  "beeswarm": {
+    "amulet": {
+      "amulets": [
+        {
+          "name": "field-amulet",
+          "displayName": "Полевой амулет",
+          "description": "Тонкий аромат цветов усиливает концентрацию.",
+          "type": "FIELD",
+          "rarity": "COMMON",
+          "stats": [
+            {
+              "type": "percent",
+              "name": "pollen",
+              "value": 0.25
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/amulet/field.png"
+          }
+        },
+        {
+          "name": "honey-amulet",
+          "displayName": "Медовый амулет",
+          "description": "Пахнёт свежим мёдом — конвертация щедрее.",
+          "type": "BEE",
+          "rarity": "RARE",
+          "stats": [
+            {
+              "type": "percent",
+              "name": "honey",
+              "value": 0.5
+            },
+            {
+              "type": "flat",
+              "name": "capacity",
+              "value": 2500
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/amulet/honey.png"
+          }
+        }
+      ],
+      "equipSlots": 2
+    }
+  }
+}

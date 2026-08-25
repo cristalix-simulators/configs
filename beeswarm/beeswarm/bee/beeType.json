@@ -1,0 +1,981 @@
+{
+	"beeswarm": {
+		"bee": {
+			"beeTypes": [
+				{
+					"color": "COLORLESS",
+					"damage": 1,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"POLLEN": {
+							"name": "POLLEN",
+							"type": "percentage",
+							"multiplier": 1.2
+						}
+					},
+					"name": "basic",
+					"productionAmount": 20,
+					"rarity": "COMMON"
+				},
+				{
+					"abilities": {
+						"buzz-bomb": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 2,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"BOMB_POLLEN": {
+							"name": "BOMB_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.15
+						}
+					},
+					"name": "bomber",
+					"productionAmount": 30,
+					"rarity": "RARE"
+				},
+				{
+					"color": "COLORLESS",
+					"damage": 5,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"BEE_ATTACK": {
+							"name": "BEE_ATTACK",
+							"type": "percentage",
+							"multiplier": 1.1
+						}
+					},
+					"name": "brave",
+					"productionAmount": 50,
+					"rarity": "RARE"
+				},
+				{
+					"abilities": {
+						"blue-bomb": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "BLUE",
+					"damage": 1,
+					"gatherAmount": 4,
+					"giftedBonus": {
+						"CAPACITY_MULTIPLIER": {
+							"name": "CAPACITY_MULTIPLIER",
+							"type": "percentage",
+							"multiplier": 1.1
+						}
+					},
+					"name": "bumble",
+					"productionAmount": 25,
+					"rarity": "RARE"
+				},
+				{
+					"abilities": {
+						"blue-boost": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "BLUE",
+					"damage": 2,
+					"gatherAmount": 3,
+					"giftedBonus": {
+						"BLUE_POLLEN": {
+							"name": "BLUE_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.15
+						}
+					},
+					"name": "cool",
+					"productionAmount": 30,
+					"rarity": "RARE"
+				},
+				{
+					"abilities": {
+						"haste": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 1,
+					"gatherAmount": 3,
+					"giftedBonus": {
+						"MOVE_SPEED": {
+							"name": "MOVE_SPEED",
+							"type": "percentage",
+							"multiplier": 1.025
+						}
+					},
+					"name": "hasty",
+					"productionAmount": 25,
+					"rarity": "RARE"
+				},
+				{
+					"abilities": {
+						"focus": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 1,
+					"gatherAmount": 3,
+					"giftedBonus": {
+						"CRITICAL_POWER": {
+							"name": "CRITICAL_POWER",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "looker",
+					"productionAmount": 40,
+					"rarity": "RARE"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"red-boost": {
+							"probability": 1
+						}
+					},
+					"color": "RED",
+					"damage": 1,
+					"gatherAmount": 3,
+					"giftedBonus": {
+						"RED_POLLEN": {
+							"name": "RED_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.15
+						}
+					},
+					"name": "red",
+					"productionAmount": 25,
+					"rarity": "RARE"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"red-bomb": {
+							"probability": 0.5
+						},
+						"red-boost": {
+							"probability": 0.5
+						}
+					},
+					"color": "RED",
+					"damage": 3,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"BOMB_POLLEN": {
+							"name": "BOMB_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "rascal",
+					"productionAmount": 20,
+					"rarity": "RARE"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"pollen-mark": {
+							"probability": 1
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 2,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"BOMB_POLLEN": {
+							"name": "BOMB_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "stubborn",
+					"productionAmount": 25,
+					"rarity": "RARE"
+				},
+				{
+					"abilities": {
+						"blue-bomb": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "BLUE",
+					"damage": 3,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"BLUE_POLLEN": {
+							"name": "BLUE_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.1
+						},
+						"BUBBLE_POLLEN": {
+							"name": "BUBBLE_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "bubble",
+					"passives": [
+						"GATHERING_BUBBLE"
+					],
+					"productionAmount": 40,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"blue-boost": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "BLUE",
+					"damage": 5,
+					"gatherAmount": 4,
+					"giftedBonus": {
+						"BLUE_FIELD_CAPACITY": {
+							"name": "BLUE_FIELD_CAPACITY",
+							"type": "percentage",
+							"multiplier": 1.2
+						}
+					},
+					"name": "bucko",
+					"productionAmount": 25,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"buzz-bomb": {
+							"probability": 0.4
+						},
+						"focus": {
+							"probability": 0.6
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 4,
+					"gatherAmount": 4,
+					"giftedBonus": {
+						"CRITICAL_CHANCE": {
+							"name": "CRITICAL_CHANCE",
+							"type": "percentage",
+							"multiplier": 1.03
+						}
+					},
+					"name": "commander",
+					"productionAmount": 20,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"buzz-bomb-plus": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 3,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"BOMB_POLLEN": {
+							"name": "BOMB_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.15
+						}
+					},
+					"name": "demo",
+					"productionAmount": 50,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"buzz-bomb": {
+							"probability": 0.4
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"token-link": {
+							"probability": 0.6
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 1,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"WHITE_FIELD_CAPACITY": {
+							"name": "WHITE_FIELD_CAPACITY",
+							"type": "percentage",
+							"multiplier": 1.2
+						}
+					},
+					"name": "exhausted",
+					"productionAmount": 60,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"red-bomb-plus": {
+							"probability": 1
+						}
+					},
+					"color": "RED",
+					"damage": 4,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"FLAME_POLLEN": {
+							"name": "FLAME_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.25
+						},
+						"RED_POLLEN": {
+							"name": "RED_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.1
+						}
+					},
+					"name": "fire",
+					"passives": [
+						"GATHERING_FLAME"
+					],
+					"productionAmount": 20,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"blue-bomb-plus": {
+							"probability": 0.2
+						},
+						"blue-boost": {
+							"probability": 0.8
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "BLUE",
+					"damage": 1,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"BOMB_POLLEN": {
+							"name": "BOMB_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "frosty",
+					"productionAmount": 20,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"pollen-mark": {
+							"probability": 1
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 1,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"HONEY_PER_POLLEN": {
+							"name": "HONEY_PER_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.03
+						}
+					},
+					"name": "honey",
+					"productionAmount": 140,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"rage": {
+							"probability": 0.9
+						},
+						"token-link": {
+							"probability": 1
+						}
+					},
+					"color": "RED",
+					"damage": 4,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"BEE_ATTACK": {
+							"name": "BEE_ATTACK",
+							"type": "percentage",
+							"multiplier": 1.1
+						}
+					},
+					"name": "rage",
+					"productionAmount": 20,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"red-boost": {
+							"probability": 1
+						}
+					},
+					"color": "RED",
+					"damage": 5,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"RED_FIELD_CAPACITY": {
+							"name": "RED_FIELD_CAPACITY",
+							"type": "percentage",
+							"multiplier": 1.2
+						}
+					},
+					"name": "riley",
+					"productionAmount": 35,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"haste": {
+							"probability": 0.3
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"token-link": {
+							"probability": 0.7
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 2,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"WHITE_POLLEN": {
+							"name": "WHITE_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "shocked",
+					"productionAmount": 40,
+					"rarity": "EPIC"
+				},
+				{
+					"abilities": {
+						"baby-love": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 0,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"LOOT_LUCK": {
+							"name": "LOOT_LUCK",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "baby",
+					"productionAmount": 16,
+					"rarity": "LEGENDARY"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"pollen-mark": {
+							"probability": 1
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 5,
+					"gatherAmount": 3,
+					"giftedBonus": {
+						"TOOL_POLLEN": {
+							"name": "TOOL_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "carpenter",
+					"productionAmount": 30,
+					"rarity": "LEGENDARY"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"red-bomb": {
+							"probability": 0.65
+						},
+						"red-bomb-plus": {
+							"probability": 0.35
+						}
+					},
+					"color": "RED",
+					"damage": 8,
+					"gatherAmount": 9,
+					"giftedBonus": {
+						"INSTANT_BOMB_CONVERSION": {
+							"name": "INSTANT_BOMB_CONVERSION",
+							"type": "percentage",
+							"multiplier": 1.15
+						}
+					},
+					"name": "demon",
+					"passives": [
+						"GATHERING_FLAME"
+					],
+					"productionAmount": 15,
+					"rarity": "LEGENDARY"
+				},
+				{
+					"abilities": {
+						"blue-bomb": {
+							"probability": 0.7
+						},
+						"blue-boost": {
+							"probability": 0.3
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "BLUE",
+					"damage": 1,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"CONVERT_RATE": {
+							"name": "CONVERT_RATE",
+							"type": "percentage",
+							"multiplier": 1.2
+						}
+					},
+					"name": "diamond",
+					"passives": [
+						"GATHERING_BUBBLE"
+					],
+					"productionAmount": 250,
+					"rarity": "LEGENDARY"
+				},
+				{
+					"abilities": {
+						"buzz-bomb-plus": {
+							"probability": 0.8
+						},
+						"haste": {
+							"probability": 0.2
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 8,
+					"gatherAmount": 5,
+					"giftedBonus": {
+						"BEE_COLORLESS_ATTACK": {
+							"name": "BEE_COLORLESS_ATTACK",
+							"type": "percentage",
+							"multiplier": 1.2
+						}
+					},
+					"name": "lion",
+					"productionAmount": 80,
+					"rarity": "LEGENDARY"
+				},
+				{
+					"abilities": {
+						"focus": {
+							"probability": 0.15
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"melody": {
+							"probability": 0.6
+						},
+						"token-link": {
+							"probability": 0.15
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 1,
+					"gatherAmount": 4,
+					"giftedBonus": {
+						"BEE_POLLEN": {
+							"name": "BEE_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "music",
+					"productionAmount": 60,
+					"rarity": "LEGENDARY"
+				},
+				{
+					"abilities": {
+						"blue-bomb-plus": {
+							"probability": 0.35
+						},
+						"haste": {
+							"probability": 0.65
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "BLUE",
+					"damage": 4,
+					"gatherAmount": 5,
+					"giftedBonus": {
+						"MOVE_SPEED": {
+							"name": "MOVE_SPEED",
+							"type": "percentage",
+							"multiplier": 1.045
+						}
+					},
+					"name": "ninja",
+					"productionAmount": 40,
+					"rarity": "LEGENDARY"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"red-bomb": {
+							"probability": 0.4
+						},
+						"red-boost": {
+							"probability": 0.6
+						}
+					},
+					"color": "RED",
+					"damage": 2,
+					"gatherAmount": 5,
+					"giftedBonus": {
+						"BEE_POLLEN": {
+							"name": "BEE_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "shy",
+					"productionAmount": 60,
+					"rarity": "LEGENDARY"
+				},
+				{
+					"abilities": {
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"triangulation": {
+							"probability": 1
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 5,
+					"gatherAmount": 3,
+					"giftedBonus": {
+						"TOOL_POLLEN": {
+							"name": "TOOL_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.5
+						}
+					},
+					"name": "vector",
+					"productionAmount": 52,
+					"rarity": "MYTHIC"
+				},
+				{
+					"abilities": {
+						"black-bear-morph": {
+							"probability": 0.3
+						},
+						"brown-bear-morph": {
+							"probability": 0.3
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"panda-bear-morph": {
+							"probability": 0.5
+						},
+						"polar-bear-morph": {
+							"probability": 0.5
+						},
+						"science-bear-morph": {
+							"probability": 0.3
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 5,
+					"gatherAmount": 10,
+					"giftedBonus": {
+						"POLLEN": {
+							"name": "POLLEN",
+							"type": "percentage",
+							"multiplier": 1.1
+						}
+					},
+					"name": "bear",
+					"productionAmount": 100,
+					"rarity": "EVENT"
+				},
+				{
+					"abilities": {
+						"glob": {
+							"probability": 0.6
+						},
+						"gumdrop-barrage": {
+							"probability": 0.4
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 3,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"HONEY_PER_POLLEN": {
+							"name": "HONEY_PER_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.05
+						}
+					},
+					"name": "gummy",
+					"productionAmount": 200,
+					"rarity": "EVENT"
+				},
+				{
+					"abilities": {
+						"beam-storm": {
+							"probability": 0.8
+						},
+						"haste": {
+							"probability": 0.2
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 3,
+					"gatherAmount": 10,
+					"giftedBonus": {
+						"INSTANT_CONVERSION": {
+							"name": "INSTANT_CONVERSION",
+							"type": "percentage",
+							"multiplier": 1.05
+						}
+					},
+					"name": "photon",
+					"productionAmount": 120,
+					"rarity": "EVENT"
+				},
+				{
+					"abilities": {
+						"impale": {
+							"probability": 0.6
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						},
+						"shooting-spike": {
+							"probability": 0.4
+						}
+					},
+					"color": "BLUE",
+					"damage": 8,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"MOB_RESPAWN_TIME": {
+							"name": "MOB_RESPAWN_TIME",
+							"type": "percentage",
+							"value": 0.15
+						}
+					},
+					"name": "vicious",
+					"productionAmount": 20,
+					"rarity": "EVENT"
+				},
+				{
+					"abilities": {
+						"flower-tsunami": {
+							"probability": 1
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 3,
+					"gatherAmount": 8,
+					"giftedBonus": {
+						"BLUE_POLLEN": {
+							"name": "BLUE_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.1
+						},
+						"RED_POLLEN": {
+							"name": "RED_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.1
+						},
+						"WHITE_POLLEN": {
+							"name": "WHITE_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.1
+						}
+					},
+					"name": "flower",
+					"productionAmount": 40,
+					"rarity": "EVENT"
+				},
+				{
+					"abilities": {
+						"baby-love": {
+							"probability": 0.3
+						},
+						"heart-wave": {
+							"probability": 0.7
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "RED",
+					"damage": 2,
+					"gatherAmount": 2,
+					"giftedBonus": {
+						"BLUE_POLLEN": {
+							"name": "BLUE_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.05
+						},
+						"RED_POLLEN": {
+							"name": "RED_POLLEN",
+							"type": "percentage",
+							"multiplier": 1.05
+						}
+					},
+					"name": "love",
+					"productionAmount": 30,
+					"rarity": "SECRET"
+				},
+				{
+					"abilities": {
+						"easter-bunny": {
+							"probability": 0.55
+						},
+						"haste": {
+							"probability": 0.45
+						},
+						"inspire": {
+							"gifted": true,
+							"probability": 0.5
+						}
+					},
+					"color": "COLORLESS",
+					"damage": 3,
+					"gatherAmount": 5,
+					"giftedBonus": {
+						"LOOT_LUCK": {
+							"name": "LOOT_LUCK",
+							"type": "percentage",
+							"multiplier": 1.25
+						}
+					},
+					"name": "easter",
+					"productionAmount": 30,
+					"rarity": "SECRET"
+				}
+			]
+		}
+	}
+}

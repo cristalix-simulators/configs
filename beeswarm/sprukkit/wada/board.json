@@ -1,0 +1,277 @@
+{
+	"sprukkit": {
+		"board": {
+			"mongo": {
+				"boards": {
+					"board-total-honey": {
+						"collectionName": "${MONGO_COLLECTION}",
+						"sortingKey": "leaderboardData.TOTAL_HONEY",
+						"columns": [
+							{
+								"format": "$player($db(_id))"
+							},
+							{
+								"format": "$formatting-number($db(value))"
+							}
+						]
+					},
+					"board-daily-honey": {
+						"collectionName": "${MONGO_COLLECTION}",
+						"sortingKey": "TOTAL_HONEY",
+						"columns": [
+							{
+								"format": "$player($db(_id))"
+							},
+							{
+								"format": "$formatting-number($db(value))"
+							}
+						]
+					},
+					"board-playtime": {
+						"collectionName": "${MONGO_COLLECTION}",
+						"sortingKey": "leaderboardData.PLAYTIME",
+						"columns": [
+							{
+								"format": "$player($db(_id))"
+							},
+							{
+								"format": "$date($db(value))"
+							}
+						]
+					},
+					"board-red-pollen": {
+						"collectionName": "${MONGO_COLLECTION}",
+						"sortingKey": "leaderboardData.RED_POLLEN",
+						"columns": [
+							{
+								"format": "$player($db(_id))"
+							},
+							{
+								"format": "$formatting-number($db(value))"
+							}
+						]
+					},
+					"board-blue-pollen": {
+						"collectionName": "${MONGO_COLLECTION}",
+						"sortingKey": "leaderboardData.BLUE_POLLEN",
+						"columns": [
+							{
+								"format": "$player($db(_id))"
+							},
+							{
+								"format": "$formatting-number($db(value))"
+							}
+						]
+					},
+					"board-white-pollen": {
+						"collectionName": "${MONGO_COLLECTION}",
+						"sortingKey": "leaderboardData.WHITE_POLLEN",
+						"columns": [
+							{
+								"format": "$player($db(_id))"
+							},
+							{
+								"format": "$formatting-number($db(value))"
+							}
+						]
+					},
+					"board-battle-points": {
+						"collectionName": "${MONGO_COLLECTION}",
+						"sortingKey": "leaderboardData.BATTLE_POINTS",
+						"columns": [
+							{
+								"format": "$player($db(_id))"
+							},
+							{
+								"format": "$formatting-number($db(value))"
+							}
+						]
+					},
+					"board-ant-challenge-score": {
+						"collectionName": "${MONGO_COLLECTION}",
+						"sortingKey": "leaderboardData.ANT_CHALLENGE_SCORE",
+						"columns": [
+							{
+								"format": "$player($db(_id))"
+							},
+							{
+								"format": "$formatting-number($db(value))"
+							}
+						]
+					}
+				}
+			}
+		},
+		"wada": {
+			"boards": [
+				{
+					"key": "board-total-honey",
+					"title": "beeswarm.board.honey.title",
+					"location": "lb-total-honey",
+					"limit": 100,
+					"updatePeriod": "pt10m",
+					"columns": [
+						{
+							"name": "beeswarm.board.player",
+							"size": 35
+						},
+						{
+							"name": "beeswarm.board.honey.column2",
+							"size": 35
+						}
+					],
+					"hiddenPlayers": [
+						"b05e4b16-2b9c-11ee-8a22-a620890c036c",
+						"d5813b28-4d3b-11ed-843e-9abfc2f17b80",
+						"6949a97e-1341-11ea-8b8a-1cb72caa35fd"
+					]
+				},
+				{
+					"key": "board-daily-honey",
+					"title": "beeswarm.board.daily-honey.title",
+					"location": "lb-daily-honey",
+					"limit": 10,
+					"updatePeriod": "pt10m",
+					"dataPeriod": "p1d",
+					"columns": [
+						{
+							"name": "beeswarm.board.player",
+							"size": 35
+						},
+						{
+							"name": "beeswarm.board.daily-honey.column2",
+							"size": 35
+						}
+					]
+				},
+				{
+					"key": "board-playtime",
+					"title": "beeswarm.board.playtime.title",
+					"location": "lb-playtime",
+					"limit": 100,
+					"updatePeriod": "pt10m",
+					"columns": [
+						{
+							"name": "beeswarm.board.player",
+							"size": 35
+						},
+						{
+							"name": "beeswarm.board.playtime.column2",
+							"size": 35
+						}
+					]
+				},
+				{
+					"key": "board-red-pollen",
+					"title": "beeswarm.board.red-pollen.title",
+					"location": "lb-red-pollen",
+					"limit": 100,
+					"updatePeriod": "pt10m",
+					"columns": [
+						{
+							"name": "beeswarm.board.player",
+							"size": 35
+						},
+						{
+							"name": "beeswarm.board.red-pollen.column2",
+							"size": 35
+						}
+					],
+					"hiddenPlayers": [
+						"b05e4b16-2b9c-11ee-8a22-a620890c036c",
+						"d5813b28-4d3b-11ed-843e-9abfc2f17b80",
+						"6949a97e-1341-11ea-8b8a-1cb72caa35fd"
+					]
+				},
+				{
+					"key": "board-blue-pollen",
+					"title": "beeswarm.board.blue-pollen.title",
+					"location": "lb-blue-pollen",
+					"limit": 100,
+					"updatePeriod": "pt10m",
+					"columns": [
+						{
+							"name": "beeswarm.board.player",
+							"size": 35
+						},
+						{
+							"name": "beeswarm.board.blue-pollen.column2",
+							"size": 35
+						}
+					],
+					"hiddenPlayers": [
+						"b05e4b16-2b9c-11ee-8a22-a620890c036c",
+						"d5813b28-4d3b-11ed-843e-9abfc2f17b80",
+						"6949a97e-1341-11ea-8b8a-1cb72caa35fd"
+					]
+				},
+				{
+					"key": "board-white-pollen",
+					"title": "beeswarm.board.white-pollen.title",
+					"location": "lb-white-pollen",
+					"limit": 100,
+					"updatePeriod": "pt10m",
+					"columns": [
+						{
+							"name": "beeswarm.board.player",
+							"size": 35
+						},
+						{
+							"name": "beeswarm.board.white-pollen.column2",
+							"size": 35
+						}
+					],
+					"hiddenPlayers": [
+						"b05e4b16-2b9c-11ee-8a22-a620890c036c",
+						"d5813b28-4d3b-11ed-843e-9abfc2f17b80",
+						"6949a97e-1341-11ea-8b8a-1cb72caa35fd"
+					]
+				},
+				{
+					"key": "board-battle-points",
+					"title": "beeswarm.board.battle-points.title",
+					"location": "lb-battle-point",
+					"limit": 100,
+					"updatePeriod": "pt10m",
+					"columns": [
+						{
+							"name": "beeswarm.board.player",
+							"size": 35
+						},
+						{
+							"name": "beeswarm.board.battle-points.column2",
+							"size": 35
+						}
+					],
+					"hiddenPlayers": [
+						"b05e4b16-2b9c-11ee-8a22-a620890c036c",
+						"d5813b28-4d3b-11ed-843e-9abfc2f17b80",
+						"6949a97e-1341-11ea-8b8a-1cb72caa35fd"
+					]
+				},
+				{
+					"key": "board-ant-challenge-score",
+					"title": "beeswarm.board.ant-score.title",
+					"location": "lb-ant-score",
+					"limit": 100,
+					"updatePeriod": "pt10m",
+					"columns": [
+						{
+							"name": "beeswarm.board.player",
+							"size": 35
+						},
+						{
+							"name": "beeswarm.board.ant-score.column2",
+							"size": 35
+						}
+					],
+					"hiddenPlayers": [
+						"b05e4b16-2b9c-11ee-8a22-a620890c036c",
+						"d5813b28-4d3b-11ed-843e-9abfc2f17b80",
+						"6949a97e-1341-11ea-8b8a-1cb72caa35fd"
+					]
+				}
+			]
+		}
+	}
+}
