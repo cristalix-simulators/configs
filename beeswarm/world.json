@@ -7,17 +7,27 @@
           "id": "main",
           "displayName": "Пчелиная поляна",
           "description": "Родные поля, полные цветов и пыльцы.",
-          "previewTexture": { "path": "simulator:textures/world/main.png" },
+          "previewTexture": {
+            "path": "simulator:textures/world/main.png"
+          },
           "constantTime": 2000,
-          "map": { "group": "BeeswarmSimulator", "name": "main" }
+          "map": {
+            "group": "BeeSwarm",
+            "name": "start"
+          }
         },
         {
           "id": "rose",
           "displayName": "Розовый сад",
           "description": "Сад из роз, где пыльца гуще, а мобы злее.",
-          "previewTexture": { "path": "simulator:textures/world/rose.png" },
+          "previewTexture": {
+            "path": "simulator:textures/world/rose.png"
+          },
           "constantTime": 4000,
-          "map": { "group": "BeeswarmSimulator", "name": "rose" }
+          "map": {
+            "group": "BeeSwarm",
+            "name": "gate_5"
+          }
         }
       ]
     }
@@ -31,7 +41,9 @@
           "modelVersion": "bedrockModel2",
           "currentModelAnimationId": "animation.ac.bob",
           "customName": "§6Медовик\n§9<Магазин>",
-          "metadata": { "shop-menu": true }
+          "metadata": {
+            "shop-menu": true
+          }
         },
         {
           "location": "npc-hive",
@@ -39,7 +51,9 @@
           "modelVersion": "bedrockModel2",
           "currentModelAnimationId": "animation.ac.bob",
           "customName": "§eМатка Улья\n§9<Улей>",
-          "metadata": { "hive-menu": true }
+          "metadata": {
+            "hive-menu": true
+          }
         },
         {
           "location": "npc-quests",
@@ -47,7 +61,9 @@
           "modelVersion": "bedrockModel2",
           "currentModelAnimationId": "animation.ac.bob",
           "customName": "§aПчеловод-староста\n§9<Квесты>",
-          "metadata": { "quests-menu": true }
+          "metadata": {
+            "quests-menu": true
+          }
         },
         {
           "location": "npc-battlepass",
@@ -55,7 +71,9 @@
           "modelVersion": "bedrockModel2",
           "currentModelAnimationId": "animation.ac.bob",
           "customName": "§5Хранитель пропуска\n§9<Боевой пропуск>",
-          "metadata": { "battlepass-menu": true }
+          "metadata": {
+            "battlepass-menu": true
+          }
         },
         {
           "location": "npc-worlds",
@@ -63,7 +81,39 @@
           "modelVersion": "bedrockModel2",
           "currentModelAnimationId": "animation.ac.bob",
           "customName": "§bПроводник\n§9<Локации>",
-          "metadata": { "teleport-world-menu": true }
+          "metadata": {
+            "teleport-world-menu": true
+          }
+        },
+        {
+          "location": "npc-blender",
+          "modelResourcePath": "bedrock/npc/npc_location.model",
+          "modelVersion": "bedrockModel2",
+          "currentModelAnimationId": "animation.ac.bob",
+          "customName": "§bБлендерист\n§9<Блендер>",
+          "metadata": {
+            "blender-menu": true
+          }
+        },
+        {
+          "location": "npc-dispenser",
+          "modelResourcePath": "bedrock/npc/npc_location.model",
+          "modelVersion": "bedrockModel2",
+          "currentModelAnimationId": "animation.ac.bob",
+          "customName": "§aРаздатчик\n§9<Диспенсер>",
+          "metadata": {
+            "dispenser-menu": true
+          }
+        },
+        {
+          "location": "npc-converter",
+          "modelResourcePath": "bedrock/npc/npc_location.model",
+          "modelVersion": "bedrockModel2",
+          "currentModelAnimationId": "animation.ac.bob",
+          "customName": "§eАлхимик\n§9<Конвертер>",
+          "metadata": {
+            "converter-menu": true
+          }
         }
       ]
     }
