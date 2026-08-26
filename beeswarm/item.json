@@ -7,7 +7,10 @@
           "displayName": "Обычное яйцо",
           "description": "Вылупляется случайная пчела.",
           "rarity": "COMMON",
-          "beePool": ["basic", "bomber"],
+          "beePool": [
+            "basic",
+            "bomber"
+          ],
           "textureDisplay": {
             "path": "simulator:textures/item/egg/basic.png"
           }
@@ -19,7 +22,11 @@
           "displayName": "Синее желе",
           "description": "Изменяет тип пчелы на случайный из пула.",
           "rarity": "RARE",
-          "targetTypePool": ["BUBBLE", "COOL", "SHY"],
+          "targetTypePool": [
+            "BUBBLE",
+            "COOL",
+            "SHY"
+          ],
           "textureDisplay": {
             "path": "simulator:textures/item/jelly/blue.png"
           }
@@ -35,6 +42,1064 @@
           "maxBeeLevel": 10,
           "textureDisplay": {
             "path": "simulator:textures/item/treat/sunflower.png"
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "name": "red-starshard",
+          "displayName": "Starshard (red)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "red",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/red-starshard.png"
+          }
+        },
+        {
+          "name": "red-moonveil",
+          "displayName": "Moonveil (red)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "red",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/red-moonveil.png"
+          }
+        },
+        {
+          "name": "red-voidstone",
+          "displayName": "Voidstone (red)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "red",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/red-voidstone.png"
+          }
+        },
+        {
+          "name": "red-dawnspire",
+          "displayName": "Dawnspire (red)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "red",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/red-dawnspire.png"
+          }
+        },
+        {
+          "name": "red-frostfang",
+          "displayName": "Frostfang (red)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "red",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/red-frostfang.png"
+          }
+        },
+        {
+          "name": "red-blazeglass",
+          "displayName": "Blazeglass (red)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "red",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/red-blazeglass.png"
+          }
+        },
+        {
+          "name": "red-stormcore",
+          "displayName": "Stormcore (red)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "red",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/red-stormcore.png"
+          }
+        },
+        {
+          "name": "red-shadowgem",
+          "displayName": "Shadowgem (red)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "red",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/red-shadowgem.png"
+          }
+        },
+        {
+          "name": "blue-starshard",
+          "displayName": "Starshard (blue)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "blue",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/blue-starshard.png"
+          }
+        },
+        {
+          "name": "blue-moonveil",
+          "displayName": "Moonveil (blue)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "blue",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/blue-moonveil.png"
+          }
+        },
+        {
+          "name": "blue-voidstone",
+          "displayName": "Voidstone (blue)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "blue",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/blue-voidstone.png"
+          }
+        },
+        {
+          "name": "blue-dawnspire",
+          "displayName": "Dawnspire (blue)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "blue",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/blue-dawnspire.png"
+          }
+        },
+        {
+          "name": "blue-frostfang",
+          "displayName": "Frostfang (blue)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "blue",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/blue-frostfang.png"
+          }
+        },
+        {
+          "name": "blue-blazeglass",
+          "displayName": "Blazeglass (blue)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "blue",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/blue-blazeglass.png"
+          }
+        },
+        {
+          "name": "blue-stormcore",
+          "displayName": "Stormcore (blue)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "blue",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/blue-stormcore.png"
+          }
+        },
+        {
+          "name": "blue-shadowgem",
+          "displayName": "Shadowgem (blue)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "blue",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.005,
+              "max": 0.01
+            },
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.025
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/blue-shadowgem.png"
+          }
+        },
+        {
+          "name": "yellow-starshard",
+          "displayName": "Starshard (yellow)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "yellow",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.05,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.02
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/yellow-starshard.png"
+          }
+        },
+        {
+          "name": "yellow-moonveil",
+          "displayName": "Moonveil (yellow)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "yellow",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.05,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.02
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/yellow-moonveil.png"
+          }
+        },
+        {
+          "name": "yellow-voidstone",
+          "displayName": "Voidstone (yellow)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "yellow",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.05,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.02
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/yellow-voidstone.png"
+          }
+        },
+        {
+          "name": "yellow-dawnspire",
+          "displayName": "Dawnspire (yellow)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "yellow",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.05,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.02
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/yellow-dawnspire.png"
+          }
+        },
+        {
+          "name": "yellow-frostfang",
+          "displayName": "Frostfang (yellow)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "yellow",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.05,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.02
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/yellow-frostfang.png"
+          }
+        },
+        {
+          "name": "yellow-blazeglass",
+          "displayName": "Blazeglass (yellow)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "yellow",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.05,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.02
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/yellow-blazeglass.png"
+          }
+        },
+        {
+          "name": "yellow-stormcore",
+          "displayName": "Stormcore (yellow)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "yellow",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.05,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.02
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/yellow-stormcore.png"
+          }
+        },
+        {
+          "name": "yellow-shadowgem",
+          "displayName": "Shadowgem (yellow)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "yellow",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.05,
+              "max": 0.1
+            },
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.02
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/yellow-shadowgem.png"
+          }
+        },
+        {
+          "name": "orange-starshard",
+          "displayName": "Starshard (orange)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "orange",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.01
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/orange-starshard.png"
+          }
+        },
+        {
+          "name": "orange-moonveil",
+          "displayName": "Moonveil (orange)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "orange",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.01
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/orange-moonveil.png"
+          }
+        },
+        {
+          "name": "orange-voidstone",
+          "displayName": "Voidstone (orange)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "orange",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.01
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/orange-voidstone.png"
+          }
+        },
+        {
+          "name": "orange-dawnspire",
+          "displayName": "Dawnspire (orange)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "orange",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.01
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/orange-dawnspire.png"
+          }
+        },
+        {
+          "name": "orange-frostfang",
+          "displayName": "Frostfang (orange)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "orange",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.01
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/orange-frostfang.png"
+          }
+        },
+        {
+          "name": "orange-blazeglass",
+          "displayName": "Blazeglass (orange)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "orange",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.01
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/orange-blazeglass.png"
+          }
+        },
+        {
+          "name": "orange-stormcore",
+          "displayName": "Stormcore (orange)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "orange",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.01
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/orange-stormcore.png"
+          }
+        },
+        {
+          "name": "orange-shadowgem",
+          "displayName": "Shadowgem (orange)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "orange",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "honey",
+              "min": 0.01,
+              "max": 0.01
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/orange-shadowgem.png"
+          }
+        },
+        {
+          "name": "white-starshard",
+          "displayName": "Starshard (white)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "white",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/white-starshard.png"
+          }
+        },
+        {
+          "name": "white-moonveil",
+          "displayName": "Moonveil (white)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "white",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/white-moonveil.png"
+          }
+        },
+        {
+          "name": "white-voidstone",
+          "displayName": "Voidstone (white)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "white",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/white-voidstone.png"
+          }
+        },
+        {
+          "name": "white-dawnspire",
+          "displayName": "Dawnspire (white)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "white",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/white-dawnspire.png"
+          }
+        },
+        {
+          "name": "white-frostfang",
+          "displayName": "Frostfang (white)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "white",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/white-frostfang.png"
+          }
+        },
+        {
+          "name": "white-blazeglass",
+          "displayName": "Blazeglass (white)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "white",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/white-blazeglass.png"
+          }
+        },
+        {
+          "name": "white-stormcore",
+          "displayName": "Stormcore (white)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "white",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/white-stormcore.png"
+          }
+        },
+        {
+          "name": "white-shadowgem",
+          "displayName": "Shadowgem (white)",
+          "description": "Самоцвет-модификатор: примените на выбранный инструмент.",
+          "color": "white",
+          "rarity": "COMMON",
+          "statPool": [
+            {
+              "type": "percentage",
+              "name": "pollen",
+              "min": 0.025,
+              "max": 0.05
+            }
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/item/modifier/white-shadowgem.png"
           }
         }
       ]
