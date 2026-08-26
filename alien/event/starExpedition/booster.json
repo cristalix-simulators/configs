@@ -4,7 +4,68 @@
       "starExpedition": {
         "booster": {
           "spawnInterval": "pt1m",
-          "boosters": []
+          "boosters": [
+            {
+              "id": "warp-speed",
+              "modelDisplay": {
+                "path": "bedrock/egg/egg1.model",
+                "texturePath": "texture1",
+                "baseSize": 10,
+                "pos": [-2.5, 7, 1]
+              },
+              "reward": {
+                "type": "effect",
+                "effectType": 1,
+                "duration": "pt1h",
+                "amplifier": 2
+              }
+            },
+            {
+              "id": "jump-impulse",
+              "modelDisplay": {
+                "path": "bedrock/egg/egg1.model",
+                "texturePath": "texture2",
+                "baseSize": 10,
+                "pos": [-2.5, 7, 1]
+              },
+              "reward": {
+                "type": "effect",
+                "effectType": 8,
+                "duration": "pt1h",
+                "amplifier": 2
+              }
+            },
+            {
+              "id": "guardian-resistance",
+              "modelDisplay": {
+                "path": "bedrock/egg/egg2.model",
+                "texturePath": "texture1",
+                "baseSize": 10,
+                "pos": [-2.5, 7, 1]
+              },
+              "reward": {
+                "type": "effect",
+                "effectType": 11,
+                "duration": "pt1h",
+                "amplifier": 2
+              }
+            },
+            {
+              "id": "regeneration",
+              "modelDisplay": {
+                "path": "bedrock/egg/egg2.model",
+                "texturePath": "texture2",
+                "baseSize": 10,
+                "pos": [-2.5, 7, 1]
+              },
+              "reward": {
+                "type": "effect",
+                "effectType": 10,
+                "duration": "pt1h",
+                "amplifier": 2
+              }
+            }
+          ]
         }
       }
     }
