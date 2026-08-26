@@ -4,7 +4,7 @@
 			"mongo": {
 				"boards": {
 					"board-total-honey": {
-						"collectionName": "${MONGO_COLLECTION}",
+						"collectionName": "${MONGO_COLLECTION:null}",
 						"sortingKey": "leaderboardData.TOTAL_HONEY",
 						"columns": [
 							{
@@ -16,7 +16,7 @@
 						]
 					},
 					"board-daily-honey": {
-						"collectionName": "${MONGO_COLLECTION}",
+						"collectionName": "${MONGO_COLLECTION:null}",
 						"sortingKey": "TOTAL_HONEY",
 						"columns": [
 							{
@@ -28,7 +28,7 @@
 						]
 					},
 					"board-playtime": {
-						"collectionName": "${MONGO_COLLECTION}",
+						"collectionName": "${MONGO_COLLECTION:null}",
 						"sortingKey": "leaderboardData.PLAYTIME",
 						"columns": [
 							{
@@ -40,7 +40,7 @@
 						]
 					},
 					"board-red-pollen": {
-						"collectionName": "${MONGO_COLLECTION}",
+						"collectionName": "${MONGO_COLLECTION:null}",
 						"sortingKey": "leaderboardData.RED_POLLEN",
 						"columns": [
 							{
@@ -52,7 +52,7 @@
 						]
 					},
 					"board-blue-pollen": {
-						"collectionName": "${MONGO_COLLECTION}",
+						"collectionName": "${MONGO_COLLECTION:null}",
 						"sortingKey": "leaderboardData.BLUE_POLLEN",
 						"columns": [
 							{
@@ -64,7 +64,7 @@
 						]
 					},
 					"board-white-pollen": {
-						"collectionName": "${MONGO_COLLECTION}",
+						"collectionName": "${MONGO_COLLECTION:null}",
 						"sortingKey": "leaderboardData.WHITE_POLLEN",
 						"columns": [
 							{
@@ -76,7 +76,7 @@
 						]
 					},
 					"board-battle-points": {
-						"collectionName": "${MONGO_COLLECTION}",
+						"collectionName": "${MONGO_COLLECTION:null}",
 						"sortingKey": "leaderboardData.BATTLE_POINTS",
 						"columns": [
 							{
@@ -88,7 +88,7 @@
 						]
 					},
 					"board-ant-challenge-score": {
-						"collectionName": "${MONGO_COLLECTION}",
+						"collectionName": "${MONGO_COLLECTION:null}",
 						"sortingKey": "leaderboardData.ANT_CHALLENGE_SCORE",
 						"columns": [
 							{
