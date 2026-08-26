@@ -2,16 +2,118 @@
   "beeswarm": {
     "battlepass": {
       "maxLevels": 50,
-      "xpPerLevel": 100,
+      "xpPerLevel": 1000,
       "honeyRewardPerLevel": 500,
       "premiumXpMultiplier": 2.0,
       "missions": [
-        { "id": "daily-pollen",   "displayName": "Собрать 2 000 пыльцы",       "type": "collect_pollen",   "target": 2000, "xpReward": 50 },
-        { "id": "daily-honey",    "displayName": "Конвертировать 1 500 мёда",  "type": "gain_honey",       "target": 1500, "xpReward": 40 },
-        { "id": "daily-ability",  "displayName": "Активировать 5 способностей","type": "use_ability",      "target": 5,    "xpReward": 30 },
-        { "id": "daily-place",    "displayName": "Разместить пчелу в улье",    "type": "place_bee",        "target": 1,    "xpReward": 60 },
-        { "id": "daily-shop",     "displayName": "Купить любой товар",         "type": "buy_product",      "target": 1,    "xpReward": 25 },
-        { "id": "daily-hatch",    "displayName": "Вылупить пчелу из яйца",     "type": "hatch_egg",        "target": 1,    "xpReward": 45 }
+        {
+          "id": "log_in-0",
+          "displayName": "Log In",
+          "type": "log_in",
+          "key": "",
+          "target": 1.0,
+          "xpReward": 10,
+          "period": "HOURLY"
+        },
+        {
+          "id": "equip_item-1",
+          "displayName": "Equip Item (noob-scooper)",
+          "type": "equip_item",
+          "key": "noob-scooper",
+          "target": 5.0,
+          "xpReward": 10,
+          "period": "HOURLY"
+        },
+        {
+          "id": "feed_treat_to_bee-2",
+          "displayName": "Feed Treat To Bee (strawberry)",
+          "type": "feed_treat",
+          "key": "strawberry",
+          "target": 3.0,
+          "xpReward": 10,
+          "period": "HOURLY"
+        },
+        {
+          "id": "feed_treat_to_bee-3",
+          "displayName": "Feed Treat To Bee (blueberry)",
+          "type": "feed_treat",
+          "key": "blueberry",
+          "target": 3.0,
+          "xpReward": 10,
+          "period": "HOURLY"
+        },
+        {
+          "id": "buy_item-4",
+          "displayName": "Buy Item (treat)",
+          "type": "buy_item",
+          "key": "treat",
+          "target": 100.0,
+          "xpReward": 15,
+          "period": "HOURLY"
+        },
+        {
+          "id": "kill_mob-5",
+          "displayName": "Kill Mob (ladybug)",
+          "type": "kill_mob",
+          "key": "ladybug",
+          "target": 2.0,
+          "xpReward": 15,
+          "period": "HOURLY"
+        },
+        {
+          "id": "kill_mob-6",
+          "displayName": "Kill Mob (rhino_beetle)",
+          "type": "kill_mob",
+          "key": "rhino_beetle",
+          "target": 2.0,
+          "xpReward": 15,
+          "period": "HOURLY"
+        },
+        {
+          "id": "kill_mob-7",
+          "displayName": "Kill Mob (giant-ant)",
+          "type": "kill_mob",
+          "key": "giant-ant",
+          "target": 3.0,
+          "xpReward": 30,
+          "period": "HOURLY"
+        },
+        {
+          "id": "kill_mob-11",
+          "displayName": "Kill Mob (spider)",
+          "type": "kill_mob",
+          "key": "spider",
+          "target": 5.0,
+          "xpReward": 150,
+          "period": "DAILY"
+        },
+        {
+          "id": "kill_mob-12",
+          "displayName": "Kill Mob (spider)",
+          "type": "kill_mob",
+          "key": "spider",
+          "target": 5.0,
+          "xpReward": 150,
+          "period": "DAILY"
+        },
+        {
+          "id": "kill_mob-15",
+          "displayName": "Kill Mob (kingbeetle)",
+          "type": "kill_mob",
+          "key": "kingbeetle",
+          "target": 1.0,
+          "xpReward": 500,
+          "period": "DAILY"
+        },
+        {
+          "id": "kill_mob-18",
+          "displayName": "Kill Mob (stumpsnail)",
+          "type": "kill_mob",
+          "key": "stumpsnail",
+          "target": 35.0,
+          "xpReward": 4500,
+          "period": "DAILY"
+        }
       ]
     }
   }
