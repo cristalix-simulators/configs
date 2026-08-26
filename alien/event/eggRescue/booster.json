@@ -1,0 +1,32 @@
+{
+  "simulator": {
+    "event": {
+      "eggRescue": {
+        "booster": {
+          "spawnInterval": "pt1m",
+          "boosters": [
+            {
+              "id": "some id goes here",
+              "modelDisplay": {
+                "path": "bedrock/egg/egg1.model",
+                "texturePath": "texture1",
+                "baseSize": 10,
+                "pos": [
+                  -2.5,
+                  7,
+                  1
+                ]
+              },
+              "reward": {
+                "type": "effect",
+                "effectType": "",
+                "duration": "pt1h",
+                "amplifier": 2
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
