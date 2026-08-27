@@ -75,234 +75,236 @@
           }
         }
       ]
-    }
-  },
-  "simulator": {
-    "tutorial": {
-      "settings": {
-        "sections": [
-          {
-            "sectionName": "Основы",
-            "topics": [
+    },
+    "addons": {
+      "tutorialMenu": {
+        "tutorial": {
+          "settings": {
+            "sections": [
               {
-                "id": "about",
-                "title": "Об игре",
-                "pages": [
+                "sectionName": "Основы",
+                "topics": [
                   {
-                    "image": "${simulator.storage}/alien/donate/banners/alien_banner_big.png",
-                    "text": "§eAlien Simulator§r — режим о развитии инопланетной базы. Добывайте руду, выращивайте пришельцев, усиливайте производство и открывайте новые локации"
-                  },
-                  {
-                    "image": "${simulator.storage}/alien/donate/banners/alien_banner_big.png",
-                    "text": "§eОсновной цикл§r: добудьте кристаллы в шахте, переработайте их в Эволит, вырастите пришельцев из яиц и используйте полученный доход для дальнейшего развития"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "sectionName": "Шахта",
-            "topics": [
-              {
-                "id": "mine",
-                "title": "Добыча руды",
-                "pages": [
-                  {
-                    "image": "${simulator.storage}/alien/donate/mine/mine_upgrade.png",
-                    "text": "§eШахта§r содержит пять видов кристаллов: Астралит, Плазмит, Ураний, Аномалит и Нейтрониум. Используйте космическую кирку, чтобы добывать доступную руду"
-                  },
-                  {
-                    "image": "${simulator.storage}/alien/donate/mine/mine_upgrade.png",
-                    "text": "Добытые блоки восстанавливаются через §e5 минут§r. Квантовая кирка добывает руду в области §e3x3§r вокруг выбранного блока"
+                    "id": "about",
+                    "title": "Об игре",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/donate/banners/alien_banner_big.png",
+                        "text": "§eAlien Simulator§r — режим о развитии инопланетной базы. Добывайте руду, выращивайте пришельцев, усиливайте производство и открывайте новые локации"
+                      },
+                      {
+                        "image": "${simulator.storage}/alien/donate/banners/alien_banner_big.png",
+                        "text": "§eОсновной цикл§r: добудьте кристаллы в шахте, переработайте их в Эволит, вырастите пришельцев из яиц и используйте полученный доход для дальнейшего развития"
+                      }
+                    ]
                   }
                 ]
               },
               {
-                "id": "recycler",
-                "title": "Переработка",
-                "pages": [
+                "sectionName": "Шахта",
+                "topics": [
                   {
-                    "image": "${simulator.storage}/alien/donate/automation/offline-recycler.png",
-                    "text": "Загрузите добытые кристаллы в §eпереработчик§r. Каждый вид руды перерабатывается в Эволит, обработка одной единицы занимает §e3 секунды§r"
+                    "id": "mine",
+                    "title": "Добыча руды",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/donate/mine/mine_upgrade.png",
+                        "text": "§eШахта§r содержит пять видов кристаллов: Астралит, Плазмит, Ураний, Аномалит и Нейтрониум. Используйте космическую кирку, чтобы добывать доступную руду"
+                      },
+                      {
+                        "image": "${simulator.storage}/alien/donate/mine/mine_upgrade.png",
+                        "text": "Добытые блоки восстанавливаются через §e5 минут§r. Квантовая кирка добывает руду в области §e3x3§r вокруг выбранного блока"
+                      }
+                    ]
                   },
                   {
-                    "image": "${simulator.storage}/alien/donate/automation/offline-recycler.png",
-                    "text": "§eЭволит§r используется при эволюции и повышает её шанс на §e5%§r за единицу"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "sectionName": "Инкубатор",
-            "topics": [
-              {
-                "id": "eggs",
-                "title": "Яйца",
-                "pages": [
-                  {
-                    "image": "${simulator.storage}/alien/donate/automation/auto-grower-v2.png",
-                    "text": "Поместите яйцо в §eинкубатор§r и дождитесь завершения выращивания. Из яйца появится пришелец соответствующего типа"
-                  },
-                  {
-                    "image": "${simulator.storage}/alien/donate/automation/auto-grower-v2.png",
-                    "text": "Яйца разделены по редкости: §eобычные, редкие, эпические, легендарные и мифические§r. Обычное яйцо выращивается за §e15 секунд§r, остальные — за §e5 секунд§r"
+                    "id": "recycler",
+                    "title": "Переработка",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/donate/automation/offline-recycler.png",
+                        "text": "Загрузите добытые кристаллы в §eпереработчик§r. Каждый вид руды перерабатывается в Эволит, обработка одной единицы занимает §e3 секунды§r"
+                      },
+                      {
+                        "image": "${simulator.storage}/alien/donate/automation/offline-recycler.png",
+                        "text": "§eЭволит§r используется при эволюции и повышает её шанс на §e5%§r за единицу"
+                      }
+                    ]
                   }
                 ]
               },
               {
-                "id": "aliens",
-                "title": "Пришельцы",
-                "pages": [
+                "sectionName": "Инкубатор",
+                "topics": [
                   {
-                    "image": "${simulator.storage}/alien/donate/automation/offline-earnings.png",
-                    "text": "Размещайте пришельцев на производственных платформах базы. Они создают ресурсы и приносят доход, а их характеристики можно улучшать"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "sectionName": "Питомцы",
-            "topics": [
-              {
-                "id": "pets",
-                "title": "Питомцы",
-                "pages": [
-                  {
-                    "image": "${simulator.storage}/alien/donate/pets/pet_slot.png",
-                    "text": "§eПитомцы§r усиливают характеристики базы. Их бонусы могут увеличивать доход и скорость производства"
+                    "id": "eggs",
+                    "title": "Яйца",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/donate/automation/auto-grower-v2.png",
+                        "text": "Поместите яйцо в §eинкубатор§r и дождитесь завершения выращивания. Из яйца появится пришелец соответствующего типа"
+                      },
+                      {
+                        "image": "${simulator.storage}/alien/donate/automation/auto-grower-v2.png",
+                        "text": "Яйца разделены по редкости: §eобычные, редкие, эпические, легендарные и мифические§r. Обычное яйцо выращивается за §e15 секунд§r, остальные — за §e5 секунд§r"
+                      }
+                    ]
                   },
                   {
-                    "image": "${simulator.storage}/alien/donate/pets/pet_slot.png",
-                    "text": "Питомцы связаны с определёнными локациями и имеют разную редкость. Активируйте подходящих питомцев, чтобы использовать их характеристики"
+                    "id": "aliens",
+                    "title": "Пришельцы",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/donate/automation/offline-earnings.png",
+                        "text": "Размещайте пришельцев на производственных платформах базы. Они создают ресурсы и приносят доход, а их характеристики можно улучшать"
+                      }
+                    ]
                   }
                 ]
               },
               {
-                "id": "awakening",
-                "title": "Пробуждение",
-                "pages": [
+                "sectionName": "Питомцы",
+                "topics": [
                   {
-                    "image": "${simulator.storage}/alien/donate/currency/rezonit.png",
-                    "text": "§eПробуждение§r позволяет раскрыть потенциал питомца. Для одной попытки требуется §e1 Резонит§r, а результат определяется шансом пробуждения"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "sectionName": "Эволюция",
-            "topics": [
-              {
-                "id": "evolution",
-                "title": "Эволюция пришельцев",
-                "pages": [
-                  {
-                    "image": "${simulator.storage}/alien/donate/evolution/evolution-selection.png",
-                    "text": "§eЭволюция§r добавляет пришельцу особенность, которая изменяет его характеристики. Эффект может быть положительным или отрицательным"
+                    "id": "pets",
+                    "title": "Питомцы",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/donate/pets/pet_slot.png",
+                        "text": "§eПитомцы§r усиливают характеристики базы. Их бонусы могут увеличивать доход и скорость производства"
+                      },
+                      {
+                        "image": "${simulator.storage}/alien/donate/pets/pet_slot.png",
+                        "text": "Питомцы связаны с определёнными локациями и имеют разную редкость. Активируйте подходящих питомцев, чтобы использовать их характеристики"
+                      }
+                    ]
                   },
                   {
-                    "image": "${simulator.storage}/alien/donate/evolution/evolution-selection.png",
-                    "text": "Используйте §eЭволит§r, чтобы повышать шанс эволюции. Одна единица Эволита добавляет §e5%§r к шансу"
+                    "id": "awakening",
+                    "title": "Пробуждение",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/donate/currency/rezonit.png",
+                        "text": "§eПробуждение§r позволяет раскрыть потенциал питомца. Для одной попытки требуется §e1 Резонит§r, а результат определяется шансом пробуждения"
+                      }
+                    ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "sectionName": "Локации",
-            "topics": [
+              },
               {
-                "id": "worlds",
-                "title": "Новые миры",
-                "pages": [
+                "sectionName": "Эволюция",
+                "topics": [
                   {
-                    "image": "${simulator.storage}/alien/donate/travel/remote-location-access.png",
-                    "text": "Начните развитие на §eЛунном аванпосте§r и открывайте новые локации. С каждой территорией связана собственная коллекция питомцев"
+                    "id": "evolution",
+                    "title": "Эволюция пришельцев",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/donate/evolution/evolution-selection.png",
+                        "text": "§eЭволюция§r добавляет пришельцу особенность, которая изменяет его характеристики. Эффект может быть положительным или отрицательным"
+                      },
+                      {
+                        "image": "${simulator.storage}/alien/donate/evolution/evolution-selection.png",
+                        "text": "Используйте §eЭволит§r, чтобы повышать шанс эволюции. Одна единица Эволита добавляет §e5%§r к шансу"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "sectionName": "Локации",
+                "topics": [
+                  {
+                    "id": "worlds",
+                    "title": "Новые миры",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/donate/travel/remote-location-access.png",
+                        "text": "Начните развитие на §eЛунном аванпосте§r и открывайте новые локации. С каждой территорией связана собственная коллекция питомцев"
+                      },
+                      {
+                        "image": "${simulator.storage}/alien/donate/travel/remote-location-access.png",
+                        "text": "Для перемещения используйте меню миров. Развивайте производство на открытых территориях и собирайте питомцев из разных локаций"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "sectionName": "События",
+                "topics": [
+                  {
+                    "id": "events",
+                    "title": "Глобальные события",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/event/meteor-shower.png",
+                        "text": "§eГлобальные события§r проходят по расписанию: Метеоритный дождь, Галактический босс, Спасение яиц и Звёздная экспедиция. У каждого события отдельная задача"
+                      }
+                    ]
                   },
                   {
-                    "image": "${simulator.storage}/alien/donate/travel/remote-location-access.png",
-                    "text": "Для перемещения используйте меню миров. Развивайте производство на открытых территориях и собирайте питомцев из разных локаций"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "sectionName": "События",
-            "topics": [
-              {
-                "id": "events",
-                "title": "Глобальные события",
-                "pages": [
-                  {
-                    "image": "${simulator.storage}/alien/event/meteor-shower.png",
-                    "text": "§eГлобальные события§r проходят по расписанию: Метеоритный дождь, Галактический босс, Спасение яиц и Звёздная экспедиция. У каждого события отдельная задача"
-                  }
-                ]
-              },
-              {
-                "id": "event-boosters",
-                "title": "Бустеры событий",
-                "pages": [
-                  {
-                    "image": "${simulator.storage}/alien/event/meteor-shower.png",
-                    "text": "Во время глобальных событий на карте появляются §eпарящие руны и головы§r. Подберите объект касанием, чтобы получить личный временный эффект. Повторный подбор обновляет время действия"
+                    "id": "event-boosters",
+                    "title": "Бустеры событий",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/event/meteor-shower.png",
+                        "text": "Во время глобальных событий на карте появляются §eпарящие руны и головы§r. Подберите объект касанием, чтобы получить личный временный эффект. Повторный подбор обновляет время действия"
+                      },
+                      {
+                        "image": "${simulator.storage}/alien/event/galactic-boss.png",
+                        "text": "§eРуна импульса§r повышает высоту прыжка, §eРуна варп-скорости§r ускоряет передвижение, §eГолова стража§r снижает получаемый урон, а §eГолова регенерации§r восстанавливает здоровье"
+                      },
+                      {
+                        "image": "${simulator.storage}/alien/event/star-expedition.png",
+                        "text": "§eРуна перегрузки§r ускоряет перезарядку лазертага на Галактическом боссе, а §eРуна сканирования§r подсвечивает ближайшие кристаллы, яйца, инкубаторы или враждебных пришельцев"
+                      }
+                    ]
                   },
                   {
-                    "image": "${simulator.storage}/alien/event/galactic-boss.png",
-                    "text": "§eРуна импульса§r повышает высоту прыжка, §eРуна варп-скорости§r ускоряет передвижение, §eГолова стража§r снижает получаемый урон, а §eГолова регенерации§r восстанавливает здоровье"
+                    "id": "event-meteor-shower",
+                    "title": "Метеоритный дождь",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/event/meteor-shower.png",
+                        "text": "Во время §eМетеоритного дождя§r добывайте особые кристаллы на метеоритной локации и набирайте очки для общего рейтинга. Начало: §e01:00, 07:00, 13:00 и 19:00§r"
+                      }
+                    ]
                   },
                   {
-                    "image": "${simulator.storage}/alien/event/star-expedition.png",
-                    "text": "§eРуна перегрузки§r ускоряет перезарядку лазертага на Галактическом боссе, а §eРуна сканирования§r подсвечивает ближайшие кристаллы, яйца, инкубаторы или враждебных пришельцев"
-                  }
-                ]
-              },
-              {
-                "id": "event-meteor-shower",
-                "title": "Метеоритный дождь",
-                "pages": [
+                    "id": "event-galactic-boss",
+                    "title": "Галактический босс",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/event/galactic-boss.png",
+                        "text": "Во время §eГалактического босса§r совместно атакуйте огромного босса-гидру с помощью лазертагов и набирайте очки за нанесённый урон. Начало: §e02:30, 08:30, 14:30 и 20:30§r"
+                      }
+                    ]
+                  },
                   {
-                    "image": "${simulator.storage}/alien/event/meteor-shower.png",
-                    "text": "Во время §eМетеоритного дождя§r добывайте особые кристаллы на метеоритной локации и набирайте очки для общего рейтинга. Начало: §e01:00, 07:00, 13:00 и 19:00§r"
-                  }
-                ]
-              },
-              {
-                "id": "event-galactic-boss",
-                "title": "Галактический босс",
-                "pages": [
+                    "id": "event-egg-rescue",
+                    "title": "Спасение яиц",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/event/egg-rescue.png",
+                        "text": "Во время §eСпасения яиц§r собирайте яйца пришельцев у разбившихся кораблей и по одному доставляйте их в аварийные инкубаторы. Начало: §e05:30, 11:30, 17:30 и 23:30§r"
+                      }
+                    ]
+                  },
                   {
-                    "image": "${simulator.storage}/alien/event/galactic-boss.png",
-                    "text": "Во время §eГалактического босса§r совместно атакуйте огромного босса-гидру с помощью лазертагов и набирайте очки за нанесённый урон. Начало: §e02:30, 08:30, 14:30 и 20:30§r"
-                  }
-                ]
-              },
-              {
-                "id": "event-egg-rescue",
-                "title": "Спасение яиц",
-                "pages": [
-                  {
-                    "image": "${simulator.storage}/alien/event/egg-rescue.png",
-                    "text": "Во время §eСпасения яиц§r собирайте яйца пришельцев у разбившихся кораблей и по одному доставляйте их в аварийные инкубаторы. Начало: §e05:30, 11:30, 17:30 и 23:30§r"
-                  }
-                ]
-              },
-              {
-                "id": "event-star-expedition",
-                "title": "Звёздная экспедиция",
-                "pages": [
-                  {
-                    "image": "${simulator.storage}/alien/event/star-expedition.png",
-                    "text": "Во время §eЗвёздной экспедиции§r уничтожайте пришельцев из упавших кораблей на секретной локации и набирайте очки для общего рейтинга. Начало: §e04:00, 10:00, 16:00 и 22:00§r"
+                    "id": "event-star-expedition",
+                    "title": "Звёздная экспедиция",
+                    "pages": [
+                      {
+                        "image": "${simulator.storage}/alien/event/star-expedition.png",
+                        "text": "Во время §eЗвёздной экспедиции§r уничтожайте пришельцев из упавших кораблей на секретной локации и набирайте очки для общего рейтинга. Начало: §e04:00, 10:00, 16:00 и 22:00§r"
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
-        ]
+        }
       }
     }
   }
