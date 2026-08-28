@@ -980,6 +980,32 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
+                        "1": "${simulator.donate.prices.auto-breeding}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/evolution/evolution-selection.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "Возможность автоматически скрещивать подходящих пришельцев",
+                  "name": "Авто-скрещивание",
+                  "key": "auto-breeding",
+                  "rarityColor": [
+                    255,
+                    145,
+                    48,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
                         "1": "${simulator.donate.prices.offline-income}"
                       }
                     }
