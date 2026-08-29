@@ -1,18 +1,174 @@
 {
   "simulator": {
     "perk": {
+      "offline-recycler": {
+        "name": "offline-recycler",
+        "displayName": "Офлайн переработка",
+        "description": "§d✦ Офлайн переработка §f— Переработчик продолжает обрабатывать загруженную руду, пока вы не в сети"
+      },
+      "mineral-doubler": {
+        "name": "mineral-doubler",
+        "displayName": "Удвоитель минералов",
+        "description": "§d✦ Удвоитель минералов §f— 50% шанс получить 2 минерала при добыче"
+      },
+      "remote-location-access": {
+        "name": "remote-location-access",
+        "displayName": "Удалённый доступ",
+        "description": "§d✦ Удалённый доступ §f— Возможность открывать шахту, объединение, инкубатор, события и другие локации из любой точки"
+      },
+      "evolution-selector": {
+        "name": "evolution-selector",
+        "displayName": "Выбор эволюции",
+        "description": "§d✦ Выбор эволюции §f— Позволяет выбрать эволюцию пришельца"
+      },
+      "best-pet-sorter": {
+        "name": "best-pet-sorter",
+        "displayName": "Сортировщик лучших питомцев",
+        "description": "§d✦ Сортировщик лучших питомцев §f— Сортирует питомцев по характеристикам и выбирает лучших"
+      },
+      "auto-grower": {
+        "name": "auto-grower",
+        "displayName": "Авто-выращиватель",
+        "description": "§d✦ Авто-выращиватель §f— Возможность автоматически выращивать пришельцев на базе"
+      },
       "auto-merge": {
         "name": "auto-merge",
-        "displayName": "Авто-скрещивание"
+        "displayName": "Авто-мердж",
+        "description": "§d✦ Авто-мердж §f— Возможность автоматически мерджить подходящих пришельцев"
       },
-
+      "offline-income": {
+        "name": "offline-income",
+        "displayName": "Офлайн-заработок",
+        "description": "§d✦ Офлайн-заработок §f— База продолжает приносить доход, пока вы не в сети"
+      },
+      "jetpack": {
+        "name": "jetpack",
+        "displayName": "Джетпак",
+        "description": "§d✦ Джетпак §f— Возможность летать с помощью джетпака"
+      },
+      "auto-sell": {
+        "name": "auto-sell",
+        "displayName": "Автопродажа",
+        "description": "§d✦ Автопродажа §f— Возможность автоматически продавать полученные ресурсы"
+      },
+      "loot-box-fast-open": {
+        "name": "loot-box-fast-open",
+        "displayName": "Быстрое открытие кейсов",
+        "description": "§d✦ Быстрое открытие кейсов §f— Возможность открывать все кейсы быстрее"
+      },
+      "loot-box-auto-open": {
+        "name": "loot-box-auto-open",
+        "displayName": "Автооткрытие кейсов",
+        "description": "§d✦ Автооткрытие кейсов §f— Возможность автоматически открывать кейсы"
+      },
+      "loot-box-x5-open": {
+        "name": "loot-box-x5-open",
+        "displayName": "Открытие кейсов x5",
+        "description": "§d✦ Открытие кейсов x5 §f— Возможность открывать по 5 кейсов за раз"
+      },
       "perks": [
+        {
+          "name": "${simulator.perk.offline-recycler.name}",
+          "displayName": "${simulator.perk.offline-recycler.displayName}",
+          "description": "${simulator.perk.offline-recycler.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/automation/offline-recycler.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.mineral-doubler.name}",
+          "displayName": "${simulator.perk.mineral-doubler.displayName}",
+          "description": "${simulator.perk.mineral-doubler.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/boosters/mineral-booster.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.remote-location-access.name}",
+          "displayName": "${simulator.perk.remote-location-access.displayName}",
+          "description": "${simulator.perk.remote-location-access.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/travel/remote-location-access.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.evolution-selector.name}",
+          "displayName": "${simulator.perk.evolution-selector.displayName}",
+          "description": "${simulator.perk.evolution-selector.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/evolution/evolution-purifier.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.best-pet-sorter.name}",
+          "displayName": "${simulator.perk.best-pet-sorter.displayName}",
+          "description": "${simulator.perk.best-pet-sorter.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/pets/pet-sorter.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.auto-grower.name}",
+          "displayName": "${simulator.perk.auto-grower.displayName}",
+          "description": "${simulator.perk.auto-grower.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/automation/auto-grower-v2.png"
+          }
+        },
         {
           "name": "${simulator.perk.auto-merge.name}",
           "displayName": "${simulator.perk.auto-merge.displayName}",
-          "description": "description",
+          "description": "${simulator.perk.auto-merge.description}",
           "textureDisplay": {
-            "path": "path"
+            "path": "${simulator.storage}/alien/donate/evolution/auto-breeding.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.offline-income.name}",
+          "displayName": "${simulator.perk.offline-income.displayName}",
+          "description": "${simulator.perk.offline-income.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/automation/offline-earnings.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.jetpack.name}",
+          "displayName": "${simulator.perk.jetpack.displayName}",
+          "description": "${simulator.perk.jetpack.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/travel/jetpack.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.auto-sell.name}",
+          "displayName": "${simulator.perk.auto-sell.displayName}",
+          "description": "${simulator.perk.auto-sell.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/mine/autosell.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.loot-box-fast-open.name}",
+          "displayName": "${simulator.perk.loot-box-fast-open.displayName}",
+          "description": "${simulator.perk.loot-box-fast-open.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/automation/fast-open.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.loot-box-auto-open.name}",
+          "displayName": "${simulator.perk.loot-box-auto-open.displayName}",
+          "description": "${simulator.perk.loot-box-auto-open.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/automation/auto-open.png"
+          }
+        },
+        {
+          "name": "${simulator.perk.loot-box-x5-open.name}",
+          "displayName": "${simulator.perk.loot-box-x5-open.displayName}",
+          "description": "${simulator.perk.loot-box-x5-open.description}",
+          "textureDisplay": {
+            "path": "${simulator.storage}/alien/donate/packs/lootbox-x5.png"
           }
         }
       ]
