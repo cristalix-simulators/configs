@@ -1,10 +1,15 @@
 {
   "simulator": {
     "perk": {
+      "auto-merge": {
+        "name": "auto-merge",
+        "displayName": "Авто-скрещивание"
+      },
+
       "perks": [
         {
-          "name": "name",
-          "displayName": "displayName",
+          "name": "${simulator.perk.auto-merge.name}",
+          "displayName": "${simulator.perk.auto-merge.displayName}",
           "description": "description",
           "textureDisplay": {
             "path": "path"
