@@ -225,6 +225,58 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
+                        "1": "${simulator.donate.prices.incubator-alien-scanner}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/utility/alien-scanner.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "${simulator.perk.incubator-alien-scanner.description}",
+                  "name": "${simulator.perk.incubator-alien-scanner.displayName}",
+                  "key": "${simulator.perk.incubator-alien-scanner.name}",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
+                        "1": "${simulator.donate.prices.factory-alien-scanner}"
+                      }
+                    }
+                  },
+                  "image": "${simulator.storage}/alien/donate/utility/alien-scanner.png",
+                  "amount": {
+                    "amounts": [
+                      1
+                    ],
+                    "type": "dropDown"
+                  },
+                  "description": "${simulator.perk.factory-alien-scanner.description}",
+                  "name": "${simulator.perk.factory-alien-scanner.displayName}",
+                  "key": "${simulator.perk.factory-alien-scanner.name}",
+                  "rarityColor": [
+                    158,
+                    105,
+                    255,
+                    255
+                  ]
+                },
+                {
+                  "price": {
+                    "type": "dynamic",
+                    "price": {
+                      "donate": {
                         "1": "${simulator.donate.prices.miner-pack}"
                       }
                     }
@@ -267,7 +319,7 @@
                     ],
                     "type": "dropDown"
                   },
-                  "description": "§d\uE000 Метеоритный дождь §f— Запуск события «Метеоритный дождь» для всех игроков на сервере",
+                  "description": "§d\uE000 Метеоритный дождь §f— запускает глобальное событие для всех игроков на сервере\n\n§dЗадача §f— отправляйтесь на метеоритную локацию, добывайте особые кристаллы и получайте очки за добычу\n\n§dЦель §f— наберите как можно больше очков за 15 минут и займите место в общем рейтинге",
                   "name": "Метеоритный дождь",
                   "key": "event-start-meteor-shower",
                   "rarityColor": [
@@ -293,7 +345,7 @@
                     ],
                     "type": "dropDown"
                   },
-                  "description": "§d\uE000 Галактический босс §f— Запуск события «Галактический босс» для всех игроков на сервере",
+                  "description": "§d\uE000 Галактический босс §f— запускает глобальное событие для всех игроков на сервере\n\n§dЗадача §f— объединитесь с другими игроками и атакуйте огромного босса-гидру с помощью лазертагов\n\n§dЦель §f— нанесите как можно больше урона за 15 минут и получите очки за свой вклад в сражение",
                   "name": "Галактический босс",
                   "key": "event-start-galactic-boss",
                   "rarityColor": [
@@ -319,7 +371,7 @@
                     ],
                     "type": "dropDown"
                   },
-                  "description": "§d\uE000 Спасение яиц §f— Запуск события «Спасение яиц» для всех игроков на сервере",
+                  "description": "§d\uE000 Спасение яиц §f— запускает глобальное событие для всех игроков на сервере\n\n§dЗадача §f— разыскивайте яйца пришельцев у разбившихся кораблей и переносите их по одному\n\n§dЦель §f— доставьте как можно больше найденных яиц в аварийные инкубаторы за 15 минут",
                   "name": "Спасение яиц",
                   "key": "event-start-egg-rescue",
                   "rarityColor": [
@@ -345,7 +397,7 @@
                     ],
                     "type": "dropDown"
                   },
-                  "description": "§d\uE000 Звёздная экспедиция §f— Запуск события «Звёздная экспедиция» для всех игроков на сервере",
+                  "description": "§d\uE000 Звёздная экспедиция §f— запускает глобальное событие для всех игроков на сервере\n\n§dЗадача §f— отправляйтесь на секретную локацию и уничтожайте пришельцев, появляющихся из упавших кораблей\n\n§dЦель §f— наберите как можно больше очков за 15 минут и поднимитесь в общем рейтинге",
                   "name": "Звёздная экспедиция",
                   "key": "event-start-star-expedition",
                   "rarityColor": [

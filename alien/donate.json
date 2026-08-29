@@ -132,6 +132,8 @@
         "starter-pack": 499,
         "advanced-pack": 1199,
         "remote-location-access": 599,
+        "incubator-alien-scanner": 499,
+        "factory-alien-scanner": 499,
         "miner-pack": 1399,
         "event-start-meteor-shower": 399,
         "event-start-galactic-boss": 399,
@@ -490,6 +492,30 @@
           },
           "category": "GAME_ITEM",
           "humanDescription": "Удалённый доступ к шахте, объединению, инкубатору, событиям и другим локациям"
+        },
+        {
+          "id": "incubator-alien-scanner",
+          "price": {
+            "1": "${simulator.donate.prices.incubator-alien-scanner}"
+          },
+          "category": "GAME_ITEM",
+          "humanDescription": "Доступ к информации о пришельцах в инкубаторе",
+          "metadata": {
+            "alien-info-menu": true,
+            "category": "incubator"
+          }
+        },
+        {
+          "id": "factory-alien-scanner",
+          "price": {
+            "1": "${simulator.donate.prices.factory-alien-scanner}"
+          },
+          "category": "GAME_ITEM",
+          "humanDescription": "Доступ к информации о пришельцах на производстве",
+          "metadata": {
+            "alien-info-menu": true,
+            "category": "factory"
+          }
         },
         {
           "id": "miner-pack",
