@@ -16,15 +16,10 @@
         "displayName": "Удалённый доступ",
         "description": "§d\uE1F0 Удалённый доступ\n\n§d• §fОткрывает из любой точки меню шахты, объединения и перерождения\n§d• §fТакже даёт удалённый доступ к инкубатору, производству, событиям и другим доступным меню"
       },
-      "incubator-alien-scanner": {
-        "name": "incubator-alien-scanner",
-        "displayName": "Сканер инкубатора",
-        "description": "§d\uE0CC Сканер инкубатора\n\n§d• §fПоказывает подробные данные о пришельцах в инкубаторе\n§d• §fИнформация открывается через NPC Никсос в инкубаторе"
-      },
-      "factory-alien-scanner": {
-        "name": "factory-alien-scanner",
-        "displayName": "Сканер производства",
-        "description": "§d\uE0CC Сканер производства\n\n§d• §fПоказывает подробные данные о пришельцах на производстве\n§d• §fИнформация открывается через NPC Никсос на производстве"
+      "alien-scanner": {
+        "name": "alien-scanner",
+        "displayName": "Сканер",
+        "description": "§d\uE0CC Сканер\n\n§d• §fПоказывает данные о пришельцах в инкубаторе и на производстве\n§d• §fИнформация открывается через NPC Никсос"
       },
       "evolution-selector": {
         "name": "evolution-selector",
@@ -102,17 +97,9 @@
           }
         },
         {
-          "name": "${simulator.perk.incubator-alien-scanner.name}",
-          "displayName": "${simulator.perk.incubator-alien-scanner.displayName}",
-          "description": "${simulator.perk.incubator-alien-scanner.description}",
-          "textureDisplay": {
-            "path": "${simulator.storage}/alien/donate/utility/alien-scanner.png"
-          }
-        },
-        {
-          "name": "${simulator.perk.factory-alien-scanner.name}",
-          "displayName": "${simulator.perk.factory-alien-scanner.displayName}",
-          "description": "${simulator.perk.factory-alien-scanner.description}",
+          "name": "${simulator.perk.alien-scanner.name}",
+          "displayName": "${simulator.perk.alien-scanner.displayName}",
+          "description": "${simulator.perk.alien-scanner.description}",
           "textureDisplay": {
             "path": "${simulator.storage}/alien/donate/utility/alien-scanner.png"
           }
