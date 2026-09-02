@@ -132,8 +132,7 @@
         "starter-pack": 499,
         "advanced-pack": 1199,
         "remote-location-access": 599,
-        "incubator-alien-scanner": 499,
-        "factory-alien-scanner": 499,
+        "alien-scanner": 499,
         "miner-pack": 1399,
         "event-start-meteor-shower": 399,
         "event-start-galactic-boss": 399,
@@ -169,7 +168,7 @@
             "1": "${simulator.donate.prices.auto-merge}"
           },
           "category": "OTHER",
-          "humanDescription": "Автоматический мердж подходящих пришельцев"
+          "humanDescription": "Автоматическое скрещивание подходящих пришельцев"
         },
         {
           "id": "cargo-module",
@@ -494,27 +493,14 @@
           "humanDescription": "Удалённый доступ к шахте, объединению, инкубатору, событиям и другим локациям"
         },
         {
-          "id": "incubator-alien-scanner",
+          "id": "alien-scanner",
           "price": {
-            "1": "${simulator.donate.prices.incubator-alien-scanner}"
+            "1": "${simulator.donate.prices.alien-scanner}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Доступ к информации о пришельцах в инкубаторе",
+          "humanDescription": "Доступ к информации о пришельцах в инкубаторе и на производстве",
           "metadata": {
-            "alien-info-menu": true,
-            "category": "incubator"
-          }
-        },
-        {
-          "id": "factory-alien-scanner",
-          "price": {
-            "1": "${simulator.donate.prices.factory-alien-scanner}"
-          },
-          "category": "GAME_ITEM",
-          "humanDescription": "Доступ к информации о пришельцах на производстве",
-          "metadata": {
-            "alien-info-menu": true,
-            "category": "factory"
+            "alien-info-menu": true
           }
         },
         {
