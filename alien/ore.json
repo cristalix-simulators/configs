@@ -369,13 +369,81 @@
       ],
       "evolites": [
         {
-          "name": "evolite",
-          "displayName": "Эволит",
-          "description": "Повышает шанс эволюции на 5%",
+          "name": "common-evolite",
+          "displayName": "Обычный Эволит",
+          "description": "Может наложить случайную обычную эволюцию",
+          "rarity": "COMMON",
+          "probability": 0.09,
+          "evolutions": [
+            "greed",
+            "vessel",
+            "depleted",
+            "unstable-matrix",
+            "fragile",
+            "clogged",
+            "event-curse",
+            "turbulence"
+          ],
           "textureDisplay": {
             "path": "simulator:textures/menu/evolite.png"
-          },
-          "increaseProbability": 0.05
+          }
+        },
+        {
+          "name": "rare-evolite",
+          "displayName": "Редкий Эволит",
+          "description": "Может наложить случайную редкую эволюцию",
+          "rarity": "RARE",
+          "probability": 0.075,
+          "evolutions": [
+            "extraction",
+            "resonance",
+            "crystalline",
+            "adaptive"
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/menu/evolite.png"
+          }
+        },
+        {
+          "name": "epic-evolite",
+          "displayName": "Эпический Эволит",
+          "description": "Может наложить случайную эпическую эволюцию",
+          "rarity": "EPIC",
+          "probability": 0.06,
+          "evolutions": [
+            "impulsive",
+            "fortune",
+            "catalyst"
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/menu/evolite.png"
+          }
+        },
+        {
+          "name": "legendary-evolite",
+          "displayName": "Легендарный Эволит",
+          "description": "Может наложить случайную легендарную эволюцию",
+          "rarity": "LEGENDARY",
+          "probability": 0.055,
+          "evolutions": [
+            "quasar"
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/menu/evolite.png"
+          }
+        },
+        {
+          "name": "mythic-evolite",
+          "displayName": "Мифический Эволит",
+          "description": "Может наложить случайную мифическую эволюцию",
+          "rarity": "MYTHIC",
+          "probability": 0.045,
+          "evolutions": [
+            "genetic"
+          ],
+          "textureDisplay": {
+            "path": "simulator:textures/menu/evolite.png"
+          }
         }
       ],
       "recycler": {
@@ -383,27 +451,27 @@
         "recipes": [
           {
             "inputItemName": "mysterious-green-crystal",
-            "outputItemName": "evolite",
+            "outputItemName": "common-evolite",
             "processDuration": "pt3s"
           },
           {
             "inputItemName": "mysterious-purple-crystal",
-            "outputItemName": "evolite",
+            "outputItemName": "rare-evolite",
             "processDuration": "pt3s"
           },
           {
             "inputItemName": "mysterious-red-crystal",
-            "outputItemName": "evolite",
+            "outputItemName": "epic-evolite",
             "processDuration": "pt3s"
           },
           {
             "inputItemName": "mysterious-white-crystal",
-            "outputItemName": "evolite",
+            "outputItemName": "legendary-evolite",
             "processDuration": "pt3s"
           },
           {
             "inputItemName": "mysterious-yellow-crystal",
-            "outputItemName": "evolite",
+            "outputItemName": "mythic-evolite",
             "processDuration": "pt3s"
           }
         ],
