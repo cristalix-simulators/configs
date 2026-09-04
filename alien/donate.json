@@ -130,7 +130,7 @@
           "10": 790
         },
         "evolution-selector": {
-          "1": 499
+          "1": 99
         },
         "best-pet-sorter": {
           "1": 299
@@ -497,7 +497,9 @@
         "additional-slots": {
             "type":  "model",
             "path":  "bedrock/incubator/incubator_platform.model",
-            "texturePath":  "texture_2"
+            "texturePath":  "texture_2",
+            "baseSize": 30,
+            "pos": [0, 12, 0]
         },
         "offline-egg-grow": {
             "type":  "texture",
@@ -620,8 +622,8 @@
           "price": {
             "1": "${simulator.donate.prices.evolution-selector.1}"
           },
-          "category": "OTHER",
-          "humanDescription": "Выбор эволюции пришельца"
+          "category": "GAME_ITEM",
+          "humanDescription": "Расходник для выбора эволюции пришельца"
         },
         {
           "id": "best-pet-sorter",
