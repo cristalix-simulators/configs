@@ -495,11 +495,14 @@
             "path":  "${simulator.storage}/alien/donate/packs/starter-pack.png"
         },
         "additional-slots": {
-            "type":  "model",
-            "path":  "bedrock/incubator/incubator_platform.model",
-            "texturePath":  "texture_2",
-            "baseSize": 30,
-            "pos": [0, 12, 0]
+            "type": "bukkit-item",
+            "itemStack": {
+              "material": "CLAY_BALL",
+              "nbt": {
+                "bedrockModel": "bedrock/incubator/incubator_platform.model",
+                "bedrockTexture": "texture_2"
+              }
+            }
         },
         "offline-egg-grow": {
             "type":  "texture",
@@ -530,7 +533,7 @@
             "1": "${simulator.donate.prices.additional-slots.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Дополнительные слоты инкубатора и лаборатории"
+          "humanDescription": "Дополнительные слоты инкубатора и лаборатории на всех локациях"
         },
 
         {
