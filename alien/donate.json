@@ -154,6 +154,12 @@
         "money-bag-medium": [69, 345, 690],
         "money-bag-large": [119, 595, 1190]
       },
+      "displays": {
+        "loot-box-auto-open": {
+          "type": "texture",
+          "path": "${simulator.storage}/alien/donate/automation/auto-open.png"
+        }
+      },
       "products": [
         {
           "id": "don-incubator",
@@ -468,7 +474,8 @@
             "1": "${simulator.donate.prices.loot-box-auto-open}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Автоматическое открытие кейсов"
+          "humanDescription": "Автоматическое открытие кейсов",
+          "display": "${simulator.donate.displays.loot-box-auto-open}"
         },
         {
           "id": "loot-box-x5-open",

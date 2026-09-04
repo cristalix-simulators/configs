@@ -4,6 +4,7 @@
       "donateMenu": {
         "settings": {
           "backgroundImage": "simulator:textures/donate/donate_theme.png",
+          "allItemsCategory": true,
           "currencies": [
             {
               "key": "donate",
@@ -1370,10 +1371,7 @@
                       }
                     }
                   },
-                  "display": {
-                    "type": "texture",
-                    "path": "${simulator.storage}/alien/donate/automation/auto-open.png"
-                  },
+                  "display": "${simulator.donate.displays.loot-box-auto-open}",
                   "amount": {
                     "amounts": [
                       1
