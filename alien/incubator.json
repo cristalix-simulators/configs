@@ -93,58 +93,67 @@
       },
       "initialSlots": {
         "1": {
-          "base-incubator": 14,
-          "don-incubator": 7
+          "don-incubator": 7,
+          "base-incubator": 14
         },
         "2": {
-          "base-incubator": 16,
-          "don-incubator": 8
+          "don-incubator": 8,
+          "base-incubator": 16
         },
         "4": {
-          "base-incubator": 16,
-          "don-incubator": 8
+          "don-incubator": 8,
+          "base-incubator": 16
         },
         "5": {
-          "base-incubator": 14,
-          "don-incubator": 7
+          "don-incubator": 7,
+          "base-incubator": 14
         },
         "6": {
-          "base-incubator": 16,
-          "don-incubator": 8
+          "don-incubator": 8,
+          "base-incubator": 16
         },
         "7": {
-          "base-incubator": 14,
-          "don-incubator": 7
+          "don-incubator": 7,
+          "base-incubator": 14
         }
       },
       "factorySlots": {
         "1": {
-          "base-factory": 14,
-          "don-factory": 7
+          "don-factory": 7,
+          "base-factory": 14
         },
         "2": {
-          "base-factory": 14,
-          "don-factory": 7
+          "don-factory": 7,
+          "base-factory": 14
         },
         "4": {
-          "base-factory": 14,
-          "don-factory": 7
+          "don-factory": 7,
+          "base-factory": 14
         },
         "5": {
-          "base-factory": 14,
-          "don-factory": 7
+          "don-factory": 7,
+          "base-factory": 14
         },
         "6": {
-          "base-factory": 14,
-          "don-factory": 7
+          "don-factory": 7,
+          "base-factory": 14
         },
         "7": {
-          "base-factory": 14,
-          "don-factory": 7
+          "don-factory": 7,
+          "base-factory": 14
         }
       },
 
       "slots": [
+        {
+          "id": "don-incubator",
+          "displayName": "§6%location%, слот #%index%",
+          "allowedPlaceTypes": ["egg"],
+          "modelDisplay": {
+            "path": "bedrock/incubator/incubator_platform.model",
+            "texturePath": "texture_2"
+          }
+        },
         {
           "id": "base-incubator",
           "displayName": "%location%, слот #%index%",
@@ -155,16 +164,16 @@
           },
           "free": true
         },
+
         {
-          "id": "don-incubator",
+          "id": "don-factory",
           "displayName": "§6%location%, слот #%index%",
-          "allowedPlaceTypes": ["egg"],
+          "allowedPlaceTypes": ["alien"],
           "modelDisplay": {
             "path": "bedrock/incubator/incubator_platform.model",
             "texturePath": "texture_2"
           }
         },
-
         {
           "id": "base-factory",
           "displayName": "%location%, слот #%index%",
@@ -174,15 +183,6 @@
             "texturePath": "texture"
           },
           "free": true
-        },
-        {
-          "id": "don-factory",
-          "displayName": "§6%location%, слот #%index%",
-          "allowedPlaceTypes": ["alien"],
-          "modelDisplay": {
-            "path": "bedrock/incubator/incubator_platform.model",
-            "texturePath": "texture_2"
-          }
         }
       ]
     }
