@@ -237,10 +237,10 @@
           "1": 399
         },
         "starter-pack": {
-          "1": 499
+          "1": 399
         },
         "advanced-pack": {
-          "1": 1199
+          "1": 1099
         },
         "remote-location-access": {
           "1": 499
@@ -498,7 +498,8 @@
             "type": "model",
             "path": "bedrock/incubator/incubator_platform.model",
             "texturePath": "texture_2",
-            "rotation": [0, -90, 0]
+            "rotation": [-90, 0, 0],
+            "baseSize": 20
         },
         "offline-egg-grow": {
             "type":  "texture",
@@ -690,7 +691,7 @@
             "10": "${simulator.donate.prices.local-booster-pack.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "Набор личных бустеров: прибыль, скорость производства, удача, минералы и респавн руды. Бусты усиливают только вашу игру"
+          "humanDescription": "Набор локальных бустеров: прибыль, скорость производства, удача, минералы и респавн руды. Бусты усиливают только вашу игру"
         },
         {
           "id": "global-profit-booster",
@@ -712,7 +713,7 @@
             "10": "${simulator.donate.prices.local-profit-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s личных бустеров прибыли"
+          "humanDescription": "%s локальных бустеров прибыли"
         },
         {
           "id": "global-production-booster",
@@ -734,7 +735,7 @@
             "10": "${simulator.donate.prices.local-production-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s личных бустеров скорости производства"
+          "humanDescription": "%s локальных бустеров скорости производства"
         },
         {
           "id": "global-luck-booster",
@@ -756,7 +757,7 @@
             "10": "${simulator.donate.prices.local-luck-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s личных бустеров удачи"
+          "humanDescription": "%s локальных бустеров удачи"
         },
         {
           "id": "global-mineral-booster",
@@ -778,7 +779,7 @@
             "10": "${simulator.donate.prices.local-mineral-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s личных бустеров минералов"
+          "humanDescription": "%s локальных бустеров минералов"
         },
         {
           "id": "global-ore-respawn-booster",
@@ -800,7 +801,7 @@
             "10": "${simulator.donate.prices.local-ore-respawn-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s личных бустеров респавна руды"
+          "humanDescription": "%s локальных бустеров респавна руды"
         },
         {
           "id": "ufo",
@@ -931,7 +932,7 @@
             "1": "${simulator.donate.prices.starter-pack.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Стартовый набор для мягкого старта: немного денег, обычное яйцо пришельца, короткий личный бустер прибыли и ускорение производства. Набор ускоряет начало, но не пропускает основную игру"
+          "humanDescription": "Включает джетпак, выбор эволюции, очиститель эволюции и восстановление шахты"
         },
         {
           "id": "advanced-pack",
@@ -940,7 +941,7 @@
             "1": "${simulator.donate.prices.advanced-pack.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Продвинутый набор для быстрого разгона: больше денег, ключ от аур, набор личных бустеров и полезные удобства. Набор ускоряет развитие, но не закрывает весь progression"
+          "humanDescription": "Включает автоматическое объединение и продажу пришельцев, выбор эволюции и очиститель эволюции"
         },
         {
           "id": "remote-location-access",
@@ -949,7 +950,7 @@
             "1": "${simulator.donate.prices.remote-location-access.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Удалённый доступ к шахте, объединению, инкубатору, событиям и другим локациям"
+          "humanDescription": "Удалённый доступ к меню магазина, шахты, событий, автовыращивателя, панели управления и перерождения"
         },
         {
           "id": "alien-scanner",
@@ -970,7 +971,7 @@
             "1": "${simulator.donate.prices.miner-pack.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Набор шахтёра с донатной киркой, НЛО и личным бустером минералов"
+          "humanDescription": "Набор шахтёра с донатной киркой, НЛО и локальным бустером минералов"
         },
         {
           "id": "event-start-meteor-shower",
