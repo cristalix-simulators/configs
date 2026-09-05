@@ -98,6 +98,98 @@
   },
   "simulator": {
     "donate": {
+      "tags": {
+        "automation": {
+          "emoji": "",
+          "color": "#087f8cff",
+          "text": "Автоматизация",
+          "tooltip": "Автоматизирует игровой процесс"
+        },
+        "popular": {
+          "emoji": "",
+          "color": "#9d174dff",
+          "text": "Популярное",
+          "tooltip": "Часто выбирают игроки"
+        },
+        "offline": {
+          "emoji": "",
+          "color": "#1d4ed8ff",
+          "text": "Офлайн",
+          "tooltip": "Работает, пока вы не на сервере"
+        },
+        "value": {
+          "emoji": "",
+          "color": "#15803dff",
+          "text": "Выгодно",
+          "tooltip": "Выгодное предложение"
+        },
+        "remote-access": {
+          "emoji": "",
+          "color": "#b45309ff",
+          "text": "Удобно",
+          "tooltip": "Упрощает доступ к игровым функциям"
+        },
+        "alien-management": {
+          "emoji": "",
+          "color": "#b45309ff",
+          "text": "Удобно",
+          "tooltip": "Упрощает управление пришельцами"
+        },
+        "pet-selection": {
+          "emoji": "",
+          "color": "#b45309ff",
+          "text": "Удобно",
+          "tooltip": "Упрощает выбор питомцев"
+        },
+        "case-opening": {
+          "emoji": "",
+          "color": "#b45309ff",
+          "text": "Удобно",
+          "tooltip": "Упрощает открытие кейсов"
+        },
+        "auto-open": {
+          "emoji": "",
+          "color": "#087f8cff",
+          "text": "Автоматизация",
+          "tooltip": "Автоматизирует открытие кейсов"
+        },
+        "auto-grow": {
+          "emoji": "",
+          "color": "#087f8cff",
+          "text": "Автоматизация",
+          "tooltip": "Автоматизирует выращивание яиц"
+        },
+        "auto-merge": {
+          "emoji": "",
+          "color": "#087f8cff",
+          "text": "Автоматизация",
+          "tooltip": "Автоматизирует скрещивание пришельцев"
+        },
+        "auto-sell": {
+          "emoji": "",
+          "color": "#087f8cff",
+          "text": "Автоматизация",
+          "tooltip": "Автоматизирует продажу ресурсов"
+        },
+        "travel": {
+          "emoji": "",
+          "color": "#b45309ff",
+          "text": "Удобно",
+          "tooltip": "Упрощает перемещение по локациям"
+        },
+        "popular-special": {
+          "emoji": "",
+          "color": "#7c3aedff",
+          "text": "Популярное",
+          "tooltip": "Популярное"
+        },
+        "value-special": {
+          "emoji": "",
+          "color": "#15803dff",
+          "text": "Выгодно",
+          "tooltip": "Выгодно"
+        }
+      },
       "prices": {
         "additional-slots": {
           "1": 999
@@ -551,7 +643,7 @@
             "1": "${simulator.donate.prices.additional-slots.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Дополнительные слоты инкубатора и лаборатории на всех локациях"
+          "humanDescription": "Дополнительные слоты базы"
         },
 
         {
@@ -569,7 +661,7 @@
             "1": "${simulator.donate.prices.auto-merge.1}"
           },
           "category": "OTHER",
-          "humanDescription": "Автоматическое скрещивание подходящих пришельцев"
+          "humanDescription": "Авто-скрещивание пришельцев"
         }, {
           "id": "cargo-module",
           "display": "${simulator.donate.displays.cargo-module}",
@@ -577,7 +669,7 @@
             "1": "${simulator.donate.prices.cargo-module.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "+50 слотов для яиц, +50 слотов для питомцев и +50 слотов для пришельцев"
+          "humanDescription": "Расширение хранилища"
         }, {
           "id": "offline-income",
           "display": "${simulator.donate.displays.offline-income}",
@@ -585,7 +677,7 @@
             "1": "${simulator.donate.prices.offline-income.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Доход за время вне сервера в размере 50% обычного дохода базы"
+          "humanDescription": "Офлайн-доход — 50% обычного"
         }, {
           "id": "offline-egg-grow",
           "display": "${simulator.donate.displays.offline-egg-grow}",
@@ -593,7 +685,7 @@
             "1": "${simulator.donate.prices.offline-egg-grow.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Рост яиц во время отсутствия игрока со скоростью на 50% ниже обычной"
+          "humanDescription": "Офлайн-рост яиц — 50% обычной скорости"
         }, {
           "id": "pet-slot-1",
           "display": "${simulator.donate.displays.pet-slot-1}",
@@ -601,7 +693,7 @@
             "1": "${simulator.donate.prices.pet-slot-1.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Первый дополнительный активный слот питомца"
+          "humanDescription": "Слот питомца I"
         }, {
           "id": "pet-slot-2",
           "display": "${simulator.donate.displays.pet-slot-2}",
@@ -609,7 +701,7 @@
             "1": "${simulator.donate.prices.pet-slot-2.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Второй дополнительный активный слот питомца"
+          "humanDescription": "Слот питомца II"
         }, {
           "id": "evolution-cleanser",
           "display": "${simulator.donate.displays.evolution-cleanser}",
@@ -617,7 +709,7 @@
             "1": "${simulator.donate.prices.evolution-cleanser.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Сброс выбранной эволюции питомца с возможностью выбрать новую"
+          "humanDescription": "Очиститель эволюции"
         }, {
           "id": "pet-protection-catalyst",
           "display": "${simulator.donate.displays.pet-protection-catalyst}",
@@ -627,7 +719,7 @@
             "10": "${simulator.donate.prices.pet-protection-catalyst.10}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Сохранение питомца при неудачном пробуждении"
+          "humanDescription": "Защита питомца при пробуждении"
         }, {
           "id": "evolution-selector",
           "display": "${simulator.donate.displays.evolution-selector}",
@@ -635,7 +727,7 @@
             "1": "${simulator.donate.prices.evolution-selector.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Расходник для выбора эволюции пришельца"
+          "humanDescription": "Выбор эволюции пришельца"
         }, {
           "id": "best-pet-sorter",
           "display": "${simulator.donate.displays.best-pet-sorter}",
@@ -643,7 +735,7 @@
             "1": "${simulator.donate.prices.best-pet-sorter.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Сортировка питомцев по характеристикам и выбор лучших"
+          "humanDescription": "Сортировщик лучших питомцев"
         }, {
           "id": "upgrade-tree-reset",
           "display": "${simulator.donate.displays.upgrade-tree-reset}",
@@ -687,7 +779,7 @@
             "10": "${simulator.donate.prices.global-booster-pack.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "Набор глобальных бустеров: прибыль, скорость производства, удача, минералы и респавн руды. Бусты работают для всех игроков на сервере"
+          "humanDescription": "Набор глобальных бустеров"
         }, {
           "id": "local-booster-pack",
           "display": "${simulator.donate.displays.local-booster-pack}",
@@ -697,7 +789,7 @@
             "10": "${simulator.donate.prices.local-booster-pack.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "Набор локальных бустеров: прибыль, скорость производства, удача, минералы и респавн руды. Бусты усиливают только вашу игру"
+          "humanDescription": "Набор локальных бустеров"
         }, {
           "id": "global-profit-booster",
           "display": "${simulator.donate.displays.global-profit-booster}",
@@ -727,7 +819,7 @@
             "10": "${simulator.donate.prices.global-production-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s глобальных бустеров скорости производства"
+          "humanDescription": "%s глобальных бустеров производства"
         }, {
           "id": "local-production-booster",
           "display": "${simulator.donate.displays.local-production-booster}",
@@ -737,7 +829,7 @@
             "10": "${simulator.donate.prices.local-production-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s локальных бустеров скорости производства"
+          "humanDescription": "%s локальных бустеров производства"
         }, {
           "id": "global-luck-booster",
           "display": "${simulator.donate.displays.global-luck-booster}",
@@ -805,7 +897,7 @@
             "1": "${simulator.donate.prices.ufo.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Донатное НЛО для автоматического сбора руды в шахте"
+          "humanDescription": "НЛО для сбора руды"
         }, {
           "id": "donate-pickaxe",
           "display": "${simulator.donate.displays.donate-pickaxe}",
@@ -813,7 +905,7 @@
             "1": "${simulator.donate.prices.donate-pickaxe.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Донатная кирка для шахты с добычей руды радиусом 3x3"
+          "humanDescription": "Квантовая кирка 3x3"
         }, {
           "id": "offline-recycler",
           "display": "${simulator.donate.displays.offline-recycler}",
@@ -821,7 +913,7 @@
             "1": "${simulator.donate.prices.offline-recycler.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Офлайн-переработка загруженной руды на 60% обычной скорости"
+          "humanDescription": "Офлайн-переработка — 60% обычной скорости"
         }, {
           "id": "mineral-doubler",
           "display": "${simulator.donate.displays.mineral-doubler}",
@@ -829,7 +921,7 @@
             "1": "${simulator.donate.prices.mineral-doubler.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "50% шанс получить 2 минерала при добыче"
+          "humanDescription": "Удвоитель минералов — §e50%§f шанс на х2"
         }, {
           "id": "ore-refresh-charge",
           "display": "${simulator.donate.displays.ore-refresh-charge}",
@@ -839,7 +931,7 @@
             "10": "${simulator.donate.prices.ore-refresh-charge.10}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Мгновенно восстанавливает всю добытую руду в шахте, работает на всех шахтах"
+          "humanDescription": "Восстановление руды в любой шахте"
         }, {
           "id": "mineral-box",
           "display": "${simulator.donate.displays.mineral-box}",
@@ -882,7 +974,7 @@
             "1": "${simulator.donate.prices.auto-sell.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Функция автоматической продажи"
+          "humanDescription": "Автопродажа ресурсов"
         }, {
           "id": "loot-box-fast-open",
           "display": "${simulator.donate.displays.loot-box-fast-open}",
@@ -914,7 +1006,7 @@
             "1": "${simulator.donate.prices.starter-pack.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Включает джетпак, выбор эволюции, очиститель эволюции и восстановление шахты"
+          "humanDescription": "Стартовый набор"
         }, {
           "id": "advanced-pack",
           "display": "${simulator.donate.displays.advanced-pack}",
@@ -922,7 +1014,7 @@
             "1": "${simulator.donate.prices.advanced-pack.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Включает авто-скрещивание, автопродажу ресурсов, выбор эволюции и очиститель эволюции"
+          "humanDescription": "Продвинутый набор"
         }, {
           "id": "remote-location-access",
           "display": "${simulator.donate.displays.remote-location-access}",
@@ -930,7 +1022,7 @@
             "1": "${simulator.donate.prices.remote-location-access.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Удалённый доступ к меню магазина, шахты, событий, автовыращивателя, панели управления и перерождения"
+          "humanDescription": "Удалённый доступ к меню"
         }, {
           "id": "alien-scanner",
           "display": "${simulator.donate.displays.alien-scanner}",
@@ -938,7 +1030,7 @@
             "1": "${simulator.donate.prices.alien-scanner.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Доступ к информации о пришельцах в инкубаторе и на производстве",
+          "humanDescription": "Панель управления пришельцами",
           "metadata": {
             "alien-info-menu": true
           }
@@ -949,7 +1041,7 @@
             "1": "${simulator.donate.prices.miner-pack.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Набор шахтёра с донатной киркой, НЛО, локальным бустером минералов и удвоителем минералов"
+          "humanDescription": "Набор шахтёра"
         }, {
           "id": "event-start-meteor-shower",
           "display": "${simulator.donate.displays.event-start-meteor-shower}",
@@ -957,7 +1049,7 @@
             "1": "${simulator.donate.prices.event-start-meteor-shower.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Запуск события «Метеоритный дождь» для всех игроков"
+          "humanDescription": "Запуск события «Метеоритный дождь»"
         }, {
           "id": "event-start-galactic-boss",
           "display": "${simulator.donate.displays.event-start-galactic-boss}",
@@ -965,7 +1057,7 @@
             "1": "${simulator.donate.prices.event-start-galactic-boss.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Запуск события «Галактический босс» для всех игроков"
+          "humanDescription": "Запуск события «Галактический босс»"
         }, {
           "id": "event-start-egg-rescue",
           "display": "${simulator.donate.displays.event-start-egg-rescue}",
@@ -973,7 +1065,7 @@
             "1": "${simulator.donate.prices.event-start-egg-rescue.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Запуск события «Спасение яиц» для всех игроков"
+          "humanDescription": "Запуск события «Спасение яиц»"
         }, {
           "id": "event-start-star-expedition",
           "display": "${simulator.donate.displays.event-start-star-expedition}",
@@ -981,7 +1073,7 @@
             "1": "${simulator.donate.prices.event-start-star-expedition.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Запуск события «Звёздная экспедиция» для всех игроков"
+          "humanDescription": "Запуск события «Звёздная экспедиция»"
         }, {
           "id": "rezonit",
           "display": "${simulator.donate.displays.rezonit}",
@@ -991,7 +1083,7 @@
             "10": "${simulator.donate.prices.rezonit.10}"
           },
           "category": "GAME_CURRENCY",
-          "humanDescription": "%s ед. резонита для пробуждения питомцев"
+          "humanDescription": "%s ед. резонита"
         }, {
           "id": "pet-awakening",
           "display": "${simulator.donate.displays.pet-awakening}",
