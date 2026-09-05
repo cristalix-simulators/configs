@@ -214,6 +214,7 @@
   "simulator": {
     "ore": {
       "offlineRecyclingPercent": 0.6,
+      "mineralDoublerChance": 0.5,
       "ores": [
         {
           "name": "green-crystal",
@@ -513,7 +514,17 @@
             "location": "recycler-bar-8"
           }
         ]
-      }
+      },
+      "mineRefreshers": [
+        {
+          "name": "minerefresher",
+          "displayName": "Освежитель шахты",
+          "description": "Мгновенно восстанавливает все руды в шахте\nРасходуется при использовании",
+          "textureDisplay": {
+            "path": "simulator:textures/menu/minerefresher.png"
+          }
+        }
+      ]
     }
   }
 }
