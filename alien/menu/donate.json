@@ -234,7 +234,7 @@
                     ],
                     "type": "dropDown"
                   },
-                  "description": "§d• §fКвантовая кирка с добычей в области §e3x3§f\n§d• §fНЛО для автоматического сбора руды\n§d• §fЛокальный бустер минералов\n§d• §fУдвоитель минералов — §e50%§f шанс получить §eх2§f минералов",
+                  "description": "§fВключает в себя:\n\n§d• §fКвантовая кирка с добычей в области §e3x3§f §7— §f ${simulator.donate.prices.donate-pickaxe.1}\n§d• §fНЛО для автоматического сбора руды §7— §f ${simulator.donate.prices.ufo.1}\n§d• §fЛокальный бустер минералов §7— §f ${simulator.donate.prices.local-mineral-booster.1}\n§d• §fУдвоитель минералов — §e50%§f шанс получить §eх2§f минералов §7— §f ${simulator.donate.prices.mineral-doubler.1}",
                   "name": "Набор шахтёра",
                   "key": "miner-pack",
                   "rarityColor": [
@@ -706,7 +706,7 @@
                     ],
                     "type": "dropDown"
                   },
-                  "description": "§d• §fБустер прибыли\n§d• §fБустер производства\n§d• §fБустер удачи\n§d• §fБустер минералов\n§d• §fБустер появления руды\n\n§d• §fКаждый бустер даёт множитель §eх1,5§f к своему показателю\n§d• §fКаждый эффект действует §e30 минут§f\n§d• §fБонусы распространяются на всех игроков сервера",
+                  "description": "§fВключает в себя:\n\n§d• §fБустер прибыли §7— §f ${simulator.donate.prices.global-profit-booster.1}\n§d• §fБустер производства §7— §f ${simulator.donate.prices.global-production-booster.1}\n§d• §fБустер удачи §7— §f ${simulator.donate.prices.global-luck-booster.1}\n§d• §fБустер минералов §7— §f ${simulator.donate.prices.global-mineral-booster.1}\n§d• §fБустер появления руды §7— §f ${simulator.donate.prices.global-ore-respawn-booster.1}\n\n§d• §fКаждый бустер даёт множитель §eх1,5§f к своему показателю\n§d• §fКаждый эффект действует §e30 минут§f\n§d• §fБонусы распространяются на всех игроков сервера",
                   "name": "Набор глобальных бустеров",
                   "key": "global-booster-pack",
                   "rarityColor": [
@@ -733,7 +733,7 @@
                     ],
                     "type": "dropDown"
                   },
-                  "description": "§d• §fБустер прибыли\n§d• §fБустер производства\n§d• §fБустер удачи\n§d• §fБустер минералов\n§d• §fБустер появления руды\n\n§d• §fКаждый бустер даёт множитель §eх1,5§f к своему показателю\n§d• §fКаждый эффект действует §e30 минут§f\n§d• §fБонусы работают только для применившего игрока",
+                  "description": "§fВключает в себя:\n\n§d• §fБустер прибыли §7— §f ${simulator.donate.prices.local-profit-booster.1}\n§d• §fБустер производства §7— §f ${simulator.donate.prices.local-production-booster.1}\n§d• §fБустер удачи §7— §f ${simulator.donate.prices.local-luck-booster.1}\n§d• §fБустер минералов §7— §f ${simulator.donate.prices.local-mineral-booster.1}\n§d• §fБустер появления руды §7— §f ${simulator.donate.prices.local-ore-respawn-booster.1}\n\n§d• §fКаждый бустер даёт множитель §eх1,5§f к своему показателю\n§d• §fКаждый эффект действует §e30 минут§f\n§d• §fБонусы работают только для применившего игрока",
                   "name": "Набор локальных бустеров",
                   "key": "local-booster-pack",
                   "rarityColor": [
@@ -748,32 +748,6 @@
               "name": "Питомцы",
               "items": [
                 {
-                  "price": {
-                    "type": "dynamic",
-                    "price": {
-                      "donate": {
-                        "1": "${simulator.donate.prices.rezonit.1}",
-                        "5": "${simulator.donate.prices.rezonit.5}",
-                        "10": "${simulator.donate.prices.rezonit.10}"
-                      }
-                    }
-                  },
-                  "display": "${simulator.donate.displays.rezonit}",
-                  "amount": {
-                    "amounts": [
-                      1, 5, 10
-                    ],
-                    "type": "dropDown"
-                  },
-                  "description": "§d• §fРедкий ресурс для пробуждения питомцев\n§d• §fРасходуется при запуске попытки пробуждения",
-                  "name": "Резонит",
-                  "key": "rezonit",
-                  "rarityColor": [
-                    158, 105, 255, 255
-                  ],
-                  "tags": [
-                  ]
-                }, {
                   "price": {
                     "type": "dynamic",
                     "price": {
@@ -1036,18 +1010,22 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
-                        "1": "${simulator.donate.prices.evolution-selector.1}"
+                        "1": "${simulator.donate.prices.evolution-selector.1}",
+                        "5": "${simulator.donate.prices.evolution-selector.5}",
+                        "10": "${simulator.donate.prices.evolution-selector.10}"
                       }
                     }
                   },
                   "display": "${simulator.donate.displays.evolution-selector}",
                   "amount": {
                     "amounts": [
-                      1
+                      1,
+                      5,
+                      10
                     ],
                     "type": "dropDown"
                   },
-                  "description": "${simulator.alien.evolution-selector.description}",
+                  "description": "§d• §fПозволяет самостоятельно выбрать эволюцию пришельца\n§d• §fВыбор применяется вместо случайного определения эволюции\n§d• §fПри использовании также расходуется эволит\n§d• §fРасходуется после применения",
                   "name": "${simulator.alien.evolution-selector.displayName}",
                   "key": "${simulator.alien.evolution-selector.name}",
                   "rarityColor": [
@@ -1060,18 +1038,22 @@
                     "type": "dynamic",
                     "price": {
                       "donate": {
-                        "1": "${simulator.donate.prices.evolution-cleanser.1}"
+                        "1": "${simulator.donate.prices.evolution-cleanser.1}",
+                        "5": "${simulator.donate.prices.evolution-cleanser.5}",
+                        "10": "${simulator.donate.prices.evolution-cleanser.10}"
                       }
                     }
                   },
                   "display": "${simulator.donate.displays.evolution-cleanser}",
                   "amount": {
                     "amounts": [
-                      1
+                      1,
+                      5,
+                      10
                     ],
                     "type": "dropDown"
                   },
-                  "description": "${simulator.alien.evolution-cleanser.description}",
+                  "description": "§d• §fУдаляет выбранную эволюцию пришельца\n§d• §fПосле очистки пришелец сможет получить новую эволюцию\n§d• §fРасходуется после применения",
                   "name": "${simulator.alien.evolution-cleanser.displayName}",
                   "key": "${simulator.alien.evolution-cleanser.name}",
                   "rarityColor": [
