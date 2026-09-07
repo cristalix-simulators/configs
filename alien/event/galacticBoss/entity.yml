@@ -1,0 +1,105 @@
+simulator:
+  event:
+    galacticBoss:
+      entity:
+        entities:
+          - id: void-servant
+            spawnPoint: r-entity
+            respawnInterval: PT25S
+            probability: 0.6
+            type: ZOMBIE
+            name: Слуга Бездны
+            displayName: Слуга Бездны
+            maxHealth: 220
+            damage: 14
+            movementSpeed: 0.34
+            knockbackResistance: 0.6
+            abilities:
+              - type: ALLY_DAMAGE_AURA
+                cooldown: PT8S
+                radius: 6.0
+                duration: PT4S
+                damageMultiplier: 1.2
+            modelDisplay:
+              path: bedrock/alien/alien_epic.model
+              texturePath: texture1
+              scale: 1.15
+              baseSize: 2.0
+              pos:
+                - 0.0
+                - 0.0
+                - 0.0
+              rotation:
+                - 0.0
+                - 0.0
+                - 0.0
+          - id: star-destroyer
+            spawnPoint: r-entity
+            respawnInterval: PT35S
+            probability: 0.3
+            type: ZOMBIE
+            name: Звёздный разрушитель
+            displayName: Звёздный разрушитель
+            maxHealth: 360
+            damage: 20
+            movementSpeed: 0.27
+            knockbackResistance: 0.85
+            abilities:
+              - type: CHARGED_SHOCKWAVE
+                cooldown: PT10S
+                chargeTime: PT2S
+                radius: 5.0
+                damage: 12
+                knockback: 1.5
+            modelDisplay:
+              path: bedrock/alien/alien_legendary.model
+              texturePath: texture1
+              scale: 1.35
+              baseSize: 2.2
+              pos:
+                - 0.0
+                - 0.0
+                - 0.0
+              rotation:
+                - 0.0
+                - 0.0
+                - 0.0
+          - id: void-hydra
+            spawnPoint: r-entity
+            respawnInterval: PT2M
+            probability: 0.1
+            type: ZOMBIE
+            name: Гидра Бездны
+            displayName: Гидра Бездны
+            maxHealth: 2500
+            damage: 28
+            movementSpeed: 0.2
+            knockbackResistance: 1.0
+            abilities:
+              - type: LASER_BEAM
+                cooldown: PT9S
+                chargeTime: PT2S
+                range: 24.0
+                damage: 22
+              - type: RADIAL_SHOCKWAVE
+                cooldown: PT14S
+                radius: 7.0
+                damage: 16
+                knockback: 2.0
+              - type: SUMMON_ENTITIES
+                cooldown: PT20S
+                entityId: void-servant
+                count: 2
+            modelDisplay:
+              path: bedrock/boss/void_hydra.model
+              texturePath: texture1
+              scale: 1.8
+              baseSize: 3.5
+              pos:
+                - 0.0
+                - 0.0
+                - 0.0
+              rotation:
+                - 0.0
+                - 0.0
+                - 0.0

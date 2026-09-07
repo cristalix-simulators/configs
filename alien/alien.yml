@@ -1,0 +1,2088 @@
+simulator:
+  alien:
+    aliensInventoryLimit: 100
+    autoGrowerAliensLimit: 200
+    maxTier: 20
+    alienTierUpgradeStatPercent: 0.5
+    evolutionTierUpgradeStatPercent: 0.25
+    offlineProductionPercent: 0.5
+    maxEvolutionsByRarity:
+      COMMON:
+        min: 0
+        max: 1
+      RARE:
+        min: 0
+        max: 3
+      EPIC:
+        min: 0
+        max: 4
+      LEGENDARY:
+        min: 0
+        max: 5
+      MYTHIC:
+        min: 0
+        max: 6
+    aliens:
+      - name: common-alien-0
+        displayName: Лунный сборщик
+        description: Небольшой пришелец, привыкший работать на лунной поверхности
+        modelDisplay:
+          path: bedrock/alien/alien_common.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 10
+            - 1
+          size:
+            - 0.68
+            - 1.31
+            - 1.3
+          baseSize: 20
+        rarity: COMMON
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 1
+                max: 2
+            - type: percent
+              name: double-chance
+              value:
+                min: 0
+                max: 0.03
+            - type: percent
+              name: luck
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0
+                max: 0.05
+            - type: flat
+              name: sell-price
+              value:
+                min: 40
+                max: 60
+      - name: rare-alien-0
+        displayName: Кратерный добытчик
+        description: Крепкий пришелец, исследующий глубокие кратеры
+        modelDisplay:
+          path: bedrock/alien/alien_rare.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 3
+            - 25
+            - 1
+          size:
+            - 0.57
+            - 2.9
+            - 3.77
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 2
+                max: 3
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.03
+                max: 0.08
+            - type: percent
+              name: luck
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.05
+                max: 0.12
+            - type: flat
+              name: sell-price
+              value:
+                min: 120
+                max: 180
+      - name: epic-alien-0
+        displayName: Марсианский инженер
+        description: Изобретательный пришелец с набором марсианских инструментов
+        modelDisplay:
+          path: bedrock/alien/alien_epic.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.84
+            - 1.78
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 4
+                max: 6
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.08
+                max: 0.15
+            - type: percent
+              name: luck
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.12
+                max: 0.22
+            - type: flat
+              name: sell-price
+              value:
+                min: 400
+                max: 650
+      - name: legendary-alien-0
+        displayName: Орбитальный архонт
+        description: Древний пришелец, наблюдающий за орбитальными потоками
+        modelDisplay:
+          path: bedrock/alien/alien_legendary.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.32
+            - 2.93
+            - 2.08
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 8
+                max: 12
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.15
+                max: 0.25
+            - type: percent
+              name: luck
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.22
+                max: 0.38
+            - type: flat
+              name: sell-price
+              value:
+                min: 1200
+                max: 1900
+      - name: mythic-alien-0
+        displayName: Ксено-квант
+        description: Пришелец, управляющий нестабильной квантовой энергией
+        modelDisplay:
+          path: bedrock/alien/alien_mythic.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.98
+            - 1.24
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 14
+                max: 20
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.25
+                max: 0.38
+            - type: percent
+              name: luck
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.38
+                max: 0.6
+            - type: flat
+              name: sell-price
+              value:
+                min: 3200
+                max: 5000
+      - name: common-alien-1
+        displayName: Балерина Капучина
+        description: Брейнрот-балерина с планеты странных существ
+        modelDisplay:
+          path: bedrock/alien/brainrot_ballerina_capuchina.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 0
+            - 20
+            - 0
+          size:
+            - 1.53
+            - 2
+            - 1.26
+          baseSize: 40
+        rarity: COMMON
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 1
+                max: 2
+            - type: percent
+              name: double-chance
+              value:
+                min: 0
+                max: 0.03
+            - type: percent
+              name: luck
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0
+                max: 0.05
+            - type: flat
+              name: sell-price
+              value:
+                min: 40
+                max: 60
+      - name: rare-alien-1
+        displayName: Брр Брр Патапим
+        description: Лесной брейнрот с необычным характером
+        modelDisplay:
+          path: bedrock/alien/brainrot_brr_brr_patapim.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 3
+            - 25
+            - 1
+          size:
+            - 1.25
+            - 2
+            - 1.25
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 2
+                max: 3
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.03
+                max: 0.08
+            - type: percent
+              name: luck
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.05
+                max: 0.12
+            - type: flat
+              name: sell-price
+              value:
+                min: 120
+                max: 180
+      - name: epic-alien-1
+        displayName: Шимпанзини Бананини
+        description: Брейнрот, объединивший черты шимпанзе и банана
+        modelDisplay:
+          path: bedrock/alien/brainrot_chimpanzini_bananini.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.5
+            - 1.74
+            - 1.25
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 4
+                max: 6
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.08
+                max: 0.15
+            - type: percent
+              name: luck
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.12
+                max: 0.22
+            - type: flat
+              name: sell-price
+              value:
+                min: 400
+                max: 650
+      - name: legendary-alien-1
+        displayName: Бомбардиро Крокодило
+        description: Летающий брейнрот-крокодил с корпусом бомбардировщика
+        modelDisplay:
+          path: bedrock/alien/brainrot_bombardino_cocodrilo.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.63
+            - 1.02
+            - 1.89
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 8
+                max: 12
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.15
+                max: 0.25
+            - type: percent
+              name: luck
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.22
+                max: 0.38
+            - type: flat
+              name: sell-price
+              value:
+                min: 1200
+                max: 1900
+      - name: mythic-alien-1
+        displayName: Тралалеро Тралала
+        description: Брейнрот-акула в ярких кроссовках
+        modelDisplay:
+          path: bedrock/alien/brainrot_tralalero_tralala.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1
+            - 1.06
+            - 1.27
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 14
+                max: 20
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.25
+                max: 0.38
+            - type: percent
+              name: luck
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.38
+                max: 0.6
+            - type: flat
+              name: sell-price
+              value:
+                min: 3200
+                max: 5000
+      - name: common-alien-2
+        displayName: SCP-173
+        description: Каменная скульптура, двигающаяся, когда на неё никто не смотрит
+        modelDisplay:
+          path: bedrock/alien/scp-173.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 0
+            - 20
+            - 0
+          size:
+            - 1.42
+            - 2.13
+            - 0.5
+          baseSize: 40
+        rarity: COMMON
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 1
+                max: 2
+            - type: percent
+              name: double-chance
+              value:
+                min: 0
+                max: 0.03
+            - type: percent
+              name: luck
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0
+                max: 0.05
+            - type: flat
+              name: sell-price
+              value:
+                min: 40
+                max: 60
+      - name: rare-alien-2
+        displayName: SCP-049
+        description: Чумной доктор, стремящийся исцелить окружающих от неизвестной
+          болезни
+        modelDisplay:
+          path: bedrock/alien/scp-049.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 3
+            - 25
+            - 1
+          size:
+            - 1
+            - 2.25
+            - 0.87
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 2
+                max: 3
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.03
+                max: 0.08
+            - type: percent
+              name: luck
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.05
+                max: 0.12
+            - type: flat
+              name: sell-price
+              value:
+                min: 120
+                max: 180
+      - name: epic-alien-2
+        displayName: SCP-096
+        description: Застенчивое существо, впадающее в ярость при виде собственного
+          лица
+        modelDisplay:
+          path: bedrock/alien/scp-096.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.41
+            - 2.98
+            - 0.55
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 4
+                max: 6
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.08
+                max: 0.15
+            - type: percent
+              name: luck
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.12
+                max: 0.22
+            - type: flat
+              name: sell-price
+              value:
+                min: 400
+                max: 650
+      - name: legendary-alien-2
+        displayName: SCP-106
+        description: Древний старик, проходящий сквозь стены и оставляющий следы разложения
+        modelDisplay:
+          path: bedrock/alien/scp-106.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1
+            - 2
+            - 0.52
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 8
+                max: 12
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.15
+                max: 0.25
+            - type: percent
+              name: luck
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.22
+                max: 0.38
+            - type: flat
+              name: sell-price
+              value:
+                min: 1200
+                max: 1900
+      - name: mythic-alien-2
+        displayName: SCP-939
+        description: Хищное существо, подражающее человеческим голосам для заманивания
+          добычи
+        modelDisplay:
+          path: bedrock/alien/scp-939.model
+          texturePath: texture
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.13
+            - 2.22
+            - 3.13
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 14
+                max: 20
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.25
+                max: 0.38
+            - type: percent
+              name: luck
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.38
+                max: 0.6
+            - type: flat
+              name: sell-price
+              value:
+                min: 3200
+                max: 5000
+      - name: common-alien-3
+        displayName: Лунный сборщик
+        description: Небольшой пришелец, привыкший работать на лунной поверхности
+        modelDisplay:
+          path: bedrock/alien/alien_common.model
+          texturePath: texture_4
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 10
+            - 1
+          size:
+            - 0.68
+            - 1.31
+            - 1.3
+          baseSize: 20
+        rarity: COMMON
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 1
+                max: 2
+            - type: percent
+              name: double-chance
+              value:
+                min: 0
+                max: 0.03
+            - type: percent
+              name: luck
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0
+                max: 0.05
+            - type: flat
+              name: sell-price
+              value:
+                min: 40
+                max: 60
+      - name: rare-alien-3
+        displayName: Кратерный добытчик
+        description: Крепкий пришелец, исследующий глубокие кратеры
+        modelDisplay:
+          path: bedrock/alien/alien_rare.model
+          texturePath: texture_4
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 3
+            - 25
+            - 1
+          size:
+            - 0.57
+            - 2.9
+            - 3.77
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 2
+                max: 3
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.03
+                max: 0.08
+            - type: percent
+              name: luck
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.05
+                max: 0.12
+            - type: flat
+              name: sell-price
+              value:
+                min: 120
+                max: 180
+      - name: epic-alien-3
+        displayName: Марсианский инженер
+        description: Изобретательный пришелец с набором марсианских инструментов
+        modelDisplay:
+          path: bedrock/alien/alien_epic.model
+          texturePath: texture_4
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.84
+            - 1.78
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 4
+                max: 6
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.08
+                max: 0.15
+            - type: percent
+              name: luck
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.12
+                max: 0.22
+            - type: flat
+              name: sell-price
+              value:
+                min: 400
+                max: 650
+      - name: legendary-alien-3
+        displayName: Орбитальный архонт
+        description: Древний пришелец, наблюдающий за орбитальными потоками
+        modelDisplay:
+          path: bedrock/alien/alien_legendary.model
+          texturePath: texture_4
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.32
+            - 2.93
+            - 2.08
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 8
+                max: 12
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.15
+                max: 0.25
+            - type: percent
+              name: luck
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.22
+                max: 0.38
+            - type: flat
+              name: sell-price
+              value:
+                min: 1200
+                max: 1900
+      - name: mythic-alien-3
+        displayName: Ксено-квант
+        description: Пришелец, управляющий нестабильной квантовой энергией
+        modelDisplay:
+          path: bedrock/alien/alien_mythic.model
+          texturePath: texture_4
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.98
+            - 1.24
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 14
+                max: 20
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.25
+                max: 0.38
+            - type: percent
+              name: luck
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.38
+                max: 0.6
+            - type: flat
+              name: sell-price
+              value:
+                min: 3200
+                max: 5000
+      - name: common-alien-4
+        displayName: Лунный сборщик
+        description: Небольшой пришелец, привыкший работать на лунной поверхности
+        modelDisplay:
+          path: bedrock/alien/alien_common.model
+          texturePath: texture_5
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 10
+            - 1
+          size:
+            - 0.68
+            - 1.31
+            - 1.3
+          baseSize: 20
+        rarity: COMMON
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 1
+                max: 2
+            - type: percent
+              name: double-chance
+              value:
+                min: 0
+                max: 0.03
+            - type: percent
+              name: luck
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0
+                max: 0.05
+            - type: flat
+              name: sell-price
+              value:
+                min: 40
+                max: 60
+      - name: rare-alien-4
+        displayName: Кратерный добытчик
+        description: Крепкий пришелец, исследующий глубокие кратеры
+        modelDisplay:
+          path: bedrock/alien/alien_rare.model
+          texturePath: texture_5
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 3
+            - 25
+            - 1
+          size:
+            - 0.57
+            - 2.9
+            - 3.77
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 2
+                max: 3
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.03
+                max: 0.08
+            - type: percent
+              name: luck
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.05
+                max: 0.12
+            - type: flat
+              name: sell-price
+              value:
+                min: 120
+                max: 180
+      - name: epic-alien-4
+        displayName: Марсианский инженер
+        description: Изобретательный пришелец с набором марсианских инструментов
+        modelDisplay:
+          path: bedrock/alien/alien_epic.model
+          texturePath: texture_5
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.84
+            - 1.78
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 4
+                max: 6
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.08
+                max: 0.15
+            - type: percent
+              name: luck
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.12
+                max: 0.22
+            - type: flat
+              name: sell-price
+              value:
+                min: 400
+                max: 650
+      - name: legendary-alien-4
+        displayName: Орбитальный архонт
+        description: Древний пришелец, наблюдающий за орбитальными потоками
+        modelDisplay:
+          path: bedrock/alien/alien_legendary.model
+          texturePath: texture_5
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.32
+            - 2.93
+            - 2.08
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 8
+                max: 12
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.15
+                max: 0.25
+            - type: percent
+              name: luck
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.22
+                max: 0.38
+            - type: flat
+              name: sell-price
+              value:
+                min: 1200
+                max: 1900
+      - name: mythic-alien-4
+        displayName: Ксено-квант
+        description: Пришелец, управляющий нестабильной квантовой энергией
+        modelDisplay:
+          path: bedrock/alien/alien_mythic.model
+          texturePath: texture_5
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.98
+            - 1.24
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 14
+                max: 20
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.25
+                max: 0.38
+            - type: percent
+              name: luck
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.38
+                max: 0.6
+            - type: flat
+              name: sell-price
+              value:
+                min: 3200
+                max: 5000
+      - name: common-alien-5
+        displayName: Лунный сборщик
+        description: Небольшой пришелец, привыкший работать на лунной поверхности
+        modelDisplay:
+          path: bedrock/alien/alien_common.model
+          texturePath: texture_6
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 10
+            - 1
+          size:
+            - 0.68
+            - 1.31
+            - 1.3
+          baseSize: 20
+        rarity: COMMON
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 1
+                max: 2
+            - type: percent
+              name: double-chance
+              value:
+                min: 0
+                max: 0.03
+            - type: percent
+              name: luck
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0
+                max: 0.05
+            - type: flat
+              name: sell-price
+              value:
+                min: 40
+                max: 60
+      - name: rare-alien-5
+        displayName: Кратерный добытчик
+        description: Крепкий пришелец, исследующий глубокие кратеры
+        modelDisplay:
+          path: bedrock/alien/alien_rare.model
+          texturePath: texture_6
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 3
+            - 25
+            - 1
+          size:
+            - 0.57
+            - 2.9
+            - 3.77
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 2
+                max: 3
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.03
+                max: 0.08
+            - type: percent
+              name: luck
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.05
+                max: 0.12
+            - type: flat
+              name: sell-price
+              value:
+                min: 120
+                max: 180
+      - name: epic-alien-5
+        displayName: Марсианский инженер
+        description: Изобретательный пришелец с набором марсианских инструментов
+        modelDisplay:
+          path: bedrock/alien/alien_epic.model
+          texturePath: texture_6
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.84
+            - 1.78
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 4
+                max: 6
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.08
+                max: 0.15
+            - type: percent
+              name: luck
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.12
+                max: 0.22
+            - type: flat
+              name: sell-price
+              value:
+                min: 400
+                max: 650
+      - name: legendary-alien-5
+        displayName: Орбитальный архонт
+        description: Древний пришелец, наблюдающий за орбитальными потоками
+        modelDisplay:
+          path: bedrock/alien/alien_legendary.model
+          texturePath: texture_6
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.32
+            - 2.93
+            - 2.08
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 8
+                max: 12
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.15
+                max: 0.25
+            - type: percent
+              name: luck
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.22
+                max: 0.38
+            - type: flat
+              name: sell-price
+              value:
+                min: 1200
+                max: 1900
+      - name: mythic-alien-5
+        displayName: Ксено-квант
+        description: Пришелец, управляющий нестабильной квантовой энергией
+        modelDisplay:
+          path: bedrock/alien/alien_mythic.model
+          texturePath: texture_6
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.98
+            - 1.24
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 14
+                max: 20
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.25
+                max: 0.38
+            - type: percent
+              name: luck
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.38
+                max: 0.6
+            - type: flat
+              name: sell-price
+              value:
+                min: 3200
+                max: 5000
+      - name: common-alien-6
+        displayName: Лунный сборщик
+        description: Небольшой пришелец, привыкший работать на лунной поверхности
+        modelDisplay:
+          path: bedrock/alien/alien_common.model
+          texturePath: texture_7
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 10
+            - 1
+          size:
+            - 0.68
+            - 1.31
+            - 1.3
+          baseSize: 20
+        rarity: COMMON
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 1
+                max: 2
+            - type: percent
+              name: double-chance
+              value:
+                min: 0
+                max: 0.03
+            - type: percent
+              name: luck
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0
+                max: 0.05
+            - type: flat
+              name: sell-price
+              value:
+                min: 40
+                max: 60
+      - name: rare-alien-6
+        displayName: Кратерный добытчик
+        description: Крепкий пришелец, исследующий глубокие кратеры
+        modelDisplay:
+          path: bedrock/alien/alien_rare.model
+          texturePath: texture_7
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 3
+            - 25
+            - 1
+          size:
+            - 0.57
+            - 2.9
+            - 3.77
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 2
+                max: 3
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.03
+                max: 0.08
+            - type: percent
+              name: luck
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.05
+                max: 0.12
+            - type: flat
+              name: sell-price
+              value:
+                min: 120
+                max: 180
+      - name: epic-alien-6
+        displayName: Марсианский инженер
+        description: Изобретательный пришелец с набором марсианских инструментов
+        modelDisplay:
+          path: bedrock/alien/alien_epic.model
+          texturePath: texture_7
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.84
+            - 1.78
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 4
+                max: 6
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.08
+                max: 0.15
+            - type: percent
+              name: luck
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.12
+                max: 0.22
+            - type: flat
+              name: sell-price
+              value:
+                min: 400
+                max: 650
+      - name: legendary-alien-6
+        displayName: Орбитальный архонт
+        description: Древний пришелец, наблюдающий за орбитальными потоками
+        modelDisplay:
+          path: bedrock/alien/alien_legendary.model
+          texturePath: texture_7
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.32
+            - 2.93
+            - 2.08
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 8
+                max: 12
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.15
+                max: 0.25
+            - type: percent
+              name: luck
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.22
+                max: 0.38
+            - type: flat
+              name: sell-price
+              value:
+                min: 1200
+                max: 1900
+      - name: mythic-alien-6
+        displayName: Ксено-квант
+        description: Пришелец, управляющий нестабильной квантовой энергией
+        modelDisplay:
+          path: bedrock/alien/alien_mythic.model
+          texturePath: texture_7
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.98
+            - 1.24
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 14
+                max: 20
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.25
+                max: 0.38
+            - type: percent
+              name: luck
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.38
+                max: 0.6
+            - type: flat
+              name: sell-price
+              value:
+                min: 3200
+                max: 5000
+      - name: common-alien-7
+        displayName: Лунный сборщик
+        description: Небольшой пришелец, привыкший работать на лунной поверхности
+        modelDisplay:
+          path: bedrock/alien/alien_common.model
+          texturePath: texture_8
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 10
+            - 1
+          size:
+            - 0.68
+            - 1.31
+            - 1.3
+          baseSize: 20
+        rarity: COMMON
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 1
+                max: 2
+            - type: percent
+              name: double-chance
+              value:
+                min: 0
+                max: 0.03
+            - type: percent
+              name: luck
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0
+                max: 0.05
+            - type: flat
+              name: sell-price
+              value:
+                min: 40
+                max: 60
+      - name: rare-alien-7
+        displayName: Кратерный добытчик
+        description: Крепкий пришелец, исследующий глубокие кратеры
+        modelDisplay:
+          path: bedrock/alien/alien_rare.model
+          texturePath: texture_8
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - 3
+            - 25
+            - 1
+          size:
+            - 0.57
+            - 2.9
+            - 3.77
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 2
+                max: 3
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.03
+                max: 0.08
+            - type: percent
+              name: luck
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.05
+                max: 0.12
+            - type: flat
+              name: sell-price
+              value:
+                min: 120
+                max: 180
+      - name: epic-alien-7
+        displayName: Марсианский инженер
+        description: Изобретательный пришелец с набором марсианских инструментов
+        modelDisplay:
+          path: bedrock/alien/alien_epic.model
+          texturePath: texture_8
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.84
+            - 1.78
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 4
+                max: 6
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.08
+                max: 0.15
+            - type: percent
+              name: luck
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.12
+                max: 0.22
+            - type: flat
+              name: sell-price
+              value:
+                min: 400
+                max: 650
+      - name: legendary-alien-7
+        displayName: Орбитальный архонт
+        description: Древний пришелец, наблюдающий за орбитальными потоками
+        modelDisplay:
+          path: bedrock/alien/alien_legendary.model
+          texturePath: texture_8
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 1.32
+            - 2.93
+            - 2.08
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 8
+                max: 12
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.15
+                max: 0.25
+            - type: percent
+              name: luck
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.22
+                max: 0.38
+            - type: flat
+              name: sell-price
+              value:
+                min: 1200
+                max: 1900
+      - name: mythic-alien-7
+        displayName: Ксено-квант
+        description: Пришелец, управляющий нестабильной квантовой энергией
+        modelDisplay:
+          path: bedrock/alien/alien_mythic.model
+          texturePath: texture_8
+          rotation:
+            - 0
+            - -135
+            - 0
+          pos:
+            - -1.25
+            - 25
+            - 1
+          size:
+            - 0.89
+            - 2.98
+            - 1.24
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 111
+        stats:
+          count:
+            min: 5
+            max: 5
+          stats:
+            - type: flat
+              name: production-amount
+              value:
+                min: 14
+                max: 20
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.25
+                max: 0.38
+            - type: percent
+              name: luck
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: income-multiplier
+              value:
+                min: 0.38
+                max: 0.6
+            - type: flat
+              name: sell-price
+              value:
+                min: 3200
+                max: 5000
+    evolution-cleanser:
+      name: evolution-cleanser
+      displayName: Очиститель эволюции
+      description: 'Предмет для удаления выбранной эволюции пришельца
+
+        Расходуется при использовании'
+      textureDisplay:
+        path: ${simulator.donate.displays.evolution-cleanser.path}
+    evolution-selector:
+      name: evolution-selector
+      displayName: Выборщик эволюции
+      description: 'Предмет для выбора эволюции пришельца вместо случайной
+
+        Расходуется при использовании вместе с эволитом'
+      textureDisplay:
+        path: ${simulator.donate.displays.evolution-selector.path}
+    evolutionCleansers:
+      - ${simulator.alien.evolution-cleanser}
+    evolutionSelectors:
+      - ${simulator.alien.evolution-selector}

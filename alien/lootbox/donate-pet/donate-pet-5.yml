@@ -1,0 +1,47 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: loot-box-donate-pet5
+        location: t-donate-pet5
+        text: ${simulator.lootBox.pet.text}
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: donate-pet5
+        itemDisplay: ${simulator.lootBox.donatePet.itemDisplay}
+        location: lb-donate-pet5
+        textKey: loot-box-donate-pet5
+        currency: donate
+        price:
+          '1': 219
+          '3': 657
+          '5': 1095
+        rewards:
+          - gameObjectId: maintenance-blob
+            probability: 0.1
+          - gameObjectId: bronze-bot
+            probability: 0.1
+          - gameObjectId: service-terminal
+            probability: 0.1
+          - gameObjectId: cargo-drone
+            probability: 0.1
+          - gameObjectId: monitor-drone
+            probability: 0.1
+          - gameObjectId: tv-unit
+            probability: 0.1
+          - gameObjectId: reactor-monitor
+            probability: 0.1
+          - gameObjectId: magenta-drone
+            probability: 0.08
+          - gameObjectId: security-automaton
+            probability: 0.08
+          - gameObjectId: armored-automaton
+            probability: 0.06
+          - gameObjectId: golden-cyclops
+            probability: 0.05
+          - gameObjectId: berserker-chassis
+            probability: 0.03
+        settings:
+          title: ${simulator.lootBox.pet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          options: ${simulator.lootBox.settings.options}

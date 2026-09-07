@@ -1,0 +1,47 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: loot-box-pet3
+        location: t-pet3
+        text: ${simulator.lootBox.pet.text}
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: pet3
+        itemDisplay: ${simulator.lootBox.pet.itemDisplay}
+        location: lb-pet3
+        textKey: loot-box-pet3
+        currency: money
+        price:
+          '1': 1000
+          '3': 3000
+          '5': 5000
+        rewards:
+          - gameObjectId: frost-penguin
+            probability: 0.15
+          - gameObjectId: frost-sprite
+            probability: 0.15
+          - gameObjectId: snowcap-pebble
+            probability: 0.15
+          - gameObjectId: polar-owl
+            probability: 0.15
+          - gameObjectId: snow-specter
+            probability: 0.08
+          - gameObjectId: frost-panda
+            probability: 0.08
+          - gameObjectId: black-ice-shade
+            probability: 0.08
+          - gameObjectId: ice-ogre
+            probability: 0.05
+          - gameObjectId: frosthorn
+            probability: 0.05
+          - gameObjectId: glacier-elemental
+            probability: 0.03
+          - gameObjectId: cryo-core
+            probability: 0.02
+          - gameObjectId: aurora-star
+            probability: 0.01
+        settings:
+          title: ${simulator.lootBox.pet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          options: ${simulator.lootBox.settings.options}

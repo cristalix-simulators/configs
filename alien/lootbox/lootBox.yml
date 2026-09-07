@@ -1,0 +1,63 @@
+simulator:
+  lootBox:
+    settings:
+      enableBan: true
+      options:
+        - type: speed-roll
+          id: loot-box-default-open
+          speed: DEFAULT
+        - type: speed-roll
+          id: loot-box-fast-open
+          modalType: DONATE
+          speed: FAST
+        - type: speed-roll
+          id: loot-box-auto-open
+          modalType: DONATE
+          speed: AUTO
+        - type: multiple-open
+          id: loot-box-x1-open
+          count: 1
+        - type: multiple-open
+          id: loot-box-x3-open
+          modalType: ERROR
+          unavailableText: '§cОткрытие трёх кейсов разблокируется после выполнения
+            специального задания! #TODO: add more information about this quest'
+          count: 3
+        - type: multiple-open
+          id: loot-box-x5-open
+          modalType: DONATE
+          count: 5
+      rollSpeeds:
+        - DEFAULT
+        - FAST
+        - AUTO
+      counts:
+        - 1
+        - 3
+        - 5
+    pet:
+      text: 'Кейс с питомцами
+
+        %price%'
+      title: Питомцы
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: chest_aura
+    donatePet:
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: chest_dpet
+    aura:
+      text: 'Кейс с аурами
+
+        %price%'
+      title: Ауры
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: chest_pet

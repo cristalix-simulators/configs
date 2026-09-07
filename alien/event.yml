@@ -1,0 +1,166 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: event-text-0
+        location: event-text-0
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+      - key: event-text-1
+        location: event-text-1
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+      - key: event-text-2
+        location: event-text-2
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+      - key: event-text-3
+        location: event-text-3
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+      - key: event-text-4
+        location: event-text-4
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+      - key: event-text-5
+        location: event-text-5
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+      - key: event-text-6
+        location: event-text-6
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+      - key: event-text-7
+        location: event-text-7
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+      - key: event-text-8
+        location: event-text-8
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+simulator:
+  event:
+    events:
+      - type: meteor-shower
+        id: meteor-shower
+        displayName: Метеоритный дождь
+        description: Добывайте особые кристаллы на метеоритной локации и набирайте
+          очки, чтобы занять место в общем рейтинге
+        duration: PT15M
+        minPlayers: 1
+        maxPlayers: 16
+        previewTexture: ${simulator.storage}/alien/event/meteor-shower.png
+        time:
+          - 01:00
+          - 07:00
+          - '13:00'
+          - '19:00'
+        titleItemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: event-meteor-shower
+        tags:
+          -  Глобальное
+          -  Добыча
+          -  Соревнование
+      - type: galactic-boss
+        id: galactic-boss
+        displayName: Галактический босс
+        description: Совместно атакуйте огромного босса-гидру с помощью лазертагов
+          и набирайте очки за нанесённый урон
+        duration: PT15M
+        minPlayers: 1
+        maxPlayers: 16
+        previewTexture: ${simulator.storage}/alien/event/galactic-boss.png
+        time:
+          - 02:30
+          - 08:30
+          - '14:30'
+          - '20:30'
+        titleItemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: event-galactic-boss
+        tags:
+          -  Глобальное
+          -  Кооператив
+          -  Босс
+      - type: egg-rescue
+        id: egg-rescue
+        displayName: Спасение яиц
+        description: Собирайте яйца пришельцев у разбившихся кораблей и по одному
+          доставляйте их в аварийные инкубаторы
+        duration: PT15M
+        minPlayers: 1
+        maxPlayers: 16
+        previewTexture: ${simulator.storage}/alien/event/egg-rescue.png
+        time:
+          - 05:30
+          - '11:30'
+          - '17:30'
+          - '23:30'
+        titleItemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: event-egg-rescue
+        tags:
+          -  Глобальное
+          -  Доставка
+          -  Соревнование
+      - type: star-expedition
+        id: star-expedition
+        displayName: Звёздная экспедиция
+        description: Уничтожайте пришельцев, появляющихся из упавших кораблей на секретной
+          локации, и набирайте очки для общего рейтинга
+        duration: PT15M
+        minPlayers: 1
+        maxPlayers: 16
+        previewTexture: ${simulator.storage}/alien/event/star-expedition.png
+        time:
+          - 04:00
+          - '10:00'
+          - '16:00'
+          - '22:00'
+        titleItemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: event-star-expedition
+        tags:
+          -  Глобальное
+          -  Сражение
+          -  Соревнование

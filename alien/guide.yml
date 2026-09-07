@@ -1,0 +1,187 @@
+wada:
+  npc:
+    npcs:
+      - location: guide-0-npc0
+        key: guide-0
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-1-npc0
+        key: guide-1
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-2-npc0
+        key: guide-2
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-3-npc0
+        key: guide-3
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-4-npc0
+        key: guide-4
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-5-npc0
+        key: guide-5
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-6-npc0
+        key: guide-6
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-7-npc0
+        key: guide-7
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-8-npc0
+        key: guide-8
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-9-npc0
+        key: guide-9
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-10-npc0
+        key: guide-10
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+      - location: guide-11-npc0
+        key: guide-11
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: '¨4ccfb0Женек
+
+          §9<Гид>'
+        metadata:
+          worldEntity: guide-npc
+simulator:
+  guide:
+    stages:
+      - id: buy-egg
+        displayName: Первое знакомство
+        requirements:
+          - type: talk-with-npc
+            npcKey: guide-1
+            vanillaDialog:
+              speakerName: test
+              speakerColor: RED
+              charsPerSecond: 10
+              playSound: true
+              pages:
+                - '123'
+                - '456'
+                - '789'
+              answers:
+                - text: '1'
+                - text: '2'
+            showPathArrow: true
+            showMarker: true
+          - type: buy-shop-product
+            id: buy-egg
+            shopName: egg-shop-0
+            productId: base-egg-0
+            quantity: 1
+      - id: grow-alien
+        displayName: Детский сад
+        requirements:
+          - type: grow-alien
+            quantity: 1
+      - id: merge-alien
+        displayName: Свадьба
+        requirements:
+          - type: merge-alien
+            quantity: 1
+      - id: ore-mine
+        displayName: Работа, работа...
+        requirements:
+          - type: buy-shop-product
+            id: buy-pickaxe
+            shopName: pickaxe-shop
+            productId: default-pickaxe
+            quantity: 1
+          - type: mine-ore
+            id: mine-ore
+            quantity: 10
+          - type: recycle-ore
+            id: recycle-ore
+            quantity: 15
+      - id: alien-evolution
+        displayName: Эволюция!
+        requirements:
+          - type: apply-evolite
+            id: apply-evolite
+            quantity: 5
+      - id: loot-box
+        displayName: Лудомания?
+        requirements:
+          - type: open-loot-box
+            id: open-loot-box
+            lootBoxId: pet0
+            count: 3

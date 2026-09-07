@@ -1,0 +1,82 @@
+simulator:
+  event:
+    eggRescue:
+      wada:
+        zone:
+          zones:
+            - location: egg-input
+              size: 4
+              height: 3
+              color: GREEN
+              metadata:
+                eggInput: true
+      egg:
+        eggs:
+          - id: common_egg
+            points: 10
+            probability: 0.6
+            respawnInterval: PT30S
+            modelDisplay:
+              path: bedrock/egg/egg1.model
+              texturePath: texture1
+              baseSize: 10
+              pos:
+                - -2.5
+                - 7
+                - 1
+            itemStack:
+              material: CLAY_BALL
+              amount: 1
+              displayName: Обычное яйцо
+              lore:
+                - Обычное яйцо. Даёт 10 поинтов
+              nbt:
+                bedrockModel: bedrock/egg/egg1.model
+                texture: texture1
+          - id: rare_egg
+            points: 50
+            probability: 0.3
+            respawnInterval: PT1M
+            modelDisplay:
+              path: bedrock/egg/egg1.model
+              texturePath: texture2
+              baseSize: 10
+              pos:
+                - -2.5
+                - 7
+                - 1
+            itemStack:
+              material: CLAY_BALL
+              amount: 1
+              displayName: Редкое яйцо
+              lore:
+                - Редкое яйцо. Даёт 50 поинтов
+              nbt:
+                bedrockModel: bedrock/egg/egg1.model
+                texture: texture2
+          - id: legendary_egg
+            points: 100
+            probability: 0.1
+            respawnInterval: PT2M
+            modelDisplay:
+              path: bedrock/egg/egg2.model
+              texturePath: texture1
+              baseSize: 10
+              pos:
+                - -2.5
+                - 7
+                - 1
+            itemStack:
+              material: CLAY_BALL
+              amount: 1
+              displayName: Легендарное яйцо
+              lore:
+                - Легендарное яйцо. Даёт 100 поинтов
+                - Очень редкое!
+              nbt:
+                bedrockModel: bedrock/egg/egg2.model
+                texture: texture1
+              enchantments:
+                - name: DURABILITY
+                  level: 1
+                  force: true

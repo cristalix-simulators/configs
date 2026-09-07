@@ -1,0 +1,1626 @@
+wada:
+  addons:
+    donateMenu:
+      settings:
+        backgroundImage: simulator:textures/donate/donate_theme.png
+        allItemsCategory: true
+        currencies:
+          - key: donate
+            emoji: 
+            tooltip: Донат-валюта
+        categories:
+          - name: Шахта
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.ufo.1}
+                display: ${simulator.donate.displays.ufo}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fСобирает руду в шахте
+
+                  §d• §fВмещает до §56§f единиц руды
+
+                  §d• §fИспользует эффекты купленной кирки, включая добычу в области
+                  §53x3§f
+
+                  §d• §fОтвозит её в переработчик
+
+                  §d• §fРаботает автоматически
+
+
+                  §c• Действует только до конца текущего сезона'
+                name: НЛО
+                key: ufo
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.automation}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.donate-pickaxe.1}
+                display: ${simulator.donate.displays.donate-pickaxe}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fКопает быстрее обычной кирки
+
+                  §d• §fЛомает руду областью §53x3§f
+
+
+                  §c• Действует только до конца текущего сезона'
+                name: Квантовая кирка
+                key: donate-pickaxe
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.popular}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.offline-recycler.1}
+                display: ${simulator.donate.displays.offline-recycler}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.offline-recycler.description}
+                name: ${simulator.perk.offline-recycler.displayName}
+                key: ${simulator.perk.offline-recycler.name}
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.offline}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.mineral-doubler.1}
+                display: ${simulator.donate.displays.mineral-doubler}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.mineral-doubler.description}
+                name: ${simulator.perk.mineral-doubler.displayName}
+                key: ${simulator.perk.mineral-doubler.name}
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.value}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.ore-refresh-charge.1}
+                      '5': ${simulator.donate.prices.ore-refresh-charge.5}
+                      '10': ${simulator.donate.prices.ore-refresh-charge.10}
+                display: ${simulator.donate.displays.ore-refresh-charge}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМгновенно восстанавливает всю добытую руду в шахте
+
+                  §d• §fРаботает на всех шахтах'
+                name: Восстановление шахты
+                key: ore-refresh-charge
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.mineral-box.1}
+                      '5': ${simulator.donate.prices.mineral-box.5}
+                      '10': ${simulator.donate.prices.mineral-box.10}
+                display: ${simulator.donate.displays.mineral-box}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fСодержит §520§f минералов
+
+                  §d• §fВиды получаемых минералов выбираются случайно'
+                name: Ящик минералов
+                key: mineral-box
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.remote-location-access.1}
+                display: ${simulator.donate.displays.remote-location-access}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.remote-location-access.description}
+                name: ${simulator.perk.remote-location-access.displayName}
+                key: ${simulator.perk.remote-location-access.name}
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.remote-access}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.alien-scanner.1}
+                display: ${simulator.donate.displays.alien-scanner}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.alien-scanner.description}
+                name: ${simulator.perk.alien-scanner.displayName}
+                key: ${simulator.perk.alien-scanner.name}
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.alien-management}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.miner-pack.1}
+                display: ${simulator.donate.displays.miner-pack}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§fВключает в себя:
+
+
+                  §d• §fКвантовая кирка с добычей в области §53x3§f §7— §f ${simulator.donate.prices.donate-pickaxe.1}
+
+                  §d• §fНЛО для автоматического сбора руды §7— §f ${simulator.donate.prices.ufo.1}
+
+                  §d• §fЛокальный бустер минералов §7— §f ${simulator.donate.prices.local-mineral-booster.1}
+
+                  §d• §fУдвоитель минералов — §550%§f шанс получить §5х2§f минералов
+                  §7— §f ${simulator.donate.prices.mineral-doubler.1}'
+                name: Набор шахтёра
+                key: miner-pack
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.value}
+          - name: События
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.event-start-meteor-shower.1}
+                display: ${simulator.donate.displays.event-start-meteor-shower}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fЗапускает глобальное событие для всех игроков
+
+                  §d• Задача: §fотправляйтесь на метеоритную локацию, добывайте особые
+                  кристаллы и получайте очки за добычу
+
+                  §d• Цель: §fнаберите как можно больше очков за §515 минут§f и займите
+                  место в общем рейтинге'
+                name: Метеоритный дождь
+                key: event-start-meteor-shower
+                rarityColor:
+                  - 255
+                  - 214
+                  - 92
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.event-start-galactic-boss.1}
+                display: ${simulator.donate.displays.event-start-galactic-boss}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fЗапускает глобальное событие для всех игроков
+
+                  §d• Задача: §fобъединитесь с другими игроками и атакуйте огромного
+                  босса-гидру с помощью лазертагов
+
+                  §d• Цель: §fнанесите как можно больше урона за §515 минут§f и получите
+                  очки за свой вклад в сражение'
+                name: Галактический босс
+                key: event-start-galactic-boss
+                rarityColor:
+                  - 255
+                  - 214
+                  - 92
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.event-start-egg-rescue.1}
+                display: ${simulator.donate.displays.event-start-egg-rescue}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fЗапускает глобальное событие для всех игроков
+
+                  §d• Задача: §fразыскивайте яйца пришельцев у разбившихся кораблей
+                  и переносите их по одному
+
+                  §d• Цель: §fдоставьте как можно больше найденных яиц в аварийные
+                  инкубаторы за §515 минут§f'
+                name: Спасение яиц
+                key: event-start-egg-rescue
+                rarityColor:
+                  - 255
+                  - 214
+                  - 92
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.event-start-star-expedition.1}
+                display: ${simulator.donate.displays.event-start-star-expedition}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fЗапускает глобальное событие для всех игроков
+
+                  §d• Задача: §fотправляйтесь на секретную локацию и уничтожайте пришельцев,
+                  появляющихся из упавших кораблей
+
+                  §d• Цель: §fнаберите как можно больше очков за §515 минут§f и поднимитесь
+                  в общем рейтинге'
+                name: Звёздная экспедиция
+                key: event-start-star-expedition
+                rarityColor:
+                  - 255
+                  - 214
+                  - 92
+                  - 255
+                tags: []
+          - name: Подписка
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.subscription-1d.1}
+                display: ${simulator.donate.displays.subscription-1d}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fВыделенный тег возле ника
+
+                  §d• §fВозможность сменить игровой реалм
+
+                  §d• §fБольше опыта за выполнение заданий боевого пропуска
+
+                  §d• §fПовышенный приоритет при входе на сервер и присоединении к
+                  событиям
+
+                  §d• §fГарантированно §53§f очка магазина за посещение события'
+                name: Alien Plus на §51 день§f
+                key: subscription-1d
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.subscription-7d.1}
+                display: ${simulator.donate.displays.subscription-7d}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fВыделенный тег возле ника
+
+                  §d• §fВозможность сменить игровой реалм
+
+                  §d• §fБольше опыта за выполнение заданий боевого пропуска
+
+                  §d• §fПовышенный приоритет при входе на сервер и присоединении к
+                  событиям
+
+                  §d• §fГарантированно §53§f очка магазина за посещение события'
+                name: Alien Plus на §57 дней§f
+                key: subscription-7d
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.popular}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.subscription-30d.1}
+                display: ${simulator.donate.displays.subscription-30d}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fВыделенный тег возле ника
+
+                  §d• §fВозможность сменить игровой реалм
+
+                  §d• §fБольше опыта за выполнение заданий боевого пропуска
+
+                  §d• §fПовышенный приоритет при входе на сервер и присоединении к
+                  событиям
+
+                  §d• §fГарантированно §53§f очка магазина за посещение события'
+                name: Alien Plus на §530 дней§f
+                key: subscription-30d
+                rarityColor:
+                  - 190
+                  - 86
+                  - 170
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.value}
+          - name: Бустеры
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.global-profit-booster.1}
+                      '5': ${simulator.donate.prices.global-profit-booster.5}
+                      '10': ${simulator.donate.prices.global-profit-booster.10}
+                display: ${simulator.donate.displays.global-profit-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель прибыли: §5х1,5§f
+
+                  §d• §fДействует на всех игроков сервера
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Глобальный бустер прибыли
+                key: global-profit-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.global-production-booster.1}
+                      '5': ${simulator.donate.prices.global-production-booster.5}
+                      '10': ${simulator.donate.prices.global-production-booster.10}
+                display: ${simulator.donate.displays.global-production-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель скорости производства: §5х1,5§f
+
+                  §d• §fДействует на всех игроков сервера
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Глобальный бустер производства
+                key: global-production-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.global-luck-booster.1}
+                      '5': ${simulator.donate.prices.global-luck-booster.5}
+                      '10': ${simulator.donate.prices.global-luck-booster.10}
+                display: ${simulator.donate.displays.global-luck-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель удачи: §5х1,5§f
+
+                  §d• §fДействует на всех игроков сервера
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Глобальный бустер удачи
+                key: global-luck-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.global-mineral-booster.1}
+                      '5': ${simulator.donate.prices.global-mineral-booster.5}
+                      '10': ${simulator.donate.prices.global-mineral-booster.10}
+                display: ${simulator.donate.displays.global-mineral-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель получаемых минералов: §5х1,5§f
+
+                  §d• §fДействует на всех игроков сервера
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Глобальный бустер минералов
+                key: global-mineral-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.global-ore-respawn-booster.1}
+                      '5': ${simulator.donate.prices.global-ore-respawn-booster.5}
+                      '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
+                display: ${simulator.donate.displays.global-ore-respawn-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель скорости появления руды: §5х1,5§f
+
+                  §d• §fДействует на всех игроков сервера
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Глобальный бустер минералов
+                key: global-ore-respawn-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.local-profit-booster.1}
+                      '5': ${simulator.donate.prices.local-profit-booster.5}
+                      '10': ${simulator.donate.prices.local-profit-booster.10}
+                display: ${simulator.donate.displays.local-profit-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель прибыли: §5х1,5§f
+
+                  §d• §fДействует только на вас
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Локальный бустер прибыли
+                key: local-profit-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.local-production-booster.1}
+                      '5': ${simulator.donate.prices.local-production-booster.5}
+                      '10': ${simulator.donate.prices.local-production-booster.10}
+                display: ${simulator.donate.displays.local-production-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель скорости производства: §5х1,5§f
+
+                  §d• §fДействует только на вас
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Локальный бустер производства
+                key: local-production-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.local-luck-booster.1}
+                      '5': ${simulator.donate.prices.local-luck-booster.5}
+                      '10': ${simulator.donate.prices.local-luck-booster.10}
+                display: ${simulator.donate.displays.local-luck-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель удачи: §5х1,5§f
+
+                  §d• §fДействует только на вас
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Локальный бустер удачи
+                key: local-luck-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.local-mineral-booster.1}
+                      '5': ${simulator.donate.prices.local-mineral-booster.5}
+                      '10': ${simulator.donate.prices.local-mineral-booster.10}
+                display: ${simulator.donate.displays.local-mineral-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель получаемых минералов: §5х1,5§f
+
+                  §d• §fДействует только на вас
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Локальный бустер минералов
+                key: local-mineral-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
+                      '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
+                      '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
+                display: ${simulator.donate.displays.local-ore-respawn-booster}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fМножитель скорости появления руды: §5х1,5§f
+
+                  §d• §fДействует только на вас
+
+                  §d• §fПродолжительность: §530 минут§f'
+                name: Локальный бустер минералов
+                key: local-ore-respawn-booster
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.global-booster-pack.1}
+                      '5': ${simulator.donate.prices.global-booster-pack.5}
+                      '10': ${simulator.donate.prices.global-booster-pack.10}
+                display: ${simulator.donate.displays.global-booster-pack}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§fВключает в себя:
+
+
+                  §d• §fБустер прибыли §7— §f ${simulator.donate.prices.global-profit-booster.1}
+
+                  §d• §fБустер производства §7— §f ${simulator.donate.prices.global-production-booster.1}
+
+                  §d• §fБустер удачи §7— §f ${simulator.donate.prices.global-luck-booster.1}
+
+                  §d• §fБустер минералов §7— §f ${simulator.donate.prices.global-mineral-booster.1}
+
+                  §d• §fБустер появления руды §7— §f ${simulator.donate.prices.global-ore-respawn-booster.1}
+
+
+                  §d• §fКаждый бустер даёт множитель §5х1,5§f к своему показателю
+
+                  §d• §fКаждый эффект действует §530 минут§f
+
+                  §d• §fБонусы распространяются на всех игроков сервера'
+                name: Набор глобальных бустеров
+                key: global-booster-pack
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.value}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.local-booster-pack.1}
+                      '5': ${simulator.donate.prices.local-booster-pack.5}
+                      '10': ${simulator.donate.prices.local-booster-pack.10}
+                display: ${simulator.donate.displays.local-booster-pack}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§fВключает в себя:
+
+
+                  §d• §fБустер прибыли §7— §f ${simulator.donate.prices.local-profit-booster.1}
+
+                  §d• §fБустер производства §7— §f ${simulator.donate.prices.local-production-booster.1}
+
+                  §d• §fБустер удачи §7— §f ${simulator.donate.prices.local-luck-booster.1}
+
+                  §d• §fБустер минералов §7— §f ${simulator.donate.prices.local-mineral-booster.1}
+
+                  §d• §fБустер появления руды §7— §f ${simulator.donate.prices.local-ore-respawn-booster.1}
+
+
+                  §d• §fКаждый бустер даёт множитель §5х1,5§f к своему показателю
+
+                  §d• §fКаждый эффект действует §530 минут§f
+
+                  §d• §fБонусы работают только для применившего игрока'
+                name: Набор локальных бустеров
+                key: local-booster-pack
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.value}
+          - name: Питомцы
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.pet-slot-1.1}
+                display: ${simulator.donate.displays.pet-slot-1}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fОткрывает первый дополнительный активный слот
+
+                  §d• §fПозволяет одновременно использовать ещё одного питомца
+
+
+                  §c• Действует только до конца текущего сезона'
+                name: Слот питомца I
+                key: pet-slot-1
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.pet-slot-2.1}
+                display: ${simulator.donate.displays.pet-slot-2}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fОткрывает второй дополнительный активный слот
+
+                  §d• §fПозволяет одновременно использовать ещё одного питомца
+
+
+                  §c• Действует только до конца текущего сезона'
+                name: Слот питомца II
+                key: pet-slot-2
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.pet-protection-catalyst.1}
+                      '5': ${simulator.donate.prices.pet-protection-catalyst.5}
+                      '10': ${simulator.donate.prices.pet-protection-catalyst.10}
+                display: ${simulator.donate.displays.pet-protection-catalyst}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fИспользуется при пробуждении питомца
+
+                  §d• §fСохраняет питомца при неудачной попытке пробуждения'
+                name: Катализатор защиты
+                key: pet-protection-catalyst
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.best-pet-sorter.1}
+                display: ${simulator.donate.displays.best-pet-sorter}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.best-pet-sorter.description}
+                name: ${simulator.perk.best-pet-sorter.displayName}
+                key: ${simulator.perk.best-pet-sorter.name}
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.pet-selection}
+          - name: Кейсы
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.loot-box-x5-open.1}
+                display: ${simulator.donate.displays.loot-box-x5-open}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.loot-box-x5-open.description}
+                name: ${simulator.perk.loot-box-x5-open.displayName}
+                key: ${simulator.perk.loot-box-x5-open.name}
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.case-opening}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.loot-box-fast-open.1}
+                display: ${simulator.donate.displays.loot-box-fast-open}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.loot-box-fast-open.description}
+                name: ${simulator.perk.loot-box-fast-open.displayName}
+                key: ${simulator.perk.loot-box-fast-open.name}
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.popular}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.loot-box-auto-open.1}
+                display: ${simulator.donate.displays.loot-box-auto-open}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.loot-box-auto-open.description}
+                name: ${simulator.perk.loot-box-auto-open.displayName}
+                key: ${simulator.perk.loot-box-auto-open.name}
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.auto-open}
+          - name: Пришельцы
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.auto-grower.1}
+                display: ${simulator.donate.displays.auto-grower}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.auto-grower.description}
+                name: ${simulator.perk.auto-grower.displayName}
+                key: ${simulator.perk.auto-grower.name}
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.auto-grow}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.auto-merge.1}
+                display: ${simulator.donate.displays.auto-merge}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.auto-merge.description}
+                name: ${simulator.perk.auto-merge.displayName}
+                key: ${simulator.perk.auto-merge.name}
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.auto-merge}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.offline-income.1}
+                display: ${simulator.donate.displays.offline-income}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.offline-income.description}
+                name: ${simulator.perk.offline-income.displayName}
+                key: ${simulator.perk.offline-income.name}
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.offline}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.evolution-selector.1}
+                      '5': ${simulator.donate.prices.evolution-selector.5}
+                      '10': ${simulator.donate.prices.evolution-selector.10}
+                display: ${simulator.donate.displays.evolution-selector}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fПозволяет самостоятельно выбрать эволюцию пришельца
+
+                  §d• §fВыбор применяется вместо случайного определения эволюции
+
+                  §d• §fПри использовании также расходуется эволит
+
+                  §d• §fРасходуется после применения'
+                name: ${simulator.alien.evolution-selector.displayName}
+                key: ${simulator.alien.evolution-selector.name}
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.evolution-cleanser.1}
+                      '5': ${simulator.donate.prices.evolution-cleanser.5}
+                      '10': ${simulator.donate.prices.evolution-cleanser.10}
+                display: ${simulator.donate.displays.evolution-cleanser}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fУдаляет выбранную эволюцию пришельца
+
+                  §d• §fПосле очистки пришелец сможет получить новую эволюцию
+
+                  §d• §fРасходуется после применения'
+                name: ${simulator.alien.evolution-cleanser.displayName}
+                key: ${simulator.alien.evolution-cleanser.name}
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.auto-sell.1}
+                display: ${simulator.donate.displays.auto-sell}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.auto-sell.description}
+                name: ${simulator.perk.auto-sell.displayName}
+                key: ${simulator.perk.auto-sell.name}
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.auto-sell}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.offline-egg-grow.1}
+                display: ${simulator.donate.displays.offline-egg-grow}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fЯйца продолжают расти, пока вы не на сервере
+
+                  §d• §fВ офлайне яйца растут на §550%§f медленнее
+
+
+                  §c• Действует только до конца текущего сезона'
+                name: Офлайн-рост яиц
+                key: offline-egg-grow
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.offline}
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.additional-slots.1}
+                display: ${simulator.donate.displays.additional-slots}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fДобавляет слоты инкубатора
+
+                  §d• §fДобавляет слоты лаборатории
+
+                  §d• §fРаботает на всех локациях
+
+
+                  §c• Действует только до конца текущего сезона'
+                name: Дополнительные слоты
+                key: additional-slots
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags: []
+          - name: Перки
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.cargo-module.1}
+                display: ${simulator.donate.displays.cargo-module}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fДобавляет §550§f слотов для хранения яиц
+
+                  §d• §fДобавляет §550§f слотов для хранения питомцев
+
+                  §d• §fДобавляет §550§f слотов для хранения пришельцев
+
+
+                  §c• Действует только до конца текущего сезона'
+                name: Грузовой модуль
+                key: cargo-module
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.upgrade-tree-reset.1}
+                display: ${simulator.donate.displays.upgrade-tree-reset}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: '§d• §fВозвращает дерево улучшений в начальное состояние
+
+                  §d• §fУдаляет выбранные в дереве улучшения
+
+                  §d• §fВозвращает потраченные на них очки'
+                name: Сброс дерева улучшений
+                key: upgrade-tree-reset
+                rarityColor:
+                  - 255
+                  - 145
+                  - 48
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.jetpack.1}
+                display: ${simulator.donate.displays.jetpack}
+                amount:
+                  amounts:
+                    - 1
+                  type: dropDown
+                description: ${simulator.perk.jetpack.description}
+                name: ${simulator.perk.jetpack.displayName}
+                key: ${simulator.perk.jetpack.name}
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags:
+                  - ${simulator.donate.tags.travel}
+          - name: Валюта
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.money-bag-small.1}
+                      '5': ${simulator.donate.prices.money-bag-small.5}
+                      '10': ${simulator.donate.prices.money-bag-small.10}
+                display: ${simulator.donate.displays.money-bag-small}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fПри покупке вы получите %money%
+
+                  §d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу'
+                name: Маленький мешок денег
+                key: money-bag-small
+                rarityColor:
+                  - 120
+                  - 150
+                  - 185
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.money-bag-medium.1}
+                      '5': ${simulator.donate.prices.money-bag-medium.5}
+                      '10': ${simulator.donate.prices.money-bag-medium.10}
+                display: ${simulator.donate.displays.money-bag-medium}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fПри покупке вы получите %money%
+
+                  §d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу'
+                name: Средний мешок денег
+                key: money-bag-medium
+                rarityColor:
+                  - 76
+                  - 135
+                  - 245
+                  - 255
+                tags: []
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.money-bag-large.1}
+                      '5': ${simulator.donate.prices.money-bag-large.5}
+                      '10': ${simulator.donate.prices.money-bag-large.10}
+                display: ${simulator.donate.displays.money-bag-large}
+                amount:
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+                  type: dropDown
+                description: '§d• §fПри покупке вы получите %money%
+
+                  §d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу'
+                name: Большой мешок денег
+                key: money-bag-large
+                rarityColor:
+                  - 158
+                  - 105
+                  - 255
+                  - 255
+                tags: []
+        banners:
+          - tags: []
+            image: ${simulator.storage}/alien/donate/banners/alien_banner_big.png
+            type: Рекомендуем
+            title: Наборы для быстрого старта
+            description: Стартовый и продвинутый наборы
+            clickAction: OPEN_CATEGORY
+            clickValue: 3
+          - tags: []
+            image: ${simulator.storage}/alien/donate/banners/alien_banner_small_1.png
+            type: Подписка
+            title: Alien Plus
+            description: Подписка на §51, 7 или 30 дней§f
+            clickAction: OPEN_CATEGORY
+            clickValue: 2
+          - tags: []
+            image: ${simulator.storage}/alien/donate/banners/alien_banner_small_2.png
+            type: Наборы
+            title: Бустеры и ресурсы
+            description: Глобальные и локальные бустеры, ресурсы и предметы
+            clickAction: OPEN_CATEGORY
+            clickValue: 3
+        palette:
+          menuScrollHandleColor:
+            - 92
+            - 154
+            - 255
+            - 210
+          menuScrollBarColor:
+            - 7
+            - 13
+            - 29
+            - 160
+          categoryScrollColor:
+            - 12
+            - 24
+            - 52
+            - 35
+          categoryScrollOutlineColor:
+            - 12
+            - 24
+            - 52
+            - 35
+          categoryButtonDefaultColor:
+            - 18
+            - 35
+            - 74
+            - 245
+          categoryButtonHoverColor:
+            - 82
+            - 105
+            - 220
+            - 250
+          categoryButtonActiveColor:
+            - 66
+            - 125
+            - 205
+            - 255
+          categoryButtonDisabledColor:
+            - 76
+            - 145
+            - 235
+            - 255
+          bannerTextBackgroundColor:
+            - 5
+            - 10
+            - 26
+            - 190
+          bannerOutlineColor:
+            - 255
+            - 118
+            - 35
+            - 55
+          bannerButtonDefaultColor:
+            - 45
+            - 103
+            - 205
+            - 255
+          bannerButtonHoverColor:
+            - 102
+            - 170
+            - 255
+            - 255
+          bannerButtonActiveColor:
+            - 68
+            - 135
+            - 255
+            - 255
+          bannerButtonDisabledColor:
+            - 37
+            - 58
+            - 92
+            - 235
+          itemBackgroundColor:
+            - 7
+            - 15
+            - 34
+            - 225
+          itemOutlineColor:
+            - 10
+            - 22
+            - 50
+            - 120
+          itemHoverBackgroundColor:
+            - 13
+            - 28
+            - 62
+            - 230
+          itemHoverOutlineColor:
+            - 28
+            - 54
+            - 102
+            - 150
+          modalBackgroundColor:
+            - 5
+            - 11
+            - 28
+            - 225
+          modalDividerColor:
+            - 75
+            - 130
+            - 240
+            - 255
+          modalScrollHandleColor:
+            - 92
+            - 154
+            - 255
+            - 210
+          modalScrollBarColor:
+            - 7
+            - 13
+            - 29
+            - 160
+          dropdownColor:
+            - 10
+            - 22
+            - 50
+            - 255
+          contentItemBackgroundColor:
+            - 7
+            - 16
+            - 37
+            - 220
+          amountButtonDefaultColor:
+            - 18
+            - 34
+            - 68
+            - 245
+          amountButtonHoverColor:
+            - 54
+            - 96
+            - 160
+            - 255
+          amountFailBaseColor:
+            - 18
+            - 34
+            - 68
+            - 245
+          amountFailColor:
+            - 238
+            - 68
+            - 86
+            - 255
+          buyButtonDefaultColor:
+            - 66
+            - 136
+            - 255
+            - 255
+          buyButtonHoverColor:
+            - 125
+            - 188
+            - 255
+            - 255
+          buyButtonActiveColor:
+            - 43
+            - 103
+            - 220
+            - 255
+          buyButtonDisabledColor:
+            - 38
+            - 68
+            - 112
+            - 235
+          topUpButtonDefaultColor:
+            - 58
+            - 142
+            - 220
+            - 255
+          topUpButtonHoverColor:
+            - 105
+            - 185
+            - 245
+            - 255
+          topUpButtonActiveColor:
+            - 38
+            - 108
+            - 180
+            - 255
+          topUpButtonDisabledColor:
+            - 34
+            - 70
+            - 100
+            - 235
+          unavailableButtonDefaultColor:
+            - 208
+            - 55
+            - 62
+            - 255
+          unavailableButtonHoverColor:
+            - 255
+            - 93
+            - 101
+            - 255
+          unavailableButtonActiveColor:
+            - 156
+            - 35
+            - 43
+            - 255
+          unavailableButtonDisabledColor:
+            - 77
+            - 30
+            - 34
+            - 255
+          giftButtonDefaultColor:
+            - 100
+            - 91
+            - 255
+            - 255
+          giftButtonHoverColor:
+            - 148
+            - 143
+            - 255
+            - 255
+          giftButtonActiveColor:
+            - 71
+            - 61
+            - 205
+            - 255
+          giftButtonDisabledColor:
+            - 45
+            - 43
+            - 91
+            - 255
+          confirmButtonDefaultColor:
+            - 66
+            - 136
+            - 255
+            - 255
+          confirmButtonHoverColor:
+            - 125
+            - 188
+            - 255
+            - 255
+          confirmButtonActiveColor:
+            - 43
+            - 103
+            - 220
+            - 255
+          confirmButtonDisabledColor:
+            - 38
+            - 68
+            - 112
+            - 235
+          cancelButtonDefaultColor:
+            - 208
+            - 55
+            - 62
+            - 255
+          cancelButtonHoverColor:
+            - 255
+            - 93
+            - 101
+            - 255
+          cancelButtonActiveColor:
+            - 156
+            - 35
+            - 43
+            - 255
+          cancelButtonDisabledColor:
+            - 77
+            - 30
+            - 34
+            - 255
+          tagBackgroundColor:
+            - 208
+            - 55
+            - 62
+            - 255
+          tagTextColor:
+            - 255
+            - 255
+            - 255
+            - 255
+        special:
+          - clazz: special
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.advanced-pack.1}
+            display: ${simulator.donate.displays.advanced-pack}
+            amount:
+              amounts:
+                - 1
+              type: dropDown
+            description: '§fВключает в себя:
+
+
+              §d• §fАвто-скрещивание §7— §f ${simulator.donate.prices.auto-merge.1}
+
+              §d• §fАвтопродажа ресурсов §7— §f ${simulator.donate.prices.auto-sell.1}
+
+              §d• §fВыборщик эволюции §7— §f ${simulator.donate.prices.evolution-selector.1}
+
+              §d• §fОчиститель эволюции §7— §f ${simulator.donate.prices.evolution-cleanser.1}'
+            name: Продвинутый набор
+            key: advanced-pack
+            bannerImage: ${simulator.storage}/alien/donate/banners/alien_banner_big.png
+            rarityColor:
+              - 255
+              - 118
+              - 35
+              - 45
+            tags:
+              - ${simulator.donate.tags.popular-special}
+          - clazz: special
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.starter-pack.1}
+            display: ${simulator.donate.displays.starter-pack}
+            amount:
+              amounts:
+                - 1
+              type: dropDown
+            description: '§fВключает в себя:
+
+
+              §d• §fДжетпак §7— §f ${simulator.donate.prices.jetpack.1}
+
+              §d• §fВыборщик эволюции §7— §f ${simulator.donate.prices.evolution-selector.1}
+
+              §d• §fОчиститель эволюции §7— §f ${simulator.donate.prices.evolution-cleanser.1}
+
+              §d• §fВосстановление шахты §7— §f ${simulator.donate.prices.ore-refresh-charge.1}'
+            name: Стартовый набор
+            key: starter-pack
+            rarityColor:
+              - 76
+              - 135
+              - 245
+              - 255
+            bannerImage: ${simulator.storage}/alien/donate/banners/alien_banner_small_1.png
+            tags:
+              - ${simulator.donate.tags.value-special}

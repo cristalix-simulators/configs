@@ -1,0 +1,47 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: loot-box-pet2
+        location: t-pet2
+        text: ${simulator.lootBox.pet.text}
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: pet2
+        itemDisplay: ${simulator.lootBox.pet.itemDisplay}
+        location: lb-pet2
+        textKey: loot-box-pet2
+        currency: money
+        price:
+          '1': 1000
+          '3': 3000
+          '5': 5000
+        rewards:
+          - gameObjectId: acid-slime
+            probability: 0.15
+          - gameObjectId: bog-ooze
+            probability: 0.15
+          - gameObjectId: rust-ooze
+            probability: 0.15
+          - gameObjectId: swamp-maw
+            probability: 0.15
+          - gameObjectId: hazmat-slime
+            probability: 0.08
+          - gameObjectId: berry-mutant
+            probability: 0.08
+          - gameObjectId: bog-hopper
+            probability: 0.08
+          - gameObjectId: sulfur-cube
+            probability: 0.05
+          - gameObjectId: frog-alchemist
+            probability: 0.05
+          - gameObjectId: mutant-gel
+            probability: 0.03
+          - gameObjectId: toxic-abomination
+            probability: 0.02
+          - gameObjectId: croak-king
+            probability: 0.01
+        settings:
+          title: ${simulator.lootBox.pet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          options: ${simulator.lootBox.settings.options}

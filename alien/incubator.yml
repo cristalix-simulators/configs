@@ -1,0 +1,157 @@
+wada:
+  tycoonPlate:
+    tycoonPlates:
+      - location: sell-zone0
+        label: Продать все
+        hitboxHeight: 2.5
+        size:
+          - 2.5
+          - 2.5
+          - 2.5
+        metadata:
+          sell-zone: true
+      - location: sell-zone1
+        label: Продать все
+        hitboxHeight: 2.5
+        size:
+          - 2.5
+          - 2.5
+          - 2.5
+        metadata:
+          sell-zone: true
+      - location: sell-zone2
+        label: Продать все
+        hitboxHeight: 2.5
+        size:
+          - 2.5
+          - 2.5
+          - 2.5
+        metadata:
+          sell-zone: true
+      - location: sell-zone3
+        label: Продать все
+        hitboxHeight: 2.5
+        size:
+          - 2.5
+          - 2.5
+          - 2.5
+        metadata:
+          sell-zone: true
+      - location: sell-zone4
+        label: Продать все
+        hitboxHeight: 2.5
+        size:
+          - 2.5
+          - 2.5
+          - 2.5
+        metadata:
+          sell-zone: true
+      - location: sell-zone5
+        label: Продать все
+        hitboxHeight: 2.5
+        size:
+          - 2.5
+          - 2.5
+          - 2.5
+        metadata:
+          sell-zone: true
+      - location: sell-zone6
+        label: Продать все
+        hitboxHeight: 2.5
+        size:
+          - 2.5
+          - 2.5
+          - 2.5
+        metadata:
+          sell-zone: true
+      - location: sell-zone7
+        label: Продать все
+        hitboxHeight: 2.5
+        size:
+          - 2.5
+          - 2.5
+          - 2.5
+        metadata:
+          sell-zone: true
+      - location: sell-zone8
+        label: Продать все
+        hitboxHeight: 2.5
+        size:
+          - 2.5
+          - 2.5
+          - 2.5
+        metadata:
+          sell-zone: true
+simulator:
+  incubator:
+    autoGrower:
+      inputEggsLimit: 100
+    initialSlots:
+      '1':
+        don-incubator: 7
+        base-incubator: 14
+      '2':
+        don-incubator: 8
+        base-incubator: 16
+      '4':
+        don-incubator: 8
+        base-incubator: 16
+      '5':
+        don-incubator: 7
+        base-incubator: 14
+      '6':
+        don-incubator: 8
+        base-incubator: 16
+      '7':
+        don-incubator: 7
+        base-incubator: 14
+    factorySlots:
+      '1':
+        don-factory: 7
+        base-factory: 14
+      '2':
+        don-factory: 7
+        base-factory: 14
+      '4':
+        don-factory: 7
+        base-factory: 14
+      '5':
+        don-factory: 7
+        base-factory: 14
+      '6':
+        don-factory: 7
+        base-factory: 14
+      '7':
+        don-factory: 7
+        base-factory: 14
+    slots:
+      - id: don-incubator
+        displayName: '§6%location%, слот #%index%'
+        allowedPlaceTypes:
+          - egg
+        modelDisplay:
+          path: bedrock/incubator/incubator_platform.model
+          texturePath: texture_2
+      - id: base-incubator
+        displayName: '%location%, слот #%index%'
+        allowedPlaceTypes:
+          - egg
+        modelDisplay:
+          path: bedrock/incubator/incubator_platform.model
+          texturePath: texture
+        free: true
+      - id: don-factory
+        displayName: '§6%location%, слот #%index%'
+        allowedPlaceTypes:
+          - alien
+        modelDisplay:
+          path: bedrock/incubator/incubator_platform.model
+          texturePath: texture_2
+      - id: base-factory
+        displayName: '%location%, слот #%index%'
+        allowedPlaceTypes:
+          - alien
+        modelDisplay:
+          path: bedrock/incubator/incubator_platform.model
+          texturePath: texture
+        free: true

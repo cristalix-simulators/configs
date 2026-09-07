@@ -1,0 +1,24 @@
+simulator:
+  event:
+    meteorShower:
+      ore:
+        orePoint: ore
+        ores:
+          - id: iron_ore
+            materials:
+              - IRON_ORE
+              - DEEPSLATE_IRON_ORE
+            respawnInterval: PT15S
+            points: 5
+          - id: gold_ore
+            materials:
+              - GOLD_ORE
+              - DEEPSLATE_GOLD_ORE
+            respawnInterval: PT30S
+            points: 15
+          - id: diamond_ore
+            materials:
+              - DIAMOND_ORE
+              - DEEPSLATE_DIAMOND_ORE
+            respawnInterval: PT1M
+            points: 50

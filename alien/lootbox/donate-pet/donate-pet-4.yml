@@ -1,0 +1,47 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: loot-box-donate-pet4
+        location: t-donate-pet4
+        text: ${simulator.lootBox.pet.text}
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: donate-pet4
+        itemDisplay: ${simulator.lootBox.donatePet.itemDisplay}
+        location: lb-donate-pet4
+        textKey: loot-box-donate-pet4
+        currency: donate
+        price:
+          '1': 189
+          '3': 567
+          '5': 945
+        rewards:
+          - gameObjectId: prismarine-slime
+            probability: 0.1
+          - gameObjectId: twin-shard
+            probability: 0.1
+          - gameObjectId: citrine-chick
+            probability: 0.1
+          - gameObjectId: aquamarine-sprite
+            probability: 0.1
+          - gameObjectId: amethyst-specter
+            probability: 0.1
+          - gameObjectId: quartz-hound
+            probability: 0.1
+          - gameObjectId: spectrum-shard
+            probability: 0.1
+          - gameObjectId: diamond-sentinel
+            probability: 0.08
+          - gameObjectId: prism-crown
+            probability: 0.08
+          - gameObjectId: cosmic-quartz
+            probability: 0.06
+          - gameObjectId: geode-core
+            probability: 0.05
+          - gameObjectId: golden-geode
+            probability: 0.03
+        settings:
+          title: ${simulator.lootBox.pet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          options: ${simulator.lootBox.settings.options}

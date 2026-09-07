@@ -1,0 +1,45 @@
+simulator:
+  resource:
+    resources:
+      - name: donate
+        displayName: Донат-валюта
+        description: Донат-валюта
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+        textDisplay:
+          text: 
+        shortFormat: false
+      - name: money
+        displayName: Деньги
+        description: Основная валюта. Используется для покупки яиц, кирок и открытия
+          лутбоксов.
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+        textDisplay:
+          text: 
+      - name: ethereum
+        displayName: Эфир
+        description: Редкий инопланетный ресурс, насыщенный космической энергией.
+          (эфир не криптовалютный)
+        textureDisplay:
+          path: simulator:textures/resource/ethereum.png
+        textDisplay:
+          text: 
+      - name: rezonit
+        displayName: Резонит
+        description: Редкий инопланетный минерал, способный пробудить скрытый потенциал
+          питомца
+        textureDisplay:
+          path: simulator:textures/resource/rezonit.png
+        textDisplay:
+          text: 
+      - name: event-points
+        displayName: Ивентовая монета
+        description: Выдаётся за участие в глобальных событиях и высокие места в рейтинге.
+          Используется для покупок в магазине событий
+        textureDisplay:
+          path: simulator:textures/resource/event-points.png
+        textDisplay:
+          text: 
+    initialResources:
+      money: 100000

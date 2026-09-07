@@ -1,0 +1,462 @@
+wada:
+  tycoonPlate:
+    tycoonPlates:
+      - location: ore-in-plate0
+        label: Сдать руду
+        hitboxHeight: 2
+        size:
+          - 2
+          - 2
+          - 2
+        metadata:
+          ore-input-zone: true
+      - location: ore-in-plate1
+        label: Сдать руду
+        hitboxHeight: 2
+        size:
+          - 2
+          - 2
+          - 2
+        metadata:
+          ore-input-zone: true
+      - location: ore-in-plate2
+        label: Сдать руду
+        hitboxHeight: 2
+        size:
+          - 2
+          - 2
+          - 2
+        metadata:
+          ore-input-zone: true
+      - location: ore-in-plate3
+        label: Сдать руду
+        hitboxHeight: 2
+        size:
+          - 2
+          - 2
+          - 2
+        metadata:
+          ore-input-zone: true
+      - location: ore-in-plate4
+        label: Сдать руду
+        hitboxHeight: 2
+        size:
+          - 2
+          - 2
+          - 2
+        metadata:
+          ore-input-zone: true
+      - location: ore-in-plate5
+        label: Сдать руду
+        hitboxHeight: 2
+        size:
+          - 2
+          - 2
+          - 2
+        metadata:
+          ore-input-zone: true
+      - location: ore-in-plate6
+        label: Сдать руду
+        hitboxHeight: 2
+        size:
+          - 2
+          - 2
+          - 2
+        metadata:
+          ore-input-zone: true
+      - location: ore-in-plate7
+        label: Сдать руду
+        hitboxHeight: 2
+        size:
+          - 2
+          - 2
+          - 2
+        metadata:
+          ore-input-zone: true
+      - location: ore-in-plate8
+        label: Сдать руду
+        hitboxHeight: 2
+        size:
+          - 2
+          - 2
+          - 2
+        metadata:
+          ore-input-zone: true
+  zone:
+    zones:
+      - location: r-afk-zone-0
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+      - location: r-afk-zone-1
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+      - location: r-afk-zone-2
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+      - location: r-afk-zone-3
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+      - location: r-afk-zone-4
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+      - location: r-afk-zone-5
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+      - location: r-afk-zone-6
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+      - location: r-afk-zone-7
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+      - location: r-afk-zone-8
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+  worldText:
+    worldTexts:
+      - location: r-afk-text-0
+        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+      - location: r-afk-text-1
+        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+      - location: r-afk-text-2
+        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+      - location: r-afk-text-3
+        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+      - location: r-afk-text-4
+        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+      - location: r-afk-text-5
+        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+      - location: r-afk-text-6
+        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+      - location: r-afk-text-7
+        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+      - location: r-afk-text-8
+        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+simulator:
+  ore:
+    offlineRecyclingPercent: 0.6
+    mineralDoublerChance: 0.5
+    ores:
+      - name: green-crystal
+        materials:
+          - GREEN_CRYSTAL_BLOCK
+        displayName: Астралит
+        respawnInterval: pt5m
+        hardness: 0.25
+        loot:
+          mysterious-green-crystal: 1
+      - name: purple-crystal
+        materials:
+          - PURPLE_CRYSTAL_BLOCK
+        displayName: Плазмит
+        respawnInterval: pt5m
+        hardness: 0.4
+        loot:
+          mysterious-purple-crystal: 1
+      - name: red-crystal
+        materials:
+          - RED_CRYSTAL_BLOCK
+        displayName: Ураний
+        respawnInterval: pt5m
+        hardness: 0.6
+        loot:
+          mysterious-red-crystal: 1
+      - name: white-crystal
+        materials:
+          - WHITE_CRYSTAL_BLOCK
+        displayName: Аномалит
+        respawnInterval: pt5m
+        hardness: 0.8
+        loot:
+          mysterious-white-crystal: 1
+      - name: yellow-crystal
+        materials:
+          - YELLOW_CRYSTAL_BLOCK
+        displayName: Нейтрониум
+        respawnInterval: pt5m
+        hardness: 1.0
+        loot:
+          mysterious-yellow-crystal: 1
+    rawOres:
+      - name: mysterious-green-crystal
+        displayName: Астралит
+        description: Перерабатывается в Эволит
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture
+      - name: mysterious-purple-crystal
+        displayName: Плазмит
+        description: Перерабатывается в Эволит
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture_2
+      - name: mysterious-red-crystal
+        displayName: Ураний
+        description: Перерабатывается в Эволит
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture_3
+      - name: mysterious-white-crystal
+        displayName: Аномалит
+        description: Перерабатывается в Эволит
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture_4
+      - name: mysterious-yellow-crystal
+        displayName: Нейтрониум
+        description: Перерабатывается в Эволит
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture_5
+    pickaxes:
+      - name: default-pickaxe
+        displayName: Космическая кирка
+        description: Кирка для добычи руды в шахте
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: IRON_PICKAXE
+            nbt:
+              sim_pickaxe: pickaxe
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 0
+      - name: donate-pickaxe
+        displayName: Квантовая кирка
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: DIAMOND_PICKAXE
+            nbt:
+              sim_pickaxe: donate_pickaxe
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 1
+    ufos:
+      - name: ufo
+        displayName: НЛО
+        modelDisplay:
+          path: bedrock/ufo/ufo.model
+        bagCapacity: 6
+        miningSpeed: pt3s
+        movementSpeed: 2
+        width: 2
+        height: 1.5
+    evolites:
+      - name: common-evolite
+        displayName: Эволит
+        description: 'Используется для наложения случайной обычной эволюции на пришельца
+
+          Получается при переработке руды, добытой в шахте'
+        rarity: COMMON
+        probability: 0.09
+        evolutions:
+          - greed
+          - vessel
+          - depleted
+          - unstable-matrix
+          - fragile
+          - clogged
+          - event-curse
+          - turbulence
+        textureDisplay:
+          path: simulator:textures/menu/evolite.png
+      - name: rare-evolite
+        displayName: Эволит
+        description: 'Используется для наложения случайной редкой эволюции на пришельца
+
+          Получается при переработке руды, добытой в шахте'
+        rarity: RARE
+        probability: 0.075
+        evolutions:
+          - extraction
+          - resonance
+          - crystalline
+          - adaptive
+        textureDisplay:
+          path: simulator:textures/menu/evolite_rare.png
+      - name: epic-evolite
+        displayName: Эволит
+        description: 'Используется для наложения случайной эпической эволюции на пришельца
+
+          Получается при переработке руды, добытой в шахте'
+        rarity: EPIC
+        probability: 0.06
+        evolutions:
+          - impulsive
+          - fortune
+          - catalyst
+        textureDisplay:
+          path: simulator:textures/menu/evolite_epic.png
+      - name: legendary-evolite
+        displayName: Эволит
+        description: 'Используется для наложения случайной легендарной эволюции на
+          пришельца
+
+          Получается при переработке руды, добытой в шахте'
+        rarity: LEGENDARY
+        probability: 0.055
+        evolutions:
+          - quasar
+        textureDisplay:
+          path: simulator:textures/menu/evolite_legendary.png
+      - name: mythic-evolite
+        displayName: Эволит
+        description: 'Используется для наложения случайной мифической эволюции на
+          пришельца
+
+          Получается при переработке руды, добытой в шахте'
+        rarity: MYTHIC
+        probability: 0.045
+        evolutions:
+          - genetic
+        textureDisplay:
+          path: simulator:textures/menu/evolite_mythic.png
+    recycler:
+      afkSpeedMultiplier: 2.0
+      recipes:
+        - inputItemName: mysterious-green-crystal
+          outputItemName: common-evolite
+          processDuration: pt3s
+        - inputItemName: mysterious-purple-crystal
+          outputItemName: rare-evolite
+          processDuration: pt3s
+        - inputItemName: mysterious-red-crystal
+          outputItemName: epic-evolite
+          processDuration: pt3s
+        - inputItemName: mysterious-white-crystal
+          outputItemName: legendary-evolite
+          processDuration: pt3s
+        - inputItemName: mysterious-yellow-crystal
+          outputItemName: mythic-evolite
+          processDuration: pt3s
+      bars:
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-0
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-1
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-2
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-3
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-4
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-5
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-6
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-7
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-8
+    mineRefreshers:
+      - name: ore-refresh-charge
+        displayName: Восстановление шахты
+        description: '§d• §fМгновенно восстанавливает всю добытую руду в шахте
+
+          §d• §fРаботает на всех шахтах
+
+          §d• §fРасходуется после применения'
+        textureDisplay:
+          path: ${simulator.donate.displays.ore-refresh-charge.path}

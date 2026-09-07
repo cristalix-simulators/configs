@@ -1,0 +1,309 @@
+simulator:
+  perk:
+    offline-recycler:
+      name: offline-recycler
+      displayName: Офлайн переработка
+      description: '§d• §fПерерабатывает загруженную руду в эволит
+
+        §d• §fПока вы не на сервере, работает на §560%§f обычной скорости
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/automation/offline-recycler.png
+    mineral-doubler:
+      name: mineral-doubler
+      displayName: Удвоитель минералов
+      description: '§d• §fДаёт §550%§f шанс получить §5х2§f минералов
+
+        §d• §fСрабатывает при добыче минералов
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/boosters/mineral-doubler.png
+    remote-location-access:
+      name: remote-location-access
+      displayName: Удалённый доступ
+      description: '§fПозволяет дистанционно открывать меню:
+
+        §d• §fМеню магазина
+
+        §d• §fМеню шахты
+
+        §d• §fМеню событий
+
+        §d• §fМеню автовыращивателя
+
+        §d• §fПанель управления
+
+        §d• §fМеню перерождения
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/travel/remote-location-access.png
+    alien-scanner:
+      name: alien-scanner
+      displayName: Панель управления
+      description: '§d• §fОткрывается через NPC §dНиксос
+
+        §d• §fПоказывает пришельцев в инкубаторе и на производстве
+
+        §d• §fПозволяет просматривать подробные данные о каждом пришельце
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/utility/incubator-scanner.png
+    pet-protection-catalyst:
+      name: pet-protection-catalyst
+      displayName: Катализатор защиты
+      description: '§d• §fИспользуется при пробуждении питомца
+
+        §d• §fСохраняет питомца при неудачной попытке пробуждения'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+    best-pet-sorter:
+      name: best-pet-sorter
+      displayName: Сортировщик лучших питомцев
+      description: '§d• §fСравнивает питомцев по их характеристикам
+
+        §d• §fПомогает выбрать лучших питомцев
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/pets/pet-sorter.png
+    auto-grower:
+      name: auto-grower
+      displayName: Авто-выращиватель
+      description: '§d• §fАвтоматически выращивает загруженные в него яйца
+
+        §d• §fНе требует вручную запускать выращивание каждого яйца
+
+        §d• §fРаботает с яйцами на вашей базе
+
+        §d• §fЕсли куплено авто-скрещивание, авто-выращиватель будет использовать
+        его
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/automation/auto-grower-v2.png
+    auto-merge:
+      name: auto-merge
+      displayName: Авто-скрещивание
+      description: '§d• §fАвтоматически находит подходящих пришельцев
+
+        §d• §fСамостоятельно выполняет их скрещивание
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
+    offline-income:
+      name: offline-income
+      displayName: Офлайн-доход
+      description: '§d• §fПришельцы продолжают приносить доход, пока вы не на сервере
+
+        §d• §fВ офлайне сохраняется §550%§f обычного дохода
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/automation/offline-earnings.png
+    jetpack:
+      name: jetpack
+      displayName: Джетпак
+      description: '§d• §fДаёт возможность летать на всех обычных локациях
+
+        §d• §fНе работает во время событий
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/travel/jetpack.png
+    auto-sell:
+      name: auto-sell
+      displayName: Автопродажа ресурсов
+      description: '§d• §fАвтоматически продаёт эфир, произведённый пришельцами
+
+        §d• §fДеньги за продажу сразу зачисляются на баланс
+
+        §d• §fНе требует идти к точке продажи и продавать ресурсы вручную
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/mine/autosell.png
+    loot-box-fast-open:
+      name: loot-box-fast-open
+      displayName: Быстрое открытие кейсов
+      description: '§d• §fУскоряет процесс открытия кейсов
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/automation/fast-open.png
+    loot-box-auto-open:
+      name: loot-box-auto-open
+      displayName: Автооткрытие кейсов
+      description: '§d• §fАвтоматически открывает выбранные кейсы
+
+        §d• §fНе требует повторного ручного запуска
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/automation/auto-open.png
+    loot-box-x5-open:
+      name: loot-box-x5-open
+      displayName: Открытие кейсов §5x5§f
+      description: '§d• §fПозволяет открывать по §55§f кейсов за один раз
+
+
+        §c• Действует только до конца текущего сезона'
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/packs/lootbox-x5.png
+    perks:
+      - name: ${simulator.perk.offline-recycler.name}
+        displayName: ${simulator.perk.offline-recycler.displayName}
+        description: ${simulator.perk.offline-recycler.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/automation/offline-recycler.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/automation/offline-recycler.png
+      - name: ${simulator.perk.mineral-doubler.name}
+        displayName: ${simulator.perk.mineral-doubler.displayName}
+        description: ${simulator.perk.mineral-doubler.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/mineral-doubler.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/boosters/mineral-doubler.png
+      - name: ${simulator.perk.remote-location-access.name}
+        displayName: ${simulator.perk.remote-location-access.displayName}
+        description: ${simulator.perk.remote-location-access.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/travel/remote-location-access.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/travel/remote-location-access.png
+      - name: ${simulator.perk.alien-scanner.name}
+        displayName: ${simulator.perk.alien-scanner.displayName}
+        description: ${simulator.perk.alien-scanner.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/utility/incubator-scanner.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/utility/incubator-scanner.png
+      - name: ${simulator.perk.pet-protection-catalyst.name}
+        displayName: ${simulator.perk.pet-protection-catalyst.displayName}
+        description: ${simulator.perk.pet-protection-catalyst.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+      - name: ${simulator.perk.best-pet-sorter.name}
+        displayName: ${simulator.perk.best-pet-sorter.displayName}
+        description: ${simulator.perk.best-pet-sorter.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/pets/pet-sorter.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/pets/pet-sorter.png
+      - name: ${simulator.perk.auto-grower.name}
+        displayName: ${simulator.perk.auto-grower.displayName}
+        description: ${simulator.perk.auto-grower.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/automation/auto-grower-v2.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/automation/auto-grower-v2.png
+      - name: ${simulator.perk.auto-merge.name}
+        displayName: ${simulator.perk.auto-merge.displayName}
+        description: ${simulator.perk.auto-merge.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
+      - name: ${simulator.perk.offline-income.name}
+        displayName: ${simulator.perk.offline-income.displayName}
+        description: ${simulator.perk.offline-income.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/automation/offline-earnings.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/automation/offline-earnings.png
+      - name: ${simulator.perk.jetpack.name}
+        displayName: ${simulator.perk.jetpack.displayName}
+        description: ${simulator.perk.jetpack.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/travel/jetpack.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/travel/jetpack.png
+      - name: ${simulator.perk.auto-sell.name}
+        displayName: ${simulator.perk.auto-sell.displayName}
+        description: ${simulator.perk.auto-sell.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/mine/autosell.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/mine/autosell.png
+      - name: ${simulator.perk.loot-box-fast-open.name}
+        displayName: ${simulator.perk.loot-box-fast-open.displayName}
+        description: ${simulator.perk.loot-box-fast-open.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/automation/fast-open.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/automation/fast-open.png
+      - name: ${simulator.perk.loot-box-auto-open.name}
+        displayName: ${simulator.perk.loot-box-auto-open.displayName}
+        description: ${simulator.perk.loot-box-auto-open.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/automation/auto-open.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/automation/auto-open.png
+      - name: ${simulator.perk.loot-box-x5-open.name}
+        displayName: ${simulator.perk.loot-box-x5-open.displayName}
+        description: ${simulator.perk.loot-box-x5-open.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/packs/lootbox-x5.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/packs/lootbox-x5.png
