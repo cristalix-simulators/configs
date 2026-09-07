@@ -2,633 +2,334 @@ simulator:
   visual:
     donateButton:
       buttons:
-        - location: inc-don-btn0
+        - &donate-btn-additional-slots
+          location: inc-don-btn0
           price: ${simulator.donate.prices.additional-slots.1}
-          size:
+          size: &donate-btn-size-2
             - 4
             - 0.9
           donateItemKey: additional-slots
-        - location: inc-don-btn1
-          price: ${simulator.donate.prices.additional-slots.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: additional-slots
-        - location: inc-don-btn2
-          price: ${simulator.donate.prices.additional-slots.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: additional-slots
-        - location: inc-don-btn3
-          price: ${simulator.donate.prices.additional-slots.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: additional-slots
-        - location: inc-don-btn4
-          price: ${simulator.donate.prices.additional-slots.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: additional-slots
-        - location: inc-don-btn5
-          price: ${simulator.donate.prices.additional-slots.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: additional-slots
-        - location: inc-don-btn6
-          price: ${simulator.donate.prices.additional-slots.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: additional-slots
-        - location: inc-don-btn7
-          price: ${simulator.donate.prices.additional-slots.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: additional-slots
-        - location: inc-don-btn8
-          price: ${simulator.donate.prices.additional-slots.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: additional-slots
-        - location: auto-g-don-btn0
+        - <<: *donate-btn-additional-slots
+          location: inc-don-btn1
+        - <<: *donate-btn-additional-slots
+          location: inc-don-btn2
+        - <<: *donate-btn-additional-slots
+          location: inc-don-btn3
+        - <<: *donate-btn-additional-slots
+          location: inc-don-btn4
+        - <<: *donate-btn-additional-slots
+          location: inc-don-btn5
+        - <<: *donate-btn-additional-slots
+          location: inc-don-btn6
+        - <<: *donate-btn-additional-slots
+          location: inc-don-btn7
+        - <<: *donate-btn-additional-slots
+          location: inc-don-btn8
+        - &donate-btn-auto-grower
+          location: auto-g-don-btn0
           price: ${simulator.donate.prices.auto-grower.1}
-          size:
-            - 4
-            - 0.9
+          size: *donate-btn-size-2
           donateItemKey: auto-grower
-        - location: auto-g-don-btn1
-          price: ${simulator.donate.prices.auto-grower.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-grower
-        - location: auto-g-don-btn2
-          price: ${simulator.donate.prices.auto-grower.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-grower
-        - location: auto-g-don-btn3
-          price: ${simulator.donate.prices.auto-grower.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-grower
-        - location: auto-g-don-btn4
-          price: ${simulator.donate.prices.auto-grower.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-grower
-        - location: auto-g-don-btn5
-          price: ${simulator.donate.prices.auto-grower.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-grower
-        - location: auto-g-don-btn6
-          price: ${simulator.donate.prices.auto-grower.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-grower
-        - location: auto-g-don-btn7
-          price: ${simulator.donate.prices.auto-grower.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-grower
-        - location: auto-g-don-btn8
-          price: ${simulator.donate.prices.auto-grower.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-grower
-        - location: sub-don-btn0
+        - <<: *donate-btn-auto-grower
+          location: auto-g-don-btn1
+        - <<: *donate-btn-auto-grower
+          location: auto-g-don-btn2
+        - <<: *donate-btn-auto-grower
+          location: auto-g-don-btn3
+        - <<: *donate-btn-auto-grower
+          location: auto-g-don-btn4
+        - <<: *donate-btn-auto-grower
+          location: auto-g-don-btn5
+        - <<: *donate-btn-auto-grower
+          location: auto-g-don-btn6
+        - <<: *donate-btn-auto-grower
+          location: auto-g-don-btn7
+        - <<: *donate-btn-auto-grower
+          location: auto-g-don-btn8
+        - &donate-btn-subscription-30d
+          location: sub-don-btn0
           price: ${simulator.donate.prices.subscription-30d.1}
-          size:
+          size: &donate-btn-size
             - 3
             - 0.9
           donateItemKey: subscription-30d
-        - location: sub-don-btn1
-          price: ${simulator.donate.prices.subscription-30d.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: subscription-30d
-        - location: sub-don-btn2
-          price: ${simulator.donate.prices.subscription-30d.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: subscription-30d
-        - location: sub-don-btn3
-          price: ${simulator.donate.prices.subscription-30d.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: subscription-30d
-        - location: sub-don-btn4
-          price: ${simulator.donate.prices.subscription-30d.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: subscription-30d
-        - location: sub-don-btn5
-          price: ${simulator.donate.prices.subscription-30d.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: subscription-30d
-        - location: sub-don-btn6
-          price: ${simulator.donate.prices.subscription-30d.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: subscription-30d
-        - location: sub-don-btn7
-          price: ${simulator.donate.prices.subscription-30d.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: subscription-30d
-        - location: sub-don-btn8
-          price: ${simulator.donate.prices.subscription-30d.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: subscription-30d
-        - location: pickaxe-d-btn0
+        - <<: *donate-btn-subscription-30d
+          location: sub-don-btn1
+        - <<: *donate-btn-subscription-30d
+          location: sub-don-btn2
+        - <<: *donate-btn-subscription-30d
+          location: sub-don-btn3
+        - <<: *donate-btn-subscription-30d
+          location: sub-don-btn4
+        - <<: *donate-btn-subscription-30d
+          location: sub-don-btn5
+        - <<: *donate-btn-subscription-30d
+          location: sub-don-btn6
+        - <<: *donate-btn-subscription-30d
+          location: sub-don-btn7
+        - <<: *donate-btn-subscription-30d
+          location: sub-don-btn8
+        - &donate-btn-donate-pickaxe
+          location: pickaxe-d-btn0
           price: ${simulator.donate.prices.donate-pickaxe.1}
-          size:
-            - 4
-            - 0.9
+          size: *donate-btn-size-2
           donateItemKey: donate-pickaxe
-        - location: pickaxe-d-btn1
-          price: ${simulator.donate.prices.donate-pickaxe.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: donate-pickaxe
-        - location: pickaxe-d-btn2
-          price: ${simulator.donate.prices.donate-pickaxe.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: donate-pickaxe
-        - location: pickaxe-d-btn3
-          price: ${simulator.donate.prices.donate-pickaxe.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: donate-pickaxe
-        - location: pickaxe-d-btn4
-          price: ${simulator.donate.prices.donate-pickaxe.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: donate-pickaxe
-        - location: pickaxe-d-btn5
-          price: ${simulator.donate.prices.donate-pickaxe.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: donate-pickaxe
-        - location: pickaxe-d-btn6
-          price: ${simulator.donate.prices.donate-pickaxe.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: donate-pickaxe
-        - location: pickaxe-d-btn7
-          price: ${simulator.donate.prices.donate-pickaxe.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: donate-pickaxe
-        - location: pickaxe-d-btn8
-          price: ${simulator.donate.prices.donate-pickaxe.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: donate-pickaxe
-        - location: off-r-don-btn0
+        - <<: *donate-btn-donate-pickaxe
+          location: pickaxe-d-btn1
+        - <<: *donate-btn-donate-pickaxe
+          location: pickaxe-d-btn2
+        - <<: *donate-btn-donate-pickaxe
+          location: pickaxe-d-btn3
+        - <<: *donate-btn-donate-pickaxe
+          location: pickaxe-d-btn4
+        - <<: *donate-btn-donate-pickaxe
+          location: pickaxe-d-btn5
+        - <<: *donate-btn-donate-pickaxe
+          location: pickaxe-d-btn6
+        - <<: *donate-btn-donate-pickaxe
+          location: pickaxe-d-btn7
+        - <<: *donate-btn-donate-pickaxe
+          location: pickaxe-d-btn8
+        - &donate-btn-offline-recycler
+          location: off-r-don-btn0
           price: ${simulator.donate.prices.offline-recycler.1}
-          size:
-            - 4
-            - 0.9
+          size: *donate-btn-size-2
           donateItemKey: offline-recycler
-        - location: off-r-don-btn1
-          price: ${simulator.donate.prices.offline-recycler.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: offline-recycler
-        - location: off-r-don-btn2
-          price: ${simulator.donate.prices.offline-recycler.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: offline-recycler
-        - location: off-r-don-btn3
-          price: ${simulator.donate.prices.offline-recycler.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: offline-recycler
-        - location: off-r-don-btn4
-          price: ${simulator.donate.prices.offline-recycler.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: offline-recycler
-        - location: off-r-don-btn5
-          price: ${simulator.donate.prices.offline-recycler.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: offline-recycler
-        - location: off-r-don-btn6
-          price: ${simulator.donate.prices.offline-recycler.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: offline-recycler
-        - location: off-r-don-btn7
-          price: ${simulator.donate.prices.offline-recycler.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: offline-recycler
-        - location: off-r-don-btn8
-          price: ${simulator.donate.prices.offline-recycler.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: offline-recycler
-        - location: catalys-d-btn0
+        - <<: *donate-btn-offline-recycler
+          location: off-r-don-btn1
+        - <<: *donate-btn-offline-recycler
+          location: off-r-don-btn2
+        - <<: *donate-btn-offline-recycler
+          location: off-r-don-btn3
+        - <<: *donate-btn-offline-recycler
+          location: off-r-don-btn4
+        - <<: *donate-btn-offline-recycler
+          location: off-r-don-btn5
+        - <<: *donate-btn-offline-recycler
+          location: off-r-don-btn6
+        - <<: *donate-btn-offline-recycler
+          location: off-r-don-btn7
+        - <<: *donate-btn-offline-recycler
+          location: off-r-don-btn8
+        - &donate-btn-pet-protection-catalyst
+          location: catalys-d-btn0
           price: ${simulator.donate.prices.pet-protection-catalyst.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: pet-protection-catalyst
-        - location: catalys-d-btn1
-          price: ${simulator.donate.prices.pet-protection-catalyst.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: pet-protection-catalyst
-        - location: catalys-d-btn2
-          price: ${simulator.donate.prices.pet-protection-catalyst.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: pet-protection-catalyst
-        - location: catalys-d-btn3
-          price: ${simulator.donate.prices.pet-protection-catalyst.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: pet-protection-catalyst
-        - location: catalys-d-btn4
-          price: ${simulator.donate.prices.pet-protection-catalyst.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: pet-protection-catalyst
-        - location: catalys-d-btn5
-          price: ${simulator.donate.prices.pet-protection-catalyst.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: pet-protection-catalyst
-        - location: catalys-d-btn6
-          price: ${simulator.donate.prices.pet-protection-catalyst.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: pet-protection-catalyst
-        - location: catalys-d-btn7
-          price: ${simulator.donate.prices.pet-protection-catalyst.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: pet-protection-catalyst
-        - location: catalys-d-btn8
-          price: ${simulator.donate.prices.pet-protection-catalyst.1}
-          size:
-            - 3
-            - 0.9
-          donateItemKey: pet-protection-catalyst
+        - <<: *donate-btn-pet-protection-catalyst
+          location: catalys-d-btn1
+        - <<: *donate-btn-pet-protection-catalyst
+          location: catalys-d-btn2
+        - <<: *donate-btn-pet-protection-catalyst
+          location: catalys-d-btn3
+        - <<: *donate-btn-pet-protection-catalyst
+          location: catalys-d-btn4
+        - <<: *donate-btn-pet-protection-catalyst
+          location: catalys-d-btn5
+        - <<: *donate-btn-pet-protection-catalyst
+          location: catalys-d-btn6
+        - <<: *donate-btn-pet-protection-catalyst
+          location: catalys-d-btn7
+        - <<: *donate-btn-pet-protection-catalyst
+          location: catalys-d-btn8
         - key: event-start-meteor-shower-button-0
           location: event-s-d-btn0
           price: ${simulator.donate.prices.event-start-meteor-shower.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-meteor-shower
         - key: event-start-galactic-boss-button-0
           location: event-s-d-btn0
           price: ${simulator.donate.prices.event-start-galactic-boss.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-galactic-boss
         - key: event-start-egg-rescue-button-0
           location: event-s-d-btn0
           price: ${simulator.donate.prices.event-start-egg-rescue.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-egg-rescue
         - key: event-start-star-expedition-button-0
           location: event-s-d-btn0
           price: ${simulator.donate.prices.event-start-star-expedition.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-star-expedition
         - key: event-start-meteor-shower-button-1
           location: event-s-d-btn1
           price: ${simulator.donate.prices.event-start-meteor-shower.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-meteor-shower
         - key: event-start-meteor-shower-button-2
           location: event-s-d-btn2
           price: ${simulator.donate.prices.event-start-meteor-shower.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-meteor-shower
         - key: event-start-galactic-boss-button-1
           location: event-s-d-btn1
           price: ${simulator.donate.prices.event-start-galactic-boss.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-galactic-boss
         - key: event-start-galactic-boss-button-2
           location: event-s-d-btn2
           price: ${simulator.donate.prices.event-start-galactic-boss.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-galactic-boss
         - key: event-start-egg-rescue-button-1
           location: event-s-d-btn1
           price: ${simulator.donate.prices.event-start-egg-rescue.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-egg-rescue
         - key: event-start-egg-rescue-button-2
           location: event-s-d-btn2
           price: ${simulator.donate.prices.event-start-egg-rescue.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-egg-rescue
         - key: event-start-star-expedition-button-1
           location: event-s-d-btn1
           price: ${simulator.donate.prices.event-start-star-expedition.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-star-expedition
         - key: event-start-star-expedition-button-2
           location: event-s-d-btn2
           price: ${simulator.donate.prices.event-start-star-expedition.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-star-expedition
         - key: event-start-meteor-shower-button-3
           location: event-s-d-btn3
           price: ${simulator.donate.prices.event-start-meteor-shower.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-meteor-shower
         - key: event-start-galactic-boss-button-3
           location: event-s-d-btn3
           price: ${simulator.donate.prices.event-start-galactic-boss.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-galactic-boss
         - key: event-start-egg-rescue-button-3
           location: event-s-d-btn3
           price: ${simulator.donate.prices.event-start-egg-rescue.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-egg-rescue
         - key: event-start-star-expedition-button-3
           location: event-s-d-btn3
           price: ${simulator.donate.prices.event-start-star-expedition.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-star-expedition
         - key: event-start-meteor-shower-button-4
           location: event-s-d-btn4
           price: ${simulator.donate.prices.event-start-meteor-shower.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-meteor-shower
         - key: event-start-galactic-boss-button-4
           location: event-s-d-btn4
           price: ${simulator.donate.prices.event-start-galactic-boss.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-galactic-boss
         - key: event-start-egg-rescue-button-4
           location: event-s-d-btn4
           price: ${simulator.donate.prices.event-start-egg-rescue.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-egg-rescue
         - key: event-start-star-expedition-button-4
           location: event-s-d-btn4
           price: ${simulator.donate.prices.event-start-star-expedition.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-star-expedition
         - key: event-start-meteor-shower-button-5
           location: event-s-d-btn5
           price: ${simulator.donate.prices.event-start-meteor-shower.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-meteor-shower
         - key: event-start-galactic-boss-button-5
           location: event-s-d-btn5
           price: ${simulator.donate.prices.event-start-galactic-boss.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-galactic-boss
         - key: event-start-egg-rescue-button-5
           location: event-s-d-btn5
           price: ${simulator.donate.prices.event-start-egg-rescue.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-egg-rescue
         - key: event-start-star-expedition-button-5
           location: event-s-d-btn5
           price: ${simulator.donate.prices.event-start-star-expedition.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-star-expedition
         - key: event-start-meteor-shower-button-6
           location: event-s-d-btn6
           price: ${simulator.donate.prices.event-start-meteor-shower.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-meteor-shower
         - key: event-start-galactic-boss-button-6
           location: event-s-d-btn6
           price: ${simulator.donate.prices.event-start-galactic-boss.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-galactic-boss
         - key: event-start-egg-rescue-button-6
           location: event-s-d-btn6
           price: ${simulator.donate.prices.event-start-egg-rescue.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-egg-rescue
         - key: event-start-star-expedition-button-6
           location: event-s-d-btn6
           price: ${simulator.donate.prices.event-start-star-expedition.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-star-expedition
         - key: event-start-meteor-shower-button-7
           location: event-s-d-btn7
           price: ${simulator.donate.prices.event-start-meteor-shower.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-meteor-shower
         - key: event-start-meteor-shower-button-8
           location: event-s-d-btn8
           price: ${simulator.donate.prices.event-start-meteor-shower.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-meteor-shower
         - key: event-start-galactic-boss-button-7
           location: event-s-d-btn7
           price: ${simulator.donate.prices.event-start-galactic-boss.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-galactic-boss
         - key: event-start-galactic-boss-button-8
           location: event-s-d-btn8
           price: ${simulator.donate.prices.event-start-galactic-boss.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-galactic-boss
         - key: event-start-egg-rescue-button-7
           location: event-s-d-btn7
           price: ${simulator.donate.prices.event-start-egg-rescue.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-egg-rescue
         - key: event-start-egg-rescue-button-8
           location: event-s-d-btn8
           price: ${simulator.donate.prices.event-start-egg-rescue.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-egg-rescue
         - key: event-start-star-expedition-button-7
           location: event-s-d-btn7
           price: ${simulator.donate.prices.event-start-star-expedition.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-star-expedition
         - key: event-start-star-expedition-button-8
           location: event-s-d-btn8
           price: ${simulator.donate.prices.event-start-star-expedition.1}
-          size:
-            - 3
-            - 0.9
+          size: *donate-btn-size
           donateItemKey: event-start-star-expedition
-        - location: autom-don-btn0
+        - &donate-btn-auto-merge
+          location: autom-don-btn0
           price: ${simulator.donate.prices.auto-merge.1}
-          size:
-            - 4
-            - 0.9
+          size: *donate-btn-size-2
           donateItemKey: auto-merge
-        - location: autom-don-btn1
-          price: ${simulator.donate.prices.auto-merge.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-merge
-        - location: autom-don-btn2
-          price: ${simulator.donate.prices.auto-merge.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-merge
-        - location: autom-don-btn3
-          price: ${simulator.donate.prices.auto-merge.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-merge
-        - location: autom-don-btn4
-          price: ${simulator.donate.prices.auto-merge.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-merge
-        - location: autom-don-btn5
-          price: ${simulator.donate.prices.auto-merge.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-merge
-        - location: autom-don-btn6
-          price: ${simulator.donate.prices.auto-merge.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-merge
-        - location: autom-don-btn7
-          price: ${simulator.donate.prices.auto-merge.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-merge
-        - location: autom-don-btn8
-          price: ${simulator.donate.prices.auto-merge.1}
-          size:
-            - 4
-            - 0.9
-          donateItemKey: auto-merge
+        - <<: *donate-btn-auto-merge
+          location: autom-don-btn1
+        - <<: *donate-btn-auto-merge
+          location: autom-don-btn2
+        - <<: *donate-btn-auto-merge
+          location: autom-don-btn3
+        - <<: *donate-btn-auto-merge
+          location: autom-don-btn4
+        - <<: *donate-btn-auto-merge
+          location: autom-don-btn5
+        - <<: *donate-btn-auto-merge
+          location: autom-don-btn6
+        - <<: *donate-btn-auto-merge
+          location: autom-don-btn7
+        - <<: *donate-btn-auto-merge
+          location: autom-don-btn8

@@ -8,7 +8,7 @@ simulator:
         textureDisplay:
           name: DISAPPEARING_TRUTH
         rarity: COMMON
-        stats:
+        stats: &aura-stats-1-1
           count:
             min: 1
             max: 1
@@ -34,111 +34,35 @@ simulator:
         textureDisplay:
           name: VIOLET_ORNAMENT
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *aura-stats-1-1
       - name: eye-of-the-void
         displayName: Око Пустоты
         description: Древнее око наблюдает за путниками сквозь космический разлом
         textureDisplay:
           name: MYSTICAL
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *aura-stats-1-1
       - name: quantum-orbit
         displayName: Квантовая орбита
         description: Орбитальные потоки эфира заключены в замкнутый квантовый контур
         textureDisplay:
           name: SOARING_SONGS
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *aura-stats-1-1
       - name: stellar-seer
         displayName: Звёздный провидец
         description: Многоглазая звезда пробудилась под воздействием неизвестной цивилизации
         textureDisplay:
           name: PEARL_GIN
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *aura-stats-1-1
       - name: plasma-reactor
         displayName: Плазменный реактор
         description: Замкнутые кольца раскалённой плазмы питают инопланетный реактор
         textureDisplay:
           name: STRANGE_BUTTERFLY
         rarity: RARE
-        stats:
+        stats: &aura-stats-1-2
           count:
             min: 1
             max: 2
@@ -164,26 +88,7 @@ simulator:
         textureDisplay:
           name: DANCING_CLOUDS
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *aura-stats-1-2
       - name: stellar-core
         displayName: Звёздное ядро
         description: Сгусток звёздной энергии окружён вращающимися энергетическими
@@ -191,78 +96,21 @@ simulator:
         textureDisplay:
           name: LOST_UMBRELLA
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *aura-stats-1-2
       - name: crystal-matrix
         displayName: Кристальная матрица
         description: Переливающаяся решётка собрана из редчайших космических минералов
         textureDisplay:
           name: AZTEC_AURA_ALT
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *aura-stats-1-2
       - name: supernova-burst
         displayName: Вспышка сверхновой
         description: Неугасающий след взрыва далёкой сверхновой озаряет пространство
         textureDisplay:
           name: RED_SPIDER
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *aura-stats-1-2
       - name: hive-overmind
         displayName: Разум улья
         description: Печать коллективного разума управляет существами космического
@@ -270,7 +118,7 @@ simulator:
         textureDisplay:
           name: FROST_TRIBAL_AURA
         rarity: EPIC
-        stats:
+        stats: &aura-stats-1-2-2
           count:
             min: 1
             max: 2
@@ -296,26 +144,7 @@ simulator:
         textureDisplay:
           name: DARK_SNOWFLAKE
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *aura-stats-1-2-2
       - name: hive-fury
         displayName: Ярость улья
         description: Боевой знак пробуждает первобытную ярость планетарного улья
@@ -323,85 +152,28 @@ simulator:
           path: ${simulator.storage}/alien/aura/hive_fury.png
           hash: 877d8e5d9f36a819ff550f1979dd290e5ccd84ca
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *aura-stats-1-2-2
       - name: rift-protocol
         displayName: Протокол разлома
         description: Инопланетный навигационный протокол прокладывает путь между разломами
         textureDisplay:
           name: PINK_ORNAMENT
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *aura-stats-1-2-2
       - name: cryo-singularity
         displayName: Криосингулярность
         description: Замороженная сингулярность извлечена из глубин ледяной станции
         textureDisplay:
           name: FROSTY_TRIBUTE
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *aura-stats-1-2-2
       - name: void-portal
         displayName: Портал Пустоты
         description: Открытое око портала ведёт за пределы изученной Вселенной
         textureDisplay:
           name: SAPPHIRE_EYE
         rarity: LEGENDARY
-        stats:
+        stats: &aura-stats-2-3
           count:
             min: 2
             max: 3
@@ -428,26 +200,7 @@ simulator:
         textureDisplay:
           name: WAVE
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *aura-stats-2-3
       - name: psionic-gateway
         displayName: Псионические врата
         description: Врата удерживаются импульсами концентрированной псионической
@@ -455,26 +208,7 @@ simulator:
         textureDisplay:
           name: BRILLIANT_BEHEMOTH
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *aura-stats-2-3
       - name: event-horizon
         displayName: Горизонт событий
         description: Тёмная граница поглощает свет и материю, оставляя лишь слабое
@@ -482,26 +216,7 @@ simulator:
         textureDisplay:
           name: BLACK
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *aura-stats-2-3
       - name: bio-circuit
         displayName: Биоконтур
         description: Живой энергетический контур соединяет инопланетную органику и
@@ -509,156 +224,42 @@ simulator:
         textureDisplay:
           name: EMERALD_FRAME
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *aura-stats-2-3
       - name: psionic-core
         displayName: Псионическое ядро
         description: Сгусток сознания хранит силу древнего инопланетного разума
         textureDisplay:
           name: SPACE
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *aura-stats-1-1
       - name: hive-empress
         displayName: Императрица улья
         description: Королевская печать принадлежит владычице космического улья
         textureDisplay:
           name: GARNET_GRIFFIN
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *aura-stats-1-1
       - name: cosmic-bloom
         displayName: Космическое цветение
         description: Редкое растение распустилось под светом чужих звёзд
         textureDisplay:
           name: MOON_PETALS
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *aura-stats-1-1
       - name: apex-mutation
         displayName: Высшая мутация
         description: Символ отмечает существо, пережившее предельную ступень эволюции
         textureDisplay:
           name: WHISPERING_WALLS
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *aura-stats-1-1
       - name: alien-overseer
         displayName: Инопланетный смотритель
         description: Знак древнего наблюдателя следит за экспериментами над пришельцами
         textureDisplay:
           name: RAINBOW_KNIGHT
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *aura-stats-1-1
       - name: xenon-flame
         displayName: Пламя Ксенона
         description: Неугасимый вихрь ксенопламени вырывается из сердца раскалённой
@@ -666,7 +267,7 @@ simulator:
         textureDisplay:
           name: FLAME_ABYSS
         rarity: MYTHIC
-        stats:
+        stats: &aura-stats-2-3-2
           count:
             min: 2
             max: 3
@@ -692,52 +293,14 @@ simulator:
         textureDisplay:
           name: MYSTICAL_LIGHTNING
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *aura-stats-2-3-2
       - name: ancient-labyrinth
         displayName: Лабиринт Древних
         description: Золотая схема хранит путь к забытым технологиям древней цивилизации
         textureDisplay:
           name: LABYRINTH_FRAME
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *aura-stats-2-3-2
       - name: toxic-symbiosis
         displayName: Токсичный симбиоз
         description: Живая кислотная энергия сплетается в единый инопланетный организм
@@ -745,49 +308,11 @@ simulator:
           path: ${simulator.storage}/alien/aura/toxic_symbiosis.png
           hash: f159ae7f6f5789687641c1d7bf6c02b5350531ac
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *aura-stats-2-3-2
       - name: hyperspace-core
         displayName: Ядро гиперпространства
         description: Сжатая энергия дальних галактик открывает путь сквозь гиперпространство
         textureDisplay:
           name: DEEP
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *aura-stats-2-3-2

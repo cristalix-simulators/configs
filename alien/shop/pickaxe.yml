@@ -1,7 +1,8 @@
 wada:
   npc:
     npcs:
-      - location: pickaxe-shop0
+      - &shop-pickaxe-shop
+        location: pickaxe-shop0
         modelResourcePath: bedrock/npc/npc_pickaxe.model
         modelVersion: bedrockModel2
         customName: '¨4ccfb0Крэг
@@ -10,78 +11,22 @@ wada:
         metadata:
           shop: pickaxe-shop
           worldEntity: pickaxe-shop
-      - location: pickaxe-shop1
-        modelResourcePath: bedrock/npc/npc_pickaxe.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Крэг
-
-          §9<Магазин кирок>'
-        metadata:
-          shop: pickaxe-shop
-          worldEntity: pickaxe-shop
-      - location: pickaxe-shop2
-        modelResourcePath: bedrock/npc/npc_pickaxe.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Крэг
-
-          §9<Магазин кирок>'
-        metadata:
-          shop: pickaxe-shop
-          worldEntity: pickaxe-shop
-      - location: pickaxe-shop3
-        modelResourcePath: bedrock/npc/npc_pickaxe.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Крэг
-
-          §9<Магазин кирок>'
-        metadata:
-          shop: pickaxe-shop
-          worldEntity: pickaxe-shop
-      - location: pickaxe-shop4
-        modelResourcePath: bedrock/npc/npc_pickaxe.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Крэг
-
-          §9<Магазин кирок>'
-        metadata:
-          shop: pickaxe-shop
-          worldEntity: pickaxe-shop
-      - location: pickaxe-shop5
-        modelResourcePath: bedrock/npc/npc_pickaxe.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Крэг
-
-          §9<Магазин кирок>'
-        metadata:
-          shop: pickaxe-shop
-          worldEntity: pickaxe-shop
-      - location: pickaxe-shop6
-        modelResourcePath: bedrock/npc/npc_pickaxe.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Крэг
-
-          §9<Магазин кирок>'
-        metadata:
-          shop: pickaxe-shop
-          worldEntity: pickaxe-shop
-      - location: pickaxe-shop7
-        modelResourcePath: bedrock/npc/npc_pickaxe.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Крэг
-
-          §9<Магазин кирок>'
-        metadata:
-          shop: pickaxe-shop
-          worldEntity: pickaxe-shop
-      - location: pickaxe-shop8
-        modelResourcePath: bedrock/npc/npc_pickaxe.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Крэг
-
-          §9<Магазин кирок>'
-        metadata:
-          shop: pickaxe-shop
-          worldEntity: pickaxe-shop
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop1
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop2
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop3
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop4
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop5
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop6
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop7
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop8
 simulator:
   shop:
     shops:

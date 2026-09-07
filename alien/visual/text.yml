@@ -2,309 +2,173 @@ simulator:
   visual:
     text:
       texts:
-        - location: inc-don-text0
+        - &text-1
+          location: inc-don-text0
           text: 'ДОПОЛНИТЕЛЬНЫЕ
 
             СЛОТЫ'
           scale: 2.5
-        - location: inc-don-text1
-          text: 'ДОПОЛНИТЕЛЬНЫЕ
-
-            СЛОТЫ'
-          scale: 2.5
-        - location: inc-don-text2
-          text: 'ДОПОЛНИТЕЛЬНЫЕ
-
-            СЛОТЫ'
-          scale: 2.5
-        - location: inc-don-text3
-          text: 'ДОПОЛНИТЕЛЬНЫЕ
-
-            СЛОТЫ'
-          scale: 2.5
-        - location: inc-don-text4
-          text: 'ДОПОЛНИТЕЛЬНЫЕ
-
-            СЛОТЫ'
-          scale: 2.5
-        - location: inc-don-text5
-          text: 'ДОПОЛНИТЕЛЬНЫЕ
-
-            СЛОТЫ'
-          scale: 2.5
-        - location: inc-don-text6
-          text: 'ДОПОЛНИТЕЛЬНЫЕ
-
-            СЛОТЫ'
-          scale: 2.5
-        - location: inc-don-text7
-          text: 'ДОПОЛНИТЕЛЬНЫЕ
-
-            СЛОТЫ'
-          scale: 2.5
-        - location: inc-don-text8
-          text: 'ДОПОЛНИТЕЛЬНЫЕ
-
-            СЛОТЫ'
-          scale: 2.5
-        - location: auto-gr-text0
+        - <<: *text-1
+          location: inc-don-text1
+        - <<: *text-1
+          location: inc-don-text2
+        - <<: *text-1
+          location: inc-don-text3
+        - <<: *text-1
+          location: inc-don-text4
+        - <<: *text-1
+          location: inc-don-text5
+        - <<: *text-1
+          location: inc-don-text6
+        - <<: *text-1
+          location: inc-don-text7
+        - <<: *text-1
+          location: inc-don-text8
+        - &text-2
+          location: auto-gr-text0
           text: АВТО-ВЫРАЩИВАТЕЛЬ
           scale: 2.8
-        - location: auto-gr-text1
-          text: АВТО-ВЫРАЩИВАТЕЛЬ
-          scale: 2.8
-        - location: auto-gr-text2
-          text: АВТО-ВЫРАЩИВАТЕЛЬ
-          scale: 2.8
-        - location: auto-gr-text3
-          text: АВТО-ВЫРАЩИВАТЕЛЬ
-          scale: 2.8
-        - location: auto-gr-text4
-          text: АВТО-ВЫРАЩИВАТЕЛЬ
-          scale: 2.8
-        - location: auto-gr-text5
-          text: АВТО-ВЫРАЩИВАТЕЛЬ
-          scale: 2.8
-        - location: auto-gr-text6
-          text: АВТО-ВЫРАЩИВАТЕЛЬ
-          scale: 2.8
-        - location: auto-gr-text7
-          text: АВТО-ВЫРАЩИВАТЕЛЬ
-          scale: 2.8
-        - location: auto-gr-text8
-          text: АВТО-ВЫРАЩИВАТЕЛЬ
-          scale: 2.8
-        - location: sub-text0
+        - <<: *text-2
+          location: auto-gr-text1
+        - <<: *text-2
+          location: auto-gr-text2
+        - <<: *text-2
+          location: auto-gr-text3
+        - <<: *text-2
+          location: auto-gr-text4
+        - <<: *text-2
+          location: auto-gr-text5
+        - <<: *text-2
+          location: auto-gr-text6
+        - <<: *text-2
+          location: auto-gr-text7
+        - <<: *text-2
+          location: auto-gr-text8
+        - &text-3
+          location: sub-text0
           text: ПОДПИСКА
           scale: 3.5
-        - location: sub-text1
-          text: ПОДПИСКА
-          scale: 3.5
-        - location: sub-text2
-          text: ПОДПИСКА
-          scale: 3.5
-        - location: sub-text3
-          text: ПОДПИСКА
-          scale: 3.5
-        - location: sub-text4
-          text: ПОДПИСКА
-          scale: 3.5
-        - location: sub-text5
-          text: ПОДПИСКА
-          scale: 3.5
-        - location: sub-text6
-          text: ПОДПИСКА
-          scale: 3.5
-        - location: sub-text7
-          text: ПОДПИСКА
-          scale: 3.5
-        - location: sub-text8
-          text: ПОДПИСКА
-          scale: 3.5
-        - location: pickaxe-text0
+        - <<: *text-3
+          location: sub-text1
+        - <<: *text-3
+          location: sub-text2
+        - <<: *text-3
+          location: sub-text3
+        - <<: *text-3
+          location: sub-text4
+        - <<: *text-3
+          location: sub-text5
+        - <<: *text-3
+          location: sub-text6
+        - <<: *text-3
+          location: sub-text7
+        - <<: *text-3
+          location: sub-text8
+        - &text-4
+          location: pickaxe-text0
           text: 'КВАНТОВАЯ
 
             КИРКА'
           scale: 3.0
-        - location: pickaxe-text1
-          text: 'КВАНТОВАЯ
-
-            КИРКА'
-          scale: 3.0
-        - location: pickaxe-text2
-          text: 'КВАНТОВАЯ
-
-            КИРКА'
-          scale: 3.0
-        - location: pickaxe-text3
-          text: 'КВАНТОВАЯ
-
-            КИРКА'
-          scale: 3.0
-        - location: pickaxe-text4
-          text: 'КВАНТОВАЯ
-
-            КИРКА'
-          scale: 3.0
-        - location: pickaxe-text5
-          text: 'КВАНТОВАЯ
-
-            КИРКА'
-          scale: 3.0
-        - location: pickaxe-text6
-          text: 'КВАНТОВАЯ
-
-            КИРКА'
-          scale: 3.0
-        - location: pickaxe-text7
-          text: 'КВАНТОВАЯ
-
-            КИРКА'
-          scale: 3.0
-        - location: pickaxe-text8
-          text: 'КВАНТОВАЯ
-
-            КИРКА'
-          scale: 3.0
-        - location: off-rec-text0
+        - <<: *text-4
+          location: pickaxe-text1
+        - <<: *text-4
+          location: pickaxe-text2
+        - <<: *text-4
+          location: pickaxe-text3
+        - <<: *text-4
+          location: pickaxe-text4
+        - <<: *text-4
+          location: pickaxe-text5
+        - <<: *text-4
+          location: pickaxe-text6
+        - <<: *text-4
+          location: pickaxe-text7
+        - <<: *text-4
+          location: pickaxe-text8
+        - &text-5
+          location: off-rec-text0
           text: 'ОФФЛАЙН
 
             ПЕРЕРАБОТКА'
           scale: 2.8
-        - location: off-rec-text1
-          text: 'ОФФЛАЙН
-
-            ПЕРЕРАБОТКА'
-          scale: 2.8
-        - location: off-rec-text2
-          text: 'ОФФЛАЙН
-
-            ПЕРЕРАБОТКА'
-          scale: 2.8
-        - location: off-rec-text3
-          text: 'ОФФЛАЙН
-
-            ПЕРЕРАБОТКА'
-          scale: 2.8
-        - location: off-rec-text4
-          text: 'ОФФЛАЙН
-
-            ПЕРЕРАБОТКА'
-          scale: 2.8
-        - location: off-rec-text5
-          text: 'ОФФЛАЙН
-
-            ПЕРЕРАБОТКА'
-          scale: 2.8
-        - location: off-rec-text6
-          text: 'ОФФЛАЙН
-
-            ПЕРЕРАБОТКА'
-          scale: 2.8
-        - location: off-rec-text7
-          text: 'ОФФЛАЙН
-
-            ПЕРЕРАБОТКА'
-          scale: 2.8
-        - location: off-rec-text8
-          text: 'ОФФЛАЙН
-
-            ПЕРЕРАБОТКА'
-          scale: 2.8
-        - location: catalyst-text0
+        - <<: *text-5
+          location: off-rec-text1
+        - <<: *text-5
+          location: off-rec-text2
+        - <<: *text-5
+          location: off-rec-text3
+        - <<: *text-5
+          location: off-rec-text4
+        - <<: *text-5
+          location: off-rec-text5
+        - <<: *text-5
+          location: off-rec-text6
+        - <<: *text-5
+          location: off-rec-text7
+        - <<: *text-5
+          location: off-rec-text8
+        - &text-6
+          location: catalyst-text0
           text: 'ЗАЩИТНЫЙ
 
             КАТАЛИЗАТОР '
           scale: 2.8
-        - location: catalyst-text1
-          text: 'ЗАЩИТНЫЙ
-
-            КАТАЛИЗАТОР '
-          scale: 2.8
-        - location: catalyst-text2
-          text: 'ЗАЩИТНЫЙ
-
-            КАТАЛИЗАТОР '
-          scale: 2.8
-        - location: catalyst-text3
-          text: 'ЗАЩИТНЫЙ
-
-            КАТАЛИЗАТОР '
-          scale: 2.8
-        - location: catalyst-text4
-          text: 'ЗАЩИТНЫЙ
-
-            КАТАЛИЗАТОР '
-          scale: 2.8
-        - location: catalyst-text5
-          text: 'ЗАЩИТНЫЙ
-
-            КАТАЛИЗАТОР '
-          scale: 2.8
-        - location: catalyst-text6
-          text: 'ЗАЩИТНЫЙ
-
-            КАТАЛИЗАТОР '
-          scale: 2.8
-        - location: catalyst-text7
-          text: 'ЗАЩИТНЫЙ
-
-            КАТАЛИЗАТОР '
-          scale: 2.8
-        - location: catalyst-text8
-          text: 'ЗАЩИТНЫЙ
-
-            КАТАЛИЗАТОР '
-          scale: 2.8
-        - location: event-s-text0
+        - <<: *text-6
+          location: catalyst-text1
+        - <<: *text-6
+          location: catalyst-text2
+        - <<: *text-6
+          location: catalyst-text3
+        - <<: *text-6
+          location: catalyst-text4
+        - <<: *text-6
+          location: catalyst-text5
+        - <<: *text-6
+          location: catalyst-text6
+        - <<: *text-6
+          location: catalyst-text7
+        - <<: *text-6
+          location: catalyst-text8
+        - &text-7
+          location: event-s-text0
           text: 'ЗАПУСК
 
             СОБЫТИЯ '
           scale: 2.8
-        - location: event-s-text1
-          text: 'ЗАПУСК
-
-            СОБЫТИЯ '
-          scale: 2.8
-        - location: event-s-text2
-          text: 'ЗАПУСК
-
-            СОБЫТИЯ '
-          scale: 2.8
-        - location: event-s-text3
-          text: 'ЗАПУСК
-
-            СОБЫТИЯ '
-          scale: 2.8
-        - location: event-s-text4
-          text: 'ЗАПУСК
-
-            СОБЫТИЯ '
-          scale: 2.8
-        - location: event-s-text5
-          text: 'ЗАПУСК
-
-            СОБЫТИЯ '
-          scale: 2.8
-        - location: event-s-text6
-          text: 'ЗАПУСК
-
-            СОБЫТИЯ '
-          scale: 2.8
-        - location: event-s-text7
-          text: 'ЗАПУСК
-
-            СОБЫТИЯ '
-          scale: 2.8
-        - location: event-s-text8
-          text: 'ЗАПУСК
-
-            СОБЫТИЯ '
-          scale: 2.8
-        - location: autom-text0
+        - <<: *text-7
+          location: event-s-text1
+        - <<: *text-7
+          location: event-s-text2
+        - <<: *text-7
+          location: event-s-text3
+        - <<: *text-7
+          location: event-s-text4
+        - <<: *text-7
+          location: event-s-text5
+        - <<: *text-7
+          location: event-s-text6
+        - <<: *text-7
+          location: event-s-text7
+        - <<: *text-7
+          location: event-s-text8
+        - &text-8
+          location: autom-text0
           text: АВТО-СКРЕЩИВАНИЕ
           scale: 2.8
-        - location: autom-text1
-          text: АВТО-СКРЕЩИВАНИЕ
-          scale: 2.8
-        - location: autom-text2
-          text: АВТО-СКРЕЩИВАНИЕ
-          scale: 2.8
-        - location: autom-text3
-          text: АВТО-СКРЕЩИВАНИЕ
-          scale: 2.8
-        - location: autom-text4
-          text: АВТО-СКРЕЩИВАНИЕ
-          scale: 2.8
-        - location: autom-text5
-          text: АВТО-СКРЕЩИВАНИЕ
-          scale: 2.8
-        - location: autom-text6
-          text: АВТО-СКРЕЩИВАНИЕ
-          scale: 2.8
-        - location: autom-text7
-          text: АВТО-СКРЕЩИВАНИЕ
-          scale: 2.8
-        - location: autom-text8
-          text: АВТО-СКРЕЩИВАНИЕ
-          scale: 2.8
+        - <<: *text-8
+          location: autom-text1
+        - <<: *text-8
+          location: autom-text2
+        - <<: *text-8
+          location: autom-text3
+        - <<: *text-8
+          location: autom-text4
+        - <<: *text-8
+          location: autom-text5
+        - <<: *text-8
+          location: autom-text6
+        - <<: *text-8
+          location: autom-text7
+        - <<: *text-8
+          location: autom-text8

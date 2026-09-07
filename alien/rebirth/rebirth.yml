@@ -1,7 +1,8 @@
 wada:
   npc:
     npcs:
-      - location: rebirth-npc0
+      - &npc-rebirth
+        location: rebirth-npc0
         modelResourcePath: bedrock/npc/npc_rebirth.model
         modelVersion: bedrockModel2
         customName: '¨4ccfb0Азума
@@ -10,78 +11,22 @@ wada:
         metadata:
           rebirth-menu: true
           worldEntity: rebirth-npc
-      - location: rebirth-npc1
-        modelResourcePath: bedrock/npc/npc_rebirth.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Азума
-
-          §9<Перерождение>'
-        metadata:
-          rebirth-menu: true
-          worldEntity: rebirth-npc
-      - location: rebirth-npc2
-        modelResourcePath: bedrock/npc/npc_rebirth.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Азума
-
-          §9<Перерождение>'
-        metadata:
-          rebirth-menu: true
-          worldEntity: rebirth-npc
-      - location: rebirth-npc3
-        modelResourcePath: bedrock/npc/npc_rebirth.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Азума
-
-          §9<Перерождение>'
-        metadata:
-          rebirth-menu: true
-          worldEntity: rebirth-npc
-      - location: rebirth-npc4
-        modelResourcePath: bedrock/npc/npc_rebirth.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Азума
-
-          §9<Перерождение>'
-        metadata:
-          rebirth-menu: true
-          worldEntity: rebirth-npc
-      - location: rebirth-npc5
-        modelResourcePath: bedrock/npc/npc_rebirth.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Азума
-
-          §9<Перерождение>'
-        metadata:
-          rebirth-menu: true
-          worldEntity: rebirth-npc
-      - location: rebirth-npc6
-        modelResourcePath: bedrock/npc/npc_rebirth.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Азума
-
-          §9<Перерождение>'
-        metadata:
-          rebirth-menu: true
-          worldEntity: rebirth-npc
-      - location: rebirth-npc7
-        modelResourcePath: bedrock/npc/npc_rebirth.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Азума
-
-          §9<Перерождение>'
-        metadata:
-          rebirth-menu: true
-          worldEntity: rebirth-npc
-      - location: rebirth-npc8
-        modelResourcePath: bedrock/npc/npc_rebirth.model
-        modelVersion: bedrockModel2
-        customName: '¨4ccfb0Азума
-
-          §9<Перерождение>'
-        metadata:
-          rebirth-menu: true
-          worldEntity: rebirth-npc
+      - <<: *npc-rebirth
+        location: rebirth-npc1
+      - <<: *npc-rebirth
+        location: rebirth-npc2
+      - <<: *npc-rebirth
+        location: rebirth-npc3
+      - <<: *npc-rebirth
+        location: rebirth-npc4
+      - <<: *npc-rebirth
+        location: rebirth-npc5
+      - <<: *npc-rebirth
+        location: rebirth-npc6
+      - <<: *npc-rebirth
+        location: rebirth-npc7
+      - <<: *npc-rebirth
+        location: rebirth-npc8
 simulator:
   rebirth:
     levels:
@@ -91,7 +36,7 @@ simulator:
           resourceName: money
           value: 10000
         requirements: []
-        upgrades:
+        upgrades: &rebirth-upgrades-percent-money
           - type: stat
             stat:
               type: percent
@@ -103,105 +48,60 @@ simulator:
           resourceName: money
           value: 25000
         requirements: []
-        upgrades:
-          - type: stat
-            stat:
-              type: percent
-              name: money
-              value: 100
+        upgrades: *rebirth-upgrades-percent-money
       - rebirth: 3
         mainRequirement:
           type: resource
           resourceName: money
           value: 60000
         requirements: []
-        upgrades:
-          - type: stat
-            stat:
-              type: percent
-              name: money
-              value: 100
+        upgrades: *rebirth-upgrades-percent-money
       - rebirth: 4
         mainRequirement:
           type: resource
           resourceName: money
           value: 150000
         requirements: []
-        upgrades:
-          - type: stat
-            stat:
-              type: percent
-              name: money
-              value: 100
+        upgrades: *rebirth-upgrades-percent-money
       - rebirth: 5
         mainRequirement:
           type: resource
           resourceName: money
           value: 400000
         requirements: []
-        upgrades:
-          - type: stat
-            stat:
-              type: percent
-              name: money
-              value: 100
+        upgrades: *rebirth-upgrades-percent-money
       - rebirth: 6
         mainRequirement:
           type: resource
           resourceName: money
           value: 1000000
         requirements: []
-        upgrades:
-          - type: stat
-            stat:
-              type: percent
-              name: money
-              value: 100
+        upgrades: *rebirth-upgrades-percent-money
       - rebirth: 7
         mainRequirement:
           type: resource
           resourceName: money
           value: 2500000
         requirements: []
-        upgrades:
-          - type: stat
-            stat:
-              type: percent
-              name: money
-              value: 100
+        upgrades: *rebirth-upgrades-percent-money
       - rebirth: 8
         mainRequirement:
           type: resource
           resourceName: money
           value: 6000000
         requirements: []
-        upgrades:
-          - type: stat
-            stat:
-              type: percent
-              name: money
-              value: 100
+        upgrades: *rebirth-upgrades-percent-money
       - rebirth: 9
         mainRequirement:
           type: resource
           resourceName: money
           value: 15000000
         requirements: []
-        upgrades:
-          - type: stat
-            stat:
-              type: percent
-              name: money
-              value: 100
+        upgrades: *rebirth-upgrades-percent-money
       - rebirth: 10
         mainRequirement:
           type: resource
           resourceName: money
           value: 40000000
         requirements: []
-        upgrades:
-          - type: stat
-            stat:
-              type: percent
-              name: money
-              value: 100
+        upgrades: *rebirth-upgrades-percent-money

@@ -1,7 +1,8 @@
 wada:
   board:
     boards:
-      - key: lb-rebirth0
+      - &lb-rebirth
+        key: lb-rebirth0
         location: lb-rebirth0
         title: Топ по перерождениям
         columns:
@@ -9,7 +10,8 @@ wada:
             size: 35
           - name: Перерождение
             size: 35
-      - key: lb-money0
+      - &lb-money
+        key: lb-money0
         location: lb-money0
         title: Топ по балансу
         columns:
@@ -17,7 +19,8 @@ wada:
             size: 35
           - name: Баланс
             size: 35
-      - key: lb-income0
+      - &lb-income
+        key: lb-income0
         location: lb-income0
         title: Топ по доходу
         columns:
@@ -25,198 +28,78 @@ wada:
             size: 35
           - name: Доход
             size: 35
-      - key: lb-income1
+      - <<: *lb-income
+        key: lb-income1
         location: lb-income1
-        title: Топ по доходу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Доход
-            size: 35
-      - key: lb-income2
+      - <<: *lb-income
+        key: lb-income2
         location: lb-income2
-        title: Топ по доходу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Доход
-            size: 35
-      - key: lb-income3
+      - <<: *lb-income
+        key: lb-income3
         location: lb-income3
-        title: Топ по доходу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Доход
-            size: 35
-      - key: lb-money1
+      - <<: *lb-money
+        key: lb-money1
         location: lb-money1
-        title: Топ по балансу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Баланс
-            size: 35
-      - key: lb-money2
+      - <<: *lb-money
+        key: lb-money2
         location: lb-money2
-        title: Топ по балансу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Баланс
-            size: 35
-      - key: lb-money3
+      - <<: *lb-money
+        key: lb-money3
         location: lb-money3
-        title: Топ по балансу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Баланс
-            size: 35
-      - key: lb-rebirth1
+      - <<: *lb-rebirth
+        key: lb-rebirth1
         location: lb-rebirth1
-        title: Топ по перерождениям
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Перерождение
-            size: 35
-      - key: lb-rebirth2
+      - <<: *lb-rebirth
+        key: lb-rebirth2
         location: lb-rebirth2
-        title: Топ по перерождениям
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Перерождение
-            size: 35
-      - key: lb-rebirth3
+      - <<: *lb-rebirth
+        key: lb-rebirth3
         location: lb-rebirth3
-        title: Топ по перерождениям
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Перерождение
-            size: 35
-      - key: lb-income4
+      - <<: *lb-income
+        key: lb-income4
         location: lb-income4
-        title: Топ по доходу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Доход
-            size: 35
-      - key: lb-money4
+      - <<: *lb-money
+        key: lb-money4
         location: lb-money4
-        title: Топ по балансу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Баланс
-            size: 35
-      - key: lb-rebirth4
+      - <<: *lb-rebirth
+        key: lb-rebirth4
         location: lb-rebirth4
-        title: Топ по перерождениям
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Перерождение
-            size: 35
-      - key: lb-income5
+      - <<: *lb-income
+        key: lb-income5
         location: lb-income5
-        title: Топ по доходу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Доход
-            size: 35
-      - key: lb-income6
+      - <<: *lb-income
+        key: lb-income6
         location: lb-income6
-        title: Топ по доходу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Доход
-            size: 35
-      - key: lb-money5
+      - <<: *lb-money
+        key: lb-money5
         location: lb-money5
-        title: Топ по балансу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Баланс
-            size: 35
-      - key: lb-money6
+      - <<: *lb-money
+        key: lb-money6
         location: lb-money6
-        title: Топ по балансу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Баланс
-            size: 35
-      - key: lb-rebirth5
+      - <<: *lb-rebirth
+        key: lb-rebirth5
         location: lb-rebirth5
-        title: Топ по перерождениям
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Перерождение
-            size: 35
-      - key: lb-rebirth6
+      - <<: *lb-rebirth
+        key: lb-rebirth6
         location: lb-rebirth6
-        title: Топ по перерождениям
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Перерождение
-            size: 35
-      - key: lb-income7
+      - <<: *lb-income
+        key: lb-income7
         location: lb-income7
-        title: Топ по доходу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Доход
-            size: 35
-      - key: lb-income8
+      - <<: *lb-income
+        key: lb-income8
         location: lb-income8
-        title: Топ по доходу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Доход
-            size: 35
-      - key: lb-money7
+      - <<: *lb-money
+        key: lb-money7
         location: lb-money7
-        title: Топ по балансу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Баланс
-            size: 35
-      - key: lb-money8
+      - <<: *lb-money
+        key: lb-money8
         location: lb-money8
-        title: Топ по балансу
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Баланс
-            size: 35
-      - key: lb-rebirth7
+      - <<: *lb-rebirth
+        key: lb-rebirth7
         location: lb-rebirth7
-        title: Топ по перерождениям
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Перерождение
-            size: 35
-      - key: lb-rebirth8
+      - <<: *lb-rebirth
+        key: lb-rebirth8
         location: lb-rebirth8
-        title: Топ по перерождениям
-        columns:
-          - name: Игрок
-            size: 35
-          - name: Перерождение
-            size: 35
 simulator:
   leaderboard:
     leaderboards:

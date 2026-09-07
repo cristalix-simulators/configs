@@ -1,7 +1,8 @@
 wada:
   npc:
     npcs:
-      - location: location-npc0
+      - &npc-location
+        location: location-npc0
         modelResourcePath: bedrock/npc/npc_location.model
         modelVersion: bedrockModel2
         currentModelAnimationId: animation.ac.bob
@@ -11,86 +12,22 @@ wada:
         metadata:
           teleport-world-menu: true
           worldEntity: location-npc
-      - location: location-npc1
-        modelResourcePath: bedrock/npc/npc_location.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.ac.bob
-        customName: '¨4ccfb0Юмэко
-
-          §9<Локации>'
-        metadata:
-          teleport-world-menu: true
-          worldEntity: location-npc
-      - location: location-npc2
-        modelResourcePath: bedrock/npc/npc_location.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.ac.bob
-        customName: '¨4ccfb0Юмэко
-
-          §9<Локации>'
-        metadata:
-          teleport-world-menu: true
-          worldEntity: location-npc
-      - location: location-npc3
-        modelResourcePath: bedrock/npc/npc_location.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.ac.bob
-        customName: '¨4ccfb0Юмэко
-
-          §9<Локации>'
-        metadata:
-          teleport-world-menu: true
-          worldEntity: location-npc
-      - location: location-npc4
-        modelResourcePath: bedrock/npc/npc_location.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.ac.bob
-        customName: '¨4ccfb0Юмэко
-
-          §9<Локации>'
-        metadata:
-          teleport-world-menu: true
-          worldEntity: location-npc
-      - location: location-npc5
-        modelResourcePath: bedrock/npc/npc_location.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.ac.bob
-        customName: '¨4ccfb0Юмэко
-
-          §9<Локации>'
-        metadata:
-          teleport-world-menu: true
-          worldEntity: location-npc
-      - location: location-npc6
-        modelResourcePath: bedrock/npc/npc_location.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.ac.bob
-        customName: '¨4ccfb0Юмэко
-
-          §9<Локации>'
-        metadata:
-          teleport-world-menu: true
-          worldEntity: location-npc
-      - location: location-npc7
-        modelResourcePath: bedrock/npc/npc_location.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.ac.bob
-        customName: '¨4ccfb0Юмэко
-
-          §9<Локации>'
-        metadata:
-          teleport-world-menu: true
-          worldEntity: location-npc
-      - location: location-npc8
-        modelResourcePath: bedrock/npc/npc_location.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.ac.bob
-        customName: '¨4ccfb0Юмэко
-
-          §9<Локации>'
-        metadata:
-          teleport-world-menu: true
-          worldEntity: location-npc
+      - <<: *npc-location
+        location: location-npc1
+      - <<: *npc-location
+        location: location-npc2
+      - <<: *npc-location
+        location: location-npc3
+      - <<: *npc-location
+        location: location-npc4
+      - <<: *npc-location
+        location: location-npc5
+      - <<: *npc-location
+        location: location-npc6
+      - <<: *npc-location
+        location: location-npc7
+      - <<: *npc-location
+        location: location-npc8
 simulator:
   world:
     startingWorldId: '1'

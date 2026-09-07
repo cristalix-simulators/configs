@@ -12,7 +12,7 @@ simulator:
           stats:
             - type: percent
               name: income-multiplier
-              value:
+              value: &evo-value-005-02
                 min: 0.05
                 max: 0.2
       - name: extraction
@@ -20,7 +20,7 @@ simulator:
         rarity: RARE
         probability: 0.057
         stats:
-          count:
+          count: &evo-count-1-1
             min: 1
             max: 1
           stats:
@@ -34,9 +34,7 @@ simulator:
         rarity: COMMON
         probability: 0.057
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: storage-capacity
@@ -48,9 +46,7 @@ simulator:
         rarity: COMMON
         probability: 0.049
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: production-speed
@@ -62,9 +58,7 @@ simulator:
         rarity: COMMON
         probability: 0.042
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: skip-production-tick-chance
@@ -76,23 +70,17 @@ simulator:
         rarity: RARE
         probability: 0.057
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: material-production-speed
-              value:
-                min: 0.05
-                max: 0.2
+              value: *evo-value-005-02
       - name: crystalline
         displayName: Кристальный
         rarity: RARE
         probability: 0.049
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: double-mineral-drop-chance
@@ -104,9 +92,7 @@ simulator:
         rarity: EPIC
         probability: 0.046
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: production-speed
@@ -118,9 +104,7 @@ simulator:
         rarity: COMMON
         probability: 0.042
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: mineral-amount
@@ -132,9 +116,7 @@ simulator:
         rarity: COMMON
         probability: 0.034
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: recycler-efficiency
@@ -146,13 +128,11 @@ simulator:
         rarity: RARE
         probability: 0.046
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: random-event-negative-effect-reduction
-              value:
+              value: &evo-value-01-03
                 min: 0.1
                 max: 0.3
       - name: fortune
@@ -160,51 +140,37 @@ simulator:
         rarity: EPIC
         probability: 0.042
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: random-event-reward-multiplier
-              value:
-                min: 0.1
-                max: 0.3
+              value: *evo-value-01-03
       - name: catalyst
         displayName: Катализатор
         rarity: EPIC
         probability: 0.038
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: event-chance
-              value:
-                min: 0.05
-                max: 0.2
+              value: *evo-value-005-02
       - name: event-curse
         displayName: Проклятие события
         rarity: COMMON
         probability: 0.031
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: random-event-negative-effect-multiplier
-              value:
-                min: 0.1
-                max: 0.3
+              value: *evo-value-01-03
       - name: turbulence
         displayName: Турбулентность
         rarity: COMMON
         probability: 0.026
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: random-event-positive-reward-multiplier
@@ -216,9 +182,7 @@ simulator:
         rarity: LEGENDARY
         probability: 0.042
         stats:
-          count:
-            min: 1
-            max: 1
+          count: *evo-count-1-1
           stats:
             - type: percent
               name: alien-all-income-multiplier
@@ -230,15 +194,13 @@ simulator:
         rarity: MYTHIC
         probability: 0.034
         stats:
-          count:
+          count: &evo-count-2-2
             min: 2
             max: 2
           stats:
             - type: percent
               name: alien-base-stats
-              value:
-                min: 0.05
-                max: 0.2
+              value: *evo-value-005-02
             - type: percent
               name: merge-bonus
               value:
@@ -249,9 +211,7 @@ simulator:
         rarity: LEGENDARY
         probability: 0.026
         stats:
-          count:
-            min: 2
-            max: 2
+          count: *evo-count-2-2
           stats:
             - type: percent
               name: alien-all-income-multiplier
@@ -260,17 +220,13 @@ simulator:
                 max: 0.4
             - type: percent
               name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.3
+              value: *evo-value-01-03
       - name: eclipse
         displayName: Затмение
         rarity: LEGENDARY
         probability: 0.022
         stats:
-          count:
-            min: 2
-            max: 2
+          count: *evo-count-2-2
           stats:
             - type: percent
               name: double-chance
@@ -287,9 +243,7 @@ simulator:
         rarity: LEGENDARY
         probability: 0.022
         stats:
-          count:
-            min: 2
-            max: 2
+          count: *evo-count-2-2
           stats:
             - type: percent
               name: production-speed
@@ -322,7 +276,7 @@ simulator:
                 max: 0.35
             - type: percent
               name: recycler-speed
-              value:
+              value: &evo-value-01-025
                 min: 0.1
                 max: 0.25
       - name: genesis
@@ -336,27 +290,19 @@ simulator:
           stats:
             - type: percent
               name: alien-base-stats
-              value:
-                min: 0.1
-                max: 0.25
+              value: *evo-value-01-025
             - type: percent
               name: luck
-              value:
-                min: 0.1
-                max: 0.3
+              value: *evo-value-01-03
             - type: percent
               name: evolution-chance
-              value:
-                min: 0.1
-                max: 0.25
+              value: *evo-value-01-025
       - name: oblivion
         displayName: Забвение
         rarity: MYTHIC
         probability: 0.013
         stats:
-          count:
-            min: 2
-            max: 2
+          count: *evo-count-2-2
           stats:
             - type: percent
               name: alien-all-income-multiplier
@@ -373,9 +319,7 @@ simulator:
         rarity: EPIC
         probability: 0.035
         stats:
-          count:
-            min: 2
-            max: 2
+          count: *evo-count-2-2
           stats:
             - type: percent
               name: production-speed
@@ -384,17 +328,13 @@ simulator:
                 max: 0.38
             - type: percent
               name: material-production-speed
-              value:
-                min: 0.1
-                max: 0.25
+              value: *evo-value-01-025
       - name: aurora
         displayName: Аврора
         rarity: EPIC
         probability: 0.03
         stats:
-          count:
-            min: 2
-            max: 2
+          count: *evo-count-2-2
           stats:
             - type: percent
               name: random-event-reward-multiplier
@@ -411,9 +351,7 @@ simulator:
         rarity: EPIC
         probability: 0.03
         stats:
-          count:
-            min: 2
-            max: 2
+          count: *evo-count-2-2
           stats:
             - type: percent
               name: income-multiplier
@@ -430,9 +368,7 @@ simulator:
         rarity: EPIC
         probability: 0.025
         stats:
-          count:
-            min: 2
-            max: 2
+          count: *evo-count-2-2
           stats:
             - type: percent
               name: double-chance

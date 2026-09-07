@@ -1,7 +1,8 @@
 wada:
   tycoonPlate:
     tycoonPlates:
-      - location: sell-zone0
+      - &plate-1
+        location: sell-zone0
         label: Продать все
         hitboxHeight: 2.5
         size:
@@ -10,78 +11,22 @@ wada:
           - 2.5
         metadata:
           sell-zone: true
-      - location: sell-zone1
-        label: Продать все
-        hitboxHeight: 2.5
-        size:
-          - 2.5
-          - 2.5
-          - 2.5
-        metadata:
-          sell-zone: true
-      - location: sell-zone2
-        label: Продать все
-        hitboxHeight: 2.5
-        size:
-          - 2.5
-          - 2.5
-          - 2.5
-        metadata:
-          sell-zone: true
-      - location: sell-zone3
-        label: Продать все
-        hitboxHeight: 2.5
-        size:
-          - 2.5
-          - 2.5
-          - 2.5
-        metadata:
-          sell-zone: true
-      - location: sell-zone4
-        label: Продать все
-        hitboxHeight: 2.5
-        size:
-          - 2.5
-          - 2.5
-          - 2.5
-        metadata:
-          sell-zone: true
-      - location: sell-zone5
-        label: Продать все
-        hitboxHeight: 2.5
-        size:
-          - 2.5
-          - 2.5
-          - 2.5
-        metadata:
-          sell-zone: true
-      - location: sell-zone6
-        label: Продать все
-        hitboxHeight: 2.5
-        size:
-          - 2.5
-          - 2.5
-          - 2.5
-        metadata:
-          sell-zone: true
-      - location: sell-zone7
-        label: Продать все
-        hitboxHeight: 2.5
-        size:
-          - 2.5
-          - 2.5
-          - 2.5
-        metadata:
-          sell-zone: true
-      - location: sell-zone8
-        label: Продать все
-        hitboxHeight: 2.5
-        size:
-          - 2.5
-          - 2.5
-          - 2.5
-        metadata:
-          sell-zone: true
+      - <<: *plate-1
+        location: sell-zone1
+      - <<: *plate-1
+        location: sell-zone2
+      - <<: *plate-1
+        location: sell-zone3
+      - <<: *plate-1
+        location: sell-zone4
+      - <<: *plate-1
+        location: sell-zone5
+      - <<: *plate-1
+        location: sell-zone6
+      - <<: *plate-1
+        location: sell-zone7
+      - <<: *plate-1
+        location: sell-zone8
 simulator:
   incubator:
     autoGrower:

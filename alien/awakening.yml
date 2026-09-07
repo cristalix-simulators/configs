@@ -1,7 +1,8 @@
 wada:
   npc:
     npcs:
-      - location: awakening-npc0
+      - &npc-awakening-npc
+        location: awakening-npc0
         modelResourcePath: bedrock/npc/npc_upgrade.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
@@ -11,86 +12,22 @@ wada:
         metadata:
           awakening-machine: '0'
           worldEntity: awakening-npc
-      - location: awakening-npc1
-        modelResourcePath: bedrock/npc/npc_upgrade.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Сэйран
-
-          §9<Пробудитель>'
-        metadata:
-          awakening-machine: '0'
-          worldEntity: awakening-npc
-      - location: awakening-npc2
-        modelResourcePath: bedrock/npc/npc_upgrade.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Сэйран
-
-          §9<Пробудитель>'
-        metadata:
-          awakening-machine: '0'
-          worldEntity: awakening-npc
-      - location: awakening-npc3
-        modelResourcePath: bedrock/npc/npc_upgrade.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Сэйран
-
-          §9<Пробудитель>'
-        metadata:
-          awakening-machine: '0'
-          worldEntity: awakening-npc
-      - location: awakening-npc4
-        modelResourcePath: bedrock/npc/npc_upgrade.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Сэйран
-
-          §9<Пробудитель>'
-        metadata:
-          awakening-machine: '0'
-          worldEntity: awakening-npc
-      - location: awakening-npc5
-        modelResourcePath: bedrock/npc/npc_upgrade.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Сэйран
-
-          §9<Пробудитель>'
-        metadata:
-          awakening-machine: '0'
-          worldEntity: awakening-npc
-      - location: awakening-npc6
-        modelResourcePath: bedrock/npc/npc_upgrade.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Сэйран
-
-          §9<Пробудитель>'
-        metadata:
-          awakening-machine: '0'
-          worldEntity: awakening-npc
-      - location: awakening-npc7
-        modelResourcePath: bedrock/npc/npc_upgrade.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Сэйран
-
-          §9<Пробудитель>'
-        metadata:
-          awakening-machine: '0'
-          worldEntity: awakening-npc
-      - location: awakening-npc8
-        modelResourcePath: bedrock/npc/npc_upgrade.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Сэйран
-
-          §9<Пробудитель>'
-        metadata:
-          awakening-machine: '0'
-          worldEntity: awakening-npc
+      - <<: *npc-awakening-npc
+        location: awakening-npc1
+      - <<: *npc-awakening-npc
+        location: awakening-npc2
+      - <<: *npc-awakening-npc
+        location: awakening-npc3
+      - <<: *npc-awakening-npc
+        location: awakening-npc4
+      - <<: *npc-awakening-npc
+        location: awakening-npc5
+      - <<: *npc-awakening-npc
+        location: awakening-npc6
+      - <<: *npc-awakening-npc
+        location: awakening-npc7
+      - <<: *npc-awakening-npc
+        location: awakening-npc8
 simulator:
   awakening:
     lazerDisplays:

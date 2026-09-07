@@ -1,7 +1,8 @@
 wada:
   tycoonPlate:
     tycoonPlates:
-      - location: ore-in-plate0
+      - &plate-1
+        location: ore-in-plate0
         label: Сдать руду
         hitboxHeight: 2
         size:
@@ -10,134 +11,47 @@ wada:
           - 2
         metadata:
           ore-input-zone: true
-      - location: ore-in-plate1
-        label: Сдать руду
-        hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
-        metadata:
-          ore-input-zone: true
-      - location: ore-in-plate2
-        label: Сдать руду
-        hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
-        metadata:
-          ore-input-zone: true
-      - location: ore-in-plate3
-        label: Сдать руду
-        hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
-        metadata:
-          ore-input-zone: true
-      - location: ore-in-plate4
-        label: Сдать руду
-        hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
-        metadata:
-          ore-input-zone: true
-      - location: ore-in-plate5
-        label: Сдать руду
-        hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
-        metadata:
-          ore-input-zone: true
-      - location: ore-in-plate6
-        label: Сдать руду
-        hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
-        metadata:
-          ore-input-zone: true
-      - location: ore-in-plate7
-        label: Сдать руду
-        hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
-        metadata:
-          ore-input-zone: true
-      - location: ore-in-plate8
-        label: Сдать руду
-        hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
-        metadata:
-          ore-input-zone: true
+      - <<: *plate-1
+        location: ore-in-plate1
+      - <<: *plate-1
+        location: ore-in-plate2
+      - <<: *plate-1
+        location: ore-in-plate3
+      - <<: *plate-1
+        location: ore-in-plate4
+      - <<: *plate-1
+        location: ore-in-plate5
+      - <<: *plate-1
+        location: ore-in-plate6
+      - <<: *plate-1
+        location: ore-in-plate7
+      - <<: *plate-1
+        location: ore-in-plate8
   zone:
     zones:
-      - location: r-afk-zone-0
+      - &plate-ORANGE
+        location: r-afk-zone-0
         size: 4
         height: 3
         color: ORANGE
         metadata:
           ore-recycler-afk-zone: true
-      - location: r-afk-zone-1
-        size: 4
-        height: 3
-        color: ORANGE
-        metadata:
-          ore-recycler-afk-zone: true
-      - location: r-afk-zone-2
-        size: 4
-        height: 3
-        color: ORANGE
-        metadata:
-          ore-recycler-afk-zone: true
-      - location: r-afk-zone-3
-        size: 4
-        height: 3
-        color: ORANGE
-        metadata:
-          ore-recycler-afk-zone: true
-      - location: r-afk-zone-4
-        size: 4
-        height: 3
-        color: ORANGE
-        metadata:
-          ore-recycler-afk-zone: true
-      - location: r-afk-zone-5
-        size: 4
-        height: 3
-        color: ORANGE
-        metadata:
-          ore-recycler-afk-zone: true
-      - location: r-afk-zone-6
-        size: 4
-        height: 3
-        color: ORANGE
-        metadata:
-          ore-recycler-afk-zone: true
-      - location: r-afk-zone-7
-        size: 4
-        height: 3
-        color: ORANGE
-        metadata:
-          ore-recycler-afk-zone: true
-      - location: r-afk-zone-8
-        size: 4
-        height: 3
-        color: ORANGE
-        metadata:
-          ore-recycler-afk-zone: true
+      - <<: *plate-ORANGE
+        location: r-afk-zone-1
+      - <<: *plate-ORANGE
+        location: r-afk-zone-2
+      - <<: *plate-ORANGE
+        location: r-afk-zone-3
+      - <<: *plate-ORANGE
+        location: r-afk-zone-4
+      - <<: *plate-ORANGE
+        location: r-afk-zone-5
+      - <<: *plate-ORANGE
+        location: r-afk-zone-6
+      - <<: *plate-ORANGE
+        location: r-afk-zone-7
+      - <<: *plate-ORANGE
+        location: r-afk-zone-8
   worldText:
     worldTexts:
       - location: r-afk-text-0

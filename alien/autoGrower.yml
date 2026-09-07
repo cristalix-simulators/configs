@@ -1,7 +1,8 @@
 wada:
   structure:
     structures:
-      - location: auto-grower0
+      - &grower-1
+        location: auto-grower0
         size:
           - 2
           - 2
@@ -10,7 +11,8 @@ wada:
         alignYawToPlayer: true
         metadata:
           auto-grower: '1'
-      - location: auto-grower1
+      - &grower-2
+        location: auto-grower1
         size:
           - 3
           - 2
@@ -19,66 +21,17 @@ wada:
         alignYawToPlayer: true
         metadata:
           auto-grower: '1'
-      - location: auto-grower2
-        size:
-          - 2
-          - 2
-          - 3
-        label: Открыть 
-        alignYawToPlayer: true
-        metadata:
-          auto-grower: '1'
-      - location: auto-grower3
-        size:
-          - 2
-          - 2
-          - 3
-        label: Открыть 
-        alignYawToPlayer: true
-        metadata:
-          auto-grower: '1'
-      - location: auto-grower4
-        size:
-          - 2
-          - 2
-          - 3
-        label: Открыть 
-        alignYawToPlayer: true
-        metadata:
-          auto-grower: '1'
-      - location: auto-grower5
-        size:
-          - 3
-          - 2
-          - 2
-        label: Открыть 
-        alignYawToPlayer: true
-        metadata:
-          auto-grower: '1'
-      - location: auto-grower6
-        size:
-          - 2
-          - 2
-          - 3
-        label: Открыть 
-        alignYawToPlayer: true
-        metadata:
-          auto-grower: '1'
-      - location: auto-grower7
-        size:
-          - 2
-          - 2
-          - 3
-        label: Открыть 
-        alignYawToPlayer: true
-        metadata:
-          auto-grower: '1'
-      - location: auto-grower8
-        size:
-          - 2
-          - 2
-          - 3
-        label: Открыть 
-        alignYawToPlayer: true
-        metadata:
-          auto-grower: '1'
+      - <<: *grower-1
+        location: auto-grower2
+      - <<: *grower-1
+        location: auto-grower3
+      - <<: *grower-1
+        location: auto-grower4
+      - <<: *grower-2
+        location: auto-grower5
+      - <<: *grower-1
+        location: auto-grower6
+      - <<: *grower-1
+        location: auto-grower7
+      - <<: *grower-1
+        location: auto-grower8

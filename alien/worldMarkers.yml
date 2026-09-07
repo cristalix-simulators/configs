@@ -1,246 +1,115 @@
 wada:
   worldMarker:
     worldMarkers:
-      - location: inc-0-marker
+      - &marker-incubator
+        location: inc-0-marker
         color: RED
         ownerName: Инкубатор
         emoji: 
         hideDistanceThreshold: 7
-      - location: inc-1-marker
-        color: RED
-        ownerName: Инкубатор
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: inc-2-marker
-        color: RED
-        ownerName: Инкубатор
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: inc-3-marker
-        color: RED
-        ownerName: Инкубатор
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: inc-4-marker
-        color: RED
-        ownerName: Инкубатор
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: inc-5-marker
-        color: RED
-        ownerName: Инкубатор
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: inc-6-marker
-        color: RED
-        ownerName: Инкубатор
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: merge-0-marker
+      - <<: *marker-incubator
+        location: inc-1-marker
+      - <<: *marker-incubator
+        location: inc-2-marker
+      - <<: *marker-incubator
+        location: inc-3-marker
+      - <<: *marker-incubator
+        location: inc-4-marker
+      - <<: *marker-incubator
+        location: inc-5-marker
+      - <<: *marker-incubator
+        location: inc-6-marker
+      - &marker-lab
+        location: merge-0-marker
         color: BLUE
         ownerName: Лаборатория
         emoji: 
         hideDistanceThreshold: 7
-      - location: merge-1-marker
-        color: BLUE
-        ownerName: Лаборатория
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: merge-2-marker
-        color: BLUE
-        ownerName: Лаборатория
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: merge-3-marker
-        color: BLUE
-        ownerName: Лаборатория
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: merge-4-marker
-        color: BLUE
-        ownerName: Лаборатория
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: merge-5-marker
-        color: BLUE
-        ownerName: Лаборатория
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: merge-6-marker
-        color: BLUE
-        ownerName: Лаборатория
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: mine-0-marker
+      - <<: *marker-lab
+        location: merge-1-marker
+      - <<: *marker-lab
+        location: merge-2-marker
+      - <<: *marker-lab
+        location: merge-3-marker
+      - <<: *marker-lab
+        location: merge-4-marker
+      - <<: *marker-lab
+        location: merge-5-marker
+      - <<: *marker-lab
+        location: merge-6-marker
+      - &marker-mine
+        location: mine-0-marker
         color: GREEN
         ownerName: Шахта
         emoji: 
         hideDistanceThreshold: 7
-      - location: mine-1-marker
-        color: GREEN
-        ownerName: Шахта
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: mine-2-marker
-        color: GREEN
-        ownerName: Шахта
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: mine-3-marker
-        color: GREEN
-        ownerName: Шахта
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: mine-4-marker
-        color: GREEN
-        ownerName: Шахта
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: mine-5-marker
-        color: GREEN
-        ownerName: Шахта
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: mine-6-marker
-        color: GREEN
-        ownerName: Шахта
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: event-0-marker
+      - <<: *marker-mine
+        location: mine-1-marker
+      - <<: *marker-mine
+        location: mine-2-marker
+      - <<: *marker-mine
+        location: mine-3-marker
+      - <<: *marker-mine
+        location: mine-4-marker
+      - <<: *marker-mine
+        location: mine-5-marker
+      - <<: *marker-mine
+        location: mine-6-marker
+      - &marker-event-portal
+        location: event-0-marker
         color: ORANGE
         ownerName: Портал событий
         emoji: 
         hideDistanceThreshold: 7
-      - location: event-1-marker
-        color: ORANGE
-        ownerName: Портал событий
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: event-2-marker
-        color: ORANGE
-        ownerName: Портал событий
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: event-3-marker
-        color: ORANGE
-        ownerName: Портал событий
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: event-4-marker
-        color: ORANGE
-        ownerName: Портал событий
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: event-5-marker
-        color: ORANGE
-        ownerName: Портал событий
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: event-6-marker
-        color: ORANGE
-        ownerName: Портал событий
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: awake-0-marker
+      - <<: *marker-event-portal
+        location: event-1-marker
+      - <<: *marker-event-portal
+        location: event-2-marker
+      - <<: *marker-event-portal
+        location: event-3-marker
+      - <<: *marker-event-portal
+        location: event-4-marker
+      - <<: *marker-event-portal
+        location: event-5-marker
+      - <<: *marker-event-portal
+        location: event-6-marker
+      - &marker-awakening
+        location: awake-0-marker
         color: WHITE
         ownerName: 'Пробуждение
 
           питомцев'
         emoji: 
         hideDistanceThreshold: 7
-      - location: awake-1-marker
-        color: WHITE
-        ownerName: 'Пробуждение
-
-          питомцев'
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: awake-2-marker
-        color: WHITE
-        ownerName: 'Пробуждение
-
-          питомцев'
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: awake-3-marker
-        color: WHITE
-        ownerName: 'Пробуждение
-
-          питомцев'
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: awake-4-marker
-        color: WHITE
-        ownerName: 'Пробуждение
-
-          питомцев'
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: awake-5-marker
-        color: WHITE
-        ownerName: 'Пробуждение
-
-          питомцев'
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: awake-6-marker
-        color: WHITE
-        ownerName: 'Пробуждение
-
-          питомцев'
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: inc-7-marker
-        color: RED
-        ownerName: Инкубатор
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: merge-7-marker
-        color: BLUE
-        ownerName: Лаборатория
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: mine-7-marker
-        color: GREEN
-        ownerName: Шахта
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: event-7-marker
-        color: ORANGE
-        ownerName: Портал событий
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: awake-7-marker
-        color: WHITE
-        ownerName: 'Пробуждение
-
-          питомцев'
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: inc-8-marker
-        color: RED
-        ownerName: Инкубатор
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: merge-8-marker
-        color: BLUE
-        ownerName: Лаборатория
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: mine-8-marker
-        color: GREEN
-        ownerName: Шахта
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: event-8-marker
-        color: ORANGE
-        ownerName: Портал событий
-        emoji: 
-        hideDistanceThreshold: 7
-      - location: awake-8-marker
-        color: WHITE
-        ownerName: 'Пробуждение
-
-          питомцев'
-        emoji: 
-        hideDistanceThreshold: 7
+      - <<: *marker-awakening
+        location: awake-1-marker
+      - <<: *marker-awakening
+        location: awake-2-marker
+      - <<: *marker-awakening
+        location: awake-3-marker
+      - <<: *marker-awakening
+        location: awake-4-marker
+      - <<: *marker-awakening
+        location: awake-5-marker
+      - <<: *marker-awakening
+        location: awake-6-marker
+      - <<: *marker-incubator
+        location: inc-7-marker
+      - <<: *marker-lab
+        location: merge-7-marker
+      - <<: *marker-mine
+        location: mine-7-marker
+      - <<: *marker-event-portal
+        location: event-7-marker
+      - <<: *marker-awakening
+        location: awake-7-marker
+      - <<: *marker-incubator
+        location: inc-8-marker
+      - <<: *marker-lab
+        location: merge-8-marker
+      - <<: *marker-mine
+        location: mine-8-marker
+      - <<: *marker-event-portal
+        location: event-8-marker
+      - <<: *marker-awakening
+        location: awake-8-marker

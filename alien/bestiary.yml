@@ -1,7 +1,8 @@
 wada:
   npc:
     npcs:
-      - location: bestiary-npc0
+      - &npc-glossary
+        location: bestiary-npc0
         modelResourcePath: bedrock/npc/npc_bestiary.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
@@ -11,83 +12,19 @@ wada:
         metadata:
           glossary-menu: true
           worldEntity: bestiary-npc
-      - location: bestiary-npc1
-        modelResourcePath: bedrock/npc/npc_bestiary.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0C-3PO
-
-          §9<Глоссарий>'
-        metadata:
-          glossary-menu: true
-          worldEntity: bestiary-npc
-      - location: bestiary-npc2
-        modelResourcePath: bedrock/npc/npc_bestiary.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0C-3PO
-
-          §9<Глоссарий>'
-        metadata:
-          glossary-menu: true
-          worldEntity: bestiary-npc
-      - location: bestiary-npc3
-        modelResourcePath: bedrock/npc/npc_bestiary.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0C-3PO
-
-          §9<Глоссарий>'
-        metadata:
-          glossary-menu: true
-          worldEntity: bestiary-npc
-      - location: bestiary-npc4
-        modelResourcePath: bedrock/npc/npc_bestiary.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0C-3PO
-
-          §9<Глоссарий>'
-        metadata:
-          glossary-menu: true
-          worldEntity: bestiary-npc
-      - location: bestiary-npc5
-        modelResourcePath: bedrock/npc/npc_bestiary.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0C-3PO
-
-          §9<Глоссарий>'
-        metadata:
-          glossary-menu: true
-          worldEntity: bestiary-npc
-      - location: bestiary-npc6
-        modelResourcePath: bedrock/npc/npc_bestiary.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0C-3PO
-
-          §9<Глоссарий>'
-        metadata:
-          glossary-menu: true
-          worldEntity: bestiary-npc
-      - location: bestiary-npc7
-        modelResourcePath: bedrock/npc/npc_bestiary.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0C-3PO
-
-          §9<Глоссарий>'
-        metadata:
-          glossary-menu: true
-          worldEntity: bestiary-npc
-      - location: bestiary-npc8
-        modelResourcePath: bedrock/npc/npc_bestiary.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0C-3PO
-
-          §9<Глоссарий>'
-        metadata:
-          glossary-menu: true
-          worldEntity: bestiary-npc
+      - <<: *npc-glossary
+        location: bestiary-npc1
+      - <<: *npc-glossary
+        location: bestiary-npc2
+      - <<: *npc-glossary
+        location: bestiary-npc3
+      - <<: *npc-glossary
+        location: bestiary-npc4
+      - <<: *npc-glossary
+        location: bestiary-npc5
+      - <<: *npc-glossary
+        location: bestiary-npc6
+      - <<: *npc-glossary
+        location: bestiary-npc7
+      - <<: *npc-glossary
+        location: bestiary-npc8

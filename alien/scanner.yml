@@ -1,7 +1,8 @@
 wada:
   npc:
     npcs:
-      - location: scanner1-npc0
+      - &npc-scanner
+        location: scanner1-npc0
         modelResourcePath: bedrock/npc/npc_scanner.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
@@ -12,95 +13,24 @@ wada:
           worldEntity: scanner-npc
           alien-info-menu: true
           category: incubator
-      - location: scanner1-npc1
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          worldEntity: scanner-npc
-          alien-info-menu: true
-          category: incubator
-      - location: scanner1-npc2
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          worldEntity: scanner-npc
-          alien-info-menu: true
-          category: incubator
-      - location: scanner1-npc3
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          worldEntity: scanner-npc
-          alien-info-menu: true
-          category: incubator
-      - location: scanner1-npc4
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          worldEntity: scanner-npc
-          alien-info-menu: true
-          category: incubator
-      - location: scanner1-npc5
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          worldEntity: scanner-npc
-          alien-info-menu: true
-          category: incubator
-      - location: scanner1-npc6
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          worldEntity: scanner-npc
-          alien-info-menu: true
-          category: incubator
-      - location: scanner1-npc7
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          worldEntity: scanner-npc
-          alien-info-menu: true
-          category: incubator
-      - location: scanner1-npc8
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          worldEntity: scanner-npc
-          alien-info-menu: true
-          category: incubator
-      - location: scanner2-npc0
+      - <<: *npc-scanner
+        location: scanner1-npc1
+      - <<: *npc-scanner
+        location: scanner1-npc2
+      - <<: *npc-scanner
+        location: scanner1-npc3
+      - <<: *npc-scanner
+        location: scanner1-npc4
+      - <<: *npc-scanner
+        location: scanner1-npc5
+      - <<: *npc-scanner
+        location: scanner1-npc6
+      - <<: *npc-scanner
+        location: scanner1-npc7
+      - <<: *npc-scanner
+        location: scanner1-npc8
+      - &npc-scanner-2
+        location: scanner2-npc0
         modelResourcePath: bedrock/npc/npc_scanner.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
@@ -110,73 +40,17 @@ wada:
         metadata:
           alien-info-menu: true
           category: factory
-      - location: scanner2-npc1
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          alien-info-menu: true
-          category: factory
-      - location: scanner2-npc2
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          alien-info-menu: true
-          category: factory
-      - location: scanner2-npc3
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          alien-info-menu: true
-          category: factory
-      - location: scanner2-npc4
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          alien-info-menu: true
-          category: factory
-      - location: scanner2-npc5
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          alien-info-menu: true
-          category: factory
-      - location: scanner2-npc6
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          alien-info-menu: true
-          category: factory
-      - location: scanner2-npc7
-        modelResourcePath: bedrock/npc/npc_scanner.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0Никсос
-
-          §9<Панель управления>'
-        metadata:
-          alien-info-menu: true
-          category: factory
+      - <<: *npc-scanner-2
+        location: scanner2-npc1
+      - <<: *npc-scanner-2
+        location: scanner2-npc2
+      - <<: *npc-scanner-2
+        location: scanner2-npc3
+      - <<: *npc-scanner-2
+        location: scanner2-npc4
+      - <<: *npc-scanner-2
+        location: scanner2-npc5
+      - <<: *npc-scanner-2
+        location: scanner2-npc6
+      - <<: *npc-scanner-2
+        location: scanner2-npc7

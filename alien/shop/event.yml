@@ -1,7 +1,8 @@
 wada:
   npc:
     npcs:
-      - location: event-shop-npc0
+      - &shop-event-shop
+        location: event-shop-npc0
         modelResourcePath: bedrock/npc/npc_event.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
@@ -11,86 +12,22 @@ wada:
         metadata:
           shop: event-shop
           worldEntity: event-shop-npc
-      - location: event-shop-npc1
-        modelResourcePath: bedrock/npc/npc_event.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0R2D2
-
-          §9<Магазин событий>'
-        metadata:
-          shop: event-shop
-          worldEntity: event-shop-npc
-      - location: event-shop-npc2
-        modelResourcePath: bedrock/npc/npc_event.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0R2D2
-
-          §9<Магазин событий>'
-        metadata:
-          shop: event-shop
-          worldEntity: event-shop-npc
-      - location: event-shop-npc3
-        modelResourcePath: bedrock/npc/npc_event.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0R2D2
-
-          §9<Магазин событий>'
-        metadata:
-          shop: event-shop
-          worldEntity: event-shop-npc
-      - location: event-shop-npc4
-        modelResourcePath: bedrock/npc/npc_event.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0R2D2
-
-          §9<Магазин событий>'
-        metadata:
-          shop: event-shop
-          worldEntity: event-shop-npc
-      - location: event-shop-npc5
-        modelResourcePath: bedrock/npc/npc_event.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0R2D2
-
-          §9<Магазин событий>'
-        metadata:
-          shop: event-shop
-          worldEntity: event-shop-npc
-      - location: event-shop-npc6
-        modelResourcePath: bedrock/npc/npc_event.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0R2D2
-
-          §9<Магазин событий>'
-        metadata:
-          shop: event-shop
-          worldEntity: event-shop-npc
-      - location: event-shop-npc7
-        modelResourcePath: bedrock/npc/npc_event.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0R2D2
-
-          §9<Магазин событий>'
-        metadata:
-          shop: event-shop
-          worldEntity: event-shop-npc
-      - location: event-shop-npc8
-        modelResourcePath: bedrock/npc/npc_event.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: '¨4ccfb0R2D2
-
-          §9<Магазин событий>'
-        metadata:
-          shop: event-shop
-          worldEntity: event-shop-npc
+      - <<: *shop-event-shop
+        location: event-shop-npc1
+      - <<: *shop-event-shop
+        location: event-shop-npc2
+      - <<: *shop-event-shop
+        location: event-shop-npc3
+      - <<: *shop-event-shop
+        location: event-shop-npc4
+      - <<: *shop-event-shop
+        location: event-shop-npc5
+      - <<: *shop-event-shop
+        location: event-shop-npc6
+      - <<: *shop-event-shop
+        location: event-shop-npc7
+      - <<: *shop-event-shop
+        location: event-shop-npc8
 simulator:
   shop:
     shops:

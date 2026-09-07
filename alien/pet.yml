@@ -9,12 +9,12 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture
           baseSize: 20
-          pos:
+          pos: &pet-pos
             - -0.25
             - -2
             - 1
         rarity: COMMON
-        stats:
+        stats: &pet-stats-1-1
           count:
             min: 1
             max: 1
@@ -41,31 +41,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_2
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: orbit-imp
         displayName: Орбитобес
         description: Обычный питомец из локации «Лунный аванпост»
@@ -73,31 +51,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_3
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: starless-wisp
         displayName: Звездодух
         description: Обычный питомец из локации «Лунный аванпост»
@@ -105,31 +61,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_4
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: eclipse-cub
         displayName: Затмёныш
         description: Редкий питомец из локации «Лунный аванпост»
@@ -137,12 +71,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_5
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
+        stats: &pet-stats-1-2
           count:
             min: 1
             max: 2
@@ -169,31 +100,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_6
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: moonshade
         displayName: Лунотень
         description: Редкий питомец из локации «Лунный аванпост»
@@ -201,31 +110,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_7
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: nebula-slime
         displayName: Туманслизь
         description: Эпический питомец из локации «Лунный аванпост»
@@ -233,12 +120,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_8
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
+        stats: &pet-stats-1-2-2
           count:
             min: 1
             max: 2
@@ -265,31 +149,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_9
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: void-rover
         displayName: Пустоход
         description: Легендарный питомец из локации «Лунный аванпост»
@@ -297,12 +159,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_10
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: LEGENDARY
-        stats:
+        stats: &pet-stats-2-3
           count:
             min: 2
             max: 3
@@ -329,12 +188,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_11
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: MYTHIC
-        stats:
+        stats: &pet-stats-2-3-2
           count:
             min: 2
             max: 3
@@ -361,12 +217,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_12
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: SECRET
-        stats:
+        stats: &pet-stats-3-3
           count:
             min: 3
             max: 3
@@ -393,31 +246,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_13
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: ruin-grub
         displayName: Руиноличинка
         description: Обычный питомец из локации «Марсианские руины»
@@ -425,31 +256,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_14
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: dust-mite
         displayName: Пылеклещ
         description: Обычный питомец из локации «Марсианские руины»
@@ -457,31 +266,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_15
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: rust-pebble
         displayName: Ржавоосколок
         description: Обычный питомец из локации «Марсианские руины»
@@ -489,31 +276,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_16
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: survey-drone
         displayName: Разведчик
         description: Редкий питомец из локации «Марсианские руины»
@@ -521,31 +286,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_17
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: rose-martian
         displayName: Розомарсианин
         description: Редкий питомец из локации «Марсианские руины»
@@ -553,31 +296,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_18
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: ruin-shapeshifter
         displayName: Руиноперевёртыш
         description: Редкий питомец из локации «Марсианские руины»
@@ -585,31 +306,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_19
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: sporeling
         displayName: Споровик
         description: Эпический питомец из локации «Марсианские руины»
@@ -617,31 +316,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_20
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: crimson-seer
         displayName: Багропровидец
         description: Эпический питомец из локации «Марсианские руины»
@@ -649,31 +326,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_21
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: rift-martian
         displayName: Разломарсианин
         description: Легендарный питомец из локации «Марсианские руины»
@@ -681,31 +336,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_22
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *pet-stats-2-3
       - name: ancient-sentinel
         displayName: Древнестраж
         description: Мифический питомец из локации «Марсианские руины»
@@ -713,31 +346,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_23
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *pet-stats-2-3-2
       - name: psionic-larva
         displayName: Псиоличинка
         description: Секретный питомец из локации «Марсианские руины»
@@ -745,31 +356,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_24
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: SECRET
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: luck
-              value:
-                min: 0.08
-                max: 0.11
+        stats: *pet-stats-3-3
       - name: acid-slime
         displayName: Кислослизень
         description: Обычный питомец из локации «Кислотные болота»
@@ -777,31 +366,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_25
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: bog-ooze
         displayName: Болотожижа
         description: Обычный питомец из локации «Кислотные болота»
@@ -809,31 +376,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_26
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: rust-ooze
         displayName: Ржавожижа
         description: Обычный питомец из локации «Кислотные болота»
@@ -841,31 +386,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_27
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: swamp-maw
         displayName: Болотопасть
         description: Обычный питомец из локации «Кислотные болота»
@@ -873,31 +396,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_28
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: hazmat-slime
         displayName: Химислизень
         description: Редкий питомец из локации «Кислотные болота»
@@ -905,31 +406,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_29
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: berry-mutant
         displayName: Ягомутант
         description: Редкий питомец из локации «Кислотные болота»
@@ -937,31 +416,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_30
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: bog-hopper
         displayName: Болотопрыгун
         description: Редкий питомец из локации «Кислотные болота»
@@ -969,31 +426,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_31
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: sulfur-cube
         displayName: Серокуб
         description: Эпический питомец из локации «Кислотные болота»
@@ -1001,31 +436,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_32
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: frog-alchemist
         displayName: Алхиляга
         description: Эпический питомец из локации «Кислотные болота»
@@ -1033,31 +446,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_33
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: mutant-gel
         displayName: Мутагель
         description: Легендарный питомец из локации «Кислотные болота»
@@ -1065,31 +456,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_34
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *pet-stats-2-3
       - name: toxic-abomination
         displayName: Токсаномалия
         description: Мифический питомец из локации «Кислотные болота»
@@ -1097,31 +466,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_35
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *pet-stats-2-3-2
       - name: croak-king
         displayName: Квакокороль
         description: Секретный питомец из локации «Кислотные болота»
@@ -1129,31 +476,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_36
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: SECRET
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: luck
-              value:
-                min: 0.08
-                max: 0.11
+        stats: *pet-stats-3-3
       - name: frost-penguin
         displayName: Морозопингвин
         description: Обычный питомец из локации «Ледяная станция»
@@ -1161,31 +486,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_37
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: frost-sprite
         displayName: Ледодух
         description: Обычный питомец из локации «Ледяная станция»
@@ -1193,31 +496,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_38
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: snowcap-pebble
         displayName: Снегоосколок
         description: Обычный питомец из локации «Ледяная станция»
@@ -1225,31 +506,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_39
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: polar-owl
         displayName: Полярносова
         description: Обычный питомец из локации «Ледяная станция»
@@ -1257,31 +516,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_40
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: snow-specter
         displayName: Снегопризрак
         description: Редкий питомец из локации «Ледяная станция»
@@ -1289,31 +526,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_41
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: frost-panda
         displayName: Морозопанда
         description: Редкий питомец из локации «Ледяная станция»
@@ -1321,31 +536,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_42
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: black-ice-shade
         displayName: Черноледотень
         description: Редкий питомец из локации «Ледяная станция»
@@ -1353,31 +546,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_43
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: ice-ogre
         displayName: Ледоогр
         description: Эпический питомец из локации «Ледяная станция»
@@ -1385,31 +556,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_44
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: frosthorn
         displayName: Ледорог
         description: Эпический питомец из локации «Ледяная станция»
@@ -1417,31 +566,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_45
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: glacier-elemental
         displayName: Ледоэлементаль
         description: Легендарный питомец из локации «Ледяная станция»
@@ -1449,31 +576,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_46
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *pet-stats-2-3
       - name: cryo-core
         displayName: Криоядро
         description: Мифический питомец из локации «Ледяная станция»
@@ -1481,31 +586,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_47
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *pet-stats-2-3-2
       - name: aurora-star
         displayName: Авроразвезда
         description: Секретный питомец из локации «Ледяная станция»
@@ -1513,31 +596,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_48
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: SECRET
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: luck
-              value:
-                min: 0.08
-                max: 0.11
+        stats: *pet-stats-3-3
       - name: prismarine-slime
         displayName: Призмослизень
         description: Обычный питомец из локации «Кристальные пещеры»
@@ -1545,31 +606,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_49
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: twin-shard
         displayName: Двоескол
         description: Обычный питомец из локации «Кристальные пещеры»
@@ -1577,31 +616,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_50
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: citrine-chick
         displayName: Цитроптенец
         description: Обычный питомец из локации «Кристальные пещеры»
@@ -1609,31 +626,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_51
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: aquamarine-sprite
         displayName: Аквадух
         description: Обычный питомец из локации «Кристальные пещеры»
@@ -1641,31 +636,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_52
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: amethyst-specter
         displayName: Аметопризрак
         description: Редкий питомец из локации «Кристальные пещеры»
@@ -1673,31 +646,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_53
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: quartz-hound
         displayName: Кварцегончая
         description: Редкий питомец из локации «Кристальные пещеры»
@@ -1705,31 +656,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_54
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: spectrum-shard
         displayName: Спектроосколок
         description: Редкий питомец из локации «Кристальные пещеры»
@@ -1737,31 +666,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_55
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: diamond-sentinel
         displayName: Алмазостраж
         description: Эпический питомец из локации «Кристальные пещеры»
@@ -1769,31 +676,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_56
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: prism-crown
         displayName: Призмокорона
         description: Эпический питомец из локации «Кристальные пещеры»
@@ -1801,31 +686,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_57
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: cosmic-quartz
         displayName: Космокварц
         description: Легендарный питомец из локации «Кристальные пещеры»
@@ -1833,31 +696,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_58
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *pet-stats-2-3
       - name: geode-core
         displayName: Жеодосердце
         description: Мифический питомец из локации «Кристальные пещеры»
@@ -1865,31 +706,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_59
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *pet-stats-2-3-2
       - name: golden-geode
         displayName: Златожеода
         description: Секретный питомец из локации «Кристальные пещеры»
@@ -1897,31 +716,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_60
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: SECRET
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: luck
-              value:
-                min: 0.08
-                max: 0.11
+        stats: *pet-stats-3-3
       - name: maintenance-blob
         displayName: Ремсгусток
         description: Обычный питомец из локации «Заброшенный корабль»
@@ -1929,31 +726,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_61
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: bronze-bot
         displayName: Бронзобот
         description: Обычный питомец из локации «Заброшенный корабль»
@@ -1961,31 +736,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_62
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: service-terminal
         displayName: Сервотерминал
         description: Обычный питомец из локации «Заброшенный корабль»
@@ -1993,31 +746,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_63
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: cargo-drone
         displayName: Грузодрон
         description: Обычный питомец из локации «Заброшенный корабль»
@@ -2025,31 +756,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_64
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: monitor-drone
         displayName: Монитородрон
         description: Редкий питомец из локации «Заброшенный корабль»
@@ -2057,31 +766,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_65
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: tv-unit
         displayName: Телеблок
         description: Редкий питомец из локации «Заброшенный корабль»
@@ -2089,31 +776,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_66
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: reactor-monitor
         displayName: Реакторник
         description: Редкий питомец из локации «Заброшенный корабль»
@@ -2121,31 +786,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_67
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: magenta-drone
         displayName: Пурпуродрон
         description: Эпический питомец из локации «Заброшенный корабль»
@@ -2153,31 +796,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_68
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: security-automaton
         displayName: Охранавтомат
         description: Эпический питомец из локации «Заброшенный корабль»
@@ -2185,31 +806,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_69
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: armored-automaton
         displayName: Бронеавтомат
         description: Легендарный питомец из локации «Заброшенный корабль»
@@ -2217,31 +816,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_70
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *pet-stats-2-3
       - name: golden-cyclops
         displayName: Златоциклоп
         description: Мифический питомец из локации «Заброшенный корабль»
@@ -2249,31 +826,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_71
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *pet-stats-2-3-2
       - name: berserker-chassis
         displayName: Берсеркер
         description: Секретный питомец из локации «Заброшенный корабль»
@@ -2281,31 +836,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_72
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: SECRET
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: luck
-              value:
-                min: 0.08
-                max: 0.11
+        stats: *pet-stats-3-3
       - name: spore-grub
         displayName: Спороличинка
         description: Обычный питомец из локации «Планета улья»
@@ -2313,31 +846,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_73
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: hive-worker
         displayName: Ульераб
         description: Обычный питомец из локации «Планета улья»
@@ -2345,31 +856,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_74
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: burrow-grub
         displayName: Землерой
         description: Обычный питомец из локации «Планета улья»
@@ -2377,31 +866,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_75
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: drone-cocoon
         displayName: Дронококон
         description: Обычный питомец из локации «Планета улья»
@@ -2409,31 +876,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_76
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: ember-mantis
         displayName: Огнебогомол
         description: Редкий питомец из локации «Планета улья»
@@ -2441,31 +886,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_77
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: nectar-mimic
         displayName: Нектармимик
         description: Редкий питомец из локации «Планета улья»
@@ -2473,31 +896,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_78
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: hive-raptor
         displayName: Ульехищник
         description: Редкий питомец из локации «Планета улья»
@@ -2505,31 +906,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_79
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: azure-beetle
         displayName: Лазурожук
         description: Эпический питомец из локации «Планета улья»
@@ -2537,31 +916,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_80
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: royal-cell
         displayName: Королеячейка
         description: Эпический питомец из локации «Планета улья»
@@ -2569,31 +926,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_81
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: chitin-oracle
         displayName: Хитиноракул
         description: Легендарный питомец из локации «Планета улья»
@@ -2601,31 +936,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_82
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *pet-stats-2-3
       - name: brood-sovereign
         displayName: Выводковладыка
         description: Мифический питомец из локации «Планета улья»
@@ -2633,31 +946,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_83
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *pet-stats-2-3-2
       - name: amber-broodmother
         displayName: Янтароматерь
         description: Секретный питомец из локации «Планета улья»
@@ -2665,31 +956,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_84
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: SECRET
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: luck
-              value:
-                min: 0.08
-                max: 0.11
+        stats: *pet-stats-3-3
       - name: street-bot
         displayName: Уличнобот
         description: Обычный питомец из локации «Неоновый мегаполис»
@@ -2697,31 +966,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_85
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: cyan-drone
         displayName: Цианодрон
         description: Обычный питомец из локации «Неоновый мегаполис»
@@ -2729,31 +976,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_86
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: pixel-duck
         displayName: Пикселеутка
         description: Обычный питомец из локации «Неоновый мегаполис»
@@ -2761,31 +986,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_87
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: orange-byte
         displayName: Оранжебайт
         description: Обычный питомец из локации «Неоновый мегаполис»
@@ -2793,31 +996,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_88
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: neon-visor
         displayName: Неоновизор
         description: Редкий питомец из локации «Неоновый мегаполис»
@@ -2825,31 +1006,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_89
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: split-circuit
         displayName: Двоесхема
         description: Редкий питомец из локации «Неоновый мегаполис»
@@ -2857,31 +1016,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_90
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: red-glitch
         displayName: Красноглитч
         description: Редкий питомец из локации «Неоновый мегаполис»
@@ -2889,31 +1026,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_91
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: shadow-pixel
         displayName: Тенепиксель
         description: Эпический питомец из локации «Неоновый мегаполис»
@@ -2921,31 +1036,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_92
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: neon-totem
         displayName: Неонототем
         description: Эпический питомец из локации «Неоновый мегаполис»
@@ -2953,31 +1046,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_93
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: scarlet-mask
         displayName: Аломаска
         description: Легендарный питомец из локации «Неоновый мегаполис»
@@ -2985,31 +1056,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_94
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *pet-stats-2-3
       - name: synth-skull
         displayName: Синточереп
         description: Мифический питомец из локации «Неоновый мегаполис»
@@ -3017,31 +1066,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_95
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *pet-stats-2-3-2
       - name: hollow-mask
         displayName: Пустомаска
         description: Секретный питомец из локации «Неоновый мегаполис»
@@ -3049,31 +1076,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_96
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: SECRET
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: luck
-              value:
-                min: 0.08
-                max: 0.11
+        stats: *pet-stats-3-3
       - name: ancient-pebble
         displayName: Древнеосколок
         description: Обычный питомец из локации «Ядро древней планеты»
@@ -3081,31 +1086,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_97
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: rune-skull
         displayName: Руночереп
         description: Обычный питомец из локации «Ядро древней планеты»
@@ -3113,31 +1096,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_98
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: stone-idol
         displayName: Камнеидол
         description: Обычный питомец из локации «Ядро древней планеты»
@@ -3145,31 +1106,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_99
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: ash-watcher
         displayName: Пеплосмотр
         description: Обычный питомец из локации «Ядро древней планеты»
@@ -3177,31 +1116,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_100
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 1
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.01
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0.005
-                max: 0.01
+        stats: *pet-stats-1-1
       - name: obsidian-seer
         displayName: Обсипровидец
         description: Редкий питомец из локации «Ядро древней планеты»
@@ -3209,31 +1126,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_101
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: ruin-acolyte
         displayName: Руинопослушник
         description: Редкий питомец из локации «Ядро древней планеты»
@@ -3241,31 +1136,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_102
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: obsidian-mask
         displayName: Обсимаска
         description: Редкий питомец из локации «Ядро древней планеты»
@@ -3273,31 +1146,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_103
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.03
-                max: 0.06
-            - type: percent
-              name: luck
-              value:
-                min: 0.01
-                max: 0.02
+        stats: *pet-stats-1-2
       - name: void-lynx
         displayName: Пусторысь
         description: Эпический питомец из локации «Ядро древней планеты»
@@ -3305,31 +1156,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_104
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: pale-oracle
         displayName: Бледноракул
         description: Эпический питомец из локации «Ядро древней планеты»
@@ -3337,31 +1166,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_105
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.06
-                max: 0.1
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.035
+        stats: *pet-stats-1-2-2
       - name: rift-bat
         displayName: Разломышь
         description: Легендарный питомец из локации «Ядро древней планеты»
@@ -3369,31 +1176,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_106
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.1
-                max: 0.16
-            - type: percent
-              name: luck
-              value:
-                min: 0.035
-                max: 0.055
+        stats: *pet-stats-2-3
       - name: core-devourer
         displayName: Ядроед
         description: Мифический питомец из локации «Ядро древней планеты»
@@ -3401,31 +1186,9 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_107
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: MYTHIC
-        stats:
-          count:
-            min: 2
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.16
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.055
-                max: 0.08
+        stats: *pet-stats-2-3-2
       - name: core-keeper
         displayName: Ядрохран
         description: Секретный питомец из локации «Ядро древней планеты»
@@ -3433,28 +1196,6 @@ simulator:
           path: bedrock/pets/pet.model
           texturePath: texture_108
           baseSize: 20
-          pos:
-            - -0.25
-            - -2
-            - 1
+          pos: *pet-pos
         rarity: SECRET
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.25
-                max: 0.4
-            - type: percent
-              name: luck
-              value:
-                min: 0.08
-                max: 0.11
+        stats: *pet-stats-3-3

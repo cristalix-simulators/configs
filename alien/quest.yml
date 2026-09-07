@@ -1,7 +1,8 @@
 wada:
   npc:
     npcs:
-      - location: quest-npc0
+      - &npc-quest
+        location: quest-npc0
         modelResourcePath: bedrock/npc/npc_quest.model
         modelVersion: bedrockModel2
         currentModelAnimationId: animation.grievous.idle
@@ -10,75 +11,19 @@ wada:
           §9<Квесты>'
         metadata:
           worldEntity: quest-npc
-      - location: quest-npc1
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        customName: '¨4ccfb0Гривус
-
-          §9<Квесты>'
-        metadata:
-          worldEntity: quest-npc
-      - location: quest-npc2
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        customName: '¨4ccfb0Гривус
-
-          §9<Квесты>'
-        metadata:
-          worldEntity: quest-npc
-      - location: quest-npc3
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        customName: '¨4ccfb0Гривус
-
-          §9<Квесты>'
-        metadata:
-          worldEntity: quest-npc
-      - location: quest-npc4
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        customName: '¨4ccfb0Гривус
-
-          §9<Квесты>'
-        metadata:
-          worldEntity: quest-npc
-      - location: quest-npc5
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        customName: '¨4ccfb0Гривус
-
-          §9<Квесты>'
-        metadata:
-          worldEntity: quest-npc
-      - location: quest-npc6
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        customName: '¨4ccfb0Гривус
-
-          §9<Квесты>'
-        metadata:
-          worldEntity: quest-npc
-      - location: quest-npc7
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        customName: '¨4ccfb0Гривус
-
-          §9<Квесты>'
-        metadata:
-          worldEntity: quest-npc
-      - location: quest-npc8
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        customName: '¨4ccfb0Гривус
-
-          §9<Квесты>'
-        metadata:
-          worldEntity: quest-npc
+      - <<: *npc-quest
+        location: quest-npc1
+      - <<: *npc-quest
+        location: quest-npc2
+      - <<: *npc-quest
+        location: quest-npc3
+      - <<: *npc-quest
+        location: quest-npc4
+      - <<: *npc-quest
+        location: quest-npc5
+      - <<: *npc-quest
+        location: quest-npc6
+      - <<: *npc-quest
+        location: quest-npc7
+      - <<: *npc-quest
+        location: quest-npc8
