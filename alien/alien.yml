@@ -356,7 +356,8 @@ simulator:
         stats: *alien-stats-5-5
       - name: rare-alien-2
         displayName: SCP-049
-        description: Чумной доктор, стремящийся исцелить окружающих от неизвестной
+        description: >-
+          Чумной доктор, стремящийся исцелить окружающих от неизвестной
           болезни
         modelDisplay:
           path: bedrock/alien/scp-049.model
@@ -373,7 +374,8 @@ simulator:
         stats: *alien-stats-5-5-2
       - name: epic-alien-2
         displayName: SCP-096
-        description: Застенчивое существо, впадающее в ярость при виде собственного
+        description: >-
+          Застенчивое существо, впадающее в ярость при виде собственного
           лица
         modelDisplay:
           path: bedrock/alien/scp-096.model
@@ -406,7 +408,8 @@ simulator:
         stats: *alien-stats-5-5-4
       - name: mythic-alien-2
         displayName: SCP-939
-        description: Хищное существо, подражающее человеческим голосам для заманивания
+        description: >-
+          Хищное существо, подражающее человеческим голосам для заманивания
           добычи
         modelDisplay:
           path: bedrock/alien/scp-939.model
@@ -749,17 +752,19 @@ simulator:
     evolution-cleanser:
       name: evolution-cleanser
       displayName: Очиститель эволюции
-      description: 'Предмет для удаления выбранной эволюции пришельца
+      description: >-
+        Предмет для удаления выбранной эволюции пришельца
 
-        Расходуется при использовании'
+        Расходуется при использовании
       textureDisplay:
         path: ${simulator.donate.displays.evolution-cleanser.path}
     evolution-selector:
       name: evolution-selector
       displayName: Выборщик эволюции
-      description: 'Предмет для выбора эволюции пришельца вместо случайной
+      description: >-
+        Предмет для выбора эволюции пришельца вместо случайной
 
-        Расходуется при использовании вместе с эволитом'
+        Расходуется при использовании вместе с эволитом
       textureDisplay:
         path: ${simulator.donate.displays.evolution-selector.path}
     evolutionCleansers:

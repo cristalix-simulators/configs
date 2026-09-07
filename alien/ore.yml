@@ -55,23 +55,50 @@ wada:
   worldText:
     worldTexts:
       - location: r-afk-text-0
-        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+        text: |-
+          §6§lAFK ЗОНА
+          §fВстаньте, чтобы 
+          ускорить процесс переработчика
       - location: r-afk-text-1
-        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+        text: |-
+          §6§lAFK ЗОНА
+          §fВстаньте, чтобы 
+          ускорить процесс переработчика
       - location: r-afk-text-2
-        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+        text: |-
+          §6§lAFK ЗОНА
+          §fВстаньте, чтобы 
+          ускорить процесс переработчика
       - location: r-afk-text-3
-        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+        text: |-
+          §6§lAFK ЗОНА
+          §fВстаньте, чтобы 
+          ускорить процесс переработчика
       - location: r-afk-text-4
-        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+        text: |-
+          §6§lAFK ЗОНА
+          §fВстаньте, чтобы 
+          ускорить процесс переработчика
       - location: r-afk-text-5
-        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+        text: |-
+          §6§lAFK ЗОНА
+          §fВстаньте, чтобы 
+          ускорить процесс переработчика
       - location: r-afk-text-6
-        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+        text: |-
+          §6§lAFK ЗОНА
+          §fВстаньте, чтобы 
+          ускорить процесс переработчика
       - location: r-afk-text-7
-        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+        text: |-
+          §6§lAFK ЗОНА
+          §fВстаньте, чтобы 
+          ускорить процесс переработчика
       - location: r-afk-text-8
-        text: "§6§lAFK ЗОНА\n§fВстаньте, чтобы \nускорить процесс переработчика"
+        text: |-
+          §6§lAFK ЗОНА
+          §fВстаньте, чтобы 
+          ускорить процесс переработчика
 simulator:
   ore:
     offlineRecyclingPercent: 0.6
@@ -242,9 +269,10 @@ simulator:
     evolites:
       - name: common-evolite
         displayName: Эволит
-        description: 'Используется для наложения случайной обычной эволюции на пришельца
+        description: >-
+          Используется для наложения случайной обычной эволюции на пришельца
 
-          Получается при переработке руды, добытой в шахте'
+          Получается при переработке руды, добытой в шахте
         rarity: COMMON
         probability: 0.09
         evolutions:
@@ -260,9 +288,10 @@ simulator:
           path: simulator:textures/menu/evolite.png
       - name: rare-evolite
         displayName: Эволит
-        description: 'Используется для наложения случайной редкой эволюции на пришельца
+        description: >-
+          Используется для наложения случайной редкой эволюции на пришельца
 
-          Получается при переработке руды, добытой в шахте'
+          Получается при переработке руды, добытой в шахте
         rarity: RARE
         probability: 0.075
         evolutions:
@@ -274,9 +303,10 @@ simulator:
           path: simulator:textures/menu/evolite_rare.png
       - name: epic-evolite
         displayName: Эволит
-        description: 'Используется для наложения случайной эпической эволюции на пришельца
+        description: >-
+          Используется для наложения случайной эпической эволюции на пришельца
 
-          Получается при переработке руды, добытой в шахте'
+          Получается при переработке руды, добытой в шахте
         rarity: EPIC
         probability: 0.06
         evolutions:
@@ -287,10 +317,11 @@ simulator:
           path: simulator:textures/menu/evolite_epic.png
       - name: legendary-evolite
         displayName: Эволит
-        description: 'Используется для наложения случайной легендарной эволюции на
+        description: >-
+          Используется для наложения случайной легендарной эволюции на
           пришельца
 
-          Получается при переработке руды, добытой в шахте'
+          Получается при переработке руды, добытой в шахте
         rarity: LEGENDARY
         probability: 0.055
         evolutions:
@@ -299,10 +330,11 @@ simulator:
           path: simulator:textures/menu/evolite_legendary.png
       - name: mythic-evolite
         displayName: Эволит
-        description: 'Используется для наложения случайной мифической эволюции на
+        description: >-
+          Используется для наложения случайной мифической эволюции на
           пришельца
 
-          Получается при переработке руды, добытой в шахте'
+          Получается при переработке руды, добытой в шахте
         rarity: MYTHIC
         probability: 0.045
         evolutions:
@@ -367,10 +399,11 @@ simulator:
     mineRefreshers:
       - name: ore-refresh-charge
         displayName: Восстановление шахты
-        description: '§d• §fМгновенно восстанавливает всю добытую руду в шахте
+        description: >-
+          §d• §fМгновенно восстанавливает всю добытую руду в шахте
 
           §d• §fРаботает на всех шахтах
 
-          §d• §fРасходуется после применения'
+          §d• §fРасходуется после применения
         textureDisplay:
           path: ${simulator.donate.displays.ore-refresh-charge.path}

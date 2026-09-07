@@ -20,8 +20,9 @@ simulator:
         - type: multiple-open
           id: loot-box-x3-open
           modalType: ERROR
-          unavailableText: '§cОткрытие трёх кейсов разблокируется после выполнения
-            специального задания! #TODO: add more information about this quest'
+          unavailableText: >-
+            §cОткрытие трёх кейсов разблокируется после выполнения
+            специального задания! #TODO: add more information about this quest
           count: 3
         - type: multiple-open
           id: loot-box-x5-open
@@ -36,9 +37,10 @@ simulator:
         - 3
         - 5
     pet:
-      text: 'Кейс с питомцами
+      text: >-
+        Кейс с питомцами
 
-        %price%'
+        %price%
       title: Питомцы
       itemDisplay:
         itemStack:
@@ -52,9 +54,10 @@ simulator:
           nbt:
             aliensimulator: chest_dpet
     aura:
-      text: 'Кейс с аурами
+      text: >-
+        Кейс с аурами
 
-        %price%'
+        %price%
       title: Ауры
       itemDisplay:
         itemStack:
