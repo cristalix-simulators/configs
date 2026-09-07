@@ -1,0 +1,51 @@
+{
+  "wada": {
+    "battlePass": {
+      "economy": {
+        "discountPercent": "#TODO: SET FROM DONATESERVICE",
+        "stackableDiscount": false,
+        "purchase": {
+          "basePrice": "${todo: set price from donate}"
+        },
+        "gift": {
+          "basePrice": "${todo: set price from donate}"
+        },
+        "special": {
+          "basePrice": "${todo: set price from donate}"
+        }
+      },
+      "rewards": {
+        "defaultRewards": [
+          {
+            "level": 0,
+            "type": "PICKED/RANDOM/DIRECT/SELECT",
+            "rewards": [
+              {
+                "quality": { // TODO: PLACEHOLDER
+                  "id": "",
+                  "title": "",
+                  "color": ""
+                },
+                "icon": {
+
+                }
+              }
+            ]
+          }
+        ],
+        "premiumRewards": [
+
+        ]
+      },
+      "settings": {
+        "isLevelShareButtonEnabled": false,
+        "isClaimAllRewardsEnabled": true,
+        "shouldGroupRewardsByQuality": false,
+        "pinnedPreviewLevel": 10,
+        "isBattlePassResetButtonEnabled": false,
+        "battlePassResetLevel": 0,
+        "shouldAdaptQuestContainerHeightToY": true
+      }
+    }
+  }
+}

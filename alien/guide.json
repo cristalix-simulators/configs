@@ -145,8 +145,29 @@
           "displayName": "Первое знакомство",
           "requirements": [
             {
-              "type": "interact-entity",
-              "key": {}
+              "type": "talk-with-npc",
+              "npcKey": "guide-1",
+              "vanillaDialog": {
+                "speakerName": "test",
+                "speakerColor": "RED",
+                "charsPerSecond": 10,
+                "playSound": true,
+                "pages": [
+                  "123",
+                  "456",
+                  "789"
+                ],
+                "answers": [
+                  {
+                    "text": "1"
+                  },
+                  {
+                    "text": "2"
+                  }
+                ]
+              },
+              "showPathArrow": true,
+              "showMarker": true
             },
             {
               "type": "buy-shop-product",
@@ -154,6 +175,72 @@
               "shopName": "egg-shop-0",
               "productId": "base-egg-0",
               "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "grow-alien",
+          "displayName": "Детский сад",
+          "requirements": [
+            {
+              "type": "grow-alien",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "merge-alien",
+          "displayName": "Свадьба",
+          "requirements": [
+            {
+              "type": "merge-alien",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "ore-mine",
+          "displayName": "Работа, работа...",
+          "requirements": [
+            {
+              "type": "buy-shop-product",
+              "id": "buy-pickaxe",
+              "shopName": "pickaxe-shop",
+              "productId": "default-pickaxe",
+              "quantity": 1
+            },
+            {
+              "type": "mine-ore",
+              "id": "mine-ore",
+              "quantity": 10
+            },
+            {
+              "type": "recycle-ore",
+              "id": "recycle-ore",
+              "quantity": 15
+            }
+          ]
+        },
+        {
+          "id": "alien-evolution",
+          "displayName": "Эволюция!",
+          "requirements": [
+            {
+              "type": "apply-evolite",
+              "id": "apply-evolite",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "id": "loot-box",
+          "displayName": "Лудомания?",
+          "requirements": [
+            {
+              "type": "open-loot-box",
+              "id": "open-loot-box",
+              "lootBoxId": "pet0",
+              "count": 3
             }
           ]
         }
