@@ -53,6 +53,7 @@ simulator:
         displayName: Первое знакомство
         requirements:
           - type: talk-with-npc
+            id: talk-with-npc
             npcKey: guide-1
             vanillaDialog:
               speakerName: test
@@ -77,11 +78,13 @@ simulator:
         displayName: Детский сад
         requirements:
           - type: grow-alien
+            id: grow-alien
             quantity: 1
       - id: merge-alien
         displayName: Свадьба
         requirements:
           - type: merge-alien
+            id: merge-alien
             quantity: 1
       - id: ore-mine
         displayName: Работа, работа...
