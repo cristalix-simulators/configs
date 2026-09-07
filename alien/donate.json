@@ -216,7 +216,9 @@
           "1": 699
         },
         "evolution-cleanser": {
-          "1": 69
+          "1": 69,
+          "5": 334,
+          "10": 655
         },
         "pet-protection-catalyst": {
           "1": 79,
@@ -224,7 +226,9 @@
           "10": 750
         },
         "evolution-selector": {
-          "1": 99
+          "1": 99,
+          "5": 480,
+          "10": 940
         },
         "best-pet-sorter": {
           "1": 349
@@ -372,11 +376,6 @@
         "event-start-star-expedition": {
           "1": 159
         },
-        "rezonit": {
-          "1": 49,
-          "5": 237,
-          "10": 465
-        },
         "pet-awakening": {
           "1": 89
         },
@@ -518,10 +517,6 @@
         "local-booster-pack": {
           "type": "texture",
           "path": "${simulator.storage}/alien/donate/boosters/booster_bundle.png"
-        },
-        "rezonit": {
-          "type": "texture",
-          "path": "${simulator.storage}/alien/donate/currency/rezonit.png"
         },
         "pet-slot-1": {
           "type": "texture",
@@ -677,7 +672,7 @@
             "1": "${simulator.donate.prices.offline-income.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Офлайн-доход — §e50%§f обычного"
+          "humanDescription": "Офлайн-доход — §550%§f обычного"
         }, {
           "id": "offline-egg-grow",
           "display": "${simulator.donate.displays.offline-egg-grow}",
@@ -685,7 +680,7 @@
             "1": "${simulator.donate.prices.offline-egg-grow.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Офлайн-рост яиц — §e50%§f обычной скорости"
+          "humanDescription": "Офлайн-рост яиц — §550%§f обычной скорости"
         }, {
           "id": "pet-slot-1",
           "display": "${simulator.donate.displays.pet-slot-1}",
@@ -706,10 +701,13 @@
           "id": "evolution-cleanser",
           "display": "${simulator.donate.displays.evolution-cleanser}",
           "price": {
-            "1": "${simulator.donate.prices.evolution-cleanser.1}"
+            "1": "${simulator.donate.prices.evolution-cleanser.1}",
+            "5": "${simulator.donate.prices.evolution-cleanser.5}",
+            "10": "${simulator.donate.prices.evolution-cleanser.10}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Очиститель эволюции"
+          "humanDescription": "Очиститель эволюции",
+          "limit": -1
         }, {
           "id": "pet-protection-catalyst",
           "display": "${simulator.donate.displays.pet-protection-catalyst}",
@@ -719,15 +717,19 @@
             "10": "${simulator.donate.prices.pet-protection-catalyst.10}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Защита питомца при пробуждении"
+          "humanDescription": "Защита питомца при пробуждении",
+          "limit": -1
         }, {
           "id": "evolution-selector",
           "display": "${simulator.donate.displays.evolution-selector}",
           "price": {
-            "1": "${simulator.donate.prices.evolution-selector.1}"
+            "1": "${simulator.donate.prices.evolution-selector.1}",
+            "5": "${simulator.donate.prices.evolution-selector.5}",
+            "10": "${simulator.donate.prices.evolution-selector.10}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Выборщик эволюции"
+          "humanDescription": "Выборщик эволюции",
+          "limit": -1
         }, {
           "id": "best-pet-sorter",
           "display": "${simulator.donate.displays.best-pet-sorter}",
@@ -743,7 +745,8 @@
             "1": "${simulator.donate.prices.upgrade-tree-reset.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Сброс дерева улучшений"
+          "humanDescription": "Сброс дерева улучшений",
+          "limit": -1
         },
 
         {
@@ -753,7 +756,8 @@
             "1": "${simulator.donate.prices.subscription-1d.1}"
           },
           "category": "SUBSCRIPTION",
-          "humanDescription": "Подписка Alien Plus на §e1 сутки§f"
+          "humanDescription": "Подписка Alien Plus на §51 сутки§f",
+          "limit": -1
         }, {
           "id": "subscription-7d",
           "display": "${simulator.donate.displays.subscription-7d}",
@@ -761,7 +765,8 @@
             "1": "${simulator.donate.prices.subscription-7d.1}"
           },
           "category": "SUBSCRIPTION",
-          "humanDescription": "Подписка Alien Plus на §e7 дней§f"
+          "humanDescription": "Подписка Alien Plus на §57 дней§f",
+          "limit": -1
         }, {
           "id": "subscription-30d",
           "display": "${simulator.donate.displays.subscription-30d}",
@@ -769,7 +774,8 @@
             "1": "${simulator.donate.prices.subscription-30d.1}"
           },
           "category": "SUBSCRIPTION",
-          "humanDescription": "Подписка Alien Plus на §e30 дней§f"
+          "humanDescription": "Подписка Alien Plus на §530 дней§f",
+          "limit": -1
         }, {
           "id": "global-booster-pack",
           "display": "${simulator.donate.displays.global-booster-pack}",
@@ -779,7 +785,8 @@
             "10": "${simulator.donate.prices.global-booster-pack.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "Набор глобальных бустеров"
+          "humanDescription": "Набор глобальных бустеров",
+          "limit": -1
         }, {
           "id": "local-booster-pack",
           "display": "${simulator.donate.displays.local-booster-pack}",
@@ -789,7 +796,8 @@
             "10": "${simulator.donate.prices.local-booster-pack.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "Набор локальных бустеров"
+          "humanDescription": "Набор локальных бустеров",
+          "limit": -1
         }, {
           "id": "global-profit-booster",
           "display": "${simulator.donate.displays.global-profit-booster}",
@@ -799,7 +807,8 @@
             "10": "${simulator.donate.prices.global-profit-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s глобальных бустеров прибыли"
+          "humanDescription": "%s глобальных бустеров прибыли",
+          "limit": -1
         }, {
           "id": "local-profit-booster",
           "display": "${simulator.donate.displays.local-profit-booster}",
@@ -809,7 +818,8 @@
             "10": "${simulator.donate.prices.local-profit-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s локальных бустеров прибыли"
+          "humanDescription": "%s локальных бустеров прибыли",
+          "limit": -1
         }, {
           "id": "global-production-booster",
           "display": "${simulator.donate.displays.global-production-booster}",
@@ -819,7 +829,8 @@
             "10": "${simulator.donate.prices.global-production-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s глобальных бустеров производства"
+          "humanDescription": "%s глобальных бустеров производства",
+          "limit": -1
         }, {
           "id": "local-production-booster",
           "display": "${simulator.donate.displays.local-production-booster}",
@@ -829,7 +840,8 @@
             "10": "${simulator.donate.prices.local-production-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s локальных бустеров производства"
+          "humanDescription": "%s локальных бустеров производства",
+          "limit": -1
         }, {
           "id": "global-luck-booster",
           "display": "${simulator.donate.displays.global-luck-booster}",
@@ -839,7 +851,8 @@
             "10": "${simulator.donate.prices.global-luck-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s глобальных бустеров удачи"
+          "humanDescription": "%s глобальных бустеров удачи",
+          "limit": -1
         }, {
           "id": "local-luck-booster",
           "display": "${simulator.donate.displays.local-luck-booster}",
@@ -849,7 +862,8 @@
             "10": "${simulator.donate.prices.local-luck-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s локальных бустеров удачи"
+          "humanDescription": "%s локальных бустеров удачи",
+          "limit": -1
         }, {
           "id": "global-mineral-booster",
           "display": "${simulator.donate.displays.global-mineral-booster}",
@@ -859,7 +873,8 @@
             "10": "${simulator.donate.prices.global-mineral-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s глобальных бустеров минералов"
+          "humanDescription": "%s глобальных бустеров минералов",
+          "limit": -1
         }, {
           "id": "local-mineral-booster",
           "display": "${simulator.donate.displays.local-mineral-booster}",
@@ -869,7 +884,8 @@
             "10": "${simulator.donate.prices.local-mineral-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s локальных бустеров минералов"
+          "humanDescription": "%s локальных бустеров минералов",
+          "limit": -1
         }, {
           "id": "global-ore-respawn-booster",
           "display": "${simulator.donate.displays.global-ore-respawn-booster}",
@@ -879,7 +895,8 @@
             "10": "${simulator.donate.prices.global-ore-respawn-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s глобальных бустеров респавна руды"
+          "humanDescription": "%s глобальных бустеров респавна руды",
+          "limit": -1
         }, {
           "id": "local-ore-respawn-booster",
           "display": "${simulator.donate.displays.local-ore-respawn-booster}",
@@ -889,7 +906,8 @@
             "10": "${simulator.donate.prices.local-ore-respawn-booster.10}"
           },
           "category": "BOOSTER",
-          "humanDescription": "%s локальных бустеров респавна руды"
+          "humanDescription": "%s локальных бустеров респавна руды",
+          "limit": -1
         }, {
           "id": "ufo",
           "display": "${simulator.donate.displays.ufo}",
@@ -905,7 +923,7 @@
             "1": "${simulator.donate.prices.donate-pickaxe.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Квантовая кирка §e3x3§f"
+          "humanDescription": "Квантовая кирка §53x3§f"
         }, {
           "id": "offline-recycler",
           "display": "${simulator.donate.displays.offline-recycler}",
@@ -913,7 +931,7 @@
             "1": "${simulator.donate.prices.offline-recycler.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Офлайн-переработка — §e60%§f обычной скорости"
+          "humanDescription": "Офлайн-переработка — §560%§f обычной скорости"
         }, {
           "id": "mineral-doubler",
           "display": "${simulator.donate.displays.mineral-doubler}",
@@ -921,7 +939,7 @@
             "1": "${simulator.donate.prices.mineral-doubler.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Удвоитель минералов — §e50%§f шанс на §eх2§f"
+          "humanDescription": "Удвоитель минералов — §550%§f шанс на §5х2§f"
         }, {
           "id": "ore-refresh-charge",
           "display": "${simulator.donate.displays.ore-refresh-charge}",
@@ -931,7 +949,8 @@
             "10": "${simulator.donate.prices.ore-refresh-charge.10}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Восстановление руды в любой шахте"
+          "humanDescription": "Восстановление руды в любой шахте",
+          "limit": -1
         }, {
           "id": "mineral-box",
           "display": "${simulator.donate.displays.mineral-box}",
@@ -941,7 +960,8 @@
             "10": "${simulator.donate.prices.mineral-box.10}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Ящик с §e5§f случайными минералами"
+          "humanDescription": "Ящик с §55§f случайными минералами",
+          "limit": -1
         }, {
           "id": "aura-key",
           "display": "${simulator.donate.displays.aura-key}",
@@ -950,7 +970,8 @@
             "5": "${simulator.donate.prices.aura-key.5}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "%s ключей от аур"
+          "humanDescription": "%s ключей от аур",
+          "limit": -1
         }, {
           "id": "premium-battle-pass",
           "display": "${simulator.donate.displays.premium-battle-pass}",
@@ -998,7 +1019,7 @@
             "1": "${simulator.donate.prices.loot-box-x5-open.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Открытие §e5§f кейсов одновременно"
+          "humanDescription": "Открытие §55§f кейсов одновременно"
         }, {
           "id": "starter-pack",
           "display": "${simulator.donate.displays.starter-pack}",
@@ -1049,7 +1070,8 @@
             "1": "${simulator.donate.prices.event-start-meteor-shower.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Запуск события «Метеоритный дождь»"
+          "humanDescription": "Запуск события «Метеоритный дождь»",
+          "limit": -1
         }, {
           "id": "event-start-galactic-boss",
           "display": "${simulator.donate.displays.event-start-galactic-boss}",
@@ -1057,7 +1079,8 @@
             "1": "${simulator.donate.prices.event-start-galactic-boss.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Запуск события «Галактический босс»"
+          "humanDescription": "Запуск события «Галактический босс»",
+          "limit": -1
         }, {
           "id": "event-start-egg-rescue",
           "display": "${simulator.donate.displays.event-start-egg-rescue}",
@@ -1065,7 +1088,8 @@
             "1": "${simulator.donate.prices.event-start-egg-rescue.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Запуск события «Спасение яиц»"
+          "humanDescription": "Запуск события «Спасение яиц»",
+          "limit": -1
         }, {
           "id": "event-start-star-expedition",
           "display": "${simulator.donate.displays.event-start-star-expedition}",
@@ -1073,17 +1097,8 @@
             "1": "${simulator.donate.prices.event-start-star-expedition.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Запуск события «Звёздная экспедиция»"
-        }, {
-          "id": "rezonit",
-          "display": "${simulator.donate.displays.rezonit}",
-          "price": {
-            "1": "${simulator.donate.prices.rezonit.1}",
-            "5": "${simulator.donate.prices.rezonit.5}",
-            "10": "${simulator.donate.prices.rezonit.10}"
-          },
-          "category": "GAME_CURRENCY",
-          "humanDescription": "%s ед. резонита"
+          "humanDescription": "Запуск события «Звёздная экспедиция»",
+          "limit": -1
         }, {
           "id": "pet-awakening",
           "display": "${simulator.donate.displays.pet-awakening}",
@@ -1091,7 +1106,8 @@
             "1": "${simulator.donate.prices.pet-awakening.1}"
           },
           "category": "GAME_ITEM",
-          "humanDescription": "Пробуждение питомца"
+          "humanDescription": "Пробуждение питомца",
+          "limit": -1
         }, {
           "id": "money-bag-small",
           "display": "${simulator.donate.displays.money-bag-small}",
@@ -1101,7 +1117,8 @@
             "10": "${simulator.donate.prices.money-bag-small.10}"
           },
           "category": "GAME_CURRENCY",
-          "humanDescription": "%s маленьких мешков с деньгами"
+          "humanDescription": "%s маленьких мешков с деньгами",
+          "limit": -1
         }, {
           "id": "money-bag-medium",
           "display": "${simulator.donate.displays.money-bag-medium}",
@@ -1111,7 +1128,8 @@
             "10": "${simulator.donate.prices.money-bag-medium.10}"
           },
           "category": "GAME_CURRENCY",
-          "humanDescription": "%s средних мешков с деньгами"
+          "humanDescription": "%s средних мешков с деньгами",
+          "limit": -1
         }, {
           "id": "money-bag-large",
           "display": "${simulator.donate.displays.money-bag-large}",
@@ -1121,12 +1139,57 @@
             "10": "${simulator.donate.prices.money-bag-large.10}"
           },
           "category": "GAME_CURRENCY",
-          "humanDescription": "%s больших мешков с деньгами"
+          "humanDescription": "%s больших мешков с деньгами",
+          "limit": -1
         }
       ],
       "bundles": [
         {
-
+          "id": "starter-pack",
+          "products": {
+            "jetpack": 1,
+            "evolution-selector": 1,
+            "evolution-cleanser": 1,
+            "ore-refresh-charge": 1
+          }
+        },
+        {
+          "id": "advanced-pack",
+          "products": {
+            "auto-merge": 1,
+            "auto-sell": 1,
+            "evolution-selector": 1,
+            "evolution-cleanser": 1
+          }
+        },
+        {
+          "id": "miner-pack",
+          "products": {
+            "donate-pickaxe": 1,
+            "ufo": 1,
+            "local-mineral-booster": 1,
+            "mineral-doubler": 1
+          }
+        },
+        {
+          "id": "global-booster-pack",
+          "products": {
+            "global-profit-booster": 1,
+            "global-production-booster": 1,
+            "global-luck-booster": 1,
+            "global-mineral-booster": 1,
+            "global-ore-respawn-booster": 1
+          }
+        },
+        {
+          "id": "local-booster-pack",
+          "products": {
+            "local-profit-booster": 1,
+            "local-production-booster": 1,
+            "local-luck-booster": 1,
+            "local-mineral-booster": 1,
+            "local-ore-respawn-booster": 1
+          }
         }
       ]
     }
