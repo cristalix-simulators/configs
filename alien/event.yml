@@ -1,78 +1,47 @@
 wada:
   worldText:
     worldTexts:
-      - key: event-text-0
+      - &event-text-defaults
+        font: Minecraft Five
+        lookAtPlayerX: false
+        lookAtPlayerY: false
+        scale: 3.6
+        metadata:
+          event-text: true
+        key: event-text-0
         location: event-text-0
-        font: Minecraft Five
-        lookAtPlayerX: false
-        lookAtPlayerY: false
-        scale: 3.6
-        metadata:
-          event-text: true
-      - key: event-text-1
+
+      - <<: *event-text-defaults
+        key: event-text-1
         location: event-text-1
-        font: Minecraft Five
-        lookAtPlayerX: false
-        lookAtPlayerY: false
-        scale: 3.6
-        metadata:
-          event-text: true
-      - key: event-text-2
+
+      - <<: *event-text-defaults
+        key: event-text-2
         location: event-text-2
-        font: Minecraft Five
-        lookAtPlayerX: false
-        lookAtPlayerY: false
-        scale: 3.6
-        metadata:
-          event-text: true
-      - key: event-text-3
+
+      - <<: *event-text-defaults
+        key: event-text-3
         location: event-text-3
-        font: Minecraft Five
-        lookAtPlayerX: false
-        lookAtPlayerY: false
-        scale: 3.6
-        metadata:
-          event-text: true
-      - key: event-text-4
+
+      - <<: *event-text-defaults
+        key: event-text-4
         location: event-text-4
-        font: Minecraft Five
-        lookAtPlayerX: false
-        lookAtPlayerY: false
-        scale: 3.6
-        metadata:
-          event-text: true
-      - key: event-text-5
+
+      - <<: *event-text-defaults
+        key: event-text-5
         location: event-text-5
-        font: Minecraft Five
-        lookAtPlayerX: false
-        lookAtPlayerY: false
-        scale: 3.6
-        metadata:
-          event-text: true
-      - key: event-text-6
+
+      - <<: *event-text-defaults
+        key: event-text-6
         location: event-text-6
-        font: Minecraft Five
-        lookAtPlayerX: false
-        lookAtPlayerY: false
-        scale: 3.6
-        metadata:
-          event-text: true
-      - key: event-text-7
+
+      - <<: *event-text-defaults
+        key: event-text-7
         location: event-text-7
-        font: Minecraft Five
-        lookAtPlayerX: false
-        lookAtPlayerY: false
-        scale: 3.6
-        metadata:
-          event-text: true
-      - key: event-text-8
+
+      - <<: *event-text-defaults
+        key: event-text-8
         location: event-text-8
-        font: Minecraft Five
-        lookAtPlayerX: false
-        lookAtPlayerY: false
-        scale: 3.6
-        metadata:
-          event-text: true
 simulator:
   event:
     events:
