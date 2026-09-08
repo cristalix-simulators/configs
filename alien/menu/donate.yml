@@ -17,7 +17,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.ufo.1}
                 display: ${simulator.donate.displays.ufo}
-                amount:
+                amount: &donate-amount-dropDown-2
                   amounts:
                     - 1
                   type: dropDown
@@ -50,10 +50,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.donate-pickaxe.1}
                 display: ${simulator.donate.displays.donate-pickaxe}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fКопает быстрее обычной кирки
 
@@ -76,10 +73,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.offline-recycler.1}
                 display: ${simulator.donate.displays.offline-recycler}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.offline-recycler.description}
                 name: ${simulator.perk.offline-recycler.displayName}
                 key: ${simulator.perk.offline-recycler.name}
@@ -92,10 +86,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.mineral-doubler.1}
                 display: ${simulator.donate.displays.mineral-doubler}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.mineral-doubler.description}
                 name: ${simulator.perk.mineral-doubler.displayName}
                 key: ${simulator.perk.mineral-doubler.name}
@@ -110,7 +101,7 @@ wada:
                       '5': ${simulator.donate.prices.ore-refresh-charge.5}
                       '10': ${simulator.donate.prices.ore-refresh-charge.10}
                 display: ${simulator.donate.displays.ore-refresh-charge}
-                amount:
+                amount: &donate-amount-dropDown
                   amounts:
                     - 1
                     - 5
@@ -132,12 +123,7 @@ wada:
                       '5': ${simulator.donate.prices.mineral-box.5}
                       '10': ${simulator.donate.prices.mineral-box.10}
                 display: ${simulator.donate.displays.mineral-box}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fСодержит §520§f минералов
 
@@ -152,10 +138,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.remote-location-access.1}
                 display: ${simulator.donate.displays.remote-location-access}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.remote-location-access.description}
                 name: ${simulator.perk.remote-location-access.displayName}
                 key: ${simulator.perk.remote-location-access.name}
@@ -168,10 +151,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.alien-scanner.1}
                 display: ${simulator.donate.displays.alien-scanner}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.alien-scanner.description}
                 name: ${simulator.perk.alien-scanner.displayName}
                 key: ${simulator.perk.alien-scanner.name}
@@ -184,10 +164,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.miner-pack.1}
                 display: ${simulator.donate.displays.miner-pack}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §fВключает в себя:
 
@@ -213,10 +190,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.event-start-meteor-shower.1}
                 display: ${simulator.donate.displays.event-start-meteor-shower}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fЗапускает глобальное событие для всех игроков
 
@@ -239,10 +213,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.event-start-galactic-boss.1}
                 display: ${simulator.donate.displays.event-start-galactic-boss}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fЗапускает глобальное событие для всех игроков
 
@@ -261,10 +232,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.event-start-egg-rescue.1}
                 display: ${simulator.donate.displays.event-start-egg-rescue}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fЗапускает глобальное событие для всех игроков
 
@@ -283,10 +251,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.event-start-star-expedition.1}
                 display: ${simulator.donate.displays.event-start-star-expedition}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fЗапускает глобальное событие для всех игроков
 
@@ -307,10 +272,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.subscription-1d.1}
                 display: ${simulator.donate.displays.subscription-1d}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fВыделенный тег возле ника
 
@@ -336,10 +298,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.subscription-7d.1}
                 display: ${simulator.donate.displays.subscription-7d}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fВыделенный тег возле ника
 
@@ -362,10 +321,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.subscription-30d.1}
                 display: ${simulator.donate.displays.subscription-30d}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fВыделенный тег возле ника
 
@@ -396,12 +352,7 @@ wada:
                       '5': ${simulator.donate.prices.global-profit-booster.5}
                       '10': ${simulator.donate.prices.global-profit-booster.10}
                 display: ${simulator.donate.displays.global-profit-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель прибыли: §5х1,5§f
 
@@ -420,12 +371,7 @@ wada:
                       '5': ${simulator.donate.prices.global-production-booster.5}
                       '10': ${simulator.donate.prices.global-production-booster.10}
                 display: ${simulator.donate.displays.global-production-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель скорости производства: §5х1,5§f
 
@@ -444,12 +390,7 @@ wada:
                       '5': ${simulator.donate.prices.global-luck-booster.5}
                       '10': ${simulator.donate.prices.global-luck-booster.10}
                 display: ${simulator.donate.displays.global-luck-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель удачи: §5х1,5§f
 
@@ -468,12 +409,7 @@ wada:
                       '5': ${simulator.donate.prices.global-mineral-booster.5}
                       '10': ${simulator.donate.prices.global-mineral-booster.10}
                 display: ${simulator.donate.displays.global-mineral-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель получаемых минералов: §5х1,5§f
 
@@ -492,12 +428,7 @@ wada:
                       '5': ${simulator.donate.prices.global-ore-respawn-booster.5}
                       '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
                 display: ${simulator.donate.displays.global-ore-respawn-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель скорости появления руды: §5х1,5§f
 
@@ -516,12 +447,7 @@ wada:
                       '5': ${simulator.donate.prices.local-profit-booster.5}
                       '10': ${simulator.donate.prices.local-profit-booster.10}
                 display: ${simulator.donate.displays.local-profit-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель прибыли: §5х1,5§f
 
@@ -540,12 +466,7 @@ wada:
                       '5': ${simulator.donate.prices.local-production-booster.5}
                       '10': ${simulator.donate.prices.local-production-booster.10}
                 display: ${simulator.donate.displays.local-production-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель скорости производства: §5х1,5§f
 
@@ -564,12 +485,7 @@ wada:
                       '5': ${simulator.donate.prices.local-luck-booster.5}
                       '10': ${simulator.donate.prices.local-luck-booster.10}
                 display: ${simulator.donate.displays.local-luck-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель удачи: §5х1,5§f
 
@@ -588,12 +504,7 @@ wada:
                       '5': ${simulator.donate.prices.local-mineral-booster.5}
                       '10': ${simulator.donate.prices.local-mineral-booster.10}
                 display: ${simulator.donate.displays.local-mineral-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель получаемых минералов: §5х1,5§f
 
@@ -612,12 +523,7 @@ wada:
                       '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
                       '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
                 display: ${simulator.donate.displays.local-ore-respawn-booster}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fМножитель скорости появления руды: §5х1,5§f
 
@@ -636,12 +542,7 @@ wada:
                       '5': ${simulator.donate.prices.global-booster-pack.5}
                       '10': ${simulator.donate.prices.global-booster-pack.10}
                 display: ${simulator.donate.displays.global-booster-pack}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §fВключает в себя:
 
@@ -675,12 +576,7 @@ wada:
                       '5': ${simulator.donate.prices.local-booster-pack.5}
                       '10': ${simulator.donate.prices.local-booster-pack.10}
                 display: ${simulator.donate.displays.local-booster-pack}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §fВключает в себя:
 
@@ -714,10 +610,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.pet-slot-1.1}
                 display: ${simulator.donate.displays.pet-slot-1}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fОткрывает первый дополнительный активный слот
 
@@ -735,10 +628,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.pet-slot-2.1}
                 display: ${simulator.donate.displays.pet-slot-2}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fОткрывает второй дополнительный активный слот
 
@@ -758,12 +648,7 @@ wada:
                       '5': ${simulator.donate.prices.pet-protection-catalyst.5}
                       '10': ${simulator.donate.prices.pet-protection-catalyst.10}
                 display: ${simulator.donate.displays.pet-protection-catalyst}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fИспользуется при пробуждении питомца
 
@@ -778,10 +663,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.best-pet-sorter.1}
                 display: ${simulator.donate.displays.best-pet-sorter}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.best-pet-sorter.description}
                 name: ${simulator.perk.best-pet-sorter.displayName}
                 key: ${simulator.perk.best-pet-sorter.name}
@@ -796,10 +678,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.loot-box-x5-open.1}
                 display: ${simulator.donate.displays.loot-box-x5-open}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.loot-box-x5-open.description}
                 name: ${simulator.perk.loot-box-x5-open.displayName}
                 key: ${simulator.perk.loot-box-x5-open.name}
@@ -812,10 +691,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.loot-box-fast-open.1}
                 display: ${simulator.donate.displays.loot-box-fast-open}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.loot-box-fast-open.description}
                 name: ${simulator.perk.loot-box-fast-open.displayName}
                 key: ${simulator.perk.loot-box-fast-open.name}
@@ -828,10 +704,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.loot-box-auto-open.1}
                 display: ${simulator.donate.displays.loot-box-auto-open}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.loot-box-auto-open.description}
                 name: ${simulator.perk.loot-box-auto-open.displayName}
                 key: ${simulator.perk.loot-box-auto-open.name}
@@ -846,10 +719,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.auto-grower.1}
                 display: ${simulator.donate.displays.auto-grower}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.auto-grower.description}
                 name: ${simulator.perk.auto-grower.displayName}
                 key: ${simulator.perk.auto-grower.name}
@@ -862,10 +732,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.auto-merge.1}
                 display: ${simulator.donate.displays.auto-merge}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.auto-merge.description}
                 name: ${simulator.perk.auto-merge.displayName}
                 key: ${simulator.perk.auto-merge.name}
@@ -878,10 +745,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.offline-income.1}
                 display: ${simulator.donate.displays.offline-income}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.offline-income.description}
                 name: ${simulator.perk.offline-income.displayName}
                 key: ${simulator.perk.offline-income.name}
@@ -896,12 +760,7 @@ wada:
                       '5': ${simulator.donate.prices.evolution-selector.5}
                       '10': ${simulator.donate.prices.evolution-selector.10}
                 display: ${simulator.donate.displays.evolution-selector}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fПозволяет самостоятельно выбрать эволюцию пришельца
 
@@ -922,12 +781,7 @@ wada:
                       '5': ${simulator.donate.prices.evolution-cleanser.5}
                       '10': ${simulator.donate.prices.evolution-cleanser.10}
                 display: ${simulator.donate.displays.evolution-cleanser}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fУдаляет выбранную эволюцию пришельца
 
@@ -944,10 +798,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.auto-sell.1}
                 display: ${simulator.donate.displays.auto-sell}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.auto-sell.description}
                 name: ${simulator.perk.auto-sell.displayName}
                 key: ${simulator.perk.auto-sell.name}
@@ -960,10 +811,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.offline-egg-grow.1}
                 display: ${simulator.donate.displays.offline-egg-grow}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fЯйца продолжают расти, пока вы не на сервере
 
@@ -982,10 +830,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.additional-slots.1}
                 display: ${simulator.donate.displays.additional-slots}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fДобавляет слоты инкубатора
 
@@ -1007,10 +852,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.cargo-module.1}
                 display: ${simulator.donate.displays.cargo-module}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fДобавляет §550§f слотов для хранения яиц
 
@@ -1030,10 +872,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.upgrade-tree-reset.1}
                 display: ${simulator.donate.displays.upgrade-tree-reset}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fВозвращает дерево улучшений в начальное состояние
 
@@ -1050,10 +889,7 @@ wada:
                     donate:
                       '1': ${simulator.donate.prices.jetpack.1}
                 display: ${simulator.donate.displays.jetpack}
-                amount:
-                  amounts:
-                    - 1
-                  type: dropDown
+                amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.jetpack.description}
                 name: ${simulator.perk.jetpack.displayName}
                 key: ${simulator.perk.jetpack.name}
@@ -1070,12 +906,7 @@ wada:
                       '5': ${simulator.donate.prices.money-bag-small.5}
                       '10': ${simulator.donate.prices.money-bag-small.10}
                 display: ${simulator.donate.displays.money-bag-small}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fПри покупке вы получите %money%
 
@@ -1096,12 +927,7 @@ wada:
                       '5': ${simulator.donate.prices.money-bag-medium.5}
                       '10': ${simulator.donate.prices.money-bag-medium.10}
                 display: ${simulator.donate.displays.money-bag-medium}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fПри покупке вы получите %money%
 
@@ -1118,12 +944,7 @@ wada:
                       '5': ${simulator.donate.prices.money-bag-large.5}
                       '10': ${simulator.donate.prices.money-bag-large.10}
                 display: ${simulator.donate.displays.money-bag-large}
-                amount:
-                  amounts:
-                    - 1
-                    - 5
-                    - 10
-                  type: dropDown
+                amount: *donate-amount-dropDown
                 description: >-
                   §d• §fПри покупке вы получите %money%
 
