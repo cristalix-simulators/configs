@@ -68,12 +68,12 @@ wada:
 simulator:
   guide:
     stages:
-      - id: buy-egg
-        displayName: Первое яйцо
+      - id: introduction
+        displayName: Знакомство
         requirements:
           - type: talk-with-npc
-            id: talk-guide-1
-            npcKey: guide-1
+            id: talk-guide-0
+            npcKey: guide-0
             vanillaDialog:
               <<: &guide-dialog
                 speakerName: Женек
@@ -82,10 +82,27 @@ simulator:
               playSound: true
               pages:
                 - 'Привет §fТы на стартовой базе — отсюда начинается развитие'
+                - 'Здесь ты будешь выращивать пришельцев, усиливать их и открывать новые миры'
+                - 'Иди к инкубатору §fТам я расскажу, как получить первого пришельца'
+              answers:
+                - text: 'Далее'
+            showPathArrow: true
+            showMarker: true
+
+      - id: buy-egg
+        displayName: Первое яйцо
+        requirements:
+          - type: talk-with-npc
+            id: talk-guide-1
+            npcKey: guide-1
+            vanillaDialog:
+              <<: *guide-dialog
+              charsPerSecond: 22
+              pages:
                 - 'Яйца покупаются у продавца за монеты §fИз них появляются пришельцы, которые приносят доход'
                 - 'Купи первое яйцо и переходи к выращиванию'
               answers:
-                - text: 'Понял'
+                - text: 'Купить'
             showPathArrow: true
             showMarker: true
           - type: buy-shop-product
