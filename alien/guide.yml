@@ -86,6 +86,12 @@ wada:
         visibleWhenEmpty: false
         metadata:
           worldEntity: guide-npc
+      - <<: *npc-guide
+        location: guide-13-npc0
+        key: guide-13
+        visibleWhenEmpty: false
+        metadata:
+          worldEntity: guide-npc
 simulator:
   guide:
     stages:
@@ -93,8 +99,8 @@ simulator:
         displayName: Знакомство
         requirements:
           - type: talk-with-npc
-            id: talk-guide-0
-            npcKey: guide-0
+            id: talk-guide-13
+            npcKey: guide-13
             vanillaDialog: &guide-dialog
               speakerName: Женек
               speakerColor: GREEN
