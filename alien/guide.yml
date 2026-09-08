@@ -65,10 +65,6 @@ wada:
         location: guide-12-npc0
         key: guide-12
         visibleWhenEmpty: false
-      - <<: *npc-guide
-        location: guide-13-npc0
-        key: guide-13
-        visibleWhenEmpty: false
 simulator:
   guide:
     stages:
@@ -103,7 +99,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-2
-            npcKey: guide-2
+            npcKey: guide-1
             vanillaDialog:
               <<: *guide-dialog
               charsPerSecond: 22
@@ -241,7 +237,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-world
-            npcKey: guide-8
+            npcKey: guide-7
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -258,7 +254,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-quest
-            npcKey: guide-9
+            npcKey: guide-8
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -275,7 +271,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-pet
-            npcKey: guide-10
+            npcKey: guide-9
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -295,7 +291,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-awakening
-            npcKey: guide-11
+            npcKey: guide-10
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -312,7 +308,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-event
-            npcKey: guide-12
+            npcKey: guide-11
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -329,7 +325,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-finale
-            npcKey: guide-13
+            npcKey: guide-12
             vanillaDialog:
               <<: *guide-dialog
               speakerColor: AQUA
