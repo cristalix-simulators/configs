@@ -7,6 +7,7 @@ wada:
         modelResourcePath: bedrock/npc/npc_quest.model
         modelVersion: bedrockModel2
         currentModelAnimationId: animation.grievous.idle
+        visibleWhenEmpty: false
         customName: >-
           ¨4ccfb0Женек
 
@@ -62,8 +63,9 @@ simulator:
             id: talk-guide-1
             npcKey: guide-1
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: &guide-dialog
+                speakerName: Женек
+                speakerColor: GREEN
               charsPerSecond: 22
               playSound: true
               pages:
@@ -87,8 +89,7 @@ simulator:
             id: talk-guide-2
             npcKey: guide-2
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               charsPerSecond: 22
               pages:
                 - 'Из яйца появляется пришелец'
@@ -111,8 +112,7 @@ simulator:
             id: talk-guide-3
             npcKey: guide-2
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Два одинаковых пришельца одинакового тира можно объединить в следующий тир'
                 - 'Новый пришелец приносит заметно больше дохода чем два до объединения'
@@ -131,8 +131,7 @@ simulator:
             id: talk-guide-4
             npcKey: guide-3
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Для усиления пришельцев нужен эволит §fЕго перерабатывают из минералов'
                 - 'Минералы добывают в шахте, но без кирки ничего не получится'
@@ -154,8 +153,7 @@ simulator:
             id: talk-guide-5
             npcKey: guide-4
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Зайди в шахту и ломай киркой блоки минералов'
                 - 'Каждый минерал даёт кристаллы в инвентарь'
@@ -174,8 +172,7 @@ simulator:
             id: talk-guide-6
             npcKey: guide-5
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Сырые кристаллы бесполезные пока не переработаны'
                 - 'Отнеси её на плиту переработчика рядом с шахтой — из кристаллов получится эволит'
@@ -194,8 +191,7 @@ simulator:
             id: talk-guide-7
             npcKey: guide-6
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Эволит накладывается на пришельца и даёт случайную эволюцию'
                 - 'Каждая эволюция меняет характеристики и доход'
@@ -214,8 +210,7 @@ simulator:
             id: talk-rebirth
             npcKey: guide-7
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Когда доход перестал расти — пора делать перерождение'
                 - 'Перерождение сбрасывает пришельцев и монеты, но даёт постоянный бонус к заработку'
@@ -232,8 +227,7 @@ simulator:
             id: talk-world
             npcKey: guide-8
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'В игре несколько миров §fКаждый открывается за монеты и перерождения'
                 - 'В новых мирах другие яйца, пришельцы и питомцы'
@@ -250,8 +244,7 @@ simulator:
             id: talk-quest
             npcKey: guide-9
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Квесты дают дополнительные награды'
                 - 'Бери их у Гривуса — награды приходят за обычные действия в игре'
@@ -268,8 +261,7 @@ simulator:
             id: talk-pet
             npcKey: guide-10
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Питомцы дают бонусы к доходу, скорости выращивания и удаче'
                 - 'Они выпадают из лутбоксов — покрути первый и посмотри что выпадет'
@@ -289,8 +281,7 @@ simulator:
             id: talk-awakening
             npcKey: guide-11
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Питомца можно усилить пробуждением'
                 - 'Пробуждение делается у Сэйрана за резонит и повышает все бонусы питомца'
@@ -307,8 +298,7 @@ simulator:
             id: talk-event
             npcKey: guide-12
             vanillaDialog:
-              speakerName: Женек
-              speakerColor: GREEN
+              <<: *guide-dialog
               pages:
                 - 'Регулярно запускаются глобальные ивенты на 15 минут'
                 - 'На ивентах набираются очки — чем больше очков, тем выше место в топе'
@@ -325,7 +315,7 @@ simulator:
             id: talk-finale
             npcKey: guide-13
             vanillaDialog:
-              speakerName: Женек
+              <<: *guide-dialog
               speakerColor: AQUA
               pages:
                 - 'Ты прошёл основы — дальше свободная игра'
