@@ -99,8 +99,8 @@ simulator:
         displayName: Знакомство
         requirements:
           - type: talk-with-npc
-            id: talk-guide-13
-            npcKey: guide-13
+            id: talk-introduction
+            npcKey: guide-1
             vanillaDialog: &guide-dialog
               speakerName: Женек
               speakerColor: GREEN
@@ -120,7 +120,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-1
-            npcKey: guide-1
+            npcKey: guide-2
             vanillaDialog:
               <<: *guide-dialog
               charsPerSecond: 22
@@ -142,7 +142,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-2
-            npcKey: guide-1
+            npcKey: guide-2
             vanillaDialog:
               <<: *guide-dialog
               charsPerSecond: 22
@@ -165,7 +165,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-3
-            npcKey: guide-2
+            npcKey: guide-3
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -184,7 +184,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-4
-            npcKey: guide-3
+            npcKey: guide-4
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -206,7 +206,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-5
-            npcKey: guide-4
+            npcKey: guide-5
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -225,7 +225,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-6
-            npcKey: guide-5
+            npcKey: guide-6
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -244,7 +244,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-7
-            npcKey: guide-6
+            npcKey: guide-7
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -263,7 +263,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-rebirth
-            npcKey: guide-7
+            npcKey: guide-8
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -280,7 +280,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-world
-            npcKey: guide-7
+            npcKey: guide-8
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -297,7 +297,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-quest
-            npcKey: guide-8
+            npcKey: guide-9
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -314,7 +314,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-pet
-            npcKey: guide-9
+            npcKey: guide-10
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -334,7 +334,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-awakening
-            npcKey: guide-10
+            npcKey: guide-11
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -351,7 +351,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-event
-            npcKey: guide-11
+            npcKey: guide-12
             vanillaDialog:
               <<: *guide-dialog
               pages:
@@ -368,7 +368,7 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-finale
-            npcKey: guide-12
+            npcKey: guide-13
             vanillaDialog:
               <<: *guide-dialog
               speakerColor: AQUA
