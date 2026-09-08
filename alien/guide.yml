@@ -14,84 +14,49 @@ wada:
         metadata:
           worldEntity: guide-npc
           guideMenu: true
-      - <<: *npc-guide
+      - &npc-guide-stage
+        <<: *npc-guide
         location: guide-1-npc0
         key: guide-1
         visibleWhenEmpty: false
         metadata:
           worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-2-npc0
         key: guide-2
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-3-npc0
         key: guide-3
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-4-npc0
         key: guide-4
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-5-npc0
         key: guide-5
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-6-npc0
         key: guide-6
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-7-npc0
         key: guide-7
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-8-npc0
         key: guide-8
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-9-npc0
         key: guide-9
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-10-npc0
         key: guide-10
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-11-npc0
         key: guide-11
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-12-npc0
         key: guide-12
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
-      - <<: *npc-guide
+      - <<: *npc-guide-stage
         location: guide-13-npc0
         key: guide-13
-        visibleWhenEmpty: false
-        metadata:
-          worldEntity: guide-npc
 simulator:
   guide:
     stages:
@@ -107,11 +72,11 @@ simulator:
               charsPerSecond: 22
               playSound: true
               pages:
-                - 'Привет. §fТы на стартовой базе — отсюда начинается развитие.'
-                - 'Здесь ты будешь выращивать пришельцев, усиливать их и открывать новые миры.'
-                - 'Иди к инкубатору. §fТам я расскажу, как получить первого пришельца.'
+                - Привет. §fТы на стартовой базе — отсюда начинается развитие.
+                - Здесь ты будешь выращивать пришельцев, усиливать их и открывать новые миры.
+                - Иди к инкубатору. §fТам я расскажу, как получить первого пришельца.
               answers:
-                - text: 'Далее'
+                - text: Далее
             showPathArrow: true
             showMarker: true
 
@@ -125,10 +90,10 @@ simulator:
               <<: *guide-dialog
               charsPerSecond: 22
               pages:
-                - 'Яйца покупаются у продавца за монеты. §fИз них появляются пришельцы, которые приносят доход.'
-                - 'Купи первое яйцо и переходи к выращиванию.'
+                - Яйца покупаются у продавца за монеты. §fИз них появляются пришельцы, которые приносят доход.
+                - Купи первое яйцо и переходи к выращиванию.
               answers:
-                - text: 'Купить'
+                - text: Купить
             showPathArrow: true
             showMarker: true
           - type: buy-shop-product
@@ -147,11 +112,11 @@ simulator:
               <<: *guide-dialog
               charsPerSecond: 22
               pages:
-                - 'Из яйца появляется пришелец.'
-                - 'Расположи его на платформе в лаборатории, и тогда он начнёт приносить эфир.'
-                - 'Не попутай его с криптой и следи за местом на платформах — их количество ограничено.'
+                - Из яйца появляется пришелец.
+                - Расположи его на платформе в лаборатории, и тогда он начнёт приносить эфир.
+                - Не попутай его с криптой и следи за местом на платформах — их количество ограничено.
               answers:
-                - text: 'Далее'
+                - text: Далее
             showPathArrow: true
           - type: place-egg
             id: place-egg
@@ -169,11 +134,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Два одинаковых пришельца одинакового тира можно объединить в следующий тир.'
-                - 'Новый пришелец приносит заметно больше дохода, чем два до объединения.'
-                - 'Вырасти второго такого же и объедини их.'
+                - Два одинаковых пришельца одинакового тира можно объединить в следующий тир.
+                - Новый пришелец приносит заметно больше дохода, чем два до объединения.
+                - Вырасти второго такого же и объедини их.
               answers:
-                - text: 'Попробовать'
+                - text: Попробовать
             showPathArrow: true
           - type: merge-alien
             id: merge-alien
@@ -188,11 +153,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Для усиления пришельцев нужен эволит. §fЕго перерабатывают из минералов.'
-                - 'Минералы добывают в шахте, но без кирки ничего не получится.'
-                - 'Купи первую кирку у торговца возле шахты.'
+                - Для усиления пришельцев нужен эволит. §fЕго перерабатывают из минералов.
+                - Минералы добывают в шахте, но без кирки ничего не получится.
+                - Купи первую кирку у торговца возле шахты.
               answers:
-                - text: 'Купить'
+                - text: Купить
             showPathArrow: true
             showMarker: true
           - type: buy-shop-product
@@ -210,11 +175,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Зайди в шахту и ломай киркой блоки минералов.'
-                - 'Каждый минерал даёт кристаллы в инвентарь.'
-                - 'Добудь немного минералов и вылезай из шахты.'
+                - Зайди в шахту и ломай киркой блоки минералов.
+                - Каждый минерал даёт кристаллы в инвентарь.
+                - Добудь немного минералов и вылезай из шахты.
               answers:
-                - text: 'Копать'
+                - text: Копать
             showPathArrow: true
           - type: mine-ore
             id: mine-ore
@@ -229,11 +194,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Сырые кристаллы бесполезны, пока не переработаны.'
-                - 'Отнеси их на плиту переработчика рядом с шахтой — из кристаллов получится эволит.'
-                - 'Переработай несколько штук и посмотри, что получилось.'
+                - Сырые кристаллы бесполезны, пока не переработаны.
+                - Отнеси их на плиту переработчика рядом с шахтой — из кристаллов получится эволит.
+                - Переработай несколько штук и посмотри, что получилось.
               answers:
-                - text: 'Переработать'
+                - text: Переработать
             showPathArrow: true
           - type: recycle-ore
             id: recycle-ore
@@ -248,11 +213,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Эволит накладывается на пришельца и даёт случайную эволюцию.'
-                - 'Каждая эволюция меняет характеристики и доход.'
-                - 'Открой меню пришельца и примени эволит.'
+                - Эволит накладывается на пришельца и даёт случайную эволюцию.
+                - Каждая эволюция меняет характеристики и доход.
+                - Открой меню пришельца и примени эволит.
               answers:
-                - text: 'Улучшить'
+                - text: Улучшить
             showPathArrow: true
           - type: apply-evolite
             id: apply-evolite
@@ -267,11 +232,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Когда доход перестал расти — пора делать перерождение.'
-                - 'Перерождение сбрасывает пришельцев и монеты, но даёт постоянный бонус к заработку.'
-                - 'Поговори с Азумой и сделай первое перерождение.'
+                - Когда доход перестал расти — пора делать перерождение.
+                - Перерождение сбрасывает пришельцев и монеты, но даёт постоянный бонус к заработку.
+                - Поговори с Азумой и сделай первое перерождение.
               answers:
-                - text: 'Далее'
+                - text: Далее
             showPathArrow: true
             showMarker: true
 
@@ -284,11 +249,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'В игре несколько миров. §fКаждый открывается за монеты и перерождения.'
-                - 'В новых мирах другие яйца, пришельцы и питомцы.'
-                - 'Открой меню миров и переместись в следующий.'
+                - В игре несколько миров. §fКаждый открывается за монеты и перерождения.
+                - В новых мирах другие яйца, пришельцы и питомцы.
+                - Открой меню миров и переместись в следующий.
               answers:
-                - text: 'Открыть'
+                - text: Открыть
             showPathArrow: true
             showMarker: true
 
@@ -301,11 +266,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Квесты дают дополнительные награды.'
-                - 'Бери их у Гривуса — награды приходят за обычные действия в игре.'
-                - 'Проверяй список заданий регулярно.'
+                - Квесты дают дополнительные награды.
+                - Бери их у Гривуса — награды приходят за обычные действия в игре.
+                - Проверяй список заданий регулярно.
               answers:
-                - text: 'К заданиям'
+                - text: К заданиям
             showPathArrow: true
             showMarker: true
 
@@ -318,11 +283,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Питомцы дают бонусы к доходу, скорости выращивания и удаче.'
-                - 'Они выпадают из лутбоксов — покрути первый и посмотри, что выпадет.'
-                - 'Редкость питомца влияет на силу бонусов.'
+                - Питомцы дают бонусы к доходу, скорости выращивания и удаче.
+                - Они выпадают из лутбоксов — покрути первый и посмотри, что выпадет.
+                - Редкость питомца влияет на силу бонусов.
               answers:
-                - text: 'Покрутить'
+                - text: Покрутить
             showPathArrow: true
           - type: open-loot-box
             id: open-pet
@@ -338,11 +303,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Питомца можно усилить пробуждением.'
-                - 'Пробуждение делается у Сэйрана за резонит и повышает все бонусы питомца.'
-                - 'Сходи к нему и попробуй пробудить своего питомца.'
+                - Питомца можно усилить пробуждением.
+                - Пробуждение делается у Сэйрана за резонит и повышает все бонусы питомца.
+                - Сходи к нему и попробуй пробудить своего питомца.
               answers:
-                - text: 'Пробудить'
+                - text: Пробудить
             showPathArrow: true
             showMarker: true
 
@@ -355,11 +320,11 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - 'Регулярно запускаются глобальные ивенты на 15 минут.'
-                - 'На ивентах набираются очки — чем больше очков, тем выше место в топе.'
-                - 'За участие дают редкую валюту и награды. §fСходи на ближайший ивент.'
+                - Регулярно запускаются глобальные ивенты на 15 минут.
+                - На ивентах набираются очки — чем больше очков, тем выше место в топе.
+                - За участие дают редкую валюту и награды. §fСходи на ближайший ивент.
               answers:
-                - text: 'На ивент'
+                - text: На ивент
             showPathArrow: true
             showMarker: true
 
@@ -373,15 +338,44 @@ simulator:
               <<: *guide-dialog
               speakerColor: AQUA
               pages:
-                - 'Ты прошёл основы — дальше свободная игра.'
-                - 'Качай пришельцев, делай перерождения, открывай миры и участвуй в ивентах.'
-                - 'Если заблудишься — возвращайся ко мне на старт.'
+                - Ты прошёл основы — дальше свободная игра.
+                - Качай пришельцев, делай перерождения, открывай миры и участвуй в ивентах.
+                - Если заблудишься — возвращайся ко мне на старт.
               answers:
-                - text: 'Готово'
+                - text: Готово
             showPathArrow: false
 
     categories:
-      - displayName: asdf
+      - displayName: Первые шаги
         stages:
           - introduction
           - buy-egg
+      - displayName: Пришельцы
+        stages:
+          - grow-alien
+          - merge-alien
+      - displayName: Добыча и переработка
+        stages:
+          - buy-pickaxe
+          - mine-ore
+          - recycle-ore
+      - displayName: Эволюция
+        stages:
+          - alien-evolution
+      - displayName: Перерождение и локации
+        stages:
+          - rebirth
+          - world-teleport
+      - displayName: Задания
+        stages:
+          - quests
+      - displayName: Питомцы
+        stages:
+          - spin-pet
+          - awakening
+      - displayName: События
+        stages:
+          - event-trial
+      - displayName: Завершение обучения
+        stages:
+          - finale
