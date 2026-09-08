@@ -1,58 +1,74 @@
 wada:
   npc:
     npcs:
-      - &npc-guide
+      -
         location: guide-0-npc0
         key: guide-0
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        visibleWhenEmpty: false
-        customName: >-
-          ¨4ccfb0Женек
+        <<: &npc-guide
+          modelResourcePath: bedrock/npc/npc_quest.model
+          modelVersion: bedrockModel2
+          currentModelAnimationId: animation.grievous.idle
+          customName: >-
+            ¨4ccfb0Женек
 
-          §9<Гид>
+            §9<Гид>
+          metadata:
+            worldEntity: guide-npc
         metadata:
           worldEntity: guide-npc
+          guideMenu: true
       - <<: *npc-guide
         location: guide-1-npc0
         key: guide-1
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-2-npc0
         key: guide-2
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-3-npc0
         key: guide-3
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-4-npc0
         key: guide-4
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-5-npc0
         key: guide-5
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-6-npc0
         key: guide-6
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-7-npc0
         key: guide-7
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-8-npc0
         key: guide-8
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-9-npc0
         key: guide-9
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-10-npc0
         key: guide-10
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-11-npc0
         key: guide-11
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-12-npc0
         key: guide-12
+        visibleWhenEmpty: false
       - <<: *npc-guide
         location: guide-13-npc0
         key: guide-13
+        visibleWhenEmpty: false
 simulator:
   guide:
     stages:
