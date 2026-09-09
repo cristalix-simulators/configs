@@ -1,0 +1,15 @@
+simulator:
+  guide:
+    stages:
+      - id: introduction
+        displayName: Знакомство
+        requirements:
+          - type: resource
+            id: introduction-money
+            resourceName: money
+            value: 1000000000
+        rewards:
+          - type: game-object
+            id: introduction-reward
+            name: money
+            quantity: 1

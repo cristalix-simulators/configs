@@ -1,0 +1,33 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: bootstrap-lootbox-text
+        location: spawn
+        text: Тестовый подарок
+
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: starter-lootbox
+        itemDisplay:
+          itemStack:
+            material: CHEST
+        location: spawn
+        textKey: bootstrap-lootbox-text
+        currency: money
+        price:
+          '1': 100
+        rewards:
+          - gameObjectId: money
+            probability: 1
+        settings:
+          title: Новогодний подарок
+          enableBan: false
+          enableDropHide: false
+          options:
+            - type: speed-roll
+              id: loot-box-default-open
+              speed: DEFAULT
+            - type: multiple-open
+              id: loot-box-x1-open
+              count: 1

@@ -1,0 +1,17 @@
+simulator:
+  event:
+    events:
+      - type: new-year
+        id: bootstrap-event
+        displayName: Новогоднее событие
+        description: Временное событие для запуска сервера
+        minPlayers: 1
+        maxPlayers: 100
+        duration: PT15M
+        previewTexture: simulator:textures/resource/money.png
+        tags:
+          - Тестовое событие
+        time:
+          - '23:59'
+        titleItemStack:
+          material: SNOW_BALL

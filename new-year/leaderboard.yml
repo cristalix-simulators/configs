@@ -1,0 +1,21 @@
+wada:
+  board:
+    boards:
+      - key: new-year-money
+        location: spawn
+        title: Топ по монетам
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Монеты
+            size: 35
+
+simulator:
+  leaderboard:
+    leaderboards:
+      - statisticPeriod: ALL
+        criterion: money
+        entriesLimit: 100
+        updateInterval: PT1M
+        boardKey: new-year-money
+        showSelfContent: true

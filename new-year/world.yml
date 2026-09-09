@@ -1,11 +1,13 @@
 simulator:
   world:
-    startingLocationId: location-1
+    startingWorldId: location-1
 
-    locations:
+    worlds:
       - id: location-1
         displayName: Первая локация
-        spawnPoint: spawn
+        description: Стартовая новогодняя локация
+        previewTexture:
+          path: simulator:textures/resource/money.png
         constantTime: -1
         map:
           group: MISC
@@ -13,7 +15,9 @@ simulator:
 
       - id: location-2
         displayName: Вторая локация
-        spawnPoint: spawn
+        description: Вторая новогодняя локация
+        previewTexture:
+          path: simulator:textures/resource/money.png
         constantTime: -1
         map:
           group: MISC
@@ -21,7 +25,9 @@ simulator:
 
       - id: location-3
         displayName: Третья локация
-        spawnPoint: spawn
+        description: Третья новогодняя локация
+        previewTexture:
+          path: simulator:textures/resource/money.png
         constantTime: -1
         map:
           group: MISC

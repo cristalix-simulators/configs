@@ -1,0 +1,29 @@
+simulator:
+  battlePass:
+    bundleLevels: 1
+    updateZone: Europe/Moscow
+    levels:
+      - requiredXp: 100
+        rewardType: DIRECT
+        rewards:
+          - type: game-object
+            id: battle-pass-free-money
+            name: money
+            quantity: 1
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - type: game-object
+            id: battle-pass-premium-money
+            name: money
+            quantity: 2
+    questCategories:
+      - id: daily
+        displayName: Ежедневные
+        updateInterval: PT24H
+        quests:
+          - xpReward: 10
+            requirement:
+              type: resource
+              id: battle-pass-money
+              resourceName: money
+              value: 1000000000
