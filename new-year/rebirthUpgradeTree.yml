@@ -1,0 +1,49 @@
+wada:
+  talent:
+    talentTrees:
+      - key: rebirth_tree
+        title: Дерево улучшений
+        description: Улучшения перерождения
+        rules:
+          requireConnectionToStart: true
+          resetAllowed: true
+          refundAllowed: true
+          upgradeTimeoutMillis: 10000
+          usePoints: false
+          schemeVersion: 1
+        style:
+          backgroundParallax: 0.16
+          backgroundMode: FILL
+          backgroundWidth: 1920
+          backgroundHeight: 1080
+          decorTextures: []
+          decorCount: 0
+          decorFrames: 1
+          coloredLinks: true
+          animatedLinks: true
+          dottedBackground: false
+          minZoom: 0.35
+          maxZoom: 1.35
+          linkColor: '#334A5E'
+          activeLinkColor: '#42D9FF'
+        texts:
+          points: 'Очки: %a'
+          progress: 'Прогресс: %a/%b'
+          pathCost: 'Стоимость пути: %a'
+          rank: 'Уровень %a/%b'
+          cost: 'Стоимость: %a'
+        nodes:
+          - nodeId: '1'
+            kind: START
+            pos:
+              - 0
+              - 0
+            size: 104
+            maxRank: 1
+            title: Начало
+            description: Начальное улучшение
+            iconScale: 1
+        buttons:
+          - buttonId: reset
+            label: Сбросить улучшения
+            colorName: RED
