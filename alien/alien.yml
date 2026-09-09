@@ -37,10 +37,10 @@ simulator:
             - -1.25
             - 15
             - 1
-          size: &alien-size
-            - 0.68
-            - 2.3
-            - 1.3
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
           baseSize: 40
         rarity: COMMON
         productionAmount: 111
@@ -85,10 +85,10 @@ simulator:
             - 3
             - 25
             - 1
-          size: &alien-size-2
-            - 0.57
-            - 2.3
-            - 3.77
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
           baseSize: 48
         rarity: RARE
         productionAmount: 111
@@ -131,10 +131,10 @@ simulator:
             - -1.25
             - 25
             - 1
-          size: &alien-size-3
-            - 0.89
-            - 2.3
-            - 1.78
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
           baseSize: 48
         rarity: EPIC
         productionAmount: 111
@@ -174,10 +174,10 @@ simulator:
           texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
-          size: &alien-size-4
-            - 1.32
-            - 2.3
-            - 2.08
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
           baseSize: 48
         rarity: LEGENDARY
         productionAmount: 111
@@ -217,10 +217,10 @@ simulator:
           texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: &alien-size-5
-            - 0.89
-            - 2.3
-            - 1.24
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
           baseSize: 48
         rarity: MYTHIC
         productionAmount: 111
@@ -264,9 +264,9 @@ simulator:
             - 20
             - 0
           size:
-            - 1.53
-            - 1.3
-            - 1.26
+            - 1.92
+            - 1.32
+            - 2.19
           baseSize: 40
         rarity: COMMON
         productionAmount: 111
@@ -280,9 +280,9 @@ simulator:
           rotation: *alien-rotation
           pos: *alien-pos-2
           size:
-            - 1.25
+            - 1.3
             - 1.35
-            - 1.25
+            - 1.57
           baseSize: 48
         rarity: RARE
         productionAmount: 111
@@ -296,9 +296,9 @@ simulator:
           rotation: *alien-rotation
           pos: *alien-pos
           size:
-            - 1.5
+            - 1.82
             - 2.3
-            - 1.25
+            - 1.55
           baseSize: 48
         rarity: EPIC
         productionAmount: 111
@@ -312,9 +312,9 @@ simulator:
           rotation: *alien-rotation
           pos: *alien-pos
           size:
-            - 1.63
+            - 1.55
             - 2.3
-            - 1.89
+            - 1.55
           baseSize: 48
         rarity: LEGENDARY
         productionAmount: 111
@@ -328,9 +328,9 @@ simulator:
           rotation: *alien-rotation
           pos: *alien-pos
           size:
-            - 1
+            - 1.18
             - 2.3
-            - 1.27
+            - 1.77
           baseSize: 48
         rarity: MYTHIC
         productionAmount: 111
@@ -347,9 +347,9 @@ simulator:
             - 20
             - 0
           size:
-            - 1.42
-            - 2.13
-            - 0.5
+            - 1.71
+            - 3.28
+            - 0.84
           baseSize: 40
         rarity: COMMON
         productionAmount: 111
@@ -363,9 +363,9 @@ simulator:
           rotation: *alien-rotation
           pos: *alien-pos-2
           size:
-            - 1
-            - 2.25
-            - 0.87
+            - 1.42
+            - 2.51
+            - 3.43
           baseSize: 48
         rarity: RARE
         productionAmount: 111
@@ -379,9 +379,9 @@ simulator:
           rotation: *alien-rotation
           pos: *alien-pos
           size:
-            - 1.41
-            - 2.98
-            - 0.55
+            - 1.3
+            - 2.55
+            - 1.16
           baseSize: 48
         rarity: EPIC
         productionAmount: 111
@@ -395,9 +395,9 @@ simulator:
           rotation: *alien-rotation
           pos: *alien-pos
           size:
-            - 1
-            - 2
-            - 0.52
+            - 1.71
+            - 2.42
+            - 0.8
           baseSize: 48
         rarity: LEGENDARY
         productionAmount: 111
@@ -411,9 +411,9 @@ simulator:
           rotation: *alien-rotation
           pos: *alien-pos
           size:
-            - 1.13
-            - 2.22
-            - 3.13
+            - 1.3
+            - 2.3
+            - 0.82
           baseSize: 48
         rarity: MYTHIC
         productionAmount: 111
@@ -426,7 +426,10 @@ simulator:
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
-          size: *alien-size
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
           baseSize: 40
         rarity: COMMON
         productionAmount: 111
@@ -439,7 +442,10 @@ simulator:
           texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
-          size: *alien-size-2
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
           baseSize: 48
         rarity: RARE
         productionAmount: 111
@@ -452,7 +458,10 @@ simulator:
           texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-3
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
           baseSize: 48
         rarity: EPIC
         productionAmount: 111
@@ -465,7 +474,10 @@ simulator:
           texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-4
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
           baseSize: 48
         rarity: LEGENDARY
         productionAmount: 111
@@ -478,7 +490,10 @@ simulator:
           texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-5
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
           baseSize: 48
         rarity: MYTHIC
         productionAmount: 111
@@ -491,7 +506,10 @@ simulator:
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
-          size: *alien-size
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
           baseSize: 40
         rarity: COMMON
         productionAmount: 111
@@ -504,7 +522,10 @@ simulator:
           texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
-          size: *alien-size-2
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
           baseSize: 48
         rarity: RARE
         productionAmount: 111
@@ -517,7 +538,10 @@ simulator:
           texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-3
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
           baseSize: 48
         rarity: EPIC
         productionAmount: 111
@@ -530,7 +554,10 @@ simulator:
           texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-4
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
           baseSize: 48
         rarity: LEGENDARY
         productionAmount: 111
@@ -543,7 +570,10 @@ simulator:
           texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-5
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
           baseSize: 48
         rarity: MYTHIC
         productionAmount: 111
@@ -556,7 +586,10 @@ simulator:
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
-          size: *alien-size
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
           baseSize: 40
         rarity: COMMON
         productionAmount: 111
@@ -569,7 +602,10 @@ simulator:
           texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
-          size: *alien-size-2
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
           baseSize: 48
         rarity: RARE
         productionAmount: 111
@@ -582,7 +618,10 @@ simulator:
           texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-3
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
           baseSize: 48
         rarity: EPIC
         productionAmount: 111
@@ -595,7 +634,10 @@ simulator:
           texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-4
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
           baseSize: 48
         rarity: LEGENDARY
         productionAmount: 111
@@ -608,7 +650,10 @@ simulator:
           texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-5
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
           baseSize: 48
         rarity: MYTHIC
         productionAmount: 111
@@ -621,7 +666,10 @@ simulator:
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
-          size: *alien-size
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
           baseSize: 40
         rarity: COMMON
         productionAmount: 111
@@ -634,7 +682,10 @@ simulator:
           texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
-          size: *alien-size-2
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
           baseSize: 48
         rarity: RARE
         productionAmount: 111
@@ -647,7 +698,10 @@ simulator:
           texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-3
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
           baseSize: 48
         rarity: EPIC
         productionAmount: 111
@@ -660,7 +714,10 @@ simulator:
           texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-4
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
           baseSize: 48
         rarity: LEGENDARY
         productionAmount: 111
@@ -673,7 +730,10 @@ simulator:
           texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-5
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
           baseSize: 48
         rarity: MYTHIC
         productionAmount: 111
@@ -686,7 +746,10 @@ simulator:
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
-          size: *alien-size
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
           baseSize: 40
         rarity: COMMON
         productionAmount: 111
@@ -699,7 +762,10 @@ simulator:
           texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
-          size: *alien-size-2
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
           baseSize: 48
         rarity: RARE
         productionAmount: 111
@@ -712,7 +778,10 @@ simulator:
           texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-3
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
           baseSize: 48
         rarity: EPIC
         productionAmount: 111
@@ -725,7 +794,10 @@ simulator:
           texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-4
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
           baseSize: 48
         rarity: LEGENDARY
         productionAmount: 111
@@ -738,7 +810,10 @@ simulator:
           texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-5
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
           baseSize: 48
         rarity: MYTHIC
         productionAmount: 111
@@ -751,7 +826,10 @@ simulator:
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
-          size: *alien-size
+          size:
+            - 2.33
+            - 4.35
+            - 2.73
           baseSize: 40
         rarity: COMMON
         productionAmount: 111
@@ -764,7 +842,10 @@ simulator:
           texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
-          size: *alien-size-2
+          size:
+            - 2.33
+            - 4.35
+            - 2.73
           baseSize: 48
         rarity: RARE
         productionAmount: 111
@@ -777,7 +858,10 @@ simulator:
           texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-3
+          size:
+            - 2.33
+            - 4.35
+            - 2.73
           baseSize: 48
         rarity: EPIC
         productionAmount: 111
@@ -790,7 +874,10 @@ simulator:
           texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-4
+          size:
+            - 2.33
+            - 4.35
+            - 2.73
           baseSize: 48
         rarity: LEGENDARY
         productionAmount: 111
@@ -803,7 +890,10 @@ simulator:
           texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
-          size: *alien-size-5
+          size:
+            - 2.33
+            - 4.35
+            - 2.73
           baseSize: 48
         rarity: MYTHIC
         productionAmount: 111
