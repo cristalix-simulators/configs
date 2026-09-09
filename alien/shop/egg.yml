@@ -98,7 +98,7 @@ wada:
 
           §9<Магазин яиц>
         metadata:
-          shop: egg-shop-7
+          shop: egg-shop-8
           worldEntity: egg-seller-npc
 simulator:
   shop:
@@ -277,5 +277,27 @@ simulator:
                 price:
                   money: 2000
               - name: mythic-egg-7
+                price:
+                  money: 5000
+      - id: egg-shop-8
+        displayName: Магазин яиц
+        paymentResources:
+          - money
+        categories:
+          - displayName: Яйца
+            products:
+              - name: base-egg-8
+                price:
+                  money: 100
+              - name: rare-egg-8
+                price:
+                  money: 250
+              - name: epic-egg-8
+                price:
+                  money: 750
+              - name: legendary-egg-8
+                price:
+                  money: 2000
+              - name: mythic-egg-8
                 price:
                   money: 5000

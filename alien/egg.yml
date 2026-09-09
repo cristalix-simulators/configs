@@ -501,3 +501,60 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
           - genetic
+      - name: base-egg-8
+        displayName: Обычное яйцо
+        description: >-
+          Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
+          пришельца
+        modelDisplay: *egg-modelDisplay-texture1-11-2
+        rarity: COMMON
+        growDuration: pt15s
+        alienId: common-alien-8
+        skipGrowPrice: *egg-skipGrowPrice-10-100
+        evolutions: *egg-evolutions
+      - name: rare-egg-8
+        displayName: Редкое яйцо
+        description: >-
+          Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
+          пришельца
+        modelDisplay: *egg-modelDisplay-texture2-11
+        rarity: RARE
+        growDuration: pt5s
+        alienId: rare-alien-8
+        skipGrowPrice: *egg-skipGrowPrice-10-100
+        evolutions: *egg-evolutions-2
+      - name: epic-egg-8
+        displayName: Эпическое яйцо
+        description: >-
+          Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
+          пришельца
+        modelDisplay: *egg-modelDisplay-texture3-11
+        rarity: EPIC
+        growDuration: pt5s
+        alienId: epic-alien-8
+        skipGrowPrice: *egg-skipGrowPrice-10-100
+        evolutions: *egg-evolutions-3
+      - name: legendary-egg-8
+        displayName: Легендарное яйцо
+        description: >-
+          Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
+          пришельца
+        modelDisplay: *egg-modelDisplay-texture1-11
+        rarity: LEGENDARY
+        growDuration: pt5s
+        alienId: legendary-alien-8
+        skipGrowPrice: *egg-skipGrowPrice-10-100
+        evolutions:
+          - quasar
+      - name: mythic-egg-8
+        displayName: Мифическое яйцо
+        description: >-
+          Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
+          пришельца
+        modelDisplay: *egg-modelDisplay-texture2-11-2
+        rarity: MYTHIC
+        growDuration: pt5s
+        alienId: mythic-alien-8
+        skipGrowPrice: *egg-skipGrowPrice-10-100
+        evolutions:
+          - genetic
