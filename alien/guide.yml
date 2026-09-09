@@ -344,38 +344,7 @@ simulator:
               answers:
                 - text: Готово
             showPathArrow: false
-
-    categories:
-      - displayName: Первые шаги
-        stages:
-          - introduction
-          - buy-egg
-      - displayName: Пришельцы
-        stages:
-          - grow-alien
-          - merge-alien
-      - displayName: Добыча и переработка
-        stages:
-          - buy-pickaxe
-          - mine-ore
-          - recycle-ore
-      - displayName: Эволюция
-        stages:
-          - alien-evolution
-      - displayName: Перерождение и локации
-        stages:
-          - rebirth
-          - world-teleport
-      - displayName: Задания
-        stages:
-          - quests
-      - displayName: Питомцы
-        stages:
-          - spin-pet
-          - awakening
-      - displayName: События
-        stages:
-          - event-trial
-      - displayName: Завершение обучения
-        stages:
-          - finale
+        rewards:
+          - type: game-object
+            name: money
+            quantity: 100

@@ -1,5 +1,31 @@
 simulator:
   battlePass:
+    rewardQuality:
+      common: &common-quality
+        id: common
+        title: Обычный
+        color: GRAY_LIGHT
+      rare: &rare-quality
+        id: rare
+        title: Редкий
+        color: BLUE
+      epic: &epic-quality
+        id: epic
+        title: Эпический
+        color: PURPLE_LIGHT
+      legendary: &legendary-quality
+        id: legendary
+        title: Легендарный
+        color: YELLOW_LIGHT
+      mythic: &mythic-quality
+        id: mythic
+        title: Мифический
+        color: RED_LIGHT
+      secret: &secret-quality
+        id: secret
+        title: Секретный
+        color: "#8cb8ff"
+
     levels:
       - requiredXp: 100
       - requiredXp: 100
