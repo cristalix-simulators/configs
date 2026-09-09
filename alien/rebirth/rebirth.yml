@@ -37,72 +37,117 @@ simulator:
           resourceName: money
           value: 10000
         requirements: []
-        upgrades: &rebirth-upgrades-percent-money
+        upgrades:
           - type: stat
             stat:
               type: percent
-              name: money
-              value: 100
+              name: income-multiplier
+              value: 25
       - rebirth: 2
         mainRequirement:
           type: resource
           resourceName: money
           value: 25000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        upgrades:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 10
       - rebirth: 3
         mainRequirement:
           type: resource
           resourceName: money
           value: 60000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        upgrades:
+          - type: stat
+            stat:
+              type: percent
+              name: mineral-amount
+              value: 10
       - rebirth: 4
         mainRequirement:
           type: resource
           resourceName: money
           value: 150000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        upgrades:
+          - type: stat
+            stat:
+              type: percent
+              name: production-speed
+              value: 10
       - rebirth: 5
         mainRequirement:
           type: resource
           resourceName: money
           value: 400000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        upgrades:
+          - type: stat
+            stat:
+              type: percent
+              name: luck
+              value: 5
       - rebirth: 6
         mainRequirement:
           type: resource
           resourceName: money
           value: 1000000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        upgrades:
+          - type: stat
+            stat:
+              type: percent
+              name: income-multiplier
+              value: 50
       - rebirth: 7
         mainRequirement:
           type: resource
           resourceName: money
           value: 2500000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        upgrades:
+          - type: stat
+            stat:
+              type: percent
+              name: recycler-efficiency
+              value: 15
       - rebirth: 8
         mainRequirement:
           type: resource
           resourceName: money
           value: 6000000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        upgrades:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-reward-multiplier
+              value: 15
       - rebirth: 9
         mainRequirement:
           type: resource
           resourceName: money
           value: 15000000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        upgrades:
+          - type: stat
+            stat:
+              type: percent
+              name: double-chance
+              value: 7
       - rebirth: 10
         mainRequirement:
           type: resource
           resourceName: money
           value: 40000000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        upgrades:
+          - type: stat
+            stat:
+              type: percent
+              name: alien-all-income-multiplier
+              value: 25
