@@ -78,6 +78,7 @@ simulator:
               answers:
                 - text: Далее
             showPathArrow: true
+            markerColor: YELLOW
             showMarker: false
 
       - id: buy-egg
@@ -95,6 +96,7 @@ simulator:
               answers:
                 - text: Купить
             showPathArrow: true
+            markerColor: YELLOW
             showMarker: false
           - type: buy-shop-product
             id: buy-egg
@@ -118,6 +120,8 @@ simulator:
               answers:
                 - text: Далее
             showPathArrow: true
+            markerColor: YELLOW
+            showMarker: false
           - type: place-egg
             id: place-egg
             quantity: 1
@@ -140,6 +144,8 @@ simulator:
               answers:
                 - text: Попробовать
             showPathArrow: true
+            markerColor: YELLOW
+            showMarker: false
           - type: merge-alien
             id: merge-alien
             quantity: 2
@@ -159,6 +165,7 @@ simulator:
               answers:
                 - text: Купить
             showPathArrow: true
+            markerColor: YELLOW
             showMarker: false
           - type: buy-shop-product
             id: buy-pickaxe
@@ -181,6 +188,8 @@ simulator:
               answers:
                 - text: Копать
             showPathArrow: true
+            markerColor: YELLOW
+            showMarker: false
           - type: mine-ore
             id: mine-ore
             quantity: 10
@@ -200,6 +209,8 @@ simulator:
               answers:
                 - text: Переработать
             showPathArrow: true
+            markerColor: YELLOW
+            showMarker: false
           - type: recycle-ore
             id: recycle-ore
             quantity: 5
@@ -219,6 +230,8 @@ simulator:
               answers:
                 - text: Улучшить
             showPathArrow: true
+            markerColor: YELLOW
+            showMarker: false
           - type: apply-evolite
             id: apply-evolite
             quantity: 1
@@ -238,6 +251,7 @@ simulator:
               answers:
                 - text: Далее
             showPathArrow: true
+            markerColor: YELLOW
             showMarker: false
 
       - id: world-teleport
@@ -255,6 +269,7 @@ simulator:
               answers:
                 - text: Открыть
             showPathArrow: true
+            markerColor: YELLOW
             showMarker: false
 
       - id: quests
@@ -272,6 +287,7 @@ simulator:
               answers:
                 - text: К заданиям
             showPathArrow: true
+            markerColor: YELLOW
             showMarker: false
 
       - id: spin-pet
@@ -289,6 +305,8 @@ simulator:
               answers:
                 - text: Покрутить
             showPathArrow: true
+            markerColor: YELLOW
+            showMarker: false
           - type: open-loot-box
             id: open-pet
             lootBoxId: pet0
@@ -309,6 +327,7 @@ simulator:
               answers:
                 - text: Пробудить
             showPathArrow: true
+            markerColor: YELLOW
             showMarker: false
 
       - id: event-trial
@@ -326,6 +345,7 @@ simulator:
               answers:
                 - text: На ивент
             showPathArrow: true
+            markerColor: YELLOW
             showMarker: false
 
       - id: finale
@@ -344,6 +364,8 @@ simulator:
               answers:
                 - text: Готово
             showPathArrow: false
+            markerColor: YELLOW
+            showMarker: false
         rewards:
           - type: game-object
             name: money
