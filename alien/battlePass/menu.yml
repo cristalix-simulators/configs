@@ -1,0 +1,28 @@
+simulator:
+  battlePass:
+    menu:
+      startTime: 2026-09-09 00:00:00 Europe/Moscow
+      endTime: 2026-10-09 00:00:00 Europe/Moscow
+      settings:
+        isLevelShareButtonEnabled: false
+        isClaimAllRewardsEnabled: true
+        shouldGroupRewardsByQuality: false
+        pinnedPreviewLevel: 10
+        isBattlePassResetButtonEnabled: false
+        battlePassResetLevel: 0
+        shouldAdaptQuestContainerHeightToY: true
+        levelSkips:
+          - level: 1
+            price:
+              basePrice: 100
+          - level: 2
+            price:
+              basePrice: 120
+      economy:
+        stackableDiscount: false
+        purchase:
+          basePrice: '${todo: set price from donate}'
+        gift:
+          basePrice: '${todo: set price from donate}'
+        special:
+          basePrice: '${todo: set price from donate}'
