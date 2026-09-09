@@ -26,31 +26,12 @@ simulator:
         title: Секретный
         color: "#8cb8ff"
 
+    level:
+      requiredXp: 100
+
     levels:
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
-      - requiredXp: 100
+      - requiredXp: ${simulator.battlePass.level.requiredXp}
+        rewardType: DIRECT
+        rewards:
+          - type: game-object
+            name: base-egg-0
