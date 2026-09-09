@@ -27,7 +27,7 @@ simulator:
         displayName: Лунный сборщик
         description: Небольшой пришелец, привыкший работать на лунной поверхности
         modelDisplay:
-          path: bedrock/alien/alien_common.model
+          path: bedrock/alien/alien_location_1.model
           texturePath: texture
           rotation: &alien-rotation
             - 0
@@ -78,8 +78,8 @@ simulator:
         displayName: Кратерный добытчик
         description: Крепкий пришелец, исследующий глубокие кратеры
         modelDisplay:
-          path: bedrock/alien/alien_rare.model
-          texturePath: texture
+          path: bedrock/alien/alien_location_1.model
+          texturePath: texture_rare
           rotation: *alien-rotation
           pos: &alien-pos-2
             - 3
@@ -124,8 +124,8 @@ simulator:
         displayName: Марсианский инженер
         description: Изобретательный пришелец с набором марсианских инструментов
         modelDisplay:
-          path: bedrock/alien/alien_epic.model
-          texturePath: texture
+          path: bedrock/alien/alien_location_1.model
+          texturePath: texture_epic
           rotation: *alien-rotation
           pos: &alien-pos
             - -1.25
@@ -170,8 +170,8 @@ simulator:
         displayName: Орбитальный архонт
         description: Древний пришелец, наблюдающий за орбитальными потоками
         modelDisplay:
-          path: bedrock/alien/alien_legendary.model
-          texturePath: texture
+          path: bedrock/alien/alien_location_1.model
+          texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
           size: &alien-size-4
@@ -213,8 +213,8 @@ simulator:
         displayName: Ксено-квант
         description: Пришелец, управляющий нестабильной квантовой энергией
         modelDisplay:
-          path: bedrock/alien/alien_mythic.model
-          texturePath: texture
+          path: bedrock/alien/alien_location_1.model
+          texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
           size: &alien-size-5
@@ -253,10 +253,10 @@ simulator:
                 min: 3200
                 max: 5000
       - name: common-alien-1
-        displayName: Балерина Капучина
-        description: Брейнрот-балерина с планеты странных существ
+        displayName: Бомбардиро Крокодило
+        description: Летающий брейнрот-крокодил с корпусом бомбардировщика
         modelDisplay:
-          path: bedrock/alien/brainrot_ballerina_capuchina.model
+          path: bedrock/alien/brainrot_bombardino_cocodrilo.model
           texturePath: texture
           rotation: *alien-rotation
           pos:
@@ -272,10 +272,10 @@ simulator:
         productionAmount: 111
         stats: *alien-stats-5-5
       - name: rare-alien-1
-        displayName: Брр Брр Патапим
-        description: Лесной брейнрот с необычным характером
+        displayName: Тралалеро Тралала
+        description: Брейнрот-акула в ярких кроссовках
         modelDisplay:
-          path: bedrock/alien/brainrot_brr_brr_patapim.model
+          path: bedrock/alien/brainrot_tralalero_tralala.model
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-2
@@ -288,10 +288,10 @@ simulator:
         productionAmount: 111
         stats: *alien-stats-5-5-2
       - name: epic-alien-1
-        displayName: Шимпанзини Бананини
-        description: Брейнрот, объединивший черты шимпанзе и банана
+        displayName: Балерина Капучина
+        description: Брейнрот-балерина с планеты странных существ
         modelDisplay:
-          path: bedrock/alien/brainrot_chimpanzini_bananini.model
+          path: bedrock/alien/brainrot_ballerina_capuchina.model
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos
@@ -304,10 +304,10 @@ simulator:
         productionAmount: 111
         stats: *alien-stats-5-5-3
       - name: legendary-alien-1
-        displayName: Бомбардиро Крокодило
-        description: Летающий брейнрот-крокодил с корпусом бомбардировщика
+        displayName: Брр Брр Патапим
+        description: Лесной брейнрот с необычным характером
         modelDisplay:
-          path: bedrock/alien/brainrot_bombardino_cocodrilo.model
+          path: bedrock/alien/brainrot_brr_brr_patapim.model
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos
@@ -320,10 +320,10 @@ simulator:
         productionAmount: 111
         stats: *alien-stats-5-5-4
       - name: mythic-alien-1
-        displayName: Тралалеро Тралала
-        description: Брейнрот-акула в ярких кроссовках
+        displayName: Тунг Тунг Тунг Сахур
+        description: Брейнрот с деревянной дубиной и грозным характером
         modelDisplay:
-          path: bedrock/alien/brainrot_tralalero_tralala.model
+          path: bedrock/alien/brainrot_tung_tung_tung_sahur.model
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos
@@ -336,10 +336,10 @@ simulator:
         productionAmount: 111
         stats: *alien-stats-5-5-5
       - name: common-alien-2
-        displayName: SCP-173
-        description: Каменная скульптура, двигающаяся, когда на неё никто не смотрит
+        displayName: SCP-096
+        description: Застенчивое существо, впадающее в ярость при виде собственного лица
         modelDisplay:
-          path: bedrock/alien/scp-173.model
+          path: bedrock/alien/scp-096.model
           texturePath: texture
           rotation: *alien-rotation
           pos:
@@ -355,12 +355,10 @@ simulator:
         productionAmount: 111
         stats: *alien-stats-5-5
       - name: rare-alien-2
-        displayName: SCP-049
-        description: >-
-          Чумной доктор, стремящийся исцелить окружающих от неизвестной
-          болезни
+        displayName: SCP-939
+        description: Хищное существо, подражающее человеческим голосам для заманивания добычи
         modelDisplay:
-          path: bedrock/alien/scp-049.model
+          path: bedrock/alien/scp-939.model
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-2
@@ -373,12 +371,10 @@ simulator:
         productionAmount: 111
         stats: *alien-stats-5-5-2
       - name: epic-alien-2
-        displayName: SCP-096
-        description: >-
-          Застенчивое существо, впадающее в ярость при виде собственного
-          лица
+        displayName: SCP-049
+        description: Чумной доктор, стремящийся исцелить окружающих от неизвестной болезни
         modelDisplay:
-          path: bedrock/alien/scp-096.model
+          path: bedrock/alien/scp-049.model
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos
@@ -391,10 +387,10 @@ simulator:
         productionAmount: 111
         stats: *alien-stats-5-5-3
       - name: legendary-alien-2
-        displayName: SCP-106
-        description: Древний старик, проходящий сквозь стены и оставляющий следы разложения
+        displayName: SCP-173
+        description: Каменная скульптура, двигающаяся, когда на неё никто не смотрит
         modelDisplay:
-          path: bedrock/alien/scp-106.model
+          path: bedrock/alien/scp-173.model
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos
@@ -407,12 +403,10 @@ simulator:
         productionAmount: 111
         stats: *alien-stats-5-5-4
       - name: mythic-alien-2
-        displayName: SCP-939
-        description: >-
-          Хищное существо, подражающее человеческим голосам для заманивания
-          добычи
+        displayName: SCP-106
+        description: Древний старик, проходящий сквозь стены и оставляющий следы разложения
         modelDisplay:
-          path: bedrock/alien/scp-939.model
+          path: bedrock/alien/scp-106.model
           texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos
@@ -428,8 +422,8 @@ simulator:
         displayName: Лунный сборщик
         description: Небольшой пришелец, привыкший работать на лунной поверхности
         modelDisplay:
-          path: bedrock/alien/alien_common.model
-          texturePath: texture_4
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
           size: *alien-size
@@ -441,8 +435,8 @@ simulator:
         displayName: Кратерный добытчик
         description: Крепкий пришелец, исследующий глубокие кратеры
         modelDisplay:
-          path: bedrock/alien/alien_rare.model
-          texturePath: texture_4
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
           size: *alien-size-2
@@ -454,8 +448,8 @@ simulator:
         displayName: Марсианский инженер
         description: Изобретательный пришелец с набором марсианских инструментов
         modelDisplay:
-          path: bedrock/alien/alien_epic.model
-          texturePath: texture_4
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-3
@@ -467,8 +461,8 @@ simulator:
         displayName: Орбитальный архонт
         description: Древний пришелец, наблюдающий за орбитальными потоками
         modelDisplay:
-          path: bedrock/alien/alien_legendary.model
-          texturePath: texture_4
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-4
@@ -480,8 +474,8 @@ simulator:
         displayName: Ксено-квант
         description: Пришелец, управляющий нестабильной квантовой энергией
         modelDisplay:
-          path: bedrock/alien/alien_mythic.model
-          texturePath: texture_4
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-5
@@ -493,8 +487,8 @@ simulator:
         displayName: Лунный сборщик
         description: Небольшой пришелец, привыкший работать на лунной поверхности
         modelDisplay:
-          path: bedrock/alien/alien_common.model
-          texturePath: texture_5
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
           size: *alien-size
@@ -506,8 +500,8 @@ simulator:
         displayName: Кратерный добытчик
         description: Крепкий пришелец, исследующий глубокие кратеры
         modelDisplay:
-          path: bedrock/alien/alien_rare.model
-          texturePath: texture_5
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
           size: *alien-size-2
@@ -519,8 +513,8 @@ simulator:
         displayName: Марсианский инженер
         description: Изобретательный пришелец с набором марсианских инструментов
         modelDisplay:
-          path: bedrock/alien/alien_epic.model
-          texturePath: texture_5
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-3
@@ -532,8 +526,8 @@ simulator:
         displayName: Орбитальный архонт
         description: Древний пришелец, наблюдающий за орбитальными потоками
         modelDisplay:
-          path: bedrock/alien/alien_legendary.model
-          texturePath: texture_5
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-4
@@ -545,8 +539,8 @@ simulator:
         displayName: Ксено-квант
         description: Пришелец, управляющий нестабильной квантовой энергией
         modelDisplay:
-          path: bedrock/alien/alien_mythic.model
-          texturePath: texture_5
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-5
@@ -558,8 +552,8 @@ simulator:
         displayName: Лунный сборщик
         description: Небольшой пришелец, привыкший работать на лунной поверхности
         modelDisplay:
-          path: bedrock/alien/alien_common.model
-          texturePath: texture_6
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
           size: *alien-size
@@ -571,8 +565,8 @@ simulator:
         displayName: Кратерный добытчик
         description: Крепкий пришелец, исследующий глубокие кратеры
         modelDisplay:
-          path: bedrock/alien/alien_rare.model
-          texturePath: texture_6
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
           size: *alien-size-2
@@ -584,8 +578,8 @@ simulator:
         displayName: Марсианский инженер
         description: Изобретательный пришелец с набором марсианских инструментов
         modelDisplay:
-          path: bedrock/alien/alien_epic.model
-          texturePath: texture_6
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-3
@@ -597,8 +591,8 @@ simulator:
         displayName: Орбитальный архонт
         description: Древний пришелец, наблюдающий за орбитальными потоками
         modelDisplay:
-          path: bedrock/alien/alien_legendary.model
-          texturePath: texture_6
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-4
@@ -610,8 +604,8 @@ simulator:
         displayName: Ксено-квант
         description: Пришелец, управляющий нестабильной квантовой энергией
         modelDisplay:
-          path: bedrock/alien/alien_mythic.model
-          texturePath: texture_6
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-5
@@ -623,8 +617,8 @@ simulator:
         displayName: Лунный сборщик
         description: Небольшой пришелец, привыкший работать на лунной поверхности
         modelDisplay:
-          path: bedrock/alien/alien_common.model
-          texturePath: texture_7
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
           size: *alien-size
@@ -636,8 +630,8 @@ simulator:
         displayName: Кратерный добытчик
         description: Крепкий пришелец, исследующий глубокие кратеры
         modelDisplay:
-          path: bedrock/alien/alien_rare.model
-          texturePath: texture_7
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
           size: *alien-size-2
@@ -649,8 +643,8 @@ simulator:
         displayName: Марсианский инженер
         description: Изобретательный пришелец с набором марсианских инструментов
         modelDisplay:
-          path: bedrock/alien/alien_epic.model
-          texturePath: texture_7
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-3
@@ -662,8 +656,8 @@ simulator:
         displayName: Орбитальный архонт
         description: Древний пришелец, наблюдающий за орбитальными потоками
         modelDisplay:
-          path: bedrock/alien/alien_legendary.model
-          texturePath: texture_7
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-4
@@ -675,8 +669,8 @@ simulator:
         displayName: Ксено-квант
         description: Пришелец, управляющий нестабильной квантовой энергией
         modelDisplay:
-          path: bedrock/alien/alien_mythic.model
-          texturePath: texture_7
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-5
@@ -688,8 +682,8 @@ simulator:
         displayName: Лунный сборщик
         description: Небольшой пришелец, привыкший работать на лунной поверхности
         modelDisplay:
-          path: bedrock/alien/alien_common.model
-          texturePath: texture_8
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture
           rotation: *alien-rotation
           pos: *alien-pos-3
           size: *alien-size
@@ -701,8 +695,8 @@ simulator:
         displayName: Кратерный добытчик
         description: Крепкий пришелец, исследующий глубокие кратеры
         modelDisplay:
-          path: bedrock/alien/alien_rare.model
-          texturePath: texture_8
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture_rare
           rotation: *alien-rotation
           pos: *alien-pos-2
           size: *alien-size-2
@@ -714,8 +708,8 @@ simulator:
         displayName: Марсианский инженер
         description: Изобретательный пришелец с набором марсианских инструментов
         modelDisplay:
-          path: bedrock/alien/alien_epic.model
-          texturePath: texture_8
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture_epic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-3
@@ -727,8 +721,8 @@ simulator:
         displayName: Орбитальный архонт
         description: Древний пришелец, наблюдающий за орбитальными потоками
         modelDisplay:
-          path: bedrock/alien/alien_legendary.model
-          texturePath: texture_8
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture_legendary
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-4
@@ -740,8 +734,73 @@ simulator:
         displayName: Ксено-квант
         description: Пришелец, управляющий нестабильной квантовой энергией
         modelDisplay:
-          path: bedrock/alien/alien_mythic.model
-          texturePath: texture_8
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture_mythic
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size: *alien-size-5
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 111
+        stats: *alien-stats-5-5-5
+      - name: common-alien-8
+        displayName: Лунный сборщик
+        description: Небольшой пришелец, привыкший работать на лунной поверхности
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos-3
+          size: *alien-size
+          baseSize: 20
+        rarity: COMMON
+        productionAmount: 111
+        stats: *alien-stats-5-5
+      - name: rare-alien-8
+        displayName: Кратерный добытчик
+        description: Крепкий пришелец, исследующий глубокие кратеры
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture_rare
+          rotation: *alien-rotation
+          pos: *alien-pos-2
+          size: *alien-size-2
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 111
+        stats: *alien-stats-5-5-2
+      - name: epic-alien-8
+        displayName: Марсианский инженер
+        description: Изобретательный пришелец с набором марсианских инструментов
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture_epic
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size: *alien-size-3
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 111
+        stats: *alien-stats-5-5-3
+      - name: legendary-alien-8
+        displayName: Орбитальный архонт
+        description: Древний пришелец, наблюдающий за орбитальными потоками
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture_legendary
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size: *alien-size-4
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 111
+        stats: *alien-stats-5-5-4
+      - name: mythic-alien-8
+        displayName: Ксено-квант
+        description: Пришелец, управляющий нестабильной квантовой энергией
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture_mythic
           rotation: *alien-rotation
           pos: *alien-pos
           size: *alien-size-5

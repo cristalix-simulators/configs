@@ -285,7 +285,9 @@ simulator:
         '1': 149
         '5': 649
       premium-battle-pass:
-        '1': 999
+        '1': 499
+      gift-battle-pass:
+        '1': 449
       jetpack:
         '1': 249
       auto-sell:
@@ -779,6 +781,12 @@ simulator:
           '1': ${simulator.donate.prices.premium-battle-pass.1}
         category: BATTLE_PASS
         humanDescription: Премиум батлпасс
+      - id: gift-battle-pass
+        display: ${simulator.donate.displays.premium-battle-pass}
+        price:
+          '1': ${simulator.donate.prices.gift-battle-pass.1}
+        category: BATTLE_PASS
+        humanDescription: Боевой пропуск в подарок
       - id: jetpack
         display: ${simulator.donate.displays.jetpack}
         price:

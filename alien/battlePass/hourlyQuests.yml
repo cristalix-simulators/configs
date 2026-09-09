@@ -1,15 +1,208 @@
 simulator:
   battlePass:
     questCategories:
-      - id: hourly
-        displayName: Ежечасные
-        updateInterval: pt1h
+      - id: daily
+        displayName: Ежедневные
+        updateInterval: PT24H
         quests:
-          - xpReward: 10
+          - xpReward: 70
             requirement:
-              type: buy-shop-product
-              id: buy-egg
-              shopName: egg-shop-0
-              productId: base-egg-0
-              quantity: 1
+              type: buy-any-egg
+              id: bp-daily-buy-eggs-1
+              quantity: 30
+          - xpReward: 120
+            requirement:
+              type: buy-any-egg
+              id: bp-daily-buy-eggs-2
+              quantity: 60
+          - xpReward: 170
+            requirement:
+              type: buy-any-egg
+              id: bp-daily-buy-eggs-3
+              quantity: 90
+          - xpReward: 220
+            requirement:
+              type: buy-any-egg
+              id: bp-daily-buy-eggs-4
+              quantity: 120
+          - xpReward: 270
+            requirement:
+              type: buy-any-egg
+              id: bp-daily-buy-eggs-5
+              quantity: 150
+          - xpReward: 70
+            requirement:
+              type: grow-alien
+              id: bp-daily-grow-aliens-1
+              quantity: 30
+          - xpReward: 120
+            requirement:
+              type: grow-alien
+              id: bp-daily-grow-aliens-2
+              quantity: 60
+          - xpReward: 170
+            requirement:
+              type: grow-alien
+              id: bp-daily-grow-aliens-3
+              quantity: 90
+          - xpReward: 220
+            requirement:
+              type: grow-alien
+              id: bp-daily-grow-aliens-4
+              quantity: 120
+          - xpReward: 270
+            requirement:
+              type: grow-alien
+              id: bp-daily-grow-aliens-5
+              quantity: 150
+          - xpReward: 100
+            requirement:
+              type: merge-alien
+              id: bp-daily-merge-aliens-1
+              quantity: 100
+          - xpReward: 160
+            requirement:
+              type: merge-alien
+              id: bp-daily-merge-aliens-2
+              quantity: 200
+          - xpReward: 220
+            requirement:
+              type: merge-alien
+              id: bp-daily-merge-aliens-3
+              quantity: 300
+          - xpReward: 280
+            requirement:
+              type: merge-alien
+              id: bp-daily-merge-aliens-4
+              quantity: 400
+          - xpReward: 340
+            requirement:
+              type: merge-alien
+              id: bp-daily-merge-aliens-5
+              quantity: 500
+          - xpReward: 60
+            requirement:
+              type: mine-ore
+              id: bp-daily-mine-ore-1
+              quantity: 30
+          - xpReward: 105
+            requirement:
+              type: mine-ore
+              id: bp-daily-mine-ore-2
+              quantity: 60
+          - xpReward: 150
+            requirement:
+              type: mine-ore
+              id: bp-daily-mine-ore-3
+              quantity: 90
+          - xpReward: 195
+            requirement:
+              type: mine-ore
+              id: bp-daily-mine-ore-4
+              quantity: 120
+          - xpReward: 240
+            requirement:
+              type: mine-ore
+              id: bp-daily-mine-ore-5
+              quantity: 150
+          - xpReward: 90
+            requirement:
+              type: apply-evolite
+              id: bp-daily-apply-evolite-1
+              quantity: 10
+          - xpReward: 145
+            requirement:
+              type: apply-evolite
+              id: bp-daily-apply-evolite-2
+              quantity: 20
+          - xpReward: 200
+            requirement:
+              type: apply-evolite
+              id: bp-daily-apply-evolite-3
+              quantity: 30
+          - xpReward: 255
+            requirement:
+              type: apply-evolite
+              id: bp-daily-apply-evolite-4
+              quantity: 40
+          - xpReward: 310
+            requirement:
+              type: apply-evolite
+              id: bp-daily-apply-evolite-5
+              quantity: 50
+          - xpReward: 120
+            requirement:
+              type: open-pet-loot-box
+              id: bp-daily-open-pet-loot-boxes-1
+              quantity: 100
+          - xpReward: 190
+            requirement:
+              type: open-pet-loot-box
+              id: bp-daily-open-pet-loot-boxes-2
+              quantity: 250
+          - xpReward: 260
+            requirement:
+              type: open-pet-loot-box
+              id: bp-daily-open-pet-loot-boxes-3
+              quantity: 500
+          - xpReward: 330
+            requirement:
+              type: open-pet-loot-box
+              id: bp-daily-open-pet-loot-boxes-4
+              quantity: 750
+          - xpReward: 400
+            requirement:
+              type: open-pet-loot-box
+              id: bp-daily-open-pet-loot-boxes-5
+              quantity: 1000
+          - xpReward: 160
+            requirement:
+              type: awaken-pet
+              id: bp-daily-awaken-pets-1
+              quantity: 10
+          - xpReward: 220
+            requirement:
+              type: awaken-pet
+              id: bp-daily-awaken-pets-2
+              quantity: 15
+          - xpReward: 280
+            requirement:
+              type: awaken-pet
+              id: bp-daily-awaken-pets-3
+              quantity: 20
+          - xpReward: 340
+            requirement:
+              type: awaken-pet
+              id: bp-daily-awaken-pets-4
+              quantity: 25
+          - xpReward: 400
+            requirement:
+              type: awaken-pet
+              id: bp-daily-awaken-pets-5
+              quantity: 30
+          - xpReward: 60
+            requirement:
+              type: active-play-time
+              id: bp-daily-active-play-time-1
+              hours: 1
+          - xpReward: 100
+            requirement:
+              type: active-play-time
+              id: bp-daily-active-play-time-2
+              hours: 2
+          - xpReward: 140
+            requirement:
+              type: active-play-time
+              id: bp-daily-active-play-time-3
+              hours: 3
+          - xpReward: 180
+            requirement:
+              type: active-play-time
+              id: bp-daily-active-play-time-4
+              hours: 4
+          - xpReward: 220
+            requirement:
+              type: active-play-time
+              id: bp-daily-active-play-time-5
+              hours: 6
 
