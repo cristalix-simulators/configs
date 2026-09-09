@@ -102,82 +102,6 @@ wada:
           worldEntity: donate-npc
 simulator:
   donate:
-    tags:
-      automation:
-        emoji: 
-        color: '#087f8cff'
-        text: Автоматизация
-        tooltip: Автоматизирует игровой процесс
-      popular:
-        emoji: 
-        color: '#9d174dff'
-        text: Популярное
-        tooltip: Часто выбирают игроки
-      offline:
-        emoji: 
-        color: '#1d4ed8ff'
-        text: Офлайн
-        tooltip: Работает, пока вы не на сервере
-      value:
-        emoji: 
-        color: '#15803dff'
-        text: Выгодно
-        tooltip: Выгодное предложение
-      remote-access:
-        emoji: 
-        color: '#b45309ff'
-        text: Удобно
-        tooltip: Упрощает доступ к игровым функциям
-      alien-management:
-        emoji: 
-        color: '#b45309ff'
-        text: Удобно
-        tooltip: Упрощает управление пришельцами
-      pet-selection:
-        emoji: 
-        color: '#b45309ff'
-        text: Удобно
-        tooltip: Упрощает выбор питомцев
-      case-opening:
-        emoji: 
-        color: '#b45309ff'
-        text: Удобно
-        tooltip: Упрощает открытие кейсов
-      auto-open:
-        emoji: 
-        color: '#087f8cff'
-        text: Автоматизация
-        tooltip: Автоматизирует открытие кейсов
-      auto-grow:
-        emoji: 
-        color: '#087f8cff'
-        text: Автоматизация
-        tooltip: Автоматизирует выращивание яиц
-      auto-merge:
-        emoji: 
-        color: '#087f8cff'
-        text: Автоматизация
-        tooltip: Автоматизирует скрещивание пришельцев
-      auto-sell:
-        emoji: 
-        color: '#087f8cff'
-        text: Автоматизация
-        tooltip: Автоматизирует продажу ресурсов
-      travel:
-        emoji: 
-        color: '#b45309ff'
-        text: Удобно
-        tooltip: Упрощает перемещение по локациям
-      popular-special:
-        emoji: 
-        color: '#7c3aedff'
-        text: Популярное
-        tooltip: Популярное
-      value-special:
-        emoji: 
-        color: '#15803dff'
-        text: Выгодно
-        tooltip: Выгодно
     prices:
       additional-slots:
         '1': 999
@@ -284,8 +208,14 @@ simulator:
       aura-key:
         '1': 149
         '5': 649
+      battle-pass-level-skip:
+        '1': 42
+        '26': 62
+        '51': 82
       premium-battle-pass:
         '1': 499
+      special-battle-pass:
+        '1': 123
       gift-battle-pass:
         '1': 449
       jetpack:
@@ -781,6 +711,12 @@ simulator:
           '1': ${simulator.donate.prices.premium-battle-pass.1}
         category: BATTLE_PASS
         humanDescription: Премиум батлпасс
+      - id: special-battle-pass
+        display: ${simulator.donate.displays.premium-battle-pass}
+        price:
+          '1': ${simulator.donate.prices.special-battle-pass.1}
+        category: BATTLE_PASS
+        humanDescription: Премиальный боевой пропуск и 20 уровней
       - id: gift-battle-pass
         display: ${simulator.donate.displays.premium-battle-pass}
         price:
