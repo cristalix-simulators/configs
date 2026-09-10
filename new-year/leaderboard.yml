@@ -1,9 +1,9 @@
 wada:
   board:
     boards:
-      - key: new-year-money
-        location: spawn
-        title: Топ по монетам
+      - key: lb-money
+        location: lb-money
+        title: Топ по балансу
         columns:
           - name: Игрок
             size: 35
@@ -17,5 +17,5 @@ simulator:
         criterion: money
         entriesLimit: 100
         updateInterval: PT1M
-        boardKey: new-year-money
+        boardKey: lb-money
         showSelfContent: true
