@@ -7,9 +7,9 @@ simulator:
         description: Скорость передвижения игрока
         textureDisplay:
           path: simulator:textures/stat/speed.png
-        defaultValue: 10
+        defaultValue: 0
         minValue: 0
-        maxValue: 10
+        maxValue: 1
 
       - type: flat
         name: money
@@ -23,4 +23,4 @@ simulator:
     defaultStats:
       - type: percent
         name: speed
-        value: 0.1
+        value: 0
