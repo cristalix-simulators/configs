@@ -11,6 +11,8 @@ simulator:
         isBattlePassResetButtonEnabled: false
         battlePassResetLevel: 0
         shouldAdaptQuestContainerHeightToY: true
+      economy:
+        stackableDiscount: false
         levelSkips:
           - level: 1
             price:
@@ -312,8 +314,6 @@ simulator:
             price:
               basePrice: 135
               discountPercent: 7.5
-      economy:
-        stackableDiscount: false
         purchase:
           basePrice: ${simulator.donate.prices.premium-battle-pass.1}
         gift:
