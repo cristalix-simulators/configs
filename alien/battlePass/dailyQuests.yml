@@ -1,0 +1,14 @@
+simulator:
+  battlePass:
+    questCategories:
+      - id: daily
+        displayName: Ежедневные
+        updateInterval: PT24H
+        quests:
+          - xpReward: 70
+            requirement:
+              type: buy-shop-product
+              id: bp-daily-buy-eggs-1
+              shopName: egg-shop-0
+              productId: base-egg-0
+              quantity: 30
