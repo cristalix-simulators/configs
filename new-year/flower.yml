@@ -8,63 +8,78 @@ newYear:
         displayName: Голубой василёк
         description: Обычный цветок
         rarity: COMMON
-        blockMaterial: RED_ROSE
         spawnWeight: 50
         harvestDuration: PT2S
-        itemDisplay:
-          type: bukkit-item
-          itemStack:
-            material: RED_ROSE
-            durability: 3
+
+        modelDisplay:
+          path: bedrock/flowers/flower_common.model
+          animation: idle
+          scale: 1
+          baseSize: 16
+          pos: [0, 0, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
 
       - name: poppy
         displayName: Мак
         description: Редкий цветок
         rarity: RARE
-        blockMaterial: RED_ROSE
         spawnWeight: 30
         harvestDuration: PT3S
-        itemDisplay:
-          type: bukkit-item
-          itemStack:
-            material: RED_ROSE
-            durability: 0
+
+        modelDisplay:
+          path: bedrock/flowers/flower_rare.model
+          animation: idle
+          scale: 1
+          baseSize: 16
+          pos: [0, 0, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
 
       - name: blue-orchid
         displayName: Синяя орхидея
         description: Эпический цветок
         rarity: EPIC
-        blockMaterial: RED_ROSE
         spawnWeight: 15
         harvestDuration: PT4S
-        itemDisplay:
-          type: bukkit-item
-          itemStack:
-            material: RED_ROSE
-            durability: 1
+
+        modelDisplay:
+          path: bedrock/flowers/flower_epic.model
+          animation: idle
+          scale: 1
+          baseSize: 16
+          pos: [0, 0, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
 
       - name: red-tulip
         displayName: Красный тюльпан
         description: Легендарный цветок
         rarity: LEGENDARY
-        blockMaterial: RED_ROSE
         spawnWeight: 4
         harvestDuration: PT5S
-        itemDisplay:
-          type: bukkit-item
-          itemStack:
-            material: RED_ROSE
-            durability: 4
+
+        modelDisplay:
+          path: bedrock/flowers/flower_legendary.model
+          animation: idle
+          scale: 1
+          baseSize: 16
+          pos: [0, 0, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
 
       - name: allium
         displayName: Лук-батун
         description: Мифический цветок
         rarity: MYTHIC
-        blockMaterial: RED_ROSE
         spawnWeight: 1
         harvestDuration: PT6S
-        itemDisplay:
-          type: bukkit-item
-          itemStack:
-            material: RED_ROSE
-            durability: 2
+
+        modelDisplay:
+          path: bedrock/flowers/flower_mythic.model
+          animation: idle
+          scale: 1
+          baseSize: 16
+          pos: [0, 0, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
