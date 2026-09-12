@@ -5,10 +5,33 @@ simulator:
         displayName: Ежедневные
         updateInterval: PT24H
         quests:
-          - xpReward: 70
+          - xpReward: 150
             requirement:
-              type: buy-shop-product
-              id: bp-daily-buy-eggs-1
-              shopName: egg-shop-0
-              productId: base-egg-0
-              quantity: 30
+              type: place-egg
+              id: bp-daily-place-eggs
+              quantity: 50
+          - xpReward: 200
+            requirement:
+              type: grow-alien
+              id: bp-daily-grow-aliens
+              quantity: 50
+          - xpReward: 250
+            requirement:
+              type: merge-alien
+              id: bp-daily-merge-aliens
+              quantity: 25
+          - xpReward: 300
+            requirement:
+              type: mine-ore
+              id: bp-daily-mine-ore
+              quantity: 150
+          - xpReward: 300
+            requirement:
+              type: recycle-ore
+              id: bp-daily-recycle-ore
+              quantity: 100
+          - xpReward: 300
+            requirement:
+              type: apply-evolite
+              id: bp-daily-apply-evolite
+              quantity: 5
