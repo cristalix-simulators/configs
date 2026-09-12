@@ -1,13 +1,83 @@
 simulator:
   booster:
     boosters:
-      - name: asdf
-        displayName: asdf
-        description: asdf
+      - &global-profit-booster
+        name: global-profit-booster
+        displayName: Глобальный бустер прибыли
+        description: Увеличивает прибыль всех игроков в 1,5 раза на 30 минут
         textureDisplay:
-          path: asdf
-        boosterType: GLOBAL # or LOCAL
+          path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+        boosterType: GLOBAL
         buff: money
-        value: 123
-        duration: pt1h
-        emoji: asdf
+        value: 1.5
+        duration: pt30m
+        emoji: 💰
+      - &global-production-booster
+        name: global-production-booster
+        displayName: Глобальный бустер производства
+        description: Увеличивает скорость производства всех игроков в 1,5 раза на 30 минут
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/production-booster.png
+        boosterType: GLOBAL
+        buff: production-speed
+        value: 1.5
+        duration: pt30m
+        emoji: ⚙
+      - &global-luck-booster
+        name: global-luck-booster
+        displayName: Глобальный бустер удачи
+        description: Увеличивает удачу всех игроков в 1,5 раза на 30 минут
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+        boosterType: GLOBAL
+        buff: luck
+        value: 1.5
+        duration: pt30m
+        emoji: 🍀
+      - &global-mineral-booster
+        name: global-mineral-booster
+        displayName: Глобальный бустер минералов
+        description: Увеличивает количество минералов у всех игроков в 1,5 раза на 30 минут
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+        boosterType: GLOBAL
+        buff: mineral-amount
+        value: 1.5
+        duration: pt30m
+        emoji: 💎
+      - &global-ore-respawn-booster
+        name: global-ore-respawn-booster
+        displayName: Глобальный бустер появления руды
+        description: Увеличивает скорость появления руды для всех игроков в 1,5 раза на 30 минут
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+        boosterType: GLOBAL
+        buff: ore-respawn-speed
+        value: 1.5
+        duration: pt30m
+        emoji: ⛏
+      - <<: *global-profit-booster
+        name: local-profit-booster
+        displayName: Локальный бустер прибыли
+        description: Увеличивает вашу прибыль в 1,5 раза на 30 минут
+        boosterType: LOCAL
+      - <<: *global-production-booster
+        name: local-production-booster
+        displayName: Локальный бустер производства
+        description: Увеличивает вашу скорость производства в 1,5 раза на 30 минут
+        boosterType: LOCAL
+      - <<: *global-luck-booster
+        name: local-luck-booster
+        displayName: Локальный бустер удачи
+        description: Увеличивает вашу удачу в 1,5 раза на 30 минут
+        boosterType: LOCAL
+      - <<: *global-mineral-booster
+        name: local-mineral-booster
+        displayName: Локальный бустер минералов
+        description: Увеличивает количество получаемых вами минералов в 1,5 раза на 30 минут
+        boosterType: LOCAL
+      - <<: *global-ore-respawn-booster
+        name: local-ore-respawn-booster
+        displayName: Локальный бустер появления руды
+        description: Увеличивает скорость появления руды для вас в 1,5 раза на 30 минут
+        boosterType: LOCAL
