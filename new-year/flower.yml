@@ -1,14 +1,16 @@
 newYear:
   flower:
     flowers:
-      - name: cornflower
+      - name: azure-bluet
         displayName: Голубой василёк
         description: Обычный цветок
-        rarity: COMMON
+          rarity: COMMON
         itemDisplay:
           type: bukkit-item
           itemStack:
-            material: CORNFLOWER
+            material: RED_ROSE
+            durability: 3
+
       - name: poppy
         displayName: Мак
         description: Редкий цветок
@@ -16,7 +18,9 @@ newYear:
         itemDisplay:
           type: bukkit-item
           itemStack:
-            material: POPPY
+            material: RED_ROSE
+            durability: 0
+
       - name: blue-orchid
         displayName: Синяя орхидея
         description: Эпический цветок
@@ -24,7 +28,9 @@ newYear:
         itemDisplay:
           type: bukkit-item
           itemStack:
-            material: BLUE_ORCHID
+            material: RED_ROSE
+            durability: 1
+
       - name: red-tulip
         displayName: Красный тюльпан
         description: Легендарный цветок
@@ -32,7 +38,9 @@ newYear:
         itemDisplay:
           type: bukkit-item
           itemStack:
-            material: RED_TULIP
+            material: RED_ROSE
+            durability: 4
+
       - name: allium
         displayName: Лук-батун
         description: Мифический цветок
@@ -40,4 +48,5 @@ newYear:
         itemDisplay:
           type: bukkit-item
           itemStack:
-            material: ALLIUM
+            material: RED_ROSE
+            durability: 2
