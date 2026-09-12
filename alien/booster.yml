@@ -1,11 +1,21 @@
 simulator:
   booster:
     boosters:
-      - &global-profit-booster
-        type: stat-booster
+      - type: stat-booster
         name: global-profit-booster
         displayName: Глобальный бустер прибыли
-        description: Увеличивает прибыль всех игроков в 1,5 раза на 30 минут
+        description: |-
+          §fПрибыль §a×1,5§r
+          §fДлительность §a30 мин§r
+
+          §7Бустер, увеличивающий получаемую прибыль и действующий на §eвсех игроков§7
+          §7Поблагодарить игрока за бустер — §e/thx§7
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: global-profit-booster
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
         boosterType: GLOBAL
@@ -15,11 +25,21 @@ simulator:
           value: 1.5
         duration: pt30m
         emoji: 💰
-      - &global-production-booster
-        type: stat-booster
+      - type: stat-booster
         name: global-production-booster
         displayName: Глобальный бустер производства
-        description: Увеличивает скорость производства всех игроков в 1,5 раза на 30 минут
+        description: |-
+          §fСкорость производства §a×1,5§r
+          §fДлительность §a30 мин§r
+
+          §7Бустер, увеличивающий скорость производства и действующий на §eвсех игроков§7
+          §7Поблагодарить игрока за бустер — §e/thx§7
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: global-production-booster
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/production-booster.png
         boosterType: GLOBAL
@@ -29,11 +49,21 @@ simulator:
           value: 1.5
         duration: pt30m
         emoji: ⚙
-      - &global-luck-booster
-        type: stat-booster
+      - type: stat-booster
         name: global-luck-booster
         displayName: Глобальный бустер удачи
-        description: Увеличивает удачу всех игроков в 1,5 раза на 30 минут
+        description: |-
+          §fУдача §a×1,5§r
+          §fДлительность §a30 мин§r
+
+          §7Бустер, увеличивающий удачу и действующий на §eвсех игроков§7
+          §7Поблагодарить игрока за бустер — §e/thx§7
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: global-luck-booster
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
         boosterType: GLOBAL
@@ -43,11 +73,21 @@ simulator:
           value: 1.5
         duration: pt30m
         emoji: 🍀
-      - &global-mineral-booster
-        type: stat-booster
+      - type: stat-booster
         name: global-mineral-booster
         displayName: Глобальный бустер минералов
-        description: Увеличивает количество минералов у всех игроков в 1,5 раза на 30 минут
+        description: |-
+          §fКоличество минералов §a×1,5§r
+          §fДлительность §a30 мин§r
+
+          §7Бустер, увеличивающий количество получаемых минералов и действующий на §eвсех игроков§7
+          §7Поблагодарить игрока за бустер — §e/thx§7
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: global-mineral-booster
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
         boosterType: GLOBAL
@@ -57,11 +97,21 @@ simulator:
           value: 1.5
         duration: pt30m
         emoji: 💎
-      - &global-ore-respawn-booster
-        type: stat-booster
+      - type: stat-booster
         name: global-ore-respawn-booster
         displayName: Глобальный бустер появления руды
-        description: Увеличивает скорость появления руды для всех игроков в 1,5 раза на 30 минут
+        description: |-
+          §fСкорость появления руды §a×1,5§r
+          §fДлительность §a30 мин§r
+
+          §7Бустер, увеличивающий скорость появления руды и действующий на §eвсех игроков§7
+          §7Поблагодарить игрока за бустер — §e/thx§7
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: global-ore-respawn-booster
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
         boosterType: GLOBAL
@@ -71,28 +121,118 @@ simulator:
           value: 1.5
         duration: pt30m
         emoji: ⛏
-#      - <<: *global-profit-booster
+#      - type: stat-booster
 #        name: local-profit-booster
 #        displayName: Локальный бустер прибыли
-#        description: Увеличивает вашу прибыль в 1,5 раза на 30 минут
+#        description: |-
+#          §fПрибыль §a×1,5§r
+#          §fДлительность §a30 мин§r
+#
+#          §7Бустер, увеличивающий получаемую прибыль и действующий только на §eприменившего§7
+#        itemDisplay:
+#          type: bukkit-item
+#          itemStack:
+#            material: CLAY_BALL
+#            nbt:
+#              aliensimulator: local-profit-booster
 #        boosterType: LOCAL
-#      - <<: *global-production-booster
+#        textureDisplay:
+#          path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+#        stat:
+#          type: percent
+#          name: money
+#          value: 1.5
+#        duration: pt30m
+#        emoji: 💰
+#      - type: stat-booster
 #        name: local-production-booster
 #        displayName: Локальный бустер производства
-#        description: Увеличивает вашу скорость производства в 1,5 раза на 30 минут
+#        description: |-
+#          §fСкорость производства §a×1,5§r
+#          §fДлительность §a30 мин§r
+#
+#          §7Бустер, увеличивающий скорость производства и действующий только на §eприменившего§7
+#        itemDisplay:
+#          type: bukkit-item
+#          itemStack:
+#            material: CLAY_BALL
+#            nbt:
+#              aliensimulator: local-production-booster
 #        boosterType: LOCAL
-#      - <<: *global-luck-booster
+#        textureDisplay:
+#          path: ${simulator.storage}/alien/donate/boosters/production-booster.png
+#        stat:
+#          type: percent
+#          name: production-speed
+#          value: 1.5
+#        duration: pt30m
+#        emoji: ⚙
+#      - type: stat-booster
 #        name: local-luck-booster
 #        displayName: Локальный бустер удачи
-#        description: Увеличивает вашу удачу в 1,5 раза на 30 минут
+#        description: |-
+#          §fУдача §a×1,5§r
+#          §fДлительность §a30 мин§r
+#
+#          §7Бустер, увеличивающий удачу и действующий только на §eприменившего§7
+#        itemDisplay:
+#          type: bukkit-item
+#          itemStack:
+#            material: CLAY_BALL
+#            nbt:
+#              aliensimulator: local-luck-booster
 #        boosterType: LOCAL
-#      - <<: *global-mineral-booster
+#        textureDisplay:
+#          path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+#        stat:
+#          type: percent
+#          name: luck
+#          value: 1.5
+#        duration: pt30m
+#        emoji: 🍀
+#      - type: stat-booster
 #        name: local-mineral-booster
 #        displayName: Локальный бустер минералов
-#        description: Увеличивает количество получаемых вами минералов в 1,5 раза на 30 минут
+#        description: |-
+#          §fКоличество минералов §a×1,5§r
+#          §fДлительность §a30 мин§r
+#
+#          §7Бустер, увеличивающий количество получаемых минералов и действующий только на §eприменившего§7
+#        itemDisplay:
+#          type: bukkit-item
+#          itemStack:
+#            material: CLAY_BALL
+#            nbt:
+#              aliensimulator: local-mineral-booster
 #        boosterType: LOCAL
-#      - <<: *global-ore-respawn-booster
+#        textureDisplay:
+#          path: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+#        stat:
+#          type: percent
+#          name: mineral-amount
+#          value: 1.5
+#        duration: pt30m
+#        emoji: 💎
+#      - type: stat-booster
 #        name: local-ore-respawn-booster
 #        displayName: Локальный бустер появления руды
-#        description: Увеличивает скорость появления руды для вас в 1,5 раза на 30 минут
+#        description: |-
+#          §fСкорость появления руды §a×1,5§r
+#          §fДлительность §a30 мин§r
+#
+#          §7Бустер, увеличивающий скорость появления руды и действующий только на §eприменившего§7
+#        itemDisplay:
+#          type: bukkit-item
+#          itemStack:
+#            material: CLAY_BALL
+#            nbt:
+#              aliensimulator: local-ore-respawn-booster
 #        boosterType: LOCAL
+#        textureDisplay:
+#          path: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+#        stat:
+#          type: percent
+#          name: ore-respawn-speed
+#          value: 1.5
+#        duration: pt30m
+#        emoji: ⛏

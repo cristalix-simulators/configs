@@ -1,0 +1,174 @@
+simulator:
+  quest:
+    branches:
+      - id: location-1
+        displayName: Планета брейнротов
+        quests:
+          - id: location-1-egg-supply
+            displayName: Поставка яиц
+            description: Купите §e5 обычных яиц§r в магазине локации §b«Планета брейнротов»§r
+            requirements:
+              - id: quest-location-1-egg-supply-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-1
+                productId: base-egg-1
+                quantity: 5
+            rewards:
+              - id: quest-location-1-egg-supply-reward-1
+                type: game-object
+                name: money
+                quantity: 500
+
+          - id: location-1-incubation
+            displayName: Работа инкубатора
+            description: Вырастите §e5 пришельцев§r в инкубаторе
+            requirements:
+              - id: quest-location-1-incubation-requirement-1
+                type: grow-alien
+                quantity: 5
+            rewards:
+              - id: quest-location-1-incubation-reward-1
+                type: game-object
+                name: base-egg-1
+                quantity: 5
+
+          - id: location-1-alien-merge
+            displayName: Сильнее вместе
+            description: Выполните §e2 объединения§r пришельцев
+            requirements:
+              - id: quest-location-1-alien-merge-requirement-1
+                type: merge-alien
+                quantity: 2
+            rewards:
+              - id: quest-location-1-alien-merge-reward-1
+                type: game-object
+                name: rare-egg-1
+                quantity: 2
+
+          - id: location-1-ore-stock
+            displayName: Запасы кристаллов
+            description: Добудьте §e20 блоков руды§r в шахте
+            requirements:
+              - id: quest-location-1-ore-stock-requirement-1
+                type: mine-ore
+                quantity: 20
+            rewards:
+              - id: quest-location-1-ore-stock-reward-1
+                type: game-object
+                name: money
+                quantity: 1000
+
+          - id: location-1-recycling
+            displayName: Работа переработчика
+            description: Переработайте §e15 единиц руды§r
+            requirements:
+              - id: quest-location-1-recycling-requirement-1
+                type: recycle-ore
+                quantity: 15
+            rewards:
+              - id: quest-location-1-recycling-reward-1
+                type: game-object
+                name: money
+                quantity: 1500
+
+          - id: location-1-evolution
+            displayName: Новая особенность
+            description: Примените §e1 Эволит§r для эволюции пришельца
+            requirements:
+              - id: quest-location-1-evolution-requirement-1
+                type: apply-evolite
+                quantity: 1
+            rewards:
+              - id: quest-location-1-evolution-reward-1
+                type: game-object
+                name: rare-egg-1
+                quantity: 3
+
+          - id: location-1-pet-case
+            displayName: Космический спутник
+            description: Откройте §e1 кейс с питомцами§r в локации §b«Планета брейнротов»§r
+            requirements:
+              - id: quest-location-1-pet-case-requirement-1
+                type: open-loot-box
+                lootBoxId: pet1
+                count: 1
+            rewards:
+              - id: quest-location-1-pet-case-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 1
+
+          - id: location-1-growing-base
+            displayName: Пополнение базы
+            description: Вырастите §e20 пришельцев§r
+            requirements:
+              - id: quest-location-1-growing-base-requirement-1
+                type: grow-alien
+                quantity: 20
+            rewards:
+              - id: quest-location-1-growing-base-reward-1
+                type: game-object
+                name: epic-egg-1
+                quantity: 1
+
+          - id: location-1-merge-expert
+            displayName: Мастер объединения
+            description: Выполните §e10 объединений§r пришельцев
+            requirements:
+              - id: quest-location-1-merge-expert-requirement-1
+                type: merge-alien
+                quantity: 10
+            rewards:
+              - id: quest-location-1-merge-expert-reward-1
+                type: game-object
+                name: epic-egg-1
+                quantity: 2
+
+          - id: location-1-mining-shift
+            displayName: Шахтёрская смена
+            description: Добудьте §e50 блоков руды§r и переработайте §e30 единиц§r
+            requirements:
+              - id: quest-location-1-mining-shift-requirement-1
+                type: mine-ore
+                quantity: 50
+              - id: quest-location-1-mining-shift-requirement-2
+                type: recycle-ore
+                quantity: 30
+            rewards:
+              - id: quest-location-1-mining-shift-reward-1
+                type: game-object
+                name: money
+                quantity: 2500
+              - id: quest-location-1-mining-shift-reward-2
+                type: game-object
+                name: rezonit
+                quantity: 1
+
+          - id: location-1-pet-collection
+            displayName: Коллекция спутников
+            description: Откройте §e3 кейса с питомцами§r в локации §b«Планета брейнротов»§r
+            requirements:
+              - id: quest-location-1-pet-collection-requirement-1
+                type: open-loot-box
+                lootBoxId: pet1
+                count: 3
+            rewards:
+              - id: quest-location-1-pet-collection-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 2
+
+          - id: location-1-rare-egg-supply
+            displayName: Редкая партия
+            description: Купите §e10 редких яиц§r в магазине локации §b«Планета брейнротов»§r
+            requirements:
+              - id: quest-location-1-rare-egg-supply-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-1
+                productId: rare-egg-1
+                quantity: 10
+            rewards:
+              - id: quest-location-1-rare-egg-supply-reward-1
+                type: game-object
+                name: epic-egg-1
+                quantity: 2
