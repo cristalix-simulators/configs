@@ -1,0 +1,26 @@
+simulator:
+  boosterItem:
+    boosters:
+      - name: global-profit-booster
+        displayName: Глобальный бустер прибыли
+        description: Увеличивает прибыль всех игроков в 1,5 раза на 30 минут
+        textureDisplay:
+          path: ${simulator.storage}/new-year/boosters/profit-booster.png
+        boosterType: GLOBAL
+        buff: money
+        value: 1.5
+        durationMillis: 1800000
+        localizedName: Глобальный бустер прибыли
+        emoji: 💰
+
+      - name: local-profit-booster
+        displayName: Локальный бустер прибыли
+        description: Увеличивает вашу прибыль в 1,5 раза на 30 минут
+        textureDisplay:
+          path: ${simulator.storage}/new-year/boosters/profit-booster.png
+        boosterType: LOCAL
+        buff: money
+        value: 1.5
+        durationMillis: 1800000
+        localizedName: Локальный бустер прибыли
+        emoji: 💰
