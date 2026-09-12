@@ -89,18 +89,12 @@ simulator:
               name: epic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -110,18 +104,12 @@ simulator:
               name: epic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -170,7 +158,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -223,16 +211,6 @@ simulator:
               texture: simulator:textures/resource/money.png
               scale: 1.0
             quality: *common-quality
-          - reward:
-              type: game-object
-              id: bp-premium-07-02
-              name: local-profit-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
-              scale: 1.0
-            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -242,18 +220,12 @@ simulator:
               name: epic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -263,18 +235,12 @@ simulator:
               name: epic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -311,7 +277,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -323,7 +289,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -385,18 +351,12 @@ simulator:
               name: epic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -406,18 +366,12 @@ simulator:
               name: epic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -444,16 +398,6 @@ simulator:
               texture: simulator:textures/menu/evolite_legendary.png
               scale: 1.0
             quality: *legendary-quality
-          - reward:
-              type: game-object
-              id: bp-premium-14-02
-              name: local-production-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/production-booster.png
-              scale: 1.0
-            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -467,16 +411,6 @@ simulator:
               texture: simulator:textures/menu/evolite_legendary.png
               scale: 1.0
             quality: *legendary-quality
-          - reward:
-              type: game-object
-              id: bp-free-15-02
-              name: local-profit-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
-              scale: 1.0
-            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -486,7 +420,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -548,18 +482,12 @@ simulator:
               name: epic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -569,18 +497,12 @@ simulator:
               name: epic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -617,7 +539,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -629,7 +551,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -657,16 +579,6 @@ simulator:
               texture: simulator:textures/resource/rezonit.png
               scale: 1.0
             quality: *rare-quality
-          - reward:
-              type: game-object
-              id: bp-premium-21-02
-              name: local-luck-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
-              scale: 1.0
-            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -701,18 +613,12 @@ simulator:
               name: epic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -722,18 +628,12 @@ simulator:
               name: epic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg1.model
-              texture: texture3
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
+              scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -782,7 +682,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -844,18 +744,12 @@ simulator:
               name: legendary-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
             quality: *legendary-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -865,29 +759,13 @@ simulator:
               name: legendary-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
-            quality: *legendary-quality
-          - reward:
-              type: game-object
-              id: bp-premium-28-02
-              name: local-mineral-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
               scale: 1.0
-            quality: *epic-quality
+            quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -923,17 +801,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
-              scale: 1.0
-            quality: *epic-quality
-          - reward:
-              type: game-object
-              id: bp-free-30-02
-              name: local-production-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/production-booster.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -945,7 +813,7 @@ simulator:
               quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1007,18 +875,12 @@ simulator:
               name: legendary-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
             quality: *legendary-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -1028,18 +890,12 @@ simulator:
               name: legendary-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
             quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -1088,17 +944,7 @@ simulator:
               quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
-              scale: 1.0
-            quality: *epic-quality
-          - reward:
-              type: game-object
-              id: bp-premium-35-02
-              name: local-ore-respawn-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1160,18 +1006,12 @@ simulator:
               name: legendary-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
             quality: *legendary-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -1181,18 +1021,12 @@ simulator:
               name: legendary-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
             quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -1229,7 +1063,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -1241,7 +1075,7 @@ simulator:
               quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1294,16 +1128,6 @@ simulator:
               texture: simulator:textures/resource/money.png
               scale: 1.0
             quality: *common-quality
-          - reward:
-              type: game-object
-              id: bp-premium-42-02
-              name: local-profit-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
-              scale: 1.0
-            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1313,18 +1137,12 @@ simulator:
               name: legendary-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
             quality: *legendary-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -1334,18 +1152,12 @@ simulator:
               name: legendary-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
             quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -1385,16 +1197,6 @@ simulator:
               texture: simulator:textures/menu/evolite_legendary.png
               scale: 1.0
             quality: *legendary-quality
-          - reward:
-              type: game-object
-              id: bp-free-45-02
-              name: local-luck-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
-              scale: 1.0
-            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1404,7 +1206,7 @@ simulator:
               quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1466,18 +1268,12 @@ simulator:
               name: legendary-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
             quality: *legendary-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -1487,18 +1283,12 @@ simulator:
               name: legendary-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture1
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
             quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -1525,16 +1315,6 @@ simulator:
               texture: simulator:textures/menu/evolite_legendary.png
               scale: 1.0
             quality: *legendary-quality
-          - reward:
-              type: game-object
-              id: bp-premium-49-02
-              name: local-production-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/production-booster.png
-              scale: 1.0
-            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1545,7 +1325,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -1557,7 +1337,7 @@ simulator:
               quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1619,18 +1399,12 @@ simulator:
               name: mythic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
+              scale: 1.0
             quality: *mythic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -1640,18 +1414,12 @@ simulator:
               name: mythic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
+              scale: 1.0
             quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -1700,7 +1468,7 @@ simulator:
               quantity: 3
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1728,16 +1496,6 @@ simulator:
               texture: simulator:textures/resource/rezonit.png
               scale: 1.0
             quality: *rare-quality
-          - reward:
-              type: game-object
-              id: bp-premium-56-02
-              name: local-luck-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
-              scale: 1.0
-            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1772,18 +1530,12 @@ simulator:
               name: mythic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
+              scale: 1.0
             quality: *mythic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -1793,18 +1545,12 @@ simulator:
               name: mythic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
+              scale: 1.0
             quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -1841,17 +1587,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
-              scale: 1.0
-            quality: *epic-quality
-          - reward:
-              type: game-object
-              id: bp-free-60-02
-              name: local-mineral-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -1863,7 +1599,7 @@ simulator:
               quantity: 3
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1925,18 +1661,12 @@ simulator:
               name: mythic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
+              scale: 1.0
             quality: *mythic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -1946,29 +1676,13 @@ simulator:
               name: mythic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
-            quality: *mythic-quality
-          - reward:
-              type: game-object
-              id: bp-premium-63-02
-              name: local-mineral-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
               scale: 1.0
-            quality: *epic-quality
+            quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -2016,7 +1730,7 @@ simulator:
               quantity: 3
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -2078,18 +1792,12 @@ simulator:
               name: mythic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
+              scale: 1.0
             quality: *mythic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -2099,18 +1807,12 @@ simulator:
               name: mythic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
+              scale: 1.0
             quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -2147,7 +1849,7 @@ simulator:
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -2159,17 +1861,7 @@ simulator:
               quantity: 3
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
-              scale: 1.0
-            quality: *epic-quality
-          - reward:
-              type: game-object
-              id: bp-premium-70-02
-              name: local-ore-respawn-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -2231,18 +1923,12 @@ simulator:
               name: mythic-egg-0
               quantity: 1
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
+              scale: 1.0
             quality: *mythic-quality
         premiumRewardType: DIRECT
         premiumRewards:
@@ -2252,18 +1938,12 @@ simulator:
               name: mythic-egg-0
               quantity: 2
             icon:
-              type: bedrock_model
-              modelPath: bedrock/egg/egg2.model
-              texture: texture2
-              position:
-                x: 0
-                y: 6.5
-                z: 0
-              scale: 11
-              rotation:
-                x: 0
-                y: 0
-                z: 0
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_mythic
+              scale: 1.0
             quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
@@ -2303,16 +1983,6 @@ simulator:
               texture: simulator:textures/menu/evolite_mythic.png
               scale: 1.0
             quality: *mythic-quality
-          - reward:
-              type: game-object
-              id: bp-free-75-02
-              name: local-ore-respawn-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
-              scale: 1.0
-            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -2322,6 +1992,6 @@ simulator:
               quantity: 3
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: simulator:textures/donate/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
