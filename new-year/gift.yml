@@ -1,0 +1,67 @@
+newYear:
+  gift:
+    gifts:
+      - name: common-gift
+        displayName: Обычный подарок
+        description: Небольшой новогодний подарок
+        rarity: COMMON
+        minPrice: 100
+        maxPrice: 200
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: gift_common
+
+      - name: rare-gift
+        displayName: Редкий подарок
+        description: Новогодний подарок с повышенной стоимостью
+        rarity: RARE
+        minPrice: 300
+        maxPrice: 500
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: gift_rare
+
+      - name: epic-gift
+        displayName: Эпический подарок
+        description: Дорогой новогодний подарок
+        rarity: EPIC
+        minPrice: 750
+        maxPrice: 1200
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: gift_epic
+
+      - name: legendary-gift
+        displayName: Легендарный подарок
+        description: Очень ценный новогодний подарок
+        rarity: LEGENDARY
+        minPrice: 2000
+        maxPrice: 3500
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: gift_legendary
+
+      - name: mythic-gift
+        displayName: Мифический подарок
+        description: Самый ценный новогодний подарок
+        rarity: MYTHIC
+        minPrice: 5000
+        maxPrice: 10000
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: gift_mythic
