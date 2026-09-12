@@ -2,6 +2,7 @@ simulator:
   booster:
     boosters:
       - &global-profit-booster
+        type: stat-booster
         name: global-profit-booster
         displayName: Глобальный бустер прибыли
         description: Увеличивает прибыль всех игроков в 1,5 раза на 30 минут
@@ -14,6 +15,7 @@ simulator:
         duration: pt30m
         emoji: 💰
       - &global-production-booster
+        type: stat-booster
         name: global-production-booster
         displayName: Глобальный бустер производства
         description: Увеличивает скорость производства всех игроков в 1,5 раза на 30 минут
@@ -26,6 +28,7 @@ simulator:
         duration: pt30m
         emoji: ⚙
       - &global-luck-booster
+        type: stat-booster
         name: global-luck-booster
         displayName: Глобальный бустер удачи
         description: Увеличивает удачу всех игроков в 1,5 раза на 30 минут
@@ -38,6 +41,7 @@ simulator:
         duration: pt30m
         emoji: 🍀
       - &global-mineral-booster
+        type: stat-booster
         name: global-mineral-booster
         displayName: Глобальный бустер минералов
         description: Увеличивает количество минералов у всех игроков в 1,5 раза на 30 минут
@@ -50,6 +54,7 @@ simulator:
         duration: pt30m
         emoji: 💎
       - &global-ore-respawn-booster
+        type: stat-booster
         name: global-ore-respawn-booster
         displayName: Глобальный бустер появления руды
         description: Увеличивает скорость появления руды для всех игроков в 1,5 раза на 30 минут
