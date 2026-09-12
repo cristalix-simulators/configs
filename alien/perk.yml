@@ -183,6 +183,19 @@ simulator:
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/automation/auto-open.png
+    loot-box-x3-open:
+      name: loot-box-x3-open
+      displayName: Открытие кейсов x3
+      description: >-
+        §d• §fПозволяет открывать по §53§f кейса за один раз
+
+        §d• §fНаграда за квест §5«Редкая партия»§f в локации §5«Планета SCP»§f
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: chest_pet
     loot-box-x5-open:
       name: loot-box-x5-open
       displayName: Открытие кейсов x5
@@ -312,6 +325,11 @@ simulator:
         display:
           type: texture
           path: ${simulator.storage}/alien/donate/automation/auto-open.png
+      - name: ${simulator.perk.loot-box-x3-open.name}
+        displayName: ${simulator.perk.loot-box-x3-open.displayName}
+        description: ${simulator.perk.loot-box-x3-open.description}
+        itemDisplay: ${simulator.lootBox.pet.itemDisplay}
+        display: ${simulator.perk.loot-box-x3-open.display}
       - name: ${simulator.perk.loot-box-x5-open.name}
         displayName: ${simulator.perk.loot-box-x5-open.displayName}
         description: ${simulator.perk.loot-box-x5-open.description}
