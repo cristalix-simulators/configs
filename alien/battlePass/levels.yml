@@ -86,31 +86,31 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-03-01
-              name: epic-egg-0
+              name: base-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_epic
+                  aliensimulator: egg_common
               scale: 1.0
-            quality: *epic-quality
+            quality: *common-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-03-01
-              name: epic-egg-0
+              name: rare-egg-0
               quantity: 2
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_epic
+                  aliensimulator: egg_rare
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -142,23 +142,23 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-05-01
-              name: legendary-evolite
+              name: local-profit-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/menu/evolite_legendary.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/profit-booster.png
               scale: 1.0
-            quality: *legendary-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-05-01
-              name: pet-protection-catalyst
+              name: local-profit-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/profit-booster.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -217,31 +217,31 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-08-01
-              name: epic-egg-0
+              name: base-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_epic
+                  aliensimulator: egg_common
               scale: 1.0
-            quality: *epic-quality
+            quality: *common-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-08-01
-              name: epic-egg-0
+              name: rare-egg-0
               quantity: 2
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_epic
+                  aliensimulator: egg_rare
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -273,11 +273,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-10-01
-              name: pet-protection-catalyst
+              name: local-production-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/production-booster.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -348,31 +348,31 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-13-01
-              name: epic-egg-0
+              name: base-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_epic
+                  aliensimulator: egg_common
               scale: 1.0
-            quality: *epic-quality
+            quality: *common-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-13-01
-              name: epic-egg-0
+              name: rare-egg-0
               quantity: 2
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_epic
+                  aliensimulator: egg_rare
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -479,16 +479,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-18-01
-              name: epic-egg-0
+              name: rare-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_epic
+                  aliensimulator: egg_rare
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -535,11 +535,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-20-01
-              name: pet-protection-catalyst
+              name: local-luck-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/luck-booster.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -547,11 +547,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-20-01
-              name: pet-protection-catalyst
+              name: local-production-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/production-booster.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -610,16 +610,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-23-01
-              name: epic-egg-0
+              name: rare-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_epic
+                  aliensimulator: egg_rare
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -666,13 +666,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-25-01
-              name: legendary-evolite
+              name: local-mineral-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/menu/evolite_legendary.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/mineral-booster.png
               scale: 1.0
-            quality: *legendary-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -741,26 +741,29 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-28-01
-              name: legendary-egg-0
+              name: rare-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_legendary
+                  aliensimulator: egg_rare
               scale: 1.0
-            quality: *legendary-quality
+            quality: *rare-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-28-02
-              name: local-mineral-booster
-              quantity: 1
+              name: epic-egg-0
+              quantity: 2
             icon:
-              type: textured
-              texture: minecraft:mcpatcher/cit/donate/boosters/mineral-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_epic
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -781,13 +784,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-29-01
-              name: legendary-evolite
-              quantity: 2
+              name: local-mineral-booster
+              quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/menu/evolite_legendary.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/mineral-booster.png
               scale: 1.0
-            quality: *legendary-quality
+            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -869,31 +872,31 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-33-01
-              name: legendary-egg-0
+              name: rare-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_legendary
+                  aliensimulator: egg_rare
               scale: 1.0
-            quality: *legendary-quality
+            quality: *rare-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-33-01
-              name: legendary-egg-0
+              name: epic-egg-0
               quantity: 2
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_legendary
+                  aliensimulator: egg_epic
               scale: 1.0
-            quality: *legendary-quality
+            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -925,13 +928,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-35-01
-              name: legendary-evolite
+              name: local-ore-respawn-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/menu/evolite_legendary.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/ore-respawn-booster.png
               scale: 1.0
-            quality: *legendary-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1000,16 +1003,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-38-01
-              name: legendary-egg-0
+              name: epic-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_legendary
+                  aliensimulator: egg_epic
               scale: 1.0
-            quality: *legendary-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1056,11 +1059,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-40-01
-              name: pet-protection-catalyst
+              name: local-profit-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/profit-booster.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -1068,11 +1071,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-40-01
-              name: pet-protection-catalyst
-              quantity: 2
+              name: local-luck-booster
+              quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/luck-booster.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1131,16 +1134,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-43-01
-              name: legendary-egg-0
+              name: epic-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_legendary
+                  aliensimulator: egg_epic
               scale: 1.0
-            quality: *legendary-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1262,16 +1265,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-48-01
-              name: legendary-egg-0
+              name: epic-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_legendary
+                  aliensimulator: egg_epic
               scale: 1.0
-            quality: *legendary-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1318,11 +1321,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-50-01
-              name: pet-protection-catalyst
+              name: local-production-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/production-booster.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -1393,31 +1396,31 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-53-01
-              name: mythic-egg-0
+              name: epic-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_mythic
+                  aliensimulator: egg_epic
               scale: 1.0
-            quality: *mythic-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-53-01
-              name: mythic-egg-0
+              name: legendary-egg-0
               quantity: 2
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_mythic
+                  aliensimulator: egg_legendary
               scale: 1.0
-            quality: *mythic-quality
+            quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1449,13 +1452,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-55-01
-              name: mythic-evolite
+              name: local-luck-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/menu/evolite_mythic.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/luck-booster.png
               scale: 1.0
-            quality: *mythic-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1524,16 +1527,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-58-01
-              name: mythic-egg-0
+              name: legendary-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_mythic
+                  aliensimulator: egg_legendary
               scale: 1.0
-            quality: *mythic-quality
+            quality: *legendary-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1592,11 +1595,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-60-01
-              name: pet-protection-catalyst
-              quantity: 3
+              name: local-mineral-booster
+              quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/mineral-booster.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1655,8 +1658,23 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-63-01
-              name: mythic-egg-0
+              name: legendary-egg-0
               quantity: 1
+            icon:
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: egg_legendary
+              scale: 1.0
+            quality: *legendary-quality
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-63-02
+              name: mythic-egg-0
+              quantity: 2
             icon:
               type: item
               itemStack:
@@ -1665,18 +1683,6 @@ simulator:
                   aliensimulator: egg_mythic
               scale: 1.0
             quality: *mythic-quality
-        premiumRewardType: DIRECT
-        premiumRewards:
-          - reward:
-              type: game-object
-              id: bp-premium-63-02
-              name: local-mineral-booster
-              quantity: 1
-            icon:
-              type: textured
-              texture: minecraft:mcpatcher/cit/donate/boosters/mineral-booster.png
-              scale: 1.0
-            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1695,26 +1701,26 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-64-01
-              name: mythic-evolite
-              quantity: 2
+              name: local-mineral-booster
+              quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/menu/evolite_mythic.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/mineral-booster.png
               scale: 1.0
-            quality: *mythic-quality
+            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
           - reward:
               type: game-object
               id: bp-free-65-01
-              name: mythic-evolite
+              name: local-mineral-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/menu/evolite_mythic.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/mineral-booster.png
               scale: 1.0
-            quality: *mythic-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1783,16 +1789,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-68-01
-              name: mythic-egg-0
+              name: legendary-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_mythic
+                  aliensimulator: egg_legendary
               scale: 1.0
-            quality: *mythic-quality
+            quality: *legendary-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1839,11 +1845,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-70-01
-              name: pet-protection-catalyst
+              name: local-ore-respawn-booster
               quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/ore-respawn-booster.png
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
@@ -1914,16 +1920,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-73-01
-              name: mythic-egg-0
+              name: legendary-egg-0
               quantity: 1
             icon:
               type: item
               itemStack:
                 material: CLAY_BALL
                 nbt:
-                  aliensimulator: egg_mythic
+                  aliensimulator: egg_legendary
               scale: 1.0
-            quality: *mythic-quality
+            quality: *legendary-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1982,10 +1988,10 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-75-01
-              name: pet-protection-catalyst
-              quantity: 3
+              name: local-ore-respawn-booster
+              quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/donate/protection-catalyst.png
+              texture: minecraft:mcpatcher/cit/donate/boosters/ore-respawn-booster.png
               scale: 1.0
             quality: *epic-quality
