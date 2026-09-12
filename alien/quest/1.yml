@@ -1,0 +1,38 @@
+simulator:
+  quest:
+    branches:
+      - id: starter
+        displayName: Стартовые квесты
+        quests:
+          - id: first-steps
+            requirements:
+              - id: talk-old-man
+                type: talk-with-npc
+                npcKey: old-man
+                showMarker: true
+              - id: earn-coins
+                type: resource
+                resourceName: coin
+                value: 1000
+            rewards:
+              - id: starter-sword
+                type: game-object
+                name: wooden-sword
+                quantity: 1
+
+          - id: power-up
+            requirements:
+              - id: reach-rebirth-1
+                type: rebirth
+                value: 1
+              - id: open-starter-box
+                type: open-loot-box
+                lootBoxId: starter-box
+                count: 3
+            rewards:
+              - id: damage-bonus
+                type: stat
+                stat:
+                  type: flat
+                  name: damage
+                  value: 50.0
