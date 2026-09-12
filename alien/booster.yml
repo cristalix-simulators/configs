@@ -8,8 +8,9 @@ simulator:
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
         boosterType: GLOBAL
-        buff: money
-        value: 1.5
+        stat:
+          name: money
+          value: 1.5
         duration: pt30m
         emoji: 💰
       - &global-production-booster
@@ -19,8 +20,9 @@ simulator:
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/production-booster.png
         boosterType: GLOBAL
-        buff: production-speed
-        value: 1.5
+        stat:
+          name: production-speed
+          value: 1.5
         duration: pt30m
         emoji: ⚙
       - &global-luck-booster
@@ -30,8 +32,9 @@ simulator:
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
         boosterType: GLOBAL
-        buff: luck
-        value: 1.5
+        stat:
+          name: luck
+          value: 1.5
         duration: pt30m
         emoji: 🍀
       - &global-mineral-booster
@@ -41,8 +44,9 @@ simulator:
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
         boosterType: GLOBAL
-        buff: mineral-amount
-        value: 1.5
+        stat:
+          name: mineral-amount
+          value: 1.5
         duration: pt30m
         emoji: 💎
       - &global-ore-respawn-booster
@@ -52,32 +56,33 @@ simulator:
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
         boosterType: GLOBAL
-        buff: ore-respawn-speed
-        value: 1.5
+        stat:
+          name: ore-respawn-speed
+          value: 1.5
         duration: pt30m
         emoji: ⛏
-      - <<: *global-profit-booster
-        name: local-profit-booster
-        displayName: Локальный бустер прибыли
-        description: Увеличивает вашу прибыль в 1,5 раза на 30 минут
-        boosterType: LOCAL
-      - <<: *global-production-booster
-        name: local-production-booster
-        displayName: Локальный бустер производства
-        description: Увеличивает вашу скорость производства в 1,5 раза на 30 минут
-        boosterType: LOCAL
-      - <<: *global-luck-booster
-        name: local-luck-booster
-        displayName: Локальный бустер удачи
-        description: Увеличивает вашу удачу в 1,5 раза на 30 минут
-        boosterType: LOCAL
-      - <<: *global-mineral-booster
-        name: local-mineral-booster
-        displayName: Локальный бустер минералов
-        description: Увеличивает количество получаемых вами минералов в 1,5 раза на 30 минут
-        boosterType: LOCAL
-      - <<: *global-ore-respawn-booster
-        name: local-ore-respawn-booster
-        displayName: Локальный бустер появления руды
-        description: Увеличивает скорость появления руды для вас в 1,5 раза на 30 минут
-        boosterType: LOCAL
+#      - <<: *global-profit-booster
+#        name: local-profit-booster
+#        displayName: Локальный бустер прибыли
+#        description: Увеличивает вашу прибыль в 1,5 раза на 30 минут
+#        boosterType: LOCAL
+#      - <<: *global-production-booster
+#        name: local-production-booster
+#        displayName: Локальный бустер производства
+#        description: Увеличивает вашу скорость производства в 1,5 раза на 30 минут
+#        boosterType: LOCAL
+#      - <<: *global-luck-booster
+#        name: local-luck-booster
+#        displayName: Локальный бустер удачи
+#        description: Увеличивает вашу удачу в 1,5 раза на 30 минут
+#        boosterType: LOCAL
+#      - <<: *global-mineral-booster
+#        name: local-mineral-booster
+#        displayName: Локальный бустер минералов
+#        description: Увеличивает количество получаемых вами минералов в 1,5 раза на 30 минут
+#        boosterType: LOCAL
+#      - <<: *global-ore-respawn-booster
+#        name: local-ore-respawn-booster
+#        displayName: Локальный бустер появления руды
+#        description: Увеличивает скорость появления руды для вас в 1,5 раза на 30 минут
+#        boosterType: LOCAL
