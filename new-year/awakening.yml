@@ -4,22 +4,37 @@ simulator:
     beamSourcePoint: spawn
     defaultBeamColor: RED
     lazerDisplays: {}
+
     firstPhaseDuration: PT1S
     secondPhaseDuration: PT1S
     successPhaseDuration: PT1S
     failedPhaseDuration: PT1S
+
     successAnimation: success
     failedAnimation: failed
+
+    statUpgradePercent: 0.1
+
     machines:
       - id: starter-awakening
         objectTypes:
           - pet
+
         probabilities:
-          COMMON: 0
-          RARE: 0
-          EPIC: 0
-          LEGENDARY: 0
-          MYTHIC: 0
-          SECRET: 0
+          COMMON: 0.5
+          RARE: 0.5
+          EPIC: 0.5
+          LEGENDARY: 0.5
+          MYTHIC: 0.5
+          SECRET: 0.5
+
+        upgradePercents:
+          COMMON: 0.1
+          RARE: 0.1
+          EPIC: 0.1
+          LEGENDARY: 0.1
+          MYTHIC: 0.1
+          SECRET: 0.1
+
         paymentResources:
           money: 100
