@@ -157,14 +157,6 @@ simulator:
         '1': 129
         '5': 625
         '10': 1225
-      global-production-booster:
-        '1': 199
-        '5': 965
-        '10': 1890
-      local-production-booster:
-        '1': 129
-        '5': 625
-        '10': 1225
       global-luck-booster:
         '1': 199
         '5': 965
@@ -390,9 +382,6 @@ simulator:
       global-profit-booster:
         type: texture
         path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
-      global-production-booster:
-        type: texture
-        path: ${simulator.storage}/alien/donate/boosters/production-booster.png
       global-luck-booster:
         type: texture
         path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
@@ -405,9 +394,6 @@ simulator:
       local-profit-booster:
         type: texture
         path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
-      local-production-booster:
-        type: texture
-        path: ${simulator.storage}/alien/donate/boosters/production-booster.png
       local-luck-booster:
         type: texture
         path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
@@ -654,24 +640,6 @@ simulator:
           '10': ${simulator.donate.prices.local-profit-booster.10}
         category: BOOSTER
         humanDescription: '%s локальных бустеров прибыли'
-        limit: -1
-      - id: global-production-booster
-        display: ${simulator.donate.displays.global-production-booster}
-        price:
-          '1': ${simulator.donate.prices.global-production-booster.1}
-          '5': ${simulator.donate.prices.global-production-booster.5}
-          '10': ${simulator.donate.prices.global-production-booster.10}
-        category: BOOSTER
-        humanDescription: '%s глобальных бустеров производства'
-        limit: -1
-      - id: local-production-booster
-        display: ${simulator.donate.displays.local-production-booster}
-        price:
-          '1': ${simulator.donate.prices.local-production-booster.1}
-          '5': ${simulator.donate.prices.local-production-booster.5}
-          '10': ${simulator.donate.prices.local-production-booster.10}
-        category: BOOSTER
-        humanDescription: '%s локальных бустеров производства'
         limit: -1
       - id: global-luck-booster
         display: ${simulator.donate.displays.global-luck-booster}
@@ -941,14 +909,12 @@ simulator:
       - id: global-booster-pack
         products:
           global-profit-booster: 1
-          global-production-booster: 1
           global-luck-booster: 1
           global-mineral-booster: 1
           global-ore-respawn-booster: 1
       - id: local-booster-pack
         products:
           local-profit-booster: 1
-          local-production-booster: 1
           local-luck-booster: 1
           local-mineral-booster: 1
           local-ore-respawn-booster: 1

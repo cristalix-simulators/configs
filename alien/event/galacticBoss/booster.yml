@@ -3,4 +3,51 @@ simulator:
     galacticBoss:
       booster:
         spawnInterval: pt1m
-        boosters: []
+        boosters:
+          - id: warp-speed
+            modelDisplay:
+              path: bedrock/event/rune_booster.model
+              texturePath: texture_6
+              baseSize: 10
+              pos: &booster-pos
+                - -2.5
+                - 7
+                - 1
+            reward:
+              type: effect
+              effectType: SPEED
+              duration: pt1h
+              amplifier: 2
+          - id: jump-impulse
+            modelDisplay:
+              path: bedrock/event/rune_booster.model
+              texturePath: texture_4
+              baseSize: 10
+              pos: *booster-pos
+            reward:
+              type: effect
+              effectType: JUMP
+              duration: pt1h
+              amplifier: 2
+          - id: guardian-resistance
+            modelDisplay:
+              path: bedrock/event/rune_booster.model
+              texturePath: texture_7
+              baseSize: 10
+              pos: *booster-pos
+            reward:
+              type: effect
+              effectType: DAMAGE_RESISTANCE
+              duration: pt1h
+              amplifier: 2
+          - id: regeneration
+            modelDisplay:
+              path: bedrock/event/rune_booster.model
+              texturePath: texture_5
+              baseSize: 10
+              pos: *booster-pos
+            reward:
+              type: effect
+              effectType: REGENERATION
+              duration: pt1h
+              amplifier: 2

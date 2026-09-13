@@ -26,30 +26,6 @@ simulator:
         duration: pt30m
         emoji: 💰
       - type: stat-booster
-        name: global-production-booster
-        displayName: Глобальный бустер производства
-        description: |-
-          §fСкорость производства §a×1,5§r
-          §fДлительность §a30 мин§r
-
-          §7Бустер, увеличивающий скорость производства и действующий на §eвсех игроков§7
-          §7Поблагодарить игрока за бустер — §e/thx§7
-        itemDisplay:
-          type: bukkit-item
-          itemStack:
-            material: CLAY_BALL
-            nbt:
-              aliensimulator: global-production-booster
-        textureDisplay:
-          path: ${simulator.storage}/alien/donate/boosters/production-booster.png
-        boosterType: GLOBAL
-        stat:
-          type: percent
-          name: production-speed
-          value: 1.5
-        duration: pt30m
-        emoji: ⚙
-      - type: stat-booster
         name: global-luck-booster
         displayName: Глобальный бустер удачи
         description: |-
@@ -144,29 +120,6 @@ simulator:
           value: 1.5
         duration: pt30m
         emoji: 💰
-      - type: stat-booster
-        name: local-production-booster
-        displayName: Локальный бустер производства
-        description: |-
-          §fСкорость производства §a×1,5§r
-          §fДлительность §a30 мин§r
-
-          §7Бустер, увеличивающий скорость производства и действующий только на §eприменившего§7
-        itemDisplay:
-          type: bukkit-item
-          itemStack:
-            material: CLAY_BALL
-            nbt:
-              aliensimulator: local-production-booster
-        boosterType: LOCAL
-        textureDisplay:
-          path: ${simulator.storage}/alien/donate/boosters/production-booster.png
-        stat:
-          type: percent
-          name: production-speed
-          value: 1.5
-        duration: pt30m
-        emoji: ⚙
       - type: stat-booster
         name: local-luck-booster
         displayName: Локальный бустер удачи
