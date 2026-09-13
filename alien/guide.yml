@@ -59,6 +59,8 @@ wada:
         key: guide-13
 simulator:
   guide:
+    #hiddenObjectIds:
+    #  -
     stages:
       - id: introduction
         displayName: Знакомство
@@ -213,7 +215,7 @@ simulator:
             showMarker: false
           - type: recycle-ore
             id: recycle-ore
-            quantity: 5
+            quantity: 15
 
       - id: alien-evolution
         displayName: Эволюция
@@ -311,6 +313,10 @@ simulator:
             id: open-pet
             lootBoxId: pet0
             count: 1
+        rewards:
+          - type: game-object
+            name: rezonit
+            quantity: 1
 
       - id: awakening
         displayName: Пробуждение
