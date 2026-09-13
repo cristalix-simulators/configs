@@ -1,0 +1,69 @@
+newYear:
+  flowerTool:
+    zone: flower-zone
+    defaultTool: regular-flower-tool
+
+    tools:
+      - name: regular-flower-tool
+        displayName: Праздничные ножницы
+        description: Обычные ножницы для сбора цветов
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: SHEARS
+            nbt:
+              nye: festivized_shears
+              NoEquipped: "1"
+            unbreakable: true
+
+        efficiency:
+          initialValue: 1.0
+          levels:
+            - level: 1
+              price: 100
+              value: 1.1
+            - level: 2
+              price: 250
+              value: 1.25
+
+        doubleDrop:
+          initialValue: 0.0
+          levels:
+            - level: 1
+              price: 500
+              value: 0.05
+            - level: 2
+              price: 1500
+              value: 0.1
+
+      - name: donate-flower-tool
+        displayName: Мятные ножницы
+        description: Особые ножницы для сбора цветов
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: SHEARS
+            nbt:
+              nye: peppermint_shears
+              NoEquipped: "1"
+            unbreakable: true
+
+        efficiency:
+          initialValue: 1.5
+          levels:
+            - level: 1
+              price: 100
+              value: 1.65
+            - level: 2
+              price: 250
+              value: 1.85
+
+        doubleDrop:
+          initialValue: 0.1
+          levels:
+            - level: 1
+              price: 500
+              value: 0.15
+            - level: 2
+              price: 1500
+              value: 0.25
