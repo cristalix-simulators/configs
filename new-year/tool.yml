@@ -1,0 +1,94 @@
+newYear:
+  tool:
+    defaultTools:
+      shears: regular-shears
+      axe: regular-axe
+
+    tools:
+      - name: regular-shears
+        category: shears
+        displayName: Праздничные ножницы
+        description: Обычные ножницы для сбора цветов
+
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: SHEARS
+            nbt:
+              nye: festivized_shears
+              NoEquipped: "1"
+            unbreakable: true
+
+        upgrades:
+          efficiency:
+            displayName: Эффективность
+            description: Увеличивает скорость сбора цветов
+            format: MULTIPLIER
+            initialValue: 1.0
+            levels:
+              - level: 1
+                value: 1.1
+                cost:
+                  money: 100
+              - level: 2
+                value: 1.25
+                cost:
+                  money: 250
+                requirements:
+                  - type: rebirth
+                    value: 2
+
+          double-drop:
+            displayName: Двойной урожай
+            description: Повышает вероятность двойной награды
+            format: PERCENT
+            initialValue: 0.0
+            levels:
+              - level: 1
+                value: 0.05
+                cost:
+                  money: 100
+              - level: 2
+                value: 0.1
+                cost:
+                  money: 100
+                requirements:
+                  - type: rebirth
+                    value: 2
+
+      - name: regular-axe
+        category: axe
+        displayName: Новогодний топор
+        description: Топор для рубки праздничных деревьев
+
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: DIAMOND_AXE
+            nbt:
+              nye: festive_axe
+              NoEquipped: "1"
+            unbreakable: true
+
+        upgrades:
+          efficiency:
+            displayName: Эффективность
+            description: Увеличивает скорость рубки
+            format: MULTIPLIER
+            initialValue: 1.0
+            levels:
+              - level: 1
+                value: 1.1
+                cost:
+                  money: 150
+
+          critical-drop:
+            displayName: Критическая добыча
+            description: Даёт шанс получить увеличенную награду
+            format: PERCENT
+            initialValue: 0.0
+            levels:
+              - level: 1
+                value: 0.05
+                cost:
+                  money: 600
