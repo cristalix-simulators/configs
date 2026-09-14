@@ -3,9 +3,18 @@ wada:
     npcs:
       - location: npc1-upgrade1
         shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 32
         modelResourcePath: bedrock/npcs/npc_upgrade1.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
+
+        equipment:
+          HAND:
+            material: SHEARS
+            unbreakable: true
+            nbt:
+              nye: shears_donate
+
         customName: >-
           Имбирчик
 
@@ -16,9 +25,18 @@ wada:
 
       - location: npc2-upgrade1
         shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 32
         modelResourcePath: bedrock/npcs/npc_upgrade2.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
+
+        equipment:
+          HAND:
+            material: DIAMOND_AXE
+            unbreakable: true
+            nbt:
+              nye: axe_donate
+
         customName: >-
           Пряничек
 
