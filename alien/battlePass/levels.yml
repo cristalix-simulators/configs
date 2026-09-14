@@ -97,7 +97,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_common.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -112,7 +112,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_rare.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -162,7 +162,17 @@ simulator:
               scale: 1.0
             quality: *epic-quality
         premiumRewardType: DIRECT
-        premiumRewards: []
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-05-01
+              name: local-luck-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: minecraft:mcpatcher/cit/donate/boosters/luck-booster.png
+              scale: 1.0
+            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -227,7 +237,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_common.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -242,7 +252,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_rare.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -370,7 +380,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_common.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -385,7 +395,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_rare.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -420,7 +430,17 @@ simulator:
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-15-01
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: minecraft:mcpatcher/cit/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -500,7 +520,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_rare.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -515,7 +535,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_epic.png
+              texture: texture3
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -643,7 +663,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_rare.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -658,7 +678,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_epic.png
+              texture: texture3
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -786,7 +806,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_rare.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -801,7 +821,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_epic.png
+              texture: texture3
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -823,7 +843,17 @@ simulator:
               scale: 1.0
             quality: *common-quality
         premiumRewardType: DIRECT
-        premiumRewards: []
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-29-01
+              name: local-mineral-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: minecraft:mcpatcher/cit/donate/boosters/mineral-booster.png
+              scale: 1.0
+            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -916,7 +946,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_rare.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -931,7 +961,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_epic.png
+              texture: texture3
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1059,7 +1089,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_epic.png
+              texture: texture3
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1074,7 +1104,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_legendary.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1199,7 +1229,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_epic.png
+              texture: texture3
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1214,7 +1244,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_legendary.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1342,7 +1372,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_epic.png
+              texture: texture3
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1357,7 +1387,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_legendary.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1392,7 +1422,17 @@ simulator:
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-50-01
+              name: local-ore-respawn-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: minecraft:mcpatcher/cit/donate/boosters/ore-respawn-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1472,7 +1512,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg1.model
-              texture: minecraft:textures/egg_cit/egg_epic.png
+              texture: texture3
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1487,7 +1527,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_legendary.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1565,7 +1605,17 @@ simulator:
               scale: 1.0
             quality: *common-quality
         premiumRewardType: DIRECT
-        premiumRewards: []
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-56-01
+              name: evolution-selector
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-purifier.png
+              scale: 1.0
+            quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1605,7 +1655,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_legendary.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1620,7 +1670,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_mythic.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1631,16 +1681,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-59-01
-              name: money
-              quantity: 500
+              name: local-mineral-booster
+              quantity: 1
             icon:
-              type: item
-              itemStack:
-                material: CLAY_BALL
-                nbt:
-                  aliensimulator: money
+              type: textured
+              texture: minecraft:mcpatcher/cit/donate/boosters/mineral-booster.png
               scale: 1.0
-            quality: *common-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1748,7 +1795,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_legendary.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1763,7 +1810,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_mythic.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1798,7 +1845,17 @@ simulator:
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-65-01
+              name: evolution-selector
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-purifier.png
+              scale: 1.0
+            quality: *mythic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1857,16 +1914,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-67-01
-              name: money
-              quantity: 500
+              name: evolution-cleanser
+              quantity: 2
             icon:
-              type: item
-              itemStack:
-                material: CLAY_BALL
-                nbt:
-                  aliensimulator: money
+              type: textured
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-selection.png
               scale: 1.0
-            quality: *common-quality
+            quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1878,7 +1932,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_legendary.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1893,7 +1947,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_mythic.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -1904,16 +1958,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-69-01
-              name: money
-              quantity: 500
+              name: local-profit-booster
+              quantity: 1
             icon:
-              type: item
-              itemStack:
-                material: CLAY_BALL
-                nbt:
-                  aliensimulator: money
+              type: textured
+              texture: minecraft:mcpatcher/cit/donate/boosters/profit-booster.png
               scale: 1.0
-            quality: *common-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -2000,16 +2051,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-72-01
-              name: money
-              quantity: 500
+              name: evolution-selector
+              quantity: 2
             icon:
-              type: item
-              itemStack:
-                material: CLAY_BALL
-                nbt:
-                  aliensimulator: money
+              type: textured
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-purifier.png
               scale: 1.0
-            quality: *common-quality
+            quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -2021,7 +2069,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_legendary.png
+              texture: texture1
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -2036,7 +2084,7 @@ simulator:
             icon:
               type: bedrock_model
               modelPath: minecraft:bedrock/egg/egg2.model
-              texture: minecraft:textures/egg_cit/egg_mythic.png
+              texture: texture2
               position: [ 0, 33, 0 ]
               scale: 7
               rotation: [ -10, 0, 0 ]
@@ -2047,16 +2095,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-74-01
-              name: money
-              quantity: 500
+              name: local-ore-respawn-booster
+              quantity: 1
             icon:
-              type: item
-              itemStack:
-                material: CLAY_BALL
-                nbt:
-                  aliensimulator: money
+              type: textured
+              texture: minecraft:mcpatcher/cit/donate/boosters/ore-respawn-booster.png
               scale: 1.0
-            quality: *common-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:

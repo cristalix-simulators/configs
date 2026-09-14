@@ -73,7 +73,12 @@ simulator:
           resourceName: money
           value: 150000
         requirements: []
-        rewards: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 10
       - rebirth: 5
         mainRequirement:
           type: resource
@@ -104,14 +109,24 @@ simulator:
           resourceName: money
           value: 2500000
         requirements: []
-        rewards: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: recycler-speed
+              value: 15
       - rebirth: 8
         mainRequirement:
           type: resource
           resourceName: money
           value: 6000000
         requirements: []
-        rewards: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: income-multiplier
+              value: 15
       - rebirth: 9
         mainRequirement:
           type: resource
@@ -130,4 +145,9 @@ simulator:
           resourceName: money
           value: 40000000
         requirements: []
-        rewards: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: income-multiplier
+              value: 25
