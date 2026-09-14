@@ -277,13 +277,7 @@ simulator:
         probability: 0.09
         evolutions:
           - greed
-          - vessel
-          - depleted
-          - unstable-matrix
           - fragile
-          - clogged
-          - event-curse
-          - turbulence
         textureDisplay:
           path: simulator:textures/menu/evolite.png
       - name: rare-evolite
@@ -296,9 +290,6 @@ simulator:
         probability: 0.075
         evolutions:
           - extraction
-          - resonance
-          - crystalline
-          - adaptive
         textureDisplay:
           path: simulator:textures/menu/evolite_rare.png
       - name: epic-evolite
@@ -310,9 +301,9 @@ simulator:
         rarity: EPIC
         probability: 0.06
         evolutions:
-          - impulsive
-          - fortune
-          - catalyst
+          - aurora
+          - monolith
+          - plasmoid
         textureDisplay:
           path: simulator:textures/menu/evolite_epic.png
       - name: legendary-evolite
@@ -325,7 +316,8 @@ simulator:
         rarity: LEGENDARY
         probability: 0.055
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
         textureDisplay:
           path: simulator:textures/menu/evolite_legendary.png
       - name: mythic-evolite
@@ -338,7 +330,8 @@ simulator:
         rarity: MYTHIC
         probability: 0.045
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
         textureDisplay:
           path: simulator:textures/menu/evolite_mythic.png
     recycler:

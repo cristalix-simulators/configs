@@ -123,7 +123,7 @@ simulator:
         '1': 69
         '5': 334
         '10': 655
-      pet-protection-catalyst:
+      awakening-protection-catalyst:
         '1': 79
         '5': 383
         '10': 750
@@ -310,7 +310,7 @@ simulator:
         '1': 159
       event-start-star-expedition:
         '1': 159
-      pet-awakening:
+      rezonit:
         '1': 89
       money-bag-small:
         '1': 29
@@ -415,7 +415,7 @@ simulator:
       pet-slot-2:
         type: texture
         path: ${simulator.storage}/alien/donate/pets/pet_slot.png
-      pet-protection-catalyst:
+      awakening-protection-catalyst:
         type: texture
         path: simulator:textures/donate/protection-catalyst.png
       best-pet-sorter:
@@ -492,7 +492,7 @@ simulator:
         type: bukkit-item
         itemStack:
           material: PAPER
-      pet-awakening:
+      rezonit:
         type: texture
         path: ${simulator.storage}/alien/donate/currency/rezonit.png
     products:
@@ -553,12 +553,12 @@ simulator:
         category: GAME_ITEM
         humanDescription: Очиститель эволюции
         limit: -1
-      - id: pet-protection-catalyst
-        display: ${simulator.donate.displays.pet-protection-catalyst}
+      - id: awakening-protection-catalyst
+        display: ${simulator.donate.displays.awakening-protection-catalyst}
         price:
-          '1': ${simulator.donate.prices.pet-protection-catalyst.1}
-          '5': ${simulator.donate.prices.pet-protection-catalyst.5}
-          '10': ${simulator.donate.prices.pet-protection-catalyst.10}
+          '1': ${simulator.donate.prices.awakening-protection-catalyst.1}
+          '5': ${simulator.donate.prices.awakening-protection-catalyst.5}
+          '10': ${simulator.donate.prices.awakening-protection-catalyst.10}
         category: GAME_ITEM
         humanDescription: Защита питомца при пробуждении
         limit: -1
@@ -853,12 +853,12 @@ simulator:
         category: GAME_ITEM
         humanDescription: Запуск события «Звёздная экспедиция»
         limit: -1
-      - id: pet-awakening
-        display: ${simulator.donate.displays.pet-awakening}
+      - id: rezonit
+        display: ${simulator.donate.displays.rezonit}
         price:
-          '1': ${simulator.donate.prices.pet-awakening.1}
-        category: GAME_ITEM
-        humanDescription: Пробуждение питомца
+          '1': ${simulator.donate.prices.rezonit.1}
+        category: GAME_CURRENCY
+        humanDescription: Резонит
         limit: -1
       - id: money-bag-small
         display: ${simulator.donate.displays.money-bag-small}

@@ -22,13 +22,7 @@ simulator:
           max: 100
         evolutions: &egg-evolutions
           - greed
-          - vessel
-          - depleted
-          - unstable-matrix
           - fragile
-          - clogged
-          - event-curse
-          - turbulence
       - name: rare-egg-0
         displayName: Редкое яйцо
         description: >-
@@ -45,9 +39,6 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: &egg-evolutions-2
           - extraction
-          - resonance
-          - crystalline
-          - adaptive
       - name: epic-egg-0
         displayName: Эпическое яйцо
         description: >-
@@ -63,9 +54,9 @@ simulator:
         alienId: epic-alien-0
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: &egg-evolutions-3
-          - impulsive
-          - fortune
-          - catalyst
+          - aurora
+          - monolith
+          - plasmoid
       - name: legendary-egg-0
         displayName: Легендарное яйцо
         description: >-
@@ -81,7 +72,8 @@ simulator:
         alienId: legendary-alien-0
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
       - name: mythic-egg-0
         displayName: Мифическое яйцо
         description: >-
@@ -97,7 +89,8 @@ simulator:
         alienId: mythic-alien-0
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
       - name: base-egg-1
         displayName: Обычное яйцо
         description: >-
@@ -146,7 +139,8 @@ simulator:
         alienId: legendary-alien-1
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
       - name: mythic-egg-1
         displayName: Мифическое яйцо
         description: >-
@@ -158,7 +152,8 @@ simulator:
         alienId: mythic-alien-1
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
       - name: base-egg-2
         displayName: Обычное яйцо
         description: >-
@@ -203,7 +198,8 @@ simulator:
         alienId: legendary-alien-2
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
       - name: mythic-egg-2
         displayName: Мифическое яйцо
         description: >-
@@ -215,7 +211,8 @@ simulator:
         alienId: mythic-alien-2
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
       - name: base-egg-3
         displayName: Обычное яйцо
         description: >-
@@ -260,7 +257,8 @@ simulator:
         alienId: legendary-alien-3
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
       - name: mythic-egg-3
         displayName: Мифическое яйцо
         description: >-
@@ -272,7 +270,8 @@ simulator:
         alienId: mythic-alien-3
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
       - name: base-egg-4
         displayName: Обычное яйцо
         description: >-
@@ -317,7 +316,8 @@ simulator:
         alienId: legendary-alien-4
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
       - name: mythic-egg-4
         displayName: Мифическое яйцо
         description: >-
@@ -329,7 +329,8 @@ simulator:
         alienId: mythic-alien-4
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
       - name: base-egg-5
         displayName: Обычное яйцо
         description: >-
@@ -374,7 +375,8 @@ simulator:
         alienId: legendary-alien-5
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
       - name: mythic-egg-5
         displayName: Мифическое яйцо
         description: >-
@@ -386,7 +388,8 @@ simulator:
         alienId: mythic-alien-5
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
       - name: base-egg-6
         displayName: Обычное яйцо
         description: >-
@@ -431,7 +434,8 @@ simulator:
         alienId: legendary-alien-6
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
       - name: mythic-egg-6
         displayName: Мифическое яйцо
         description: >-
@@ -443,7 +447,8 @@ simulator:
         alienId: mythic-alien-6
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
       - name: base-egg-7
         displayName: Обычное яйцо
         description: >-
@@ -488,7 +493,8 @@ simulator:
         alienId: legendary-alien-7
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
       - name: mythic-egg-7
         displayName: Мифическое яйцо
         description: >-
@@ -500,7 +506,8 @@ simulator:
         alienId: mythic-alien-7
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
       - name: base-egg-8
         displayName: Обычное яйцо
         description: >-
@@ -545,7 +552,8 @@ simulator:
         alienId: legendary-alien-8
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
       - name: mythic-egg-8
         displayName: Мифическое яйцо
         description: >-
@@ -557,4 +565,5 @@ simulator:
         alienId: mythic-alien-8
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis

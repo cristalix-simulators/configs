@@ -565,17 +565,31 @@ wada:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.pet-protection-catalyst.1}
-                      '5': ${simulator.donate.prices.pet-protection-catalyst.5}
-                      '10': ${simulator.donate.prices.pet-protection-catalyst.10}
-                display: ${simulator.donate.displays.pet-protection-catalyst}
+                      '1': ${simulator.donate.prices.awakening-protection-catalyst.1}
+                      '5': ${simulator.donate.prices.awakening-protection-catalyst.5}
+                      '10': ${simulator.donate.prices.awakening-protection-catalyst.10}
+                display: ${simulator.donate.displays.awakening-protection-catalyst}
                 amount: *donate-amount-dropDown
                 description: >-
                   §d• §fИспользуется при пробуждении питомца
 
                   §d• §fСохраняет питомца при неудачной попытке пробуждения
                 name: Катализатор защиты
-                key: pet-protection-catalyst
+                key: awakening-protection-catalyst
+                rarityColor: *donate-rarityColor-3
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.rezonit.1}
+                display: ${simulator.donate.displays.rezonit}
+                amount: *donate-amount-dropDown-2
+                description: >-
+                  §d• §fПри покупке вы получите §51 Резонит§f
+
+                  §d• §fРезонит используется для пробуждения питомцев
+                name: Резонит
+                key: rezonit
                 rarityColor: *donate-rarityColor-3
               - price:
                   type: dynamic
