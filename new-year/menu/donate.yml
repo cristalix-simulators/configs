@@ -1,0 +1,40 @@
+wada:
+  addons:
+    donateMenu:
+      settings:
+        title: Новогодний магазин
+        allItemsCategory: true
+        promoCode: false
+        discount: 0
+
+        currencies:
+          - key: donate
+            emoji: 
+            tooltip: Донат-валюта
+
+        categories:
+          - name: Разное
+            items:
+              - key: dev-placeholder
+                name: Тестовый товар
+                description: §7Донаты пока находятся в разработке
+                tags: []
+
+                display:
+                  type: bukkit-item
+                  itemStack:
+                    material: CHEST
+
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': 1
+
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+
+        banners: []
+        special: []
