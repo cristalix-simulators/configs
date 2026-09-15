@@ -7,6 +7,29 @@ wada:
 
 simulator:
   lootBox:
+    settings:
+      enableBan: false
+      options:
+        - type: speed-roll
+          id: loot-box-default-open
+          speed: DEFAULT
+        - type: speed-roll
+          id: loot-box-fast-open
+          modalType: DONATE
+          speed: FAST
+        - type: speed-roll
+          id: loot-box-auto-open
+          modalType: DONATE
+          speed: AUTO
+        - type: multiple-open
+          id: loot-box-x1-open
+          count: 1
+        - type: multiple-open
+          id: loot-box-x5-open
+          modalType: DONATE
+          count: 5
+      rollSpeeds: [DEFAULT, FAST, AUTO]
+      counts: [1, 5]
     lootBoxes:
       - id: lb-pet1
         itemDisplay:
@@ -30,6 +53,18 @@ simulator:
             - type: speed-roll
               id: loot-box-default-open
               speed: DEFAULT
+            - type: speed-roll
+              id: loot-box-fast-open
+              modalType: DONATE
+              speed: FAST
+            - type: speed-roll
+              id: loot-box-auto-open
+              modalType: DONATE
+              speed: AUTO
             - type: multiple-open
               id: loot-box-x1-open
               count: 1
+            - type: multiple-open
+              id: loot-box-x5-open
+              modalType: DONATE
+              count: 5

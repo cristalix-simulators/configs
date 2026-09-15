@@ -1,8 +1,65 @@
 simulator:
   perk:
+    pet-slot-1:
+      name: pet-slot-1
+      displayName: Слот питомца I
+      description: >-
+        §b• §fОткрывает первый дополнительный активный слот
+
+        §b• §fПозволяет одновременно использовать ещё одного питомца
+      display: &pet-slot-display
+        type: bukkit-item
+        itemStack: { material: MONSTER_EGG }
+    pet-slot-2:
+      name: pet-slot-2
+      displayName: Слот питомца II
+      description: >-
+        §b• §fОткрывает второй дополнительный активный слот
+
+        §b• §fПозволяет одновременно использовать ещё одного питомца
+      display: *pet-slot-display
+    loot-box-fast-open:
+      name: loot-box-fast-open
+      displayName: Быстрое открытие кейсов
+      description: §b• §fУскоряет прокрутку и получение награды из кейса
+      display: &case-display
+        type: bukkit-item
+        itemStack:
+          material: CLAY_BALL
+          nbt: { nye: gift_sack }
+    loot-box-auto-open:
+      name: loot-box-auto-open
+      displayName: Автооткрытие кейсов
+      description: §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
+      display: *case-display
+    loot-box-x5-open:
+      name: loot-box-x5-open
+      displayName: Открытие кейсов §bx5§f
+      description: §b• §fПозволяет открывать по §e5§f кейсов одновременно
+      display: *case-display
     perks:
-      - name: starter-perk
-        displayName: Начальный бонус
-        description: Тестовый бонус
-        textureDisplay:
-          path: simulator:textures/resource/money.png
+      - name: ${simulator.perk.pet-slot-1.name}
+        displayName: ${simulator.perk.pet-slot-1.displayName}
+        description: ${simulator.perk.pet-slot-1.description}
+        textureDisplay: ${simulator.perk.pet-slot-1.display}
+        display: ${simulator.perk.pet-slot-1.display}
+      - name: ${simulator.perk.pet-slot-2.name}
+        displayName: ${simulator.perk.pet-slot-2.displayName}
+        description: ${simulator.perk.pet-slot-2.description}
+        textureDisplay: ${simulator.perk.pet-slot-2.display}
+        display: ${simulator.perk.pet-slot-2.display}
+      - name: ${simulator.perk.loot-box-fast-open.name}
+        displayName: ${simulator.perk.loot-box-fast-open.displayName}
+        description: ${simulator.perk.loot-box-fast-open.description}
+        textureDisplay: ${simulator.perk.loot-box-fast-open.display}
+        display: ${simulator.perk.loot-box-fast-open.display}
+      - name: ${simulator.perk.loot-box-auto-open.name}
+        displayName: ${simulator.perk.loot-box-auto-open.displayName}
+        description: ${simulator.perk.loot-box-auto-open.description}
+        textureDisplay: ${simulator.perk.loot-box-auto-open.display}
+        display: ${simulator.perk.loot-box-auto-open.display}
+      - name: ${simulator.perk.loot-box-x5-open.name}
+        displayName: ${simulator.perk.loot-box-x5-open.displayName}
+        description: ${simulator.perk.loot-box-x5-open.description}
+        textureDisplay: ${simulator.perk.loot-box-x5-open.display}
+        display: ${simulator.perk.loot-box-x5-open.display}
