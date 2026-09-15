@@ -214,4 +214,56 @@ wada:
           cancelButtonDisabledColor: [83, 43, 50, 235]
           tagBackgroundColor: [196, 48, 62, 255]
           tagTextColor: [255, 255, 255, 255]
-        special: []
+        special:
+          - clazz: special
+            key: winter-starter-pack
+            name: Зимний старт
+            description: >-
+              §fВключает в себя:
+
+
+              §b• §f25 000 денег для быстрого старта
+
+              §b• §f10 праздничных подарков
+
+              §b• §f5 свёртков редкой упаковочной бумаги
+            bannerImage: ${simulator.storage}/new-year/donate/banners/winter_starter.png
+            tags:
+              - ${simulator.donate.tags.value}
+            rarityColor: [255, 202, 72, 255]
+            display:
+              type: bukkit-item
+              itemStack: { material: CHEST }
+            price:
+              type: dynamic
+              price:
+                donate: { '1': 149 }
+            amount:
+              type: dropDown
+              amounts: [1]
+          - clazz: special
+            key: frost-fox-companion
+            name: Морозный лис
+            description: >-
+              §fЭксклюзивный зимний компаньон:
+
+
+              §b• §fСледует за владельцем по игровому миру
+
+              §b• §fИмеет уникальный морозный облик
+
+              §b• §fУкрашает коллекцию питомцев праздничным обликом
+            bannerImage: ${simulator.storage}/new-year/donate/banners/frost_fox.png
+            tags:
+              - ${simulator.donate.tags.exclusive}
+            rarityColor: [176, 118, 255, 255]
+            display:
+              type: bukkit-item
+              itemStack: { material: SKULL_ITEM }
+            price:
+              type: dynamic
+              price:
+                donate: { '1': 349 }
+            amount:
+              type: dropDown
+              amounts: [1]
