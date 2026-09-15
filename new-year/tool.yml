@@ -89,20 +89,30 @@ newYear:
             initialValue: 1.0
             levels:
               - level: 1
-                value: 1.1
+                value: 1.25
                 cost:
                   money: 150
 
-          test:
-            displayName: Тестовое
-            description: Тестик
-            format: MULTIPLIER
-            initialValue: 1.0
+              - level: 2
+                value: 1.5
+                cost:
+                  money: 400
+
+          strength:
+            displayName: Сила
+            description: Увеличивает добычу древесины за один удар
+            format: NUMBER
+            initialValue: 1
             levels:
               - level: 1
-                value: 1.1
+                value: 2
                 cost:
-                  money: 150
+                  money: 300
+
+              - level: 2
+                value: 3
+                cost:
+                  money: 800
 
           critical-drop:
             displayName: Критическая добыча
