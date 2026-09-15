@@ -5,8 +5,7 @@ newYear:
       axe: regular-axe
 
     tools:
-      - &regular-shears
-        name: regular-shears
+      - name: regular-shears
         category: shears
         displayName: Праздничные ножницы
         description: Обычные ножницы для сбора цветов
@@ -68,8 +67,7 @@ newYear:
                   - type: rebirth
                     value: 2
 
-      - &regular-axe
-        name: regular-axe
+      - name: regular-axe
         category: axe
         displayName: Новогодний топор
         description: Топор для рубки праздничных деревьев
@@ -129,32 +127,3 @@ newYear:
                 value: 0.05
                 cost:
                   money: 600
-
-      - <<: *regular-shears
-        name: legendary-shears
-        displayName: Легендарные праздничные ножницы
-        description: Особые ножницы с эксклюзивным новогодним обликом
-        itemDisplay:
-          type: bukkit-item
-          itemStack:
-            material: SHEARS
-            nbt:
-              nye: shears_donate
-              NoEquipped: "1"
-            unbreakable: true
-
-      - <<: *regular-axe
-        name: legendary-axe
-        displayName: Легендарный новогодний топор
-        description: Особый топор с эксклюзивным новогодним обликом
-        itemDisplay:
-          type: bukkit-item
-          itemStack:
-            material: DIAMOND_AXE
-            nbt:
-              nye: axe_donate
-              NoEquipped: "1"
-              CanDestroy:
-                - minecraft:log
-                - minecraft:log2
-            unbreakable: true
