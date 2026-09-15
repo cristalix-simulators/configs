@@ -37,10 +37,10 @@ wada:
                   §c• Действует только до конца текущего сезона
                 name: НЛО
                 key: ufo
-                rarityColor: &donate-rarityColor
-                  - 158
-                  - 105
+                rarityColor: &donate-rarityColor-3
                   - 255
+                  - 145
+                  - 48
                   - 255
               - price:
                   type: dynamic
@@ -58,10 +58,10 @@ wada:
                   §c• Действует только до конца текущего сезона
                 name: Квантовая кирка
                 key: donate-pickaxe
-                rarityColor: &donate-rarityColor-3
+                rarityColor: &donate-rarityColor
+                  - 158
+                  - 105
                   - 255
-                  - 145
-                  - 48
                   - 255
               - price:
                   type: dynamic
@@ -105,7 +105,11 @@ wada:
                   §d• §fРаботает на всех шахтах
                 name: Восстановление шахты
                 key: ore-refresh-charge
-                rarityColor: *donate-rarityColor
+                rarityColor:
+                  - 120
+                  - 150
+                  - 185
+                  - 255
               - price:
                   type: dynamic
                   price:
@@ -121,7 +125,11 @@ wada:
                   §d• §fВиды получаемых минералов выбираются случайно
                 name: Ящик минералов
                 key: mineral-box
-                rarityColor: *donate-rarityColor
+                rarityColor:
+                  - 120
+                  - 150
+                  - 185
+                  - 255
               - price:
                   type: dynamic
                   price:
@@ -543,7 +551,7 @@ wada:
                   §c• Действует только до конца текущего сезона
                 name: Слот питомца I
                 key: pet-slot-1
-                rarityColor: *donate-rarityColor-2
+                rarityColor: *donate-rarityColor
               - price:
                   type: dynamic
                   price:
@@ -560,7 +568,7 @@ wada:
                   §c• Действует только до конца текущего сезона
                 name: Слот питомца II
                 key: pet-slot-2
-                rarityColor: *donate-rarityColor-2
+                rarityColor: *donate-rarityColor-3
               - price:
                   type: dynamic
                   price:
@@ -576,7 +584,7 @@ wada:
                   §d• §fСохраняет питомца при неудачной попытке пробуждения
                 name: Катализатор защиты
                 key: awakening-protection-catalyst
-                rarityColor: *donate-rarityColor-3
+                rarityColor: *donate-rarityColor-2
               - price:
                   type: dynamic
                   price:
@@ -590,7 +598,7 @@ wada:
                   §d• §fРезонит используется для пробуждения питомцев
                 name: Резонит
                 key: rezonit
-                rarityColor: *donate-rarityColor-3
+                rarityColor: *donate-rarityColor-2
               - price:
                   type: dynamic
                   price:
@@ -614,7 +622,7 @@ wada:
                 description: ${simulator.perk.loot-box-x5-open.description}
                 name: ${simulator.perk.loot-box-x5-open.displayName}
                 key: ${simulator.perk.loot-box-x5-open.name}
-                rarityColor: *donate-rarityColor-3
+                rarityColor: *donate-rarityColor
               - price:
                   type: dynamic
                   price:
@@ -625,7 +633,7 @@ wada:
                 description: ${simulator.perk.loot-box-fast-open.description}
                 name: ${simulator.perk.loot-box-fast-open.displayName}
                 key: ${simulator.perk.loot-box-fast-open.name}
-                rarityColor: *donate-rarityColor-2
+                rarityColor: *donate-rarityColor
               - price:
                   type: dynamic
                   price:
@@ -660,7 +668,7 @@ wada:
                 description: ${simulator.perk.auto-merge.description}
                 name: ${simulator.perk.auto-merge.displayName}
                 key: ${simulator.perk.auto-merge.name}
-                rarityColor: *donate-rarityColor-3
+                rarityColor: *donate-rarityColor
               - price:
                   type: dynamic
                   price:
@@ -671,7 +679,7 @@ wada:
                 description: ${simulator.perk.offline-income.description}
                 name: ${simulator.perk.offline-income.displayName}
                 key: ${simulator.perk.offline-income.name}
-                rarityColor: *donate-rarityColor
+                rarityColor: *donate-rarityColor-3
               - price:
                   type: dynamic
                   price:
@@ -691,7 +699,7 @@ wada:
                   §d• §fРасходуется после применения
                 name: ${simulator.alien.evolution-selector.displayName}
                 key: ${simulator.alien.evolution-selector.name}
-                rarityColor: *donate-rarityColor-3
+                rarityColor: *donate-rarityColor-2
               - price:
                   type: dynamic
                   price:
@@ -709,7 +717,7 @@ wada:
                   §d• §fРасходуется после применения
                 name: ${simulator.alien.evolution-cleanser.displayName}
                 key: ${simulator.alien.evolution-cleanser.name}
-                rarityColor: *donate-rarityColor-3
+                rarityColor: *donate-rarityColor-2
               - price:
                   type: dynamic
                   price:
@@ -777,7 +785,7 @@ wada:
                   §c• Действует только до конца текущего сезона
                 name: Грузовой модуль
                 key: cargo-module
-                rarityColor: *donate-rarityColor-3
+                rarityColor: *donate-rarityColor
               - price:
                   type: dynamic
                   price:
@@ -793,7 +801,7 @@ wada:
                   §d• §fВозвращает потраченные на них очки
                 name: Сброс дерева улучшений
                 key: upgrade-tree-reset
-                rarityColor: *donate-rarityColor-3
+                rarityColor: *donate-rarityColor-2
               - price:
                   type: dynamic
                   price:
