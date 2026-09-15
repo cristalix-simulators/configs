@@ -288,12 +288,31 @@ wada:
                   '1': 129
             amount: *id006
             rarityColor: *id007
+          - key: local-snowflake-booster
+            name: Локальный бустер снежинок
+            description: '§b• §fУвеличивает количество получаемых снежинок
+
+
+              §b• §fДействует только на владельца'
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: SNOW_BALL
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 129
+            amount: *id006
+            rarityColor: *id007
           - key: local-booster-pack
             name: Набор бустеров
-            description: '§fВключает четыре зимних бустера:
+            description: '§fВключает пять зимних бустеров:
 
 
-              §b• §fДеньги, добыча, скорость и подарки'
+              §b• §fДоход, добыча, скорость, подарки и снежинки'
             tags:
             - ${simulator.donate.tags.value}
             display:
@@ -373,12 +392,28 @@ wada:
                   '1': 199
             amount: *id008
             rarityColor: *id009
+          - key: global-snowflake-booster
+            name: Глобальный бустер снежинок
+            description: §b• §fУвеличивает количество получаемых снежинок для всех игроков
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: SNOW_BALL
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 199
+            amount: *id008
+            rarityColor: *id009
           - key: global-booster-pack
             name: Большой набор бустеров
             description: '§fБольшой комплект зимних усилений:
 
 
-              §b• §fДоход, добыча, скорость добычи и подарки'
+              §b• §fДоход, добыча, скорость, подарки и снежинки'
             tags:
             - ${simulator.donate.tags.exclusive}
             rarityColor:
