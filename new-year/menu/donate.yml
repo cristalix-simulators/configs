@@ -12,6 +12,68 @@ wada:
           emoji: 
           tooltip: Донат-валюта
         categories:
+        - name: Инструменты
+          items:
+          - key: legendary-axe
+            name: Легендарный топор
+            description: '§b• §fОсобый топор для рубки праздничных деревьев
+
+
+              §b• §fИспользует текстуру §eaxe_donate'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: DIAMOND_AXE
+                unbreakable: true
+                nbt:
+                  nye: axe_donate
+                  NoEquipped: '1'
+                  CanDestroy:
+                  - minecraft:log
+                  - minecraft:log2
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 349
+            amount: &id001
+              type: dropDown
+              amounts:
+              - 1
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+          - key: legendary-shears
+            name: Легендарные ножницы
+            description: '§b• §fОсобые ножницы для сбора праздничных цветов
+
+
+              §b• §fИспользуют текстуру §eshears_donate'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: SHEARS
+                unbreakable: true
+                nbt:
+                  nye: shears_donate
+                  NoEquipped: '1'
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 349
+            amount: *id001
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
         - name: Кейсы
           items:
           - key: loot-box-x5-open
@@ -19,7 +81,7 @@ wada:
             description: §b• §fПозволяет открывать по §e5§f кейсов одновременно
             tags:
             - ${simulator.donate.tags.value}
-            display: &id001
+            display: &id002
               type: bukkit-item
               itemStack:
                 material: CLAY_BALL
@@ -30,11 +92,11 @@ wada:
               price:
                 donate:
                   '1': 249
-            amount: &id002
+            amount: &id003
               type: dropDown
               amounts:
               - 1
-            rarityColor: &id003
+            rarityColor: &id004
             - 72
             - 156
             - 194
@@ -44,27 +106,27 @@ wada:
             description: §b• §fУскоряет прокрутку и получение награды из кейса
             tags:
             - ${simulator.donate.tags.new}
-            display: *id001
+            display: *id002
             price:
               type: dynamic
               price:
                 donate:
                   '1': 199
-            amount: *id002
-            rarityColor: *id003
+            amount: *id003
+            rarityColor: *id004
           - key: loot-box-auto-open
             name: Автооткрытие кейсов
             description: §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
             tags:
             - ${simulator.donate.tags.booster}
-            display: *id001
+            display: *id002
             price:
               type: dynamic
               price:
                 donate:
                   '1': 299
-            amount: *id002
-            rarityColor: *id003
+            amount: *id003
+            rarityColor: *id004
         - name: Питомцы
           items:
           - key: pet-slot-1
@@ -73,7 +135,7 @@ wada:
 
               §b• §fПозволяет одновременно использовать ещё одного питомца'
             tags: []
-            display: &id004
+            display: &id005
               type: bukkit-item
               itemStack:
                 material: MONSTER_EGG
@@ -82,22 +144,22 @@ wada:
               price:
                 donate:
                   '1': 199
-            amount: *id002
-            rarityColor: *id003
+            amount: *id003
+            rarityColor: *id004
           - key: pet-slot-2
             name: Слот питомца II
             description: '§b• §fОткрывает второй дополнительный активный слот
 
               §b• §fПозволяет одновременно использовать ещё одного питомца'
             tags: []
-            display: *id004
+            display: *id005
             price:
               type: dynamic
               price:
                 donate:
                   '1': 299
-            amount: *id002
-            rarityColor: *id003
+            amount: *id003
+            rarityColor: *id004
         - name: Бустеры
           items:
           - key: local-profit-booster
@@ -116,11 +178,11 @@ wada:
               price:
                 donate:
                   '1': 129
-            amount: &id005
+            amount: &id006
               type: dropDown
               amounts:
               - 1
-            rarityColor: &id006
+            rarityColor: &id007
             - 72
             - 156
             - 194
@@ -141,8 +203,8 @@ wada:
               price:
                 donate:
                   '1': 129
-            amount: *id005
-            rarityColor: *id006
+            amount: *id006
+            rarityColor: *id007
           - key: local-ore-respawn-booster
             name: Локальный бустер скорости добычи
             description: '§b• §fУвеличивает скорость добычи ресурсов
@@ -159,8 +221,8 @@ wada:
               price:
                 donate:
                   '1': 129
-            amount: *id005
-            rarityColor: *id006
+            amount: *id006
+            rarityColor: *id007
           - key: local-luck-booster
             name: Локальный бустер подарков
             description: '§b• §fУвеличивает количество получаемых подарков
@@ -177,8 +239,8 @@ wada:
               price:
                 donate:
                   '1': 129
-            amount: *id005
-            rarityColor: *id006
+            amount: *id006
+            rarityColor: *id007
           - key: local-booster-pack
             name: Набор бустеров
             description: '§fВключает четыре зимних бустера:
@@ -195,26 +257,8 @@ wada:
               price:
                 donate:
                   '1': 399
-            amount: *id005
-            rarityColor: *id006
-          - key: global-booster-pack
-            name: Большой набор бустеров
-            description: '§fБольшой комплект зимних усилений:
-
-
-              §b• §fДеньги, добыча, скорость и подарки'
-            tags:
-            - ${simulator.donate.tags.exclusive}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': 699
-            amount: *id005
-            rarityColor: *id006
+            amount: *id006
+            rarityColor: *id007
           - key: global-profit-booster
             name: Глобальный бустер дохода
             description: §b• §fУвеличивает получаемый доход для всех игроков
@@ -228,11 +272,11 @@ wada:
               price:
                 donate:
                   '1': 199
-            amount: &id007
+            amount: &id008
               type: dropDown
               amounts:
               - 1
-            rarityColor: &id008
+            rarityColor: &id009
             - 72
             - 156
             - 194
@@ -250,8 +294,8 @@ wada:
               price:
                 donate:
                   '1': 199
-            amount: *id007
-            rarityColor: *id008
+            amount: *id008
+            rarityColor: *id009
           - key: global-ore-respawn-booster
             name: Глобальный бустер скорости добычи
             description: §b• §fУвеличивает скорость добычи ресурсов для всех игроков
@@ -265,8 +309,8 @@ wada:
               price:
                 donate:
                   '1': 199
-            amount: *id007
-            rarityColor: *id008
+            amount: *id008
+            rarityColor: *id009
           - key: global-luck-booster
             name: Глобальный бустер подарков
             description: §b• §fУвеличивает количество получаемых подарков для всех игроков
@@ -280,8 +324,8 @@ wada:
               price:
                 donate:
                   '1': 199
-            amount: *id007
-            rarityColor: *id008
+            amount: *id008
+            rarityColor: *id009
         - name: Мастерская
           items:
           - key: best-pet-sorter
@@ -298,8 +342,8 @@ wada:
               price:
                 donate:
                   '1': 349
-            amount: *id005
-            rarityColor: *id006
+            amount: *id006
+            rarityColor: *id007
           - key: offline-income
             name: Доход мастерской
             description: §b• §fМастерская продолжает приносить доход, пока вы не на сервере
@@ -314,8 +358,8 @@ wada:
               price:
                 donate:
                   '1': 499
-            amount: *id005
-            rarityColor: *id006
+            amount: *id006
+            rarityColor: *id007
           - key: auto-grower
             name: Бригада эльфов
             description: §b• §fЭльфы автоматически выполняют рутинную работу в мастерской
@@ -330,8 +374,8 @@ wada:
               price:
                 donate:
                   '1': 599
-            amount: *id005
-            rarityColor: *id006
+            amount: *id006
+            rarityColor: *id007
           - key: cargo-module
             name: Бездонный мешок
             description: '§b• §fДобавляет дополнительные слоты в мешок подарков
@@ -349,8 +393,8 @@ wada:
               price:
                 donate:
                   '1': 299
-            amount: *id005
-            rarityColor: *id006
+            amount: *id006
+            rarityColor: *id007
           - key: auto-gift-delivery
             name: Почта Деда Мороза
             description: '§b• §fАвтоматически отправляет собранные подарки в центральный мешок
@@ -368,11 +412,11 @@ wada:
               price:
                 donate:
                   '1': 399
-            amount: &id009
+            amount: &id010
               type: dropDown
               amounts:
               - 1
-            rarityColor: &id010
+            rarityColor: &id011
             - 72
             - 156
             - 194
@@ -394,8 +438,8 @@ wada:
               price:
                 donate:
                   '1': 499
-            amount: *id009
-            rarityColor: *id010
+            amount: *id010
+            rarityColor: *id011
         - name: Деньги
           items:
           - key: money-bag-small
@@ -415,8 +459,8 @@ wada:
               price:
                 donate:
                   '1': 59
-            amount: *id009
-            rarityColor: *id010
+            amount: *id010
+            rarityColor: *id011
           - key: money-bag-medium
             name: Средний мешок
             description: '§b• §fСодержит среднюю сумму денег
@@ -434,8 +478,8 @@ wada:
               price:
                 donate:
                   '1': 129
-            amount: *id009
-            rarityColor: *id010
+            amount: *id010
+            rarityColor: *id011
           - key: money-bag-large
             name: Большой мешок
             description: '§b• §fСодержит большую сумму денег
@@ -453,36 +497,10 @@ wada:
               price:
                 donate:
                   '1': 249
-            amount: *id009
-            rarityColor: *id010
+            amount: *id010
+            rarityColor: *id011
         - name: Наборы
-          items:
-          - key: legendary-tool-pack
-            name: Набор легендарных инструментов
-            description: '§fВключает все легендарные инструменты:
-
-
-              §b• §fЛегендарный новогодний топор
-
-
-              §b• §fЛегендарные праздничные ножницы'
-            tags:
-            - ${simulator.donate.tags.value}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: CHEST
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': 599
-            amount: *id007
-            rarityColor:
-            - 210
-            - 154
-            - 55
-            - 255
+          items: []
         banners:
         - tags:
           - ${simulator.donate.tags.value}
@@ -781,66 +799,101 @@ wada:
           - 255
         special:
         - clazz: special
-          price:
-            type: dynamic
-            price:
-              donate:
-                '1': 349
-          display:
-            type: bukkit-item
-            itemStack:
-              material: DIAMOND_AXE
-              unbreakable: true
-              nbt:
-                nye: axe_donate
-                NoEquipped: '1'
-                CanDestroy:
-                - minecraft:log
-                - minecraft:log2
-          amount: &id011
-            type: dropDown
-            amounts:
-            - 1
-          description: '§b• §fОсобый топор для рубки праздничных деревьев
+          key: legendary-tool-pack
+          name: Набор легендарных инструментов
+          description: '§fВключает все легендарные инструменты:
 
 
-            §b• §fИспользует эксклюзивный новогодний облик'
-          name: Легендарный топор
-          key: legendary-axe
+            §b• §fЛегендарный новогодний топор
+
+
+            §b• §fЛегендарные праздничные ножницы'
           bannerImage: ${simulator.storage}/new-year/donate/banners/winter_starter.png
+          tags:
+          - ${simulator.donate.tags.value}
           rarityColor:
           - 210
           - 154
           - 55
           - 255
-          tags:
-          - ${simulator.donate.tags.exclusive}
-        - clazz: special
+          display:
+            type: bukkit-item
+            itemStack:
+              material: CHEST
           price:
             type: dynamic
             price:
               donate:
-                '1': 349
-          display:
-            type: bukkit-item
-            itemStack:
-              material: SHEARS
-              unbreakable: true
-              nbt:
-                nye: shears_donate
-                NoEquipped: '1'
-          amount: *id011
-          description: '§b• §fОсобые ножницы для сбора праздничных цветов
+                '1': 599
+          amount: *id001
+        - clazz: special
+          key: global-booster-pack
+          name: Большой набор бустеров
+          description: '§fБольшой комплект зимних усилений:
 
 
-            §b• §fИспользуют эксклюзивный новогодний облик'
-          name: Легендарные ножницы
-          key: legendary-shears
+            §b• §fДоход, добыча, скорость добычи и подарки'
           bannerImage: ${simulator.storage}/new-year/donate/banners/magic_snow_globe.png
+          tags:
+          - ${simulator.donate.tags.exclusive}
           rarityColor:
           - 72
           - 156
           - 194
           - 255
+          display:
+            type: texture
+            path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
+          price:
+            type: dynamic
+            price:
+              donate:
+                '1': 699
+          amount: *id001
+        - clazz: special
+          key: starter-pack
+          name: Стартовый набор
+          description: §b• §fСодержимое набора будет добавлено позже
+          bannerImage: ${simulator.storage}/new-year/donate/banners/frost_fox.png
+          tags:
+          - ${simulator.donate.tags.value}
+          rarityColor:
+          - 72
+          - 156
+          - 194
+          - 255
+          display:
+            type: bukkit-item
+            itemStack:
+              material: CHEST
+          price:
+            type: dynamic
+            price:
+              donate:
+                '1': 399
+          amount: &id012
+            type: dropDown
+            amounts:
+            - 1
+        - clazz: special
+          key: advanced-pack
+          name: Продвинутый набор
+          description: §b• §fСодержимое набора будет добавлено позже
+          bannerImage: ${simulator.storage}/new-year/donate/banners/winter_starter.png
           tags:
           - ${simulator.donate.tags.exclusive}
+          rarityColor:
+          - 210
+          - 154
+          - 55
+          - 255
+          display:
+            type: bukkit-item
+            itemStack:
+              material: ENDER_CHEST
+          price:
+            type: dynamic
+            price:
+              donate:
+                '1': 799
+          amount: *id012
