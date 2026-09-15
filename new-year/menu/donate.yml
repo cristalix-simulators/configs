@@ -25,7 +25,8 @@ wada:
 
 
                   §c• §fТестовый товар: состав наград может измениться
-                tags: [§eВыгодно]
+                tags:
+                  - ${simulator.donate.tags.value}
                 display:
                   type: bukkit-item
                   itemStack: { material: CHEST }
@@ -50,7 +51,8 @@ wada:
 
 
                   §c• §fТестовый товар: характеристики могут измениться
-                tags: [§bНовинка]
+                tags:
+                  - ${simulator.donate.tags.new}
                 display:
                   type: bukkit-item
                   itemStack: { material: DIAMOND_AXE }
@@ -73,7 +75,8 @@ wada:
 
 
                   §c• §fТестовый товар: активация будет добавлена позже
-                tags: [§dБустер]
+                tags:
+                  - ${simulator.donate.tags.booster}
                 display:
                   type: bukkit-item
                   itemStack: { material: NETHER_STAR }
@@ -96,7 +99,8 @@ wada:
 
 
                   §c• §fТестовый товар: таблица наград может измениться
-                tags: [§cПраздничное]
+                tags:
+                  - ${simulator.donate.tags.holiday}
                 display:
                   type: bukkit-item
                   itemStack: { material: ENDER_CHEST }
@@ -119,7 +123,8 @@ wada:
 
 
                   §c• §fТестовый товар: игровой бонус может измениться
-                tags: [§6Эксклюзив]
+                tags:
+                  - ${simulator.donate.tags.exclusive}
                 display:
                   type: bukkit-item
                   itemStack: { material: SKULL_ITEM }
@@ -130,21 +135,24 @@ wada:
                 amount: *single-amount
                 rarityColor: [176, 118, 255, 255]
         banners:
-          - tags: [§eВыгодно]
+          - tags:
+              - ${simulator.donate.tags.value}
             image: ${simulator.storage}/new-year/donate/banners/winter_starter.png
             type: Набор
             title: Зимний старт
             description: Деньги, подарки и редкие праздничные ресурсы
             clickAction: OPEN_CATEGORY
             clickValue: 0
-          - tags: [§dБустер]
+          - tags:
+              - ${simulator.donate.tags.booster}
             image: ${simulator.storage}/new-year/donate/banners/magic_snow_globe.png
             type: Усиление
             title: Волшебный снежный шар
             description: Больше прибыли на зимних локациях
             clickAction: OPEN_CATEGORY
             clickValue: 2
-          - tags: [§6Эксклюзив]
+          - tags:
+              - ${simulator.donate.tags.exclusive}
             image: ${simulator.storage}/new-year/donate/banners/frost_fox.png
             type: Питомец
             title: Морозный лис
