@@ -37,7 +37,7 @@ wada:
                 amount: &single-amount
                   type: dropDown
                   amounts: [1]
-                rarityColor: [255, 202, 72, 255]
+                rarityColor: &winter-rarity [72, 156, 194, 255]
           - name: Инструменты
             items:
               - key: festive-tool-kit
@@ -61,7 +61,7 @@ wada:
                   price:
                     donate: { '1': 249 }
                 amount: *single-amount
-                rarityColor: [87, 196, 255, 255]
+                rarityColor: *winter-rarity
           - name: Бустеры
             items:
               - key: magic-snow-globe
@@ -85,7 +85,7 @@ wada:
                   price:
                     donate: { '1': 199 }
                 amount: *single-amount
-                rarityColor: [105, 225, 255, 255]
+                rarityColor: *winter-rarity
           - name: Подарки
             items:
               - key: santa-gift-sack
@@ -109,7 +109,7 @@ wada:
                   price:
                     donate: { '1': 99 }
                 amount: *single-amount
-                rarityColor: [255, 91, 91, 255]
+                rarityColor: *winter-rarity
           - name: Питомцы
             items:
               - key: frost-fox-companion
@@ -133,7 +133,7 @@ wada:
                   price:
                     donate: { '1': 349 }
                 amount: *single-amount
-                rarityColor: [176, 118, 255, 255]
+                rarityColor: *winter-rarity
         banners:
           - tags:
               - ${simulator.donate.tags.value}
@@ -164,20 +164,20 @@ wada:
           menuScrollBarColor: [6, 20, 42, 180]
           categoryScrollColor: [10, 31, 58, 180]
           categoryScrollOutlineColor: [114, 211, 255, 80]
-          categoryButtonDefaultColor: [14, 48, 78, 245]
-          categoryButtonHoverColor: [29, 104, 126, 255]
-          categoryButtonActiveColor: [34, 143, 136, 255]
-          categoryButtonDisabledColor: [61, 87, 105, 235]
+          categoryButtonDefaultColor: [13, 42, 70, 245]
+          categoryButtonHoverColor: [30, 91, 126, 255]
+          categoryButtonActiveColor: [45, 119, 158, 255]
+          categoryButtonDisabledColor: [48, 72, 91, 235]
           bannerTextBackgroundColor: [4, 15, 34, 205]
           bannerOutlineColor: [255, 211, 94, 90]
-          bannerButtonDefaultColor: [29, 139, 125, 255]
-          bannerButtonHoverColor: [56, 188, 158, 255]
-          bannerButtonActiveColor: [18, 107, 101, 255]
-          bannerButtonDisabledColor: [42, 72, 80, 235]
-          itemBackgroundColor: [7, 24, 48, 235]
-          itemOutlineColor: [88, 180, 216, 110]
-          itemHoverBackgroundColor: [13, 48, 76, 245]
-          itemHoverOutlineColor: [255, 215, 110, 185]
+          bannerButtonDefaultColor: [40, 105, 143, 255]
+          bannerButtonHoverColor: [65, 145, 182, 255]
+          bannerButtonActiveColor: [28, 78, 112, 255]
+          bannerButtonDisabledColor: [42, 65, 80, 235]
+          itemBackgroundColor: [7, 24, 48, 242]
+          itemOutlineColor: [66, 139, 176, 125]
+          itemHoverBackgroundColor: [12, 43, 70, 248]
+          itemHoverOutlineColor: [114, 203, 235, 210]
           modalBackgroundColor: [5, 20, 42, 242]
           modalDividerColor: [77, 191, 205, 255]
           modalScrollHandleColor: [103, 205, 255, 220]
@@ -188,10 +188,10 @@ wada:
           amountButtonHoverColor: [35, 126, 139, 255]
           amountFailBaseColor: [20, 70, 91, 255]
           amountFailColor: [238, 76, 83, 255]
-          buyButtonDefaultColor: [27, 151, 119, 255]
-          buyButtonHoverColor: [63, 205, 153, 255]
-          buyButtonActiveColor: [17, 111, 94, 255]
-          buyButtonDisabledColor: [42, 79, 82, 235]
+          buyButtonDefaultColor: [42, 119, 158, 255]
+          buyButtonHoverColor: [81, 168, 202, 255]
+          buyButtonActiveColor: [29, 85, 122, 255]
+          buyButtonDisabledColor: [42, 67, 82, 235]
           topUpButtonDefaultColor: [196, 48, 62, 255]
           topUpButtonHoverColor: [235, 76, 82, 255]
           topUpButtonActiveColor: [151, 32, 45, 255]
@@ -200,19 +200,19 @@ wada:
           unavailableButtonHoverColor: [230, 78, 84, 255]
           unavailableButtonActiveColor: [132, 31, 42, 255]
           unavailableButtonDisabledColor: [78, 36, 42, 255]
-          giftButtonDefaultColor: [205, 52, 67, 255]
-          giftButtonHoverColor: [243, 85, 89, 255]
-          giftButtonActiveColor: [154, 35, 49, 255]
-          giftButtonDisabledColor: [82, 42, 49, 235]
-          confirmButtonDefaultColor: [27, 151, 119, 255]
-          confirmButtonHoverColor: [63, 205, 153, 255]
-          confirmButtonActiveColor: [17, 111, 94, 255]
-          confirmButtonDisabledColor: [42, 79, 82, 235]
+          giftButtonDefaultColor: [184, 128, 40, 255]
+          giftButtonHoverColor: [225, 169, 67, 255]
+          giftButtonActiveColor: [137, 91, 25, 255]
+          giftButtonDisabledColor: [83, 65, 40, 235]
+          confirmButtonDefaultColor: [42, 119, 158, 255]
+          confirmButtonHoverColor: [81, 168, 202, 255]
+          confirmButtonActiveColor: [29, 85, 122, 255]
+          confirmButtonDisabledColor: [42, 67, 82, 235]
           cancelButtonDefaultColor: [196, 48, 62, 255]
           cancelButtonHoverColor: [235, 76, 82, 255]
           cancelButtonActiveColor: [151, 32, 45, 255]
           cancelButtonDisabledColor: [83, 43, 50, 235]
-          tagBackgroundColor: [196, 48, 62, 255]
+          tagBackgroundColor: [184, 128, 40, 255]
           tagTextColor: [255, 255, 255, 255]
         special:
           - clazz: special
@@ -230,7 +230,7 @@ wada:
             bannerImage: ${simulator.storage}/new-year/donate/banners/winter_starter.png
             tags:
               - ${simulator.donate.tags.value}
-            rarityColor: [255, 202, 72, 255]
+            rarityColor: [210, 154, 55, 255]
             display:
               type: bukkit-item
               itemStack: { material: CHEST }
@@ -256,7 +256,7 @@ wada:
             bannerImage: ${simulator.storage}/new-year/donate/banners/frost_fox.png
             tags:
               - ${simulator.donate.tags.exclusive}
-            rarityColor: [176, 118, 255, 255]
+            rarityColor: [72, 156, 194, 255]
             display:
               type: bukkit-item
               itemStack: { material: SKULL_ITEM }
