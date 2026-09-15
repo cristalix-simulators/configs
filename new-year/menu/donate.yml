@@ -3,38 +3,207 @@ wada:
     donateMenu:
       settings:
         title: Новогодний магазин
+        backgroundImage: simulator:textures/donate/donate_theme.png
         allItemsCategory: true
         promoCode: false
         discount: 0
-
         currencies:
           - key: donate
             emoji: 
             tooltip: Донат-валюта
-
         categories:
-          - name: Разное
+          - name: Наборы
             items:
-              - key: dev-placeholder
-                name: Тестовый товар
-                description: §7Донаты пока находятся в разработке
-                tags: []
+              - key: winter-starter-pack
+                name: Зимний старт
+                description: >-
+                  §b• §fДаёт §e25 000§f денег для быстрого старта
 
+                  §b• §fСодержит §e10§f праздничных подарков
+
+                  §b• §fВключает §e5§f свёртков редкой упаковочной бумаги
+
+
+                  §c• §fТестовый товар: состав наград может измениться
+                tags: [§eВыгодно]
                 display:
                   type: bukkit-item
-                  itemStack:
-                    material: CHEST
-
+                  itemStack: { material: CHEST }
                 price:
                   type: dynamic
                   price:
-                    donate:
-                      '1': 1
-
-                amount:
+                    donate: { '1': 149 }
+                amount: &single-amount
                   type: dropDown
-                  amounts:
-                    - 1
+                  amounts: [1]
+                rarityColor: [255, 202, 72, 255]
+          - name: Инструменты
+            items:
+              - key: festive-tool-kit
+                name: Мастерская эльфа
+                description: >-
+                  §b• §fОткрывает праздничные версии §eтопора§f и §eножниц
 
-        banners: []
+                  §b• §fИнструменты выделяются зимним оформлением
+
+                  §b• §fПодходит для быстрой добычи дерева и цветов
+
+
+                  §c• §fТестовый товар: характеристики могут измениться
+                tags: [§bНовинка]
+                display:
+                  type: bukkit-item
+                  itemStack: { material: DIAMOND_AXE }
+                price:
+                  type: dynamic
+                  price:
+                    donate: { '1': 249 }
+                amount: *single-amount
+                rarityColor: [87, 196, 255, 255]
+          - name: Бустеры
+            items:
+              - key: magic-snow-globe
+                name: Волшебный снежный шар
+                description: >-
+                  §b• §fУвеличивает вашу прибыль в §e1,5 раза§f
+
+                  §b• §fДействует в течение §e30 минут§f
+
+                  §b• §fБонус применяется только к вашей добыче
+
+
+                  §c• §fТестовый товар: активация будет добавлена позже
+                tags: [§dБустер]
+                display:
+                  type: bukkit-item
+                  itemStack: { material: NETHER_STAR }
+                price:
+                  type: dynamic
+                  price:
+                    donate: { '1': 199 }
+                amount: *single-amount
+                rarityColor: [105, 225, 255, 255]
+          - name: Подарки
+            items:
+              - key: santa-gift-sack
+                name: Мешок Деда Мороза
+                description: >-
+                  §b• §fСодержит случайный набор праздничных ресурсов
+
+                  §b• §fМожет принести деньги, упаковочную бумагу и подарки
+
+                  §b• §fСодержимое определяется при открытии
+
+
+                  §c• §fТестовый товар: таблица наград может измениться
+                tags: [§cПраздничное]
+                display:
+                  type: bukkit-item
+                  itemStack: { material: ENDER_CHEST }
+                price:
+                  type: dynamic
+                  price:
+                    donate: { '1': 99 }
+                amount: *single-amount
+                rarityColor: [255, 91, 91, 255]
+          - name: Питомцы
+            items:
+              - key: frost-fox-companion
+                name: Морозный лис
+                description: >-
+                  §b• §fДобавляет эксклюзивного зимнего питомца в коллекцию
+
+                  §b• §fСледует за владельцем и сопровождает его в мире
+
+                  §b• §fИмеет уникальный морозный облик
+
+
+                  §c• §fТестовый товар: игровой бонус может измениться
+                tags: [§6Эксклюзив]
+                display:
+                  type: bukkit-item
+                  itemStack: { material: SKULL_ITEM }
+                price:
+                  type: dynamic
+                  price:
+                    donate: { '1': 349 }
+                amount: *single-amount
+                rarityColor: [176, 118, 255, 255]
+        banners:
+          - tags: [§eВыгодно]
+            image: ${simulator.storage}/new-year/donate/banners/winter_starter.png
+            type: Набор
+            title: Зимний старт
+            description: Деньги, подарки и редкие праздничные ресурсы
+            clickAction: OPEN_CATEGORY
+            clickValue: 0
+          - tags: [§dБустер]
+            image: ${simulator.storage}/new-year/donate/banners/magic_snow_globe.png
+            type: Усиление
+            title: Волшебный снежный шар
+            description: Больше прибыли на зимних локациях
+            clickAction: OPEN_CATEGORY
+            clickValue: 2
+          - tags: [§6Эксклюзив]
+            image: ${simulator.storage}/new-year/donate/banners/frost_fox.png
+            type: Питомец
+            title: Морозный лис
+            description: Праздничный компаньон из снежной сказки
+            clickAction: OPEN_CATEGORY
+            clickValue: 4
+        palette:
+          menuScrollHandleColor: [103, 205, 255, 220]
+          menuScrollBarColor: [6, 20, 42, 180]
+          categoryScrollColor: [10, 31, 58, 180]
+          categoryScrollOutlineColor: [114, 211, 255, 80]
+          categoryButtonDefaultColor: [14, 48, 78, 245]
+          categoryButtonHoverColor: [29, 104, 126, 255]
+          categoryButtonActiveColor: [34, 143, 136, 255]
+          categoryButtonDisabledColor: [61, 87, 105, 235]
+          bannerTextBackgroundColor: [4, 15, 34, 205]
+          bannerOutlineColor: [255, 211, 94, 90]
+          bannerButtonDefaultColor: [29, 139, 125, 255]
+          bannerButtonHoverColor: [56, 188, 158, 255]
+          bannerButtonActiveColor: [18, 107, 101, 255]
+          bannerButtonDisabledColor: [42, 72, 80, 235]
+          itemBackgroundColor: [7, 24, 48, 235]
+          itemOutlineColor: [88, 180, 216, 110]
+          itemHoverBackgroundColor: [13, 48, 76, 245]
+          itemHoverOutlineColor: [255, 215, 110, 185]
+          modalBackgroundColor: [5, 20, 42, 242]
+          modalDividerColor: [77, 191, 205, 255]
+          modalScrollHandleColor: [103, 205, 255, 220]
+          modalScrollBarColor: [6, 20, 42, 180]
+          dropdownColor: [9, 36, 63, 255]
+          contentItemBackgroundColor: [8, 29, 55, 235]
+          amountButtonDefaultColor: [20, 70, 91, 255]
+          amountButtonHoverColor: [35, 126, 139, 255]
+          amountFailBaseColor: [20, 70, 91, 255]
+          amountFailColor: [238, 76, 83, 255]
+          buyButtonDefaultColor: [27, 151, 119, 255]
+          buyButtonHoverColor: [63, 205, 153, 255]
+          buyButtonActiveColor: [17, 111, 94, 255]
+          buyButtonDisabledColor: [42, 79, 82, 235]
+          topUpButtonDefaultColor: [196, 48, 62, 255]
+          topUpButtonHoverColor: [235, 76, 82, 255]
+          topUpButtonActiveColor: [151, 32, 45, 255]
+          topUpButtonDisabledColor: [83, 43, 50, 235]
+          unavailableButtonDefaultColor: [182, 48, 59, 255]
+          unavailableButtonHoverColor: [230, 78, 84, 255]
+          unavailableButtonActiveColor: [132, 31, 42, 255]
+          unavailableButtonDisabledColor: [78, 36, 42, 255]
+          giftButtonDefaultColor: [205, 52, 67, 255]
+          giftButtonHoverColor: [243, 85, 89, 255]
+          giftButtonActiveColor: [154, 35, 49, 255]
+          giftButtonDisabledColor: [82, 42, 49, 235]
+          confirmButtonDefaultColor: [27, 151, 119, 255]
+          confirmButtonHoverColor: [63, 205, 153, 255]
+          confirmButtonActiveColor: [17, 111, 94, 255]
+          confirmButtonDisabledColor: [42, 79, 82, 235]
+          cancelButtonDefaultColor: [196, 48, 62, 255]
+          cancelButtonHoverColor: [235, 76, 82, 255]
+          cancelButtonActiveColor: [151, 32, 45, 255]
+          cancelButtonDisabledColor: [83, 43, 50, 235]
+          tagBackgroundColor: [196, 48, 62, 255]
+          tagTextColor: [255, 255, 255, 255]
         special: []
