@@ -12,66 +12,6 @@ wada:
           emoji: 
           tooltip: Донат-валюта
         categories:
-        - name: Инструменты
-          items:
-          - key: legendary-shears
-            name: Легендарные ножницы
-            description: '§b• §fОсобые ножницы для сбора праздничных цветов
-
-              §b• §fИспользуют эксклюзивный новогодний облик'
-            tags:
-            - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: SHEARS
-                unbreakable: true
-                nbt:
-                  nye: shears_donate
-                  NoEquipped: '1'
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': 349
-            amount: &id001
-              type: dropDown
-              amounts:
-              - 1
-            rarityColor:
-            - 210
-            - 154
-            - 55
-            - 255
-          - key: legendary-axe
-            name: Легендарный топор
-            description: '§b• §fОсобый топор для рубки праздничных деревьев
-
-              §b• §fИспользует эксклюзивный новогодний облик'
-            tags:
-            - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: DIAMOND_AXE
-                unbreakable: true
-                nbt:
-                  nye: axe_donate
-                  NoEquipped: '1'
-                  CanDestroy:
-                  - minecraft:log
-                  - minecraft:log2
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': 349
-            amount: *id001
-            rarityColor:
-            - 210
-            - 154
-            - 55
-            - 255
         - name: Кейсы
           items:
           - key: loot-box-x5-open
@@ -79,7 +19,7 @@ wada:
             description: §b• §fПозволяет открывать по §e5§f кейсов одновременно
             tags:
             - ${simulator.donate.tags.value}
-            display: &id002
+            display: &id001
               type: bukkit-item
               itemStack:
                 material: CLAY_BALL
@@ -90,7 +30,10 @@ wada:
               price:
                 donate:
                   '1': 249
-            amount: *id001
+            amount: &id002
+              type: dropDown
+              amounts:
+              - 1
             rarityColor: &id003
             - 72
             - 156
@@ -101,26 +44,26 @@ wada:
             description: §b• §fУскоряет прокрутку и получение награды из кейса
             tags:
             - ${simulator.donate.tags.new}
-            display: *id002
+            display: *id001
             price:
               type: dynamic
               price:
                 donate:
                   '1': 199
-            amount: *id001
+            amount: *id002
             rarityColor: *id003
           - key: loot-box-auto-open
             name: Автооткрытие кейсов
             description: §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
             tags:
             - ${simulator.donate.tags.booster}
-            display: *id002
+            display: *id001
             price:
               type: dynamic
               price:
                 donate:
                   '1': 299
-            amount: *id001
+            amount: *id002
             rarityColor: *id003
         - name: Питомцы
           items:
@@ -139,7 +82,7 @@ wada:
               price:
                 donate:
                   '1': 199
-            amount: *id001
+            amount: *id002
             rarityColor: *id003
           - key: pet-slot-2
             name: Слот питомца II
@@ -153,9 +96,329 @@ wada:
               price:
                 donate:
                   '1': 299
-            amount: *id001
+            amount: *id002
             rarityColor: *id003
-        banners: []
+        - name: Бустеры
+          items:
+          - key: local-profit-booster
+            name: Монетный вихрь
+            description: '§b• §fУвеличивает количество получаемых денег
+
+
+              §b• §fДействует только на владельца'
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: GOLD_INGOT
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 129
+            amount: &id005
+              type: dropDown
+              amounts:
+              - 1
+            rarityColor: &id006
+            - 72
+            - 156
+            - 194
+            - 255
+          - key: local-production-booster
+            name: Двойная добыча
+            description: '§b• §fУвеличивает количество добываемых ресурсов
+
+
+              §b• §fДействует только на владельца'
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: DIAMOND_PICKAXE
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 129
+            amount: *id005
+            rarityColor: *id006
+          - key: local-ore-respawn-booster
+            name: Морозная спешка
+            description: '§b• §fУвеличивает скорость добычи ресурсов
+
+
+              §b• §fДействует только на владельца'
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: WATCH
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 129
+            amount: *id005
+            rarityColor: *id006
+          - key: local-luck-booster
+            name: Щедрость Деда Мороза
+            description: '§b• §fУвеличивает количество получаемых подарков
+
+
+              §b• §fДействует только на владельца'
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: NETHER_STAR
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 129
+            amount: *id005
+            rarityColor: *id006
+          - key: local-booster-pack
+            name: Набор помощника эльфа
+            description: '§fВключает четыре зимних бустера:
+
+
+              §b• §fДеньги, добыча, скорость и подарки'
+            tags:
+            - ${simulator.donate.tags.value}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: CHEST
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 399
+            amount: *id005
+            rarityColor: *id006
+          - key: global-booster-pack
+            name: Большой зимний набор
+            description: '§fБольшой комплект зимних усилений:
+
+
+              §b• §fДеньги, добыча, скорость и подарки'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: ENDER_CHEST
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 699
+            amount: *id005
+            rarityColor: *id006
+        - name: Мастерская
+          items:
+          - key: best-pet-sorter
+            name: Снежный сортировщик
+            description: §b• §fАвтоматически выбирает лучших доступных питомцев
+            tags:
+            - ${simulator.donate.tags.automation}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: COMPASS
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 349
+            amount: *id005
+            rarityColor: *id006
+          - key: offline-income
+            name: Доход мастерской
+            description: §b• §fМастерская продолжает приносить доход, пока вы не на сервере
+            tags:
+            - ${simulator.donate.tags.offline}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: WATCH
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 499
+            amount: *id005
+            rarityColor: *id006
+          - key: auto-grower
+            name: Бригада эльфов
+            description: §b• §fЭльфы автоматически выполняют рутинную работу в мастерской
+            tags:
+            - ${simulator.donate.tags.automation}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: SAPLING
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 599
+            amount: *id005
+            rarityColor: *id006
+          - key: cargo-module
+            name: Бездонный мешок
+            description: '§b• §fДобавляет дополнительные слоты в мешок подарков
+
+
+              §b• §fПозволяет хранить больше праздничной добычи'
+            tags:
+            - ${simulator.donate.tags.new}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: HOPPER
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 299
+            amount: *id005
+            rarityColor: *id006
+          - key: auto-gift-delivery
+            name: Почта Деда Мороза
+            description: '§b• §fАвтоматически отправляет собранные подарки в центральный мешок
+
+
+              §b• §fНе требует переносить подарки вручную'
+            tags:
+            - ${simulator.donate.tags.automation}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: HOPPER
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 399
+            amount: &id007
+              type: dropDown
+              amounts:
+              - 1
+            rarityColor: &id008
+            - 72
+            - 156
+            - 194
+            - 255
+          - key: auto-event-gift-collection
+            name: Ивентовый сборщик
+            description: '§b• §fАвтоматически собирает подарки новогодних событий
+
+
+              §b• §fПомогает не пропускать праздничные награды'
+            tags:
+            - ${simulator.donate.tags.automation}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: CHEST
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 499
+            amount: *id007
+            rarityColor: *id008
+        - name: Деньги
+          items:
+          - key: money-bag-small
+            name: Маленький мешочек
+            description: '§b• §fСодержит небольшую сумму денег
+
+
+              §b• §fСумма зависит от текущего игрового прогресса'
+            tags:
+            - ${simulator.donate.tags.new}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: GOLD_NUGGET
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 59
+            amount: *id007
+            rarityColor: *id008
+          - key: money-bag-medium
+            name: Средний мешок
+            description: '§b• §fСодержит среднюю сумму денег
+
+
+              §b• §fСумма зависит от текущего игрового прогресса'
+            tags:
+            - ${simulator.donate.tags.value}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: GOLD_INGOT
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 129
+            amount: *id007
+            rarityColor: *id008
+          - key: money-bag-large
+            name: Большой мешок
+            description: '§b• §fСодержит большую сумму денег
+
+
+              §b• §fСумма зависит от текущего игрового прогресса'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: GOLD_BLOCK
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 249
+            amount: *id007
+            rarityColor: *id008
+        banners:
+        - tags:
+          - ${simulator.donate.tags.value}
+          image: ${simulator.storage}/new-year/donate/banners/winter_starter.png
+          type: Кейсы
+          title: Быстрое открытие
+          description: Открывайте новогодние кейсы быстрее и удобнее
+          clickAction: OPEN_CATEGORY
+          clickValue: 0
+        - tags:
+          - ${simulator.donate.tags.exclusive}
+          image: ${simulator.storage}/new-year/donate/banners/frost_fox.png
+          type: Питомцы
+          title: Дополнительные слоты
+          description: Берите с собой больше праздничных питомцев
+          clickAction: OPEN_CATEGORY
+          clickValue: 1
+        - tags:
+          - ${simulator.donate.tags.new}
+          image: ${simulator.storage}/new-year/donate/banners/magic_snow_globe.png
+          type: Кейсы
+          title: Открытие сразу пяти кейсов
+          description: Получайте пять наград за одно открытие
+          clickAction: OPEN_CATEGORY
+          clickValue: 0
         palette:
           menuScrollHandleColor:
           - 103
@@ -427,4 +690,68 @@ wada:
           - 255
           - 255
           - 255
-        special: []
+        special:
+        - clazz: special
+          price:
+            type: dynamic
+            price:
+              donate:
+                '1': 349
+          display:
+            type: bukkit-item
+            itemStack:
+              material: DIAMOND_AXE
+              unbreakable: true
+              nbt:
+                nye: axe_donate
+                NoEquipped: '1'
+                CanDestroy:
+                - minecraft:log
+                - minecraft:log2
+          amount: &id009
+            type: dropDown
+            amounts:
+            - 1
+          description: '§b• §fОсобый топор для рубки праздничных деревьев
+
+
+            §b• §fИспользует эксклюзивный новогодний облик'
+          name: Легендарный топор
+          key: legendary-axe
+          bannerImage: ${simulator.storage}/new-year/donate/banners/winter_starter.png
+          rarityColor:
+          - 210
+          - 154
+          - 55
+          - 255
+          tags:
+          - ${simulator.donate.tags.exclusive}
+        - clazz: special
+          price:
+            type: dynamic
+            price:
+              donate:
+                '1': 349
+          display:
+            type: bukkit-item
+            itemStack:
+              material: SHEARS
+              unbreakable: true
+              nbt:
+                nye: shears_donate
+                NoEquipped: '1'
+          amount: *id009
+          description: '§b• §fОсобые ножницы для сбора праздничных цветов
+
+
+            §b• §fИспользуют эксклюзивный новогодний облик'
+          name: Легендарные ножницы
+          key: legendary-shears
+          bannerImage: ${simulator.storage}/new-year/donate/banners/magic_snow_globe.png
+          rarityColor:
+          - 72
+          - 156
+          - 194
+          - 255
+          tags:
+          - ${simulator.donate.tags.exclusive}

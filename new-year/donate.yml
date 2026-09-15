@@ -22,6 +22,16 @@ simulator:
         color: '#c8922eff'
         text: Эксклюзив
         tooltip: Редкий товар новогоднего сезона
+      automation:
+        emoji: ⚙
+        color: '#327fa6ff'
+        text: Автоматизация
+        tooltip: Автоматизирует работу зимней мастерской
+      offline:
+        emoji: ☾
+        color: '#315f8fff'
+        text: Офлайн
+        tooltip: Работает, пока вы не на сервере
     products:
     - id: pet-slot-1
       price:
@@ -77,3 +87,78 @@ simulator:
             CanDestroy:
             - minecraft:log
             - minecraft:log2
+    - id: local-profit-booster
+      price:
+        1: 129
+      category: GAME_ITEM
+      humanDescription: Бустер получаемых денег
+    - id: local-production-booster
+      price:
+        1: 129
+      category: GAME_ITEM
+      humanDescription: Бустер количества добываемых ресурсов
+    - id: local-ore-respawn-booster
+      price:
+        1: 129
+      category: GAME_ITEM
+      humanDescription: Бустер скорости добычи ресурсов
+    - id: local-luck-booster
+      price:
+        1: 129
+      category: GAME_ITEM
+      humanDescription: Бустер получаемых подарков
+    - id: local-booster-pack
+      price:
+        1: 399
+      category: GAME_ITEM
+      humanDescription: Набор из четырёх зимних бустеров
+    - id: global-booster-pack
+      price:
+        1: 699
+      category: GAME_ITEM
+      humanDescription: Большой набор зимних бустеров
+    - id: best-pet-sorter
+      price:
+        1: 349
+      category: GAME_ITEM
+      humanDescription: Автоматический выбор лучших питомцев
+    - id: offline-income
+      price:
+        1: 499
+      category: GAME_ITEM
+      humanDescription: Офлайн-доход новогодней мастерской
+    - id: auto-grower
+      price:
+        1: 599
+      category: GAME_ITEM
+      humanDescription: Автоматизация работы эльфов
+    - id: cargo-module
+      price:
+        1: 299
+      category: GAME_ITEM
+      humanDescription: Дополнительные слоты в мешке подарков
+    - id: auto-gift-delivery
+      price:
+        1: 399
+      category: GAME_ITEM
+      humanDescription: Автоматическая отправка подарков в центральный мешок
+    - id: auto-event-gift-collection
+      price:
+        1: 499
+      category: GAME_ITEM
+      humanDescription: Автоматический сбор подарков новогодних событий
+    - id: money-bag-small
+      price:
+        1: 59
+      category: GAME_CURRENCY
+      humanDescription: Маленький мешочек с деньгами
+    - id: money-bag-medium
+      price:
+        1: 129
+      category: GAME_CURRENCY
+      humanDescription: Средний мешок с деньгами
+    - id: money-bag-large
+      price:
+        1: 249
+      category: GAME_CURRENCY
+      humanDescription: Большой мешок с деньгами
