@@ -549,6 +549,31 @@ wada:
                 donate:
                   '1': 599
             amount: *id001
+        - name: Возможности
+          items:
+          - key: angel-wings
+            name: Крылья ангела
+            description: '§b• §fОткрывают возможность летать
+
+
+              §b• §fРасправьте ангельские крылья над зимним миром'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: ELYTRA
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 999
+            amount: *id001
+            rarityColor:
+            - 238
+            - 244
+            - 255
+            - 255
         banners:
         - tags:
           - ${simulator.donate.tags.value}
