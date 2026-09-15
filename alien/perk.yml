@@ -207,7 +207,47 @@ simulator:
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/packs/lootbox-x5.png
+    pet-slot-1:
+      name: pet-slot-1
+      displayName: Слот питомца I
+      description: >-
+        §d• §fОткрывает первый дополнительный активный слот
+        §d• §fПозволяет одновременно использовать ещё одного питомца
+
+        §c• Действует только до конца текущего сезона
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/pets/pet_slot.png
+    pet-slot-2:
+      name: pet-slot-2
+      displayName: Слот питомца II
+      description: >-
+        §d• §fОткрывает второй дополнительный активный слот
+        §d• §fПозволяет одновременно использовать ещё одного питомца
+
+        §c• Действует только до конца текущего сезона
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/pets/pet_slot.png
     perks:
+      - name: ${simulator.perk.pet-slot-1.name}
+        displayName: ${simulator.perk.pet-slot-1.displayName}
+        description: ${simulator.perk.pet-slot-1.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/pets/pet_slot.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/pets/pet_slot.png
+      - name: ${simulator.perk.pet-slot-2.name}
+        displayName: ${simulator.perk.pet-slot-2.displayName}
+        description: ${simulator.perk.pet-slot-2.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/pets/pet_slot.png
+          type: texture
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/pets/pet_slot.png
       - name: ${simulator.perk.offline-recycler.name}
         displayName: ${simulator.perk.offline-recycler.displayName}
         description: ${simulator.perk.offline-recycler.description}
