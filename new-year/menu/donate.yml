@@ -160,6 +160,53 @@ wada:
                   '1': 299
             amount: *id003
             rarityColor: *id004
+          - key: awakening-crystal
+            name: Кристалл пробуждения
+            description: '§b• §fИспользуется для пробуждения питомцев
+
+
+              §b• §fЗаменяет резонит в новогоднем режиме'
+            tags:
+            - ${simulator.donate.tags.new}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: NETHER_STAR
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 49
+                  '5': 238
+                  '10': 465
+            amount: &id013
+              type: dropDown
+              amounts:
+              - 1
+              - 5
+              - 10
+            rarityColor: *id004
+          - key: pet-protection-catalyst
+            name: Катализатор защиты
+            description: '§b• §fИспользуется при пробуждении питомца
+
+
+              §b• §fСохраняет питомца при неудачной попытке пробуждения'
+            tags:
+            - ${simulator.donate.tags.value}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: BLAZE_POWDER
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 79
+                  '5': 383
+                  '10': 750
+            amount: *id013
+            rarityColor: *id004
         - name: Бустеры
           items:
           - key: local-profit-booster
@@ -573,6 +620,29 @@ wada:
             - 238
             - 244
             - 255
+            - 255
+          - key: fast-nature-respawn
+            name: Быстрый респавн природы
+            description: '§b• §fУскоряет восстановление цветков
+
+
+              §b• §fУскоряет восстановление срубленных деревьев'
+            tags:
+            - ${simulator.donate.tags.automation}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: SAPLING
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 399
+            amount: *id001
+            rarityColor:
+            - 91
+            - 190
+            - 118
             - 255
         banners:
         - tags:
