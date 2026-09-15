@@ -17,96 +17,63 @@ simulator:
         color: '#3b84a6ff'
         text: Бустер
         tooltip: Временно усиливает игровой прогресс
-      holiday:
-        emoji: 🎁
-        color: '#2f789bff'
-        text: Праздничное
-        tooltip: Особый товар новогоднего события
       exclusive:
         emoji: ✧
         color: '#c8922eff'
         text: Эксклюзив
         tooltip: Редкий товар новогоднего сезона
     products:
-      - id: winter-starter-pack
-        price:
-          1: 149
-        category: OTHER
-        humanDescription: Стартовый набор с деньгами и праздничными ресурсами
-      - id: festive-tool-kit
-        price:
-          1: 249
-        category: OTHER
-        humanDescription: Комплект улучшенных новогодних инструментов
-      - id: magic-snow-globe
-        price:
-          1: 199
-        category: OTHER
-        humanDescription: Локальный зимний бустер прибыли на 30 минут
-      - id: santa-gift-sack
-        price:
-          1: 99
-        category: OTHER
-        humanDescription: Мешок со случайными праздничными наградами
-      - id: frost-fox-companion
-        price:
-          1: 349
-        category: OTHER
-        humanDescription: Эксклюзивный зимний питомец-компаньон
-      - id: grand-winter-pack
-        price:
-          1: 499
-        category: OTHER
-        humanDescription: Большой праздничный набор с деньгами, подарками и ресурсами
-      - id: polar-star-companion
-        price:
-          1: 599
-        category: OTHER
-        humanDescription: Особый морозный питомец из новогоднего предложения
-      - id: pet-slot-1
-        price: { 1: 199 }
-        category: GAME_ITEM
-        humanDescription: Первый дополнительный активный слот питомца
-      - id: pet-slot-2
-        price: { 1: 299 }
-        category: GAME_ITEM
-        humanDescription: Второй дополнительный активный слот питомца
-      - id: loot-box-fast-open
-        price: { 1: 199 }
-        category: GAME_ITEM
-        humanDescription: Быстрое открытие новогодних кейсов
-      - id: loot-box-auto-open
-        price: { 1: 299 }
-        category: GAME_ITEM
-        humanDescription: Автоматическое открытие новогодних кейсов
-      - id: loot-box-x5-open
-        price: { 1: 249 }
-        category: GAME_ITEM
-        humanDescription: Открытие пяти новогодних кейсов одновременно
-      - id: legendary-shears
-        price: { 1: 349 }
-        category: GAME_ITEM
-        humanDescription: Легендарные праздничные ножницы
-        display:
-          type: bukkit-item
-          itemStack:
-            material: SHEARS
-            unbreakable: true
-            nbt:
-              nye: shears_donate
-              NoEquipped: "1"
-      - id: legendary-axe
-        price: { 1: 349 }
-        category: GAME_ITEM
-        humanDescription: Легендарный новогодний топор
-        display:
-          type: bukkit-item
-          itemStack:
-            material: DIAMOND_AXE
-            unbreakable: true
-            nbt:
-              nye: axe_donate
-              NoEquipped: "1"
-              CanDestroy:
-                - minecraft:log
-                - minecraft:log2
+    - id: pet-slot-1
+      price:
+        1: 199
+      category: GAME_ITEM
+      humanDescription: Первый дополнительный активный слот питомца
+    - id: pet-slot-2
+      price:
+        1: 299
+      category: GAME_ITEM
+      humanDescription: Второй дополнительный активный слот питомца
+    - id: loot-box-fast-open
+      price:
+        1: 199
+      category: GAME_ITEM
+      humanDescription: Быстрое открытие новогодних кейсов
+    - id: loot-box-auto-open
+      price:
+        1: 299
+      category: GAME_ITEM
+      humanDescription: Автоматическое открытие новогодних кейсов
+    - id: loot-box-x5-open
+      price:
+        1: 249
+      category: GAME_ITEM
+      humanDescription: Открытие пяти новогодних кейсов одновременно
+    - id: legendary-shears
+      price:
+        1: 349
+      category: GAME_ITEM
+      humanDescription: Легендарные праздничные ножницы
+      display:
+        type: bukkit-item
+        itemStack:
+          material: SHEARS
+          unbreakable: true
+          nbt:
+            nye: shears_donate
+            NoEquipped: '1'
+    - id: legendary-axe
+      price:
+        1: 349
+      category: GAME_ITEM
+      humanDescription: Легендарный новогодний топор
+      display:
+        type: bukkit-item
+        itemStack:
+          material: DIAMOND_AXE
+          unbreakable: true
+          nbt:
+            nye: axe_donate
+            NoEquipped: '1'
+            CanDestroy:
+            - minecraft:log
+            - minecraft:log2

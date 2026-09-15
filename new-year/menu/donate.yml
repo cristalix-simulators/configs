@@ -8,379 +8,423 @@ wada:
         promoCode: false
         discount: 0
         currencies:
-          - key: donate
-            emoji: 
-            tooltip: Донат-валюта
+        - key: donate
+          emoji: 
+          tooltip: Донат-валюта
         categories:
-          - name: Наборы
-            items:
-              - key: winter-starter-pack
-                name: Зимний старт
-                description: >-
-                  §b• §fДаёт §e25 000§f денег для быстрого старта
+        - name: Инструменты
+          items:
+          - key: legendary-shears
+            name: Легендарные ножницы
+            description: '§b• §fОсобые ножницы для сбора праздничных цветов
 
-                  §b• §fСодержит §e10§f праздничных подарков
+              §b• §fИспользуют эксклюзивный новогодний облик'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: SHEARS
+                unbreakable: true
+                nbt:
+                  nye: shears_donate
+                  NoEquipped: '1'
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 349
+            amount: &id001
+              type: dropDown
+              amounts:
+              - 1
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+          - key: legendary-axe
+            name: Легендарный топор
+            description: '§b• §fОсобый топор для рубки праздничных деревьев
 
-                  §b• §fВключает §e5§f свёртков редкой упаковочной бумаги
+              §b• §fИспользует эксклюзивный новогодний облик'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: DIAMOND_AXE
+                unbreakable: true
+                nbt:
+                  nye: axe_donate
+                  NoEquipped: '1'
+                  CanDestroy:
+                  - minecraft:log
+                  - minecraft:log2
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 349
+            amount: *id001
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+        - name: Кейсы
+          items:
+          - key: loot-box-x5-open
+            name: Открытие кейсов §bx5§f
+            description: §b• §fПозволяет открывать по §e5§f кейсов одновременно
+            tags:
+            - ${simulator.donate.tags.value}
+            display: &id002
+              type: bukkit-item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  nye: gift_sack
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 249
+            amount: *id001
+            rarityColor: &id003
+            - 72
+            - 156
+            - 194
+            - 255
+          - key: loot-box-fast-open
+            name: Быстрое открытие кейсов
+            description: §b• §fУскоряет прокрутку и получение награды из кейса
+            tags:
+            - ${simulator.donate.tags.new}
+            display: *id002
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 199
+            amount: *id001
+            rarityColor: *id003
+          - key: loot-box-auto-open
+            name: Автооткрытие кейсов
+            description: §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: *id002
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 299
+            amount: *id001
+            rarityColor: *id003
+        - name: Питомцы
+          items:
+          - key: pet-slot-1
+            name: Слот питомца I
+            description: '§b• §fОткрывает первый дополнительный активный слот
 
+              §b• §fПозволяет одновременно использовать ещё одного питомца'
+            tags: []
+            display: &id004
+              type: bukkit-item
+              itemStack:
+                material: MONSTER_EGG
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 199
+            amount: *id001
+            rarityColor: *id003
+          - key: pet-slot-2
+            name: Слот питомца II
+            description: '§b• §fОткрывает второй дополнительный активный слот
 
-                  §c• §fТестовый товар: состав наград может измениться
-                tags:
-                  - ${simulator.donate.tags.value}
-                display:
-                  type: bukkit-item
-                  itemStack: { material: CHEST }
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 149 }
-                amount: &single-amount
-                  type: dropDown
-                  amounts: [1]
-                rarityColor: &winter-rarity [72, 156, 194, 255]
-          - name: Инструменты
-            items:
-              - key: festive-tool-kit
-                name: Мастерская эльфа
-                description: >-
-                  §b• §fОткрывает праздничные версии §eтопора§f и §eножниц
-
-                  §b• §fИнструменты выделяются зимним оформлением
-
-                  §b• §fПодходит для быстрой добычи дерева и цветов
-
-
-                  §c• §fТестовый товар: характеристики могут измениться
-                tags:
-                  - ${simulator.donate.tags.new}
-                display:
-                  type: bukkit-item
-                  itemStack: { material: DIAMOND_AXE }
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 249 }
-                amount: *single-amount
-                rarityColor: *winter-rarity
-              - key: legendary-shears
-                name: Легендарные ножницы
-                description: >-
-                  §b• §fОсобые ножницы для сбора праздничных цветов
-
-                  §b• §fИспользуют эксклюзивный новогодний облик
-                tags:
-                  - ${simulator.donate.tags.exclusive}
-                display:
-                  type: bukkit-item
-                  itemStack:
-                    material: SHEARS
-                    unbreakable: true
-                    nbt:
-                      nye: shears_donate
-                      NoEquipped: "1"
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 349 }
-                amount: *single-amount
-                rarityColor: [210, 154, 55, 255]
-              - key: legendary-axe
-                name: Легендарный топор
-                description: >-
-                  §b• §fОсобый топор для рубки праздничных деревьев
-
-                  §b• §fИспользует эксклюзивный новогодний облик
-                tags:
-                  - ${simulator.donate.tags.exclusive}
-                display:
-                  type: bukkit-item
-                  itemStack:
-                    material: DIAMOND_AXE
-                    unbreakable: true
-                    nbt:
-                      nye: axe_donate
-                      NoEquipped: "1"
-                      CanDestroy: [minecraft:log, minecraft:log2]
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 349 }
-                amount: *single-amount
-                rarityColor: [210, 154, 55, 255]
-          - name: Бустеры
-            items:
-              - key: magic-snow-globe
-                name: Волшебный снежный шар
-                description: >-
-                  §b• §fУвеличивает вашу прибыль в §e1,5 раза§f
-
-                  §b• §fДействует в течение §e30 минут§f
-
-                  §b• §fБонус применяется только к вашей добыче
-
-
-                  §c• §fТестовый товар: активация будет добавлена позже
-                tags:
-                  - ${simulator.donate.tags.booster}
-                display:
-                  type: bukkit-item
-                  itemStack: { material: NETHER_STAR }
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 199 }
-                amount: *single-amount
-                rarityColor: *winter-rarity
-          - name: Подарки
-            items:
-              - key: santa-gift-sack
-                name: Мешок Деда Мороза
-                description: >-
-                  §b• §fСодержит случайный набор праздничных ресурсов
-
-                  §b• §fМожет принести деньги, упаковочную бумагу и подарки
-
-                  §b• §fСодержимое определяется при открытии
-
-
-                  §c• §fТестовый товар: таблица наград может измениться
-                tags:
-                  - ${simulator.donate.tags.holiday}
-                display:
-                  type: bukkit-item
-                  itemStack: { material: ENDER_CHEST }
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 99 }
-                amount: *single-amount
-                rarityColor: *winter-rarity
-          - name: Кейсы
-            items:
-              - key: loot-box-x5-open
-                name: Открытие кейсов §bx5§f
-                description: §b• §fПозволяет открывать по §e5§f кейсов одновременно
-                tags:
-                  - ${simulator.donate.tags.value}
-                display: &case-donate-display
-                  type: bukkit-item
-                  itemStack:
-                    material: CLAY_BALL
-                    nbt: { nye: gift_sack }
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 249 }
-                amount: *single-amount
-                rarityColor: *winter-rarity
-              - key: loot-box-fast-open
-                name: Быстрое открытие кейсов
-                description: §b• §fУскоряет прокрутку и получение награды из кейса
-                tags:
-                  - ${simulator.donate.tags.new}
-                display: *case-donate-display
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 199 }
-                amount: *single-amount
-                rarityColor: *winter-rarity
-              - key: loot-box-auto-open
-                name: Автооткрытие кейсов
-                description: §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
-                tags:
-                  - ${simulator.donate.tags.booster}
-                display: *case-donate-display
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 299 }
-                amount: *single-amount
-                rarityColor: *winter-rarity
-          - name: Питомцы
-            items:
-              - key: frost-fox-companion
-                name: Морозный лис
-                description: >-
-                  §b• §fДобавляет эксклюзивного зимнего питомца в коллекцию
-
-                  §b• §fСледует за владельцем и сопровождает его в мире
-
-                  §b• §fИмеет уникальный морозный облик
-
-
-                  §c• §fТестовый товар: игровой бонус может измениться
-                tags:
-                  - ${simulator.donate.tags.exclusive}
-                display:
-                  type: bukkit-item
-                  itemStack: { material: SKULL_ITEM }
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 349 }
-                amount: *single-amount
-                rarityColor: *winter-rarity
-              - key: pet-slot-1
-                name: Слот питомца I
-                description: >-
-                  §b• §fОткрывает первый дополнительный активный слот
-
-                  §b• §fПозволяет одновременно использовать ещё одного питомца
-                tags: []
-                display: &pet-slot-donate-display
-                  type: bukkit-item
-                  itemStack: { material: MONSTER_EGG }
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 199 }
-                amount: *single-amount
-                rarityColor: *winter-rarity
-              - key: pet-slot-2
-                name: Слот питомца II
-                description: >-
-                  §b• §fОткрывает второй дополнительный активный слот
-
-                  §b• §fПозволяет одновременно использовать ещё одного питомца
-                tags: []
-                display: *pet-slot-donate-display
-                price:
-                  type: dynamic
-                  price:
-                    donate: { '1': 299 }
-                amount: *single-amount
-                rarityColor: *winter-rarity
-        banners:
-          - tags:
-              - ${simulator.donate.tags.value}
-            image: ${simulator.storage}/new-year/donate/banners/winter_starter.png
-            type: Набор
-            title: Зимний старт
-            description: Деньги, подарки и редкие праздничные ресурсы
-            clickAction: OPEN_CATEGORY
-            clickValue: 0
-          - tags:
-              - ${simulator.donate.tags.booster}
-            image: ${simulator.storage}/new-year/donate/banners/magic_snow_globe.png
-            type: Усиление
-            title: Волшебный снежный шар
-            description: Больше прибыли на зимних локациях
-            clickAction: OPEN_CATEGORY
-            clickValue: 2
-          - tags:
-              - ${simulator.donate.tags.exclusive}
-            image: ${simulator.storage}/new-year/donate/banners/frost_fox.png
-            type: Питомец
-            title: Морозный лис
-            description: Праздничный компаньон из снежной сказки
-            clickAction: OPEN_CATEGORY
-            clickValue: 5
+              §b• §fПозволяет одновременно использовать ещё одного питомца'
+            tags: []
+            display: *id004
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 299
+            amount: *id001
+            rarityColor: *id003
+        banners: []
         palette:
-          menuScrollHandleColor: [103, 205, 255, 220]
-          menuScrollBarColor: [6, 20, 42, 180]
-          categoryScrollColor: [10, 31, 58, 180]
-          categoryScrollOutlineColor: [114, 211, 255, 80]
-          categoryButtonDefaultColor: [13, 42, 70, 245]
-          categoryButtonHoverColor: [30, 91, 126, 255]
-          categoryButtonActiveColor: [45, 119, 158, 255]
-          categoryButtonDisabledColor: [48, 72, 91, 235]
-          bannerTextBackgroundColor: [4, 15, 34, 205]
-          bannerOutlineColor: [255, 211, 94, 90]
-          bannerButtonDefaultColor: [40, 105, 143, 255]
-          bannerButtonHoverColor: [65, 145, 182, 255]
-          bannerButtonActiveColor: [28, 78, 112, 255]
-          bannerButtonDisabledColor: [42, 65, 80, 235]
-          itemBackgroundColor: [7, 24, 48, 242]
-          itemOutlineColor: [66, 139, 176, 125]
-          itemHoverBackgroundColor: [12, 43, 70, 248]
-          itemHoverOutlineColor: [114, 203, 235, 210]
-          modalBackgroundColor: [5, 20, 42, 242]
-          modalDividerColor: [77, 191, 205, 255]
-          modalScrollHandleColor: [103, 205, 255, 220]
-          modalScrollBarColor: [6, 20, 42, 180]
-          dropdownColor: [9, 36, 63, 255]
-          contentItemBackgroundColor: [8, 29, 55, 235]
-          amountButtonDefaultColor: [20, 70, 91, 255]
-          amountButtonHoverColor: [35, 126, 139, 255]
-          amountFailBaseColor: [20, 70, 91, 255]
-          amountFailColor: [238, 76, 83, 255]
-          buyButtonDefaultColor: [42, 119, 158, 255]
-          buyButtonHoverColor: [81, 168, 202, 255]
-          buyButtonActiveColor: [29, 85, 122, 255]
-          buyButtonDisabledColor: [42, 67, 82, 235]
-          topUpButtonDefaultColor: [196, 48, 62, 255]
-          topUpButtonHoverColor: [235, 76, 82, 255]
-          topUpButtonActiveColor: [151, 32, 45, 255]
-          topUpButtonDisabledColor: [83, 43, 50, 235]
-          unavailableButtonDefaultColor: [182, 48, 59, 255]
-          unavailableButtonHoverColor: [230, 78, 84, 255]
-          unavailableButtonActiveColor: [132, 31, 42, 255]
-          unavailableButtonDisabledColor: [78, 36, 42, 255]
-          giftButtonDefaultColor: [184, 128, 40, 255]
-          giftButtonHoverColor: [225, 169, 67, 255]
-          giftButtonActiveColor: [137, 91, 25, 255]
-          giftButtonDisabledColor: [83, 65, 40, 235]
-          confirmButtonDefaultColor: [42, 119, 158, 255]
-          confirmButtonHoverColor: [81, 168, 202, 255]
-          confirmButtonActiveColor: [29, 85, 122, 255]
-          confirmButtonDisabledColor: [42, 67, 82, 235]
-          cancelButtonDefaultColor: [196, 48, 62, 255]
-          cancelButtonHoverColor: [235, 76, 82, 255]
-          cancelButtonActiveColor: [151, 32, 45, 255]
-          cancelButtonDisabledColor: [83, 43, 50, 235]
-          tagBackgroundColor: [184, 128, 40, 255]
-          tagTextColor: [255, 255, 255, 255]
-        special:
-          - clazz: special
-            key: grand-winter-pack
-            name: Большой зимний набор
-            description: >-
-              §fВключает в себя:
-
-
-              §b• §f25 000 денег для быстрого старта
-
-              §b• §f10 праздничных подарков
-
-              §b• §f5 свёртков редкой упаковочной бумаги
-            bannerImage: ${simulator.storage}/new-year/donate/banners/winter_starter.png
-            tags:
-              - ${simulator.donate.tags.value}
-            rarityColor: [210, 154, 55, 255]
-            display:
-              type: bukkit-item
-              itemStack: { material: CHEST }
-            price:
-              type: dynamic
-              price:
-                donate: { '1': 499 }
-            amount:
-              type: dropDown
-              amounts: [1]
-          - clazz: special
-            key: polar-star-companion
-            name: Полярная звезда
-            description: >-
-              §fЭксклюзивный зимний компаньон:
-
-
-              §b• §fСледует за владельцем по игровому миру
-
-              §b• §fИмеет уникальный морозный облик
-
-              §b• §fУкрашает коллекцию питомцев праздничным обликом
-            bannerImage: ${simulator.storage}/new-year/donate/banners/frost_fox.png
-            tags:
-              - ${simulator.donate.tags.exclusive}
-            rarityColor: [72, 156, 194, 255]
-            display:
-              type: bukkit-item
-              itemStack: { material: SKULL_ITEM }
-            price:
-              type: dynamic
-              price:
-                donate: { '1': 599 }
-            amount:
-              type: dropDown
-              amounts: [1]
+          menuScrollHandleColor:
+          - 103
+          - 205
+          - 255
+          - 220
+          menuScrollBarColor:
+          - 6
+          - 20
+          - 42
+          - 180
+          categoryScrollColor:
+          - 10
+          - 31
+          - 58
+          - 180
+          categoryScrollOutlineColor:
+          - 114
+          - 211
+          - 255
+          - 80
+          categoryButtonDefaultColor:
+          - 13
+          - 42
+          - 70
+          - 245
+          categoryButtonHoverColor:
+          - 30
+          - 91
+          - 126
+          - 255
+          categoryButtonActiveColor:
+          - 45
+          - 119
+          - 158
+          - 255
+          categoryButtonDisabledColor:
+          - 48
+          - 72
+          - 91
+          - 235
+          bannerTextBackgroundColor:
+          - 4
+          - 15
+          - 34
+          - 205
+          bannerOutlineColor:
+          - 255
+          - 211
+          - 94
+          - 90
+          bannerButtonDefaultColor:
+          - 40
+          - 105
+          - 143
+          - 255
+          bannerButtonHoverColor:
+          - 65
+          - 145
+          - 182
+          - 255
+          bannerButtonActiveColor:
+          - 28
+          - 78
+          - 112
+          - 255
+          bannerButtonDisabledColor:
+          - 42
+          - 65
+          - 80
+          - 235
+          itemBackgroundColor:
+          - 7
+          - 24
+          - 48
+          - 242
+          itemOutlineColor:
+          - 66
+          - 139
+          - 176
+          - 125
+          itemHoverBackgroundColor:
+          - 12
+          - 43
+          - 70
+          - 248
+          itemHoverOutlineColor:
+          - 114
+          - 203
+          - 235
+          - 210
+          modalBackgroundColor:
+          - 5
+          - 20
+          - 42
+          - 242
+          modalDividerColor:
+          - 77
+          - 191
+          - 205
+          - 255
+          modalScrollHandleColor:
+          - 103
+          - 205
+          - 255
+          - 220
+          modalScrollBarColor:
+          - 6
+          - 20
+          - 42
+          - 180
+          dropdownColor:
+          - 9
+          - 36
+          - 63
+          - 255
+          contentItemBackgroundColor:
+          - 8
+          - 29
+          - 55
+          - 235
+          amountButtonDefaultColor:
+          - 20
+          - 70
+          - 91
+          - 255
+          amountButtonHoverColor:
+          - 35
+          - 126
+          - 139
+          - 255
+          amountFailBaseColor:
+          - 20
+          - 70
+          - 91
+          - 255
+          amountFailColor:
+          - 238
+          - 76
+          - 83
+          - 255
+          buyButtonDefaultColor:
+          - 42
+          - 119
+          - 158
+          - 255
+          buyButtonHoverColor:
+          - 81
+          - 168
+          - 202
+          - 255
+          buyButtonActiveColor:
+          - 29
+          - 85
+          - 122
+          - 255
+          buyButtonDisabledColor:
+          - 42
+          - 67
+          - 82
+          - 235
+          topUpButtonDefaultColor:
+          - 196
+          - 48
+          - 62
+          - 255
+          topUpButtonHoverColor:
+          - 235
+          - 76
+          - 82
+          - 255
+          topUpButtonActiveColor:
+          - 151
+          - 32
+          - 45
+          - 255
+          topUpButtonDisabledColor:
+          - 83
+          - 43
+          - 50
+          - 235
+          unavailableButtonDefaultColor:
+          - 182
+          - 48
+          - 59
+          - 255
+          unavailableButtonHoverColor:
+          - 230
+          - 78
+          - 84
+          - 255
+          unavailableButtonActiveColor:
+          - 132
+          - 31
+          - 42
+          - 255
+          unavailableButtonDisabledColor:
+          - 78
+          - 36
+          - 42
+          - 255
+          giftButtonDefaultColor:
+          - 184
+          - 128
+          - 40
+          - 255
+          giftButtonHoverColor:
+          - 225
+          - 169
+          - 67
+          - 255
+          giftButtonActiveColor:
+          - 137
+          - 91
+          - 25
+          - 255
+          giftButtonDisabledColor:
+          - 83
+          - 65
+          - 40
+          - 235
+          confirmButtonDefaultColor:
+          - 42
+          - 119
+          - 158
+          - 255
+          confirmButtonHoverColor:
+          - 81
+          - 168
+          - 202
+          - 255
+          confirmButtonActiveColor:
+          - 29
+          - 85
+          - 122
+          - 255
+          confirmButtonDisabledColor:
+          - 42
+          - 67
+          - 82
+          - 235
+          cancelButtonDefaultColor:
+          - 196
+          - 48
+          - 62
+          - 255
+          cancelButtonHoverColor:
+          - 235
+          - 76
+          - 82
+          - 255
+          cancelButtonActiveColor:
+          - 151
+          - 32
+          - 45
+          - 255
+          cancelButtonDisabledColor:
+          - 83
+          - 43
+          - 50
+          - 235
+          tagBackgroundColor:
+          - 184
+          - 128
+          - 40
+          - 255
+          tagTextColor:
+          - 255
+          - 255
+          - 255
+          - 255
+        special: []
