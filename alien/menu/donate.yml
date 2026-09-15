@@ -486,7 +486,6 @@ wada:
 
                   §d• §fБустер прибыли §7— §f ${simulator.donate.prices.global-profit-booster.1}
 
-
                   §d• §fБустер удачи §7— §f ${simulator.donate.prices.global-luck-booster.1}
 
                   §d• §fБустер минералов §7— §f ${simulator.donate.prices.global-mineral-booster.1}
@@ -516,7 +515,6 @@ wada:
 
 
                   §d• §fБустер прибыли §7— §f ${simulator.donate.prices.local-profit-booster.1}
-
 
                   §d• §fБустер удачи §7— §f ${simulator.donate.prices.local-luck-booster.1}
 
@@ -590,11 +588,11 @@ wada:
                   price:
                     donate:
                       '1': ${simulator.donate.prices.rezonit.1}
+                      '5': ${simulator.donate.prices.rezonit.5}
+                      '10': ${simulator.donate.prices.rezonit.10}
                 display: ${simulator.donate.displays.rezonit}
-                amount: *donate-amount-dropDown-2
+                amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fПри покупке вы получите §51 Резонит§f
-
                   §d• §fРезонит используется для пробуждения питомцев
                 name: Резонит
                 key: rezonit

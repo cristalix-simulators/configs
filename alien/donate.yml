@@ -312,6 +312,8 @@ simulator:
         '1': 159
       rezonit:
         '1': 89
+        '5': 432
+        '10': 845
       money-bag-small:
         '1': 29
         '5': 140
@@ -857,8 +859,10 @@ simulator:
         display: ${simulator.donate.displays.rezonit}
         price:
           '1': ${simulator.donate.prices.rezonit.1}
+          '5': ${simulator.donate.prices.rezonit.5}
+          '10': ${simulator.donate.prices.rezonit.10}
         category: GAME_CURRENCY
-        humanDescription: Резонит
+        humanDescription: '%s резонитов'
         limit: -1
       - id: money-bag-small
         display: ${simulator.donate.displays.money-bag-small}
