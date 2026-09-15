@@ -91,31 +91,49 @@ simulator:
       price:
         1: 129
       category: GAME_ITEM
-      humanDescription: Бустер дохода
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+      humanDescription: Локальный бустер дохода
     - id: local-production-booster
       price:
         1: 129
       category: GAME_ITEM
-      humanDescription: Бустер добычи
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+      humanDescription: Локальный бустер добычи
     - id: local-ore-respawn-booster
       price:
         1: 129
       category: GAME_ITEM
-      humanDescription: Бустер скорости добычи
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png
+      humanDescription: Локальный бустер скорости добычи
     - id: local-luck-booster
       price:
         1: 129
       category: GAME_ITEM
-      humanDescription: Бустер подарков
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/luck-booster.png
+      humanDescription: Локальный бустер подарков
     - id: local-booster-pack
       price:
         1: 399
       category: GAME_ITEM
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
       humanDescription: Набор бустеров
     - id: global-booster-pack
       price:
         1: 699
       category: GAME_ITEM
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
       humanDescription: Большой набор бустеров
     - id: best-pet-sorter
       price:
@@ -162,3 +180,28 @@ simulator:
         1: 249
       category: GAME_CURRENCY
       humanDescription: Большой мешок с деньгами
+    - id: global-profit-booster
+      price:
+        1: 199
+      category: GAME_ITEM
+      humanDescription: Глобальный бустер дохода
+    - id: global-production-booster
+      price:
+        1: 199
+      category: GAME_ITEM
+      humanDescription: Глобальный бустер добычи
+    - id: global-ore-respawn-booster
+      price:
+        1: 199
+      category: GAME_ITEM
+      humanDescription: Глобальный бустер скорости добычи
+    - id: global-luck-booster
+      price:
+        1: 199
+      category: GAME_ITEM
+      humanDescription: Глобальный бустер подарков
+    - id: legendary-tool-pack
+      price:
+        1: 599
+      category: GAME_ITEM
+      humanDescription: Набор легендарных новогодних инструментов

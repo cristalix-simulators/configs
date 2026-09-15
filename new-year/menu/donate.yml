@@ -101,7 +101,7 @@ wada:
         - name: Бустеры
           items:
           - key: local-profit-booster
-            name: Бустер дохода
+            name: Локальный бустер дохода
             description: '§b• §fУвеличивает количество получаемых денег
 
 
@@ -127,7 +127,7 @@ wada:
             - 194
             - 255
           - key: local-production-booster
-            name: Бустер добычи
+            name: Локальный бустер добычи
             description: '§b• §fУвеличивает количество добываемых ресурсов
 
 
@@ -146,7 +146,7 @@ wada:
             amount: *id005
             rarityColor: *id006
           - key: local-ore-respawn-booster
-            name: Бустер скорости добычи
+            name: Локальный бустер скорости добычи
             description: '§b• §fУвеличивает скорость добычи ресурсов
 
 
@@ -165,7 +165,7 @@ wada:
             amount: *id005
             rarityColor: *id006
           - key: local-luck-booster
-            name: Бустер подарков
+            name: Локальный бустер подарков
             description: '§b• §fУвеличивает количество получаемых подарков
 
 
@@ -221,6 +221,77 @@ wada:
                   '1': 699
             amount: *id005
             rarityColor: *id006
+          - key: global-profit-booster
+            name: Глобальный бустер дохода
+            description: §b• §fУвеличивает получаемый доход для всех игроков
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: GOLD_INGOT
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 199
+            amount: &id007
+              type: dropDown
+              amounts:
+              - 1
+            rarityColor: &id008
+            - 72
+            - 156
+            - 194
+            - 255
+          - key: global-production-booster
+            name: Глобальный бустер добычи
+            description: §b• §fУвеличивает количество добываемых ресурсов для всех игроков
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: DIAMOND_PICKAXE
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 199
+            amount: *id007
+            rarityColor: *id008
+          - key: global-ore-respawn-booster
+            name: Глобальный бустер скорости добычи
+            description: §b• §fУвеличивает скорость добычи ресурсов для всех игроков
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: WATCH
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 199
+            amount: *id007
+            rarityColor: *id008
+          - key: global-luck-booster
+            name: Глобальный бустер подарков
+            description: §b• §fУвеличивает количество получаемых подарков для всех игроков
+            tags:
+            - ${simulator.donate.tags.booster}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: NETHER_STAR
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 199
+            amount: *id007
+            rarityColor: *id008
         - name: Мастерская
           items:
           - key: best-pet-sorter
@@ -307,11 +378,11 @@ wada:
               price:
                 donate:
                   '1': 399
-            amount: &id007
+            amount: &id009
               type: dropDown
               amounts:
               - 1
-            rarityColor: &id008
+            rarityColor: &id010
             - 72
             - 156
             - 194
@@ -333,8 +404,8 @@ wada:
               price:
                 donate:
                   '1': 499
-            amount: *id007
-            rarityColor: *id008
+            amount: *id009
+            rarityColor: *id010
         - name: Деньги
           items:
           - key: money-bag-small
@@ -354,8 +425,8 @@ wada:
               price:
                 donate:
                   '1': 59
-            amount: *id007
-            rarityColor: *id008
+            amount: *id009
+            rarityColor: *id010
           - key: money-bag-medium
             name: Средний мешок
             description: '§b• §fСодержит среднюю сумму денег
@@ -373,8 +444,8 @@ wada:
               price:
                 donate:
                   '1': 129
-            amount: *id007
-            rarityColor: *id008
+            amount: *id009
+            rarityColor: *id010
           - key: money-bag-large
             name: Большой мешок
             description: '§b• §fСодержит большую сумму денег
@@ -392,8 +463,36 @@ wada:
               price:
                 donate:
                   '1': 249
+            amount: *id009
+            rarityColor: *id010
+        - name: Наборы
+          items:
+          - key: legendary-tool-pack
+            name: Набор легендарных инструментов
+            description: '§fВключает все легендарные инструменты:
+
+
+              §b• §fЛегендарный новогодний топор
+
+
+              §b• §fЛегендарные праздничные ножницы'
+            tags:
+            - ${simulator.donate.tags.value}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: CHEST
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 599
             amount: *id007
-            rarityColor: *id008
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
         banners:
         - tags:
           - ${simulator.donate.tags.value}
@@ -708,7 +807,7 @@ wada:
                 CanDestroy:
                 - minecraft:log
                 - minecraft:log2
-          amount: &id009
+          amount: &id011
             type: dropDown
             amounts:
             - 1
@@ -740,7 +839,7 @@ wada:
               nbt:
                 nye: shears_donate
                 NoEquipped: '1'
-          amount: *id009
+          amount: *id011
           description: '§b• §fОсобые ножницы для сбора праздничных цветов
 
 
