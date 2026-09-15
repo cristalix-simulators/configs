@@ -15,8 +15,17 @@ simulator:
 
     statUpgradePercent: 0.1
 
+    protectionCatalyst:
+      name: awakening-protection-catalyst
+      displayName: Катализатор защиты
+      description: Защищает предмет при пробуждении
+      textureDisplay:
+        path: simulator:textures/resource/money.png
+
     machines:
       - id: starter-awakening
+        rezonitPrice: 1
+
         objectTypes:
           - pet
 
