@@ -69,6 +69,7 @@ newYear:
 
       - name: regular-axe
         category: axe
+        useCooldown: PT1S
         displayName: Новогодний топор
         description: Топор для рубки праздничных деревьев
 
@@ -79,9 +80,6 @@ newYear:
             nbt:
               nye: axe
               NoEquipped: "1"
-              CanDestroy:
-                - minecraft:log
-                - minecraft:log2
             unbreakable: true
 
         upgrades:
