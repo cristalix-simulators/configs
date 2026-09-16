@@ -480,6 +480,25 @@ wada:
                   '1': 499
             amount: *id006
             rarityColor: *id007
+          - key: offline-processing
+            name: Оффлайн-переработка
+            description: '§b• §fПереработчики продолжают работу после выхода
+
+
+              §b• §fРаботает, пока хватает сырья и свободного места'
+            tags:
+            - ${simulator.donate.tags.offline}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: FURNACE
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 499
+            amount: *id006
+            rarityColor: *id007
           - key: auto-grower
             name: Бригада эльфов
             description: §b• §fЭльфы автоматически выполняют рутинную работу в мастерской
