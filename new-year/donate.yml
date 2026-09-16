@@ -185,10 +185,10 @@ simulator:
         path: ${simulator.storage}/new-year/donate/boosters/snowflake-booster.png
       local-booster-pack:
         type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
+        path: ${simulator.storage}/new-year/donate/boosters/local-booster-pack.png
       global-booster-pack:
         type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
+        path: ${simulator.storage}/new-year/donate/boosters/global-booster-pack.png
       best-pet-sorter:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/best-pet-sorter.png
@@ -376,13 +376,13 @@ simulator:
       price:
         '1': ${simulator.donate.prices.local-booster-pack.1}
       category: GAME_ITEM
-      humanDescription: Набор бустеров
+      humanDescription: Набор локальных бустеров
     - id: global-booster-pack
       display: ${simulator.donate.displays.global-booster-pack}
       price:
         '1': ${simulator.donate.prices.global-booster-pack.1}
       category: GAME_ITEM
-      humanDescription: Большой набор бустеров
+      humanDescription: Набор глобальных бустеров
     - id: best-pet-sorter
       display: ${simulator.donate.displays.best-pet-sorter}
       price:
