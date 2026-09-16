@@ -32,35 +32,141 @@ simulator:
         color: '#315f8fff'
         text: Офлайн
         tooltip: Работает, пока вы не на сервере
+    prices:
+      pet-slot-1:
+        '1': 199
+      pet-slot-2:
+        '1': 299
+      loot-box-fast-open:
+        '1': 199
+      loot-box-auto-open:
+        '1': 299
+      loot-box-x5-open:
+        '1': 249
+      gift-sack:
+        '1': 149
+      winter-workshop-key:
+        '1': 499
+      legendary-shears:
+        '1': 349
+      legendary-axe:
+        '1': 349
+      local-profit-booster:
+        '1': 129
+      local-production-booster:
+        '1': 129
+      local-ore-respawn-booster:
+        '1': 129
+      local-luck-booster:
+        '1': 129
+      local-snowflake-booster:
+        '1': 129
+      local-booster-pack:
+        '1': 399
+      global-booster-pack:
+        '1': 699
+      best-pet-sorter:
+        '1': 349
+      offline-income:
+        '1': 499
+      auto-grower:
+        '1': 599
+      cargo-module:
+        '1': 299
+      auto-gift-delivery:
+        '1': 399
+      auto-event-gift-collection:
+        '1': 499
+      money-bag-small:
+        '1': 59
+      money-bag-medium:
+        '1': 129
+      money-bag-large:
+        '1': 249
+      global-profit-booster:
+        '1': 199
+      global-production-booster:
+        '1': 199
+      global-ore-respawn-booster:
+        '1': 199
+      global-luck-booster:
+        '1': 199
+      global-snowflake-booster:
+        '1': 199
+      legendary-tool-pack:
+        '1': 599
+      starter-pack:
+        '1': 399
+      advanced-pack:
+        '1': 799
+      angel-wings:
+        '1': 999
+      fast-nature-respawn:
+        '1': 399
+      rare-flower-luck:
+        '1': 399
+      awakening-crystal:
+        '1': 49
+        '5': 238
+        '10': 465
+      pet-protection-catalyst:
+        '1': 79
+        '5': 383
+        '10': 750
+      tireless-elves:
+        '1': 799
+      extra-elf-slot:
+        '1': 499
+      gift-storage-expansion:
+        '1': 399
+      material-storage-expansion:
+        '1': 399
+      fast-order-refresh:
+        '1': 249
+      courier-compass:
+        '1': 199
+      festive-sleigh:
+        '1': 699
+      offline-processing:
+        '1': 499
+    displays:
+      rare-flower-luck:
+        type: bukkit-item
+        itemStack:
+          material: RED_ROSE
+      extra-elf-slot:
+        type: bukkit-item
+        itemStack:
+          material: MONSTER_EGG
     products:
     - id: pet-slot-1
       price:
-        1: 199
+        '1': ${simulator.donate.prices.pet-slot-1.1}
       category: GAME_ITEM
       humanDescription: Первый дополнительный активный слот питомца
     - id: pet-slot-2
       price:
-        1: 299
+        '1': ${simulator.donate.prices.pet-slot-2.1}
       category: GAME_ITEM
       humanDescription: Второй дополнительный активный слот питомца
     - id: loot-box-fast-open
       price:
-        1: 199
+        '1': ${simulator.donate.prices.loot-box-fast-open.1}
       category: GAME_ITEM
       humanDescription: Быстрое открытие новогодних кейсов
     - id: loot-box-auto-open
       price:
-        1: 299
+        '1': ${simulator.donate.prices.loot-box-auto-open.1}
       category: GAME_ITEM
       humanDescription: Автоматическое открытие новогодних кейсов
     - id: loot-box-x5-open
       price:
-        1: 249
+        '1': ${simulator.donate.prices.loot-box-x5-open.1}
       category: GAME_ITEM
       humanDescription: Открытие пяти новогодних кейсов одновременно
     - id: gift-sack
       price:
-        1: 149
+        '1': ${simulator.donate.prices.gift-sack.1}
       category: GAME_ITEM
       display:
         type: bukkit-item
@@ -71,12 +177,12 @@ simulator:
       humanDescription: Подарочный мешок с пятью случайными подарками
     - id: winter-workshop-key
       price:
-        1: 499
+        '1': ${simulator.donate.prices.winter-workshop-key.1}
       category: GAME_ITEM
       humanDescription: Зимний ключ доступа ко всем меню
     - id: legendary-shears
       price:
-        1: 349
+        '1': ${simulator.donate.prices.legendary-shears.1}
       category: GAME_ITEM
       humanDescription: Легендарные праздничные ножницы
       display:
@@ -89,7 +195,7 @@ simulator:
             NoEquipped: '1'
     - id: legendary-axe
       price:
-        1: 349
+        '1': ${simulator.donate.prices.legendary-axe.1}
       category: GAME_ITEM
       humanDescription: Легендарный новогодний топор
       display:
@@ -105,7 +211,7 @@ simulator:
             - minecraft:log2
     - id: local-profit-booster
       price:
-        1: 129
+        '1': ${simulator.donate.prices.local-profit-booster.1}
       category: GAME_ITEM
       display:
         type: texture
@@ -113,7 +219,7 @@ simulator:
       humanDescription: Локальный бустер дохода
     - id: local-production-booster
       price:
-        1: 129
+        '1': ${simulator.donate.prices.local-production-booster.1}
       category: GAME_ITEM
       display:
         type: texture
@@ -121,7 +227,7 @@ simulator:
       humanDescription: Локальный бустер добычи
     - id: local-ore-respawn-booster
       price:
-        1: 129
+        '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
       category: GAME_ITEM
       display:
         type: texture
@@ -129,7 +235,7 @@ simulator:
       humanDescription: Локальный бустер скорости добычи
     - id: local-luck-booster
       price:
-        1: 129
+        '1': ${simulator.donate.prices.local-luck-booster.1}
       category: GAME_ITEM
       display:
         type: texture
@@ -137,12 +243,12 @@ simulator:
       humanDescription: Локальный бустер подарков
     - id: local-snowflake-booster
       price:
-        1: 129
+        '1': ${simulator.donate.prices.local-snowflake-booster.1}
       category: GAME_ITEM
       humanDescription: Локальный бустер снежинок
     - id: local-booster-pack
       price:
-        1: 399
+        '1': ${simulator.donate.prices.local-booster-pack.1}
       category: GAME_ITEM
       display:
         type: texture
@@ -150,7 +256,7 @@ simulator:
       humanDescription: Набор бустеров
     - id: global-booster-pack
       price:
-        1: 699
+        '1': ${simulator.donate.prices.global-booster-pack.1}
       category: GAME_ITEM
       display:
         type: texture
@@ -158,155 +264,157 @@ simulator:
       humanDescription: Большой набор бустеров
     - id: best-pet-sorter
       price:
-        1: 349
+        '1': ${simulator.donate.prices.best-pet-sorter.1}
       category: GAME_ITEM
       humanDescription: Автоматический выбор лучших питомцев
     - id: offline-income
       price:
-        1: 499
+        '1': ${simulator.donate.prices.offline-income.1}
       category: GAME_ITEM
       humanDescription: Офлайн-доход новогодней мастерской
     - id: auto-grower
       price:
-        1: 599
+        '1': ${simulator.donate.prices.auto-grower.1}
       category: GAME_ITEM
       humanDescription: Автоматизация работы эльфов
     - id: cargo-module
       price:
-        1: 299
+        '1': ${simulator.donate.prices.cargo-module.1}
       category: GAME_ITEM
       humanDescription: Дополнительные слоты в мешке подарков
     - id: auto-gift-delivery
       price:
-        1: 399
+        '1': ${simulator.donate.prices.auto-gift-delivery.1}
       category: GAME_ITEM
       humanDescription: Автоматическая отправка подарков в центральный мешок
     - id: auto-event-gift-collection
       price:
-        1: 499
+        '1': ${simulator.donate.prices.auto-event-gift-collection.1}
       category: GAME_ITEM
       humanDescription: Автоматический сбор подарков новогодних событий
     - id: money-bag-small
       price:
-        1: 59
+        '1': ${simulator.donate.prices.money-bag-small.1}
       category: GAME_CURRENCY
       humanDescription: Маленький мешочек с деньгами
     - id: money-bag-medium
       price:
-        1: 129
+        '1': ${simulator.donate.prices.money-bag-medium.1}
       category: GAME_CURRENCY
       humanDescription: Средний мешок с деньгами
     - id: money-bag-large
       price:
-        1: 249
+        '1': ${simulator.donate.prices.money-bag-large.1}
       category: GAME_CURRENCY
       humanDescription: Большой мешок с деньгами
     - id: global-profit-booster
       price:
-        1: 199
+        '1': ${simulator.donate.prices.global-profit-booster.1}
       category: GAME_ITEM
       humanDescription: Глобальный бустер дохода
     - id: global-production-booster
       price:
-        1: 199
+        '1': ${simulator.donate.prices.global-production-booster.1}
       category: GAME_ITEM
       humanDescription: Глобальный бустер добычи
     - id: global-ore-respawn-booster
       price:
-        1: 199
+        '1': ${simulator.donate.prices.global-ore-respawn-booster.1}
       category: GAME_ITEM
       humanDescription: Глобальный бустер скорости добычи
     - id: global-luck-booster
       price:
-        1: 199
+        '1': ${simulator.donate.prices.global-luck-booster.1}
       category: GAME_ITEM
       humanDescription: Глобальный бустер подарков
     - id: global-snowflake-booster
       price:
-        1: 199
+        '1': ${simulator.donate.prices.global-snowflake-booster.1}
       category: GAME_ITEM
       humanDescription: Глобальный бустер снежинок
     - id: legendary-tool-pack
       price:
-        1: 599
+        '1': ${simulator.donate.prices.legendary-tool-pack.1}
       category: GAME_ITEM
       humanDescription: Набор легендарных новогодних инструментов
     - id: starter-pack
       price:
-        1: 399
+        '1': ${simulator.donate.prices.starter-pack.1}
       category: GAME_ITEM
       humanDescription: Стартовый набор новогоднего режима
     - id: advanced-pack
       price:
-        1: 799
+        '1': ${simulator.donate.prices.advanced-pack.1}
       category: GAME_ITEM
       humanDescription: Продвинутый набор новогоднего режима
     - id: angel-wings
       price:
-        1: 999
+        '1': ${simulator.donate.prices.angel-wings.1}
       category: GAME_ITEM
       humanDescription: Крылья ангела с возможностью полёта
     - id: fast-nature-respawn
       price:
-        1: 399
+        '1': ${simulator.donate.prices.fast-nature-respawn.1}
       category: GAME_ITEM
       humanDescription: Быстрый респавн цветков и деревьев
     - id: rare-flower-luck
+      display: ${simulator.donate.displays.rare-flower-luck}
       price:
-        1: 399
+        '1': ${simulator.donate.prices.rare-flower-luck.1}
       category: GAME_ITEM
       humanDescription: Повышенный шанс появления редких цветов
     - id: awakening-crystal
       price:
-        1: 49
-        5: 238
-        10: 465
+        '1': ${simulator.donate.prices.awakening-crystal.1}
+        '5': ${simulator.donate.prices.awakening-crystal.5}
+        '10': ${simulator.donate.prices.awakening-crystal.10}
       category: GAME_ITEM
       humanDescription: Кристалл для пробуждения питомцев
     - id: pet-protection-catalyst
       price:
-        1: 79
-        5: 383
-        10: 750
+        '1': ${simulator.donate.prices.pet-protection-catalyst.1}
+        '5': ${simulator.donate.prices.pet-protection-catalyst.5}
+        '10': ${simulator.donate.prices.pet-protection-catalyst.10}
       category: GAME_ITEM
       humanDescription: Защита питомца при неудачном пробуждении
     - id: tireless-elves
       price:
-        1: 799
+        '1': ${simulator.donate.prices.tireless-elves.1}
       category: GAME_ITEM
       humanDescription: Эльфы работают без накопления усталости
     - id: extra-elf-slot
+      display: ${simulator.donate.displays.extra-elf-slot}
       price:
-        1: 499
+        '1': ${simulator.donate.prices.extra-elf-slot.1}
       category: GAME_ITEM
       humanDescription: Второе рабочее место для эльфа на каждой локации
     - id: gift-storage-expansion
       price:
-        1: 399
+        '1': ${simulator.donate.prices.gift-storage-expansion.1}
       category: GAME_ITEM
       humanDescription: Дополнительные места на складе готовых подарков
     - id: material-storage-expansion
       price:
-        1: 399
+        '1': ${simulator.donate.prices.material-storage-expansion.1}
       category: GAME_ITEM
       humanDescription: Дополнительные места в хранилище материалов
     - id: fast-order-refresh
       price:
-        1: 249
+        '1': ${simulator.donate.prices.fast-order-refresh.1}
       category: GAME_ITEM
       humanDescription: Ускоренное появление новых предложений заказов
     - id: courier-compass
       price:
-        1: 199
+        '1': ${simulator.donate.prices.courier-compass.1}
       category: GAME_ITEM
       humanDescription: Направление и расстояние до дымохода выбранного заказа
     - id: festive-sleigh
       price:
-        1: 699
+        '1': ${simulator.donate.prices.festive-sleigh.1}
       category: GAME_ITEM
       humanDescription: Праздничные сани для поездок по зимнему городу
     - id: offline-processing
       price:
-        1: 499
+        '1': ${simulator.donate.prices.offline-processing.1}
       category: GAME_ITEM
       humanDescription: Переработка материалов во время отсутствия игрока

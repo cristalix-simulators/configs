@@ -37,7 +37,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 349
+                  '1': ${simulator.donate.prices.legendary-axe.1}
             amount: &id001
               type: dropDown
               amounts:
@@ -67,7 +67,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 349
+                  '1': ${simulator.donate.prices.legendary-shears.1}
             amount: *id001
             rarityColor:
             - 210
@@ -98,7 +98,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 599
+                  '1': ${simulator.donate.prices.legendary-tool-pack.1}
             amount: *id001
         - name: Питомцы и кейсы
           items:
@@ -117,7 +117,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 249
+                  '1': ${simulator.donate.prices.loot-box-x5-open.1}
             amount: &id003
               type: dropDown
               amounts:
@@ -140,7 +140,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 149
+                  '1': ${simulator.donate.prices.gift-sack.1}
             amount: *id003
             rarityColor: *id004
           - key: loot-box-fast-open
@@ -153,7 +153,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 199
+                  '1': ${simulator.donate.prices.loot-box-fast-open.1}
             amount: *id003
             rarityColor: *id004
           - key: loot-box-auto-open
@@ -166,7 +166,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 299
+                  '1': ${simulator.donate.prices.loot-box-auto-open.1}
             amount: *id003
             rarityColor: *id004
           - key: pet-slot-1
@@ -183,7 +183,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 199
+                  '1': ${simulator.donate.prices.pet-slot-1.1}
             amount: *id003
             rarityColor: *id004
           - key: pet-slot-2
@@ -197,7 +197,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 299
+                  '1': ${simulator.donate.prices.pet-slot-2.1}
             amount: *id003
             rarityColor: *id004
           - key: awakening-crystal
@@ -216,9 +216,9 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 49
-                  '5': 238
-                  '10': 465
+                  '1': ${simulator.donate.prices.awakening-crystal.1}
+                  '5': ${simulator.donate.prices.awakening-crystal.5}
+                  '10': ${simulator.donate.prices.awakening-crystal.10}
             amount: &id013
               type: dropDown
               amounts:
@@ -242,9 +242,9 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 79
-                  '5': 383
-                  '10': 750
+                  '1': ${simulator.donate.prices.pet-protection-catalyst.1}
+                  '5': ${simulator.donate.prices.pet-protection-catalyst.5}
+                  '10': ${simulator.donate.prices.pet-protection-catalyst.10}
             amount: *id013
             rarityColor: *id004
         - name: Бустеры
@@ -264,7 +264,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 129
+                  '1': ${simulator.donate.prices.local-profit-booster.1}
             amount: &id006
               type: dropDown
               amounts:
@@ -289,7 +289,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 129
+                  '1': ${simulator.donate.prices.local-production-booster.1}
             amount: *id006
             rarityColor: *id007
           - key: local-ore-respawn-booster
@@ -307,7 +307,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 129
+                  '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
             amount: *id006
             rarityColor: *id007
           - key: local-luck-booster
@@ -325,7 +325,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 129
+                  '1': ${simulator.donate.prices.local-luck-booster.1}
             amount: *id006
             rarityColor: *id007
           - key: local-snowflake-booster
@@ -344,7 +344,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 129
+                  '1': ${simulator.donate.prices.local-snowflake-booster.1}
             amount: *id006
             rarityColor: *id007
           - key: local-booster-pack
@@ -362,7 +362,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 399
+                  '1': ${simulator.donate.prices.local-booster-pack.1}
             amount: *id006
             rarityColor: *id007
           - key: global-profit-booster
@@ -377,7 +377,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 199
+                  '1': ${simulator.donate.prices.global-profit-booster.1}
             amount: &id008
               type: dropDown
               amounts:
@@ -399,7 +399,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 199
+                  '1': ${simulator.donate.prices.global-production-booster.1}
             amount: *id008
             rarityColor: *id009
           - key: global-ore-respawn-booster
@@ -414,7 +414,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 199
+                  '1': ${simulator.donate.prices.global-ore-respawn-booster.1}
             amount: *id008
             rarityColor: *id009
           - key: global-luck-booster
@@ -429,7 +429,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 199
+                  '1': ${simulator.donate.prices.global-luck-booster.1}
             amount: *id008
             rarityColor: *id009
           - key: global-snowflake-booster
@@ -445,7 +445,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 199
+                  '1': ${simulator.donate.prices.global-snowflake-booster.1}
             amount: *id008
             rarityColor: *id009
           - key: global-booster-pack
@@ -468,7 +468,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 699
+                  '1': ${simulator.donate.prices.global-booster-pack.1}
             amount: *id001
         - name: Мастерская
           items:
@@ -485,7 +485,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 349
+                  '1': ${simulator.donate.prices.best-pet-sorter.1}
             amount: *id006
             rarityColor: *id007
           - key: offline-income
@@ -501,7 +501,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 499
+                  '1': ${simulator.donate.prices.offline-income.1}
             amount: *id006
             rarityColor: *id007
           - key: offline-processing
@@ -520,7 +520,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 499
+                  '1': ${simulator.donate.prices.offline-processing.1}
             amount: *id006
             rarityColor: *id007
           - key: auto-grower
@@ -536,7 +536,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 599
+                  '1': ${simulator.donate.prices.auto-grower.1}
             amount: *id006
             rarityColor: *id007
           - key: cargo-module
@@ -555,7 +555,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 299
+                  '1': ${simulator.donate.prices.cargo-module.1}
             amount: *id006
             rarityColor: *id007
           - key: auto-gift-delivery
@@ -574,7 +574,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 399
+                  '1': ${simulator.donate.prices.auto-gift-delivery.1}
             amount: &id010
               type: dropDown
               amounts:
@@ -600,7 +600,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 499
+                  '1': ${simulator.donate.prices.auto-event-gift-collection.1}
             amount: *id010
             rarityColor: *id011
           - key: tireless-elves
@@ -619,7 +619,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 799
+                  '1': ${simulator.donate.prices.tireless-elves.1}
             amount: *id010
             rarityColor: *id011
           - key: extra-elf-slot
@@ -630,15 +630,12 @@ wada:
               §b• §fДополнительного эльфа нужно купить у NPC'
             tags:
             - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: MONSTER_EGG
+            display: ${simulator.donate.displays.extra-elf-slot}
             price:
               type: dynamic
               price:
                 donate:
-                  '1': 499
+                  '1': ${simulator.donate.prices.extra-elf-slot.1}
             amount: *id010
             rarityColor: *id011
           - key: gift-storage-expansion
@@ -657,7 +654,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 399
+                  '1': ${simulator.donate.prices.gift-storage-expansion.1}
             amount: *id010
             rarityColor: *id011
           - key: material-storage-expansion
@@ -676,7 +673,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 399
+                  '1': ${simulator.donate.prices.material-storage-expansion.1}
             amount: *id010
             rarityColor: *id011
           - key: fast-order-refresh
@@ -695,7 +692,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 249
+                  '1': ${simulator.donate.prices.fast-order-refresh.1}
             amount: *id010
             rarityColor: *id011
           - key: courier-compass
@@ -714,7 +711,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 199
+                  '1': ${simulator.donate.prices.courier-compass.1}
             amount: *id010
             rarityColor: *id011
         - name: Деньги
@@ -735,7 +732,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 59
+                  '1': ${simulator.donate.prices.money-bag-small.1}
             amount: *id010
             rarityColor: *id011
           - key: money-bag-medium
@@ -754,7 +751,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 129
+                  '1': ${simulator.donate.prices.money-bag-medium.1}
             amount: *id010
             rarityColor: *id011
           - key: money-bag-large
@@ -773,7 +770,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 249
+                  '1': ${simulator.donate.prices.money-bag-large.1}
             amount: *id010
             rarityColor: *id011
         - name: Перки
@@ -794,7 +791,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 999
+                  '1': ${simulator.donate.prices.angel-wings.1}
             amount: *id001
             rarityColor:
             - 238
@@ -817,7 +814,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 399
+                  '1': ${simulator.donate.prices.fast-nature-respawn.1}
             amount: *id001
             rarityColor:
             - 91
@@ -832,15 +829,12 @@ wada:
               §b• §fДействует при каждом восстановлении цветков'
             tags:
             - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: RED_ROSE
+            display: ${simulator.donate.displays.rare-flower-luck}
             price:
               type: dynamic
               price:
                 donate:
-                  '1': 399
+                  '1': ${simulator.donate.prices.rare-flower-luck.1}
             amount: *id001
             rarityColor:
             - 210
@@ -863,7 +857,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 499
+                  '1': ${simulator.donate.prices.winter-workshop-key.1}
             amount: *id001
             rarityColor:
             - 210
@@ -886,7 +880,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': 699
+                  '1': ${simulator.donate.prices.festive-sleigh.1}
             amount: *id001
             rarityColor:
             - 196
@@ -1210,7 +1204,7 @@ wada:
             type: dynamic
             price:
               donate:
-                '1': 399
+                '1': ${simulator.donate.prices.starter-pack.1}
           amount: &id012
             type: dropDown
             amounts:
@@ -1235,5 +1229,5 @@ wada:
             type: dynamic
             price:
               donate:
-                '1': 799
+                '1': ${simulator.donate.prices.advanced-pack.1}
           amount: *id012
