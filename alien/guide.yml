@@ -266,6 +266,9 @@ simulator:
             showPathArrow: true
             markerColor: YELLOW
             showMarker: false
+          - type: reborn
+            id: reborn
+            times: 1
 
       - id: world-teleport
         displayName: Локации
@@ -283,6 +286,9 @@ simulator:
             showPathArrow: true
             markerColor: YELLOW
             showMarker: false
+          - type: teleport-to-world
+            id: teleport-to-world
+            worldName: '2'
 
       - id: quests
         displayName: Задания
@@ -301,6 +307,10 @@ simulator:
             showPathArrow: true
             markerColor: YELLOW
             showMarker: false
+          - type: complete-quest
+            id: complete-quest
+            branchId: location-0
+            quantity: 1
 
       - id: spin-pet
         displayName: Питомцы
@@ -345,9 +355,10 @@ simulator:
             showPathArrow: true
             markerColor: YELLOW
             showMarker: false
-          - type: awaken-pet
-            id: awaken-pet
-            quantity: 1
+          - type: awake-object
+            id: awake-pet
+            objectType: pet
+            count: 1
 
       - id: event-trial
         displayName: Ивенты
@@ -366,9 +377,9 @@ simulator:
             showPathArrow: true
             markerColor: YELLOW
             showMarker: false
-          - type: participate-event
-            id: participate-event
-            quantity: 1
+          - type: join-event
+            id: join-event
+            times: 1
 
       - id: finale
         displayName: Конец обучения
