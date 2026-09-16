@@ -130,6 +130,15 @@ simulator:
       offline-processing:
         '1': 499
     displays:
+      legendary-shears:
+        type: model
+        path: bedrock/tools/peppermint_shears.model
+        texturePath: texture
+        rotation:
+          - 0
+          - 0
+          - -30
+        baseSize: 32
       pet-slot-1:
         type: texture
         path: ${simulator.storage}/new-year/donate/pets/pet-slot-1.png
@@ -303,18 +312,11 @@ simulator:
       category: GAME_ITEM
       humanDescription: Зимний ключ доступа ко всем меню
     - id: legendary-shears
+      display: ${simulator.donate.displays.legendary-shears}
       price:
         '1': ${simulator.donate.prices.legendary-shears.1}
       category: GAME_ITEM
       humanDescription: Легендарные праздничные ножницы
-      display:
-        type: bukkit-item
-        itemStack:
-          material: SHEARS
-          unbreakable: true
-          nbt:
-            nye: shears_donate
-            NoEquipped: '1'
     - id: legendary-axe
       price:
         '1': ${simulator.donate.prices.legendary-axe.1}

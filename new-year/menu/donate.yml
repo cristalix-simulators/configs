@@ -55,14 +55,7 @@ wada:
               §b• §fИспользуют текстуру §eshears_donate'
             tags:
             - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: SHEARS
-                unbreakable: true
-                nbt:
-                  nye: shears_donate
-                  NoEquipped: '1'
+            display: ${simulator.donate.displays.legendary-shears}
             price:
               type: dynamic
               price:
