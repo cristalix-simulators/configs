@@ -130,52 +130,174 @@ simulator:
       offline-processing:
         '1': 499
     displays:
+      pet-slot-1:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/pets/pet-slot-1.png
+      pet-slot-2:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/pets/pet-slot-2.png
+      loot-box-fast-open:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/cases/loot-box-fast-open.png
+      loot-box-auto-open:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/cases/loot-box-auto-open.png
+      loot-box-x5-open:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/cases/loot-box-x5-open.png
+      gift-sack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/cases/gift-sack.png
+      winter-workshop-key:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/perks/winter-workshop-key.png
+      local-profit-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+      local-production-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+      local-ore-respawn-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png
+      local-luck-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/luck-booster.png
+      local-snowflake-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/snowflake-booster.png
+      local-booster-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
+      global-booster-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
+      best-pet-sorter:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/best-pet-sorter.png
+      offline-income:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/offline-income.png
+      auto-grower:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/auto-grower.png
+      cargo-module:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/cargo-module.png
+      auto-gift-delivery:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/auto-gift-delivery.png
+      auto-event-gift-collection:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/auto-event-gift-collection.png
+      money-bag-small:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/currency/money-bag-small.png
+      money-bag-medium:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/currency/money-bag-medium.png
+      money-bag-large:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/currency/money-bag-large.png
+      global-profit-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+      global-production-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+      global-ore-respawn-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png
+      global-luck-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/luck-booster.png
+      global-snowflake-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/snowflake-booster.png
+      starter-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/starter-pack.png
+      advanced-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/advanced-pack.png
+      angel-wings:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/perks/angel-wings.png
+      fast-nature-respawn:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/perks/fast-nature-respawn.png
       rare-flower-luck:
-        type: bukkit-item
-        itemStack:
-          material: RED_ROSE
+        type: texture
+        path: ${simulator.storage}/new-year/donate/perks/rare-flower-luck.png
+      awakening-crystal:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+      pet-protection-catalyst:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/pets/pet-protection-catalyst.png
+      tireless-elves:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/tireless-elves.png
       extra-elf-slot:
-        type: bukkit-item
-        itemStack:
-          material: MONSTER_EGG
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/extra-elf-slot.png
+      gift-storage-expansion:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/gift-storage-expansion.png
+      material-storage-expansion:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/material-storage-expansion.png
+      fast-order-refresh:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/travel/fast-order-refresh.png
+      courier-compass:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/travel/courier-compass.png
+      festive-sleigh:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/perks/festive-sleigh.png
+      offline-processing:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/offline-processing.png
     products:
     - id: pet-slot-1
+      display: ${simulator.donate.displays.pet-slot-1}
       price:
         '1': ${simulator.donate.prices.pet-slot-1.1}
       category: GAME_ITEM
       humanDescription: Первый дополнительный активный слот питомца
     - id: pet-slot-2
+      display: ${simulator.donate.displays.pet-slot-2}
       price:
         '1': ${simulator.donate.prices.pet-slot-2.1}
       category: GAME_ITEM
       humanDescription: Второй дополнительный активный слот питомца
     - id: loot-box-fast-open
+      display: ${simulator.donate.displays.loot-box-fast-open}
       price:
         '1': ${simulator.donate.prices.loot-box-fast-open.1}
       category: GAME_ITEM
       humanDescription: Быстрое открытие новогодних кейсов
     - id: loot-box-auto-open
+      display: ${simulator.donate.displays.loot-box-auto-open}
       price:
         '1': ${simulator.donate.prices.loot-box-auto-open.1}
       category: GAME_ITEM
       humanDescription: Автоматическое открытие новогодних кейсов
     - id: loot-box-x5-open
+      display: ${simulator.donate.displays.loot-box-x5-open}
       price:
         '1': ${simulator.donate.prices.loot-box-x5-open.1}
       category: GAME_ITEM
       humanDescription: Открытие пяти новогодних кейсов одновременно
     - id: gift-sack
+      display: ${simulator.donate.displays.gift-sack}
       price:
         '1': ${simulator.donate.prices.gift-sack.1}
       category: GAME_ITEM
-      display:
-        type: bukkit-item
-        itemStack:
-          material: CLAY_BALL
-          nbt:
-            nye: gift_sack
       humanDescription: Подарочный мешок с пятью случайными подарками
     - id: winter-workshop-key
+      display: ${simulator.donate.displays.winter-workshop-key}
       price:
         '1': ${simulator.donate.prices.winter-workshop-key.1}
       category: GAME_ITEM
@@ -210,124 +332,127 @@ simulator:
             - minecraft:log
             - minecraft:log2
     - id: local-profit-booster
+      display: ${simulator.donate.displays.local-profit-booster}
       price:
         '1': ${simulator.donate.prices.local-profit-booster.1}
       category: GAME_ITEM
-      display:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
       humanDescription: Локальный бустер дохода
     - id: local-production-booster
+      display: ${simulator.donate.displays.local-production-booster}
       price:
         '1': ${simulator.donate.prices.local-production-booster.1}
       category: GAME_ITEM
-      display:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/production-booster.png
       humanDescription: Локальный бустер добычи
     - id: local-ore-respawn-booster
+      display: ${simulator.donate.displays.local-ore-respawn-booster}
       price:
         '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
       category: GAME_ITEM
-      display:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png
       humanDescription: Локальный бустер скорости добычи
     - id: local-luck-booster
+      display: ${simulator.donate.displays.local-luck-booster}
       price:
         '1': ${simulator.donate.prices.local-luck-booster.1}
       category: GAME_ITEM
-      display:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/luck-booster.png
       humanDescription: Локальный бустер подарков
     - id: local-snowflake-booster
+      display: ${simulator.donate.displays.local-snowflake-booster}
       price:
         '1': ${simulator.donate.prices.local-snowflake-booster.1}
       category: GAME_ITEM
       humanDescription: Локальный бустер снежинок
     - id: local-booster-pack
+      display: ${simulator.donate.displays.local-booster-pack}
       price:
         '1': ${simulator.donate.prices.local-booster-pack.1}
       category: GAME_ITEM
-      display:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
       humanDescription: Набор бустеров
     - id: global-booster-pack
+      display: ${simulator.donate.displays.global-booster-pack}
       price:
         '1': ${simulator.donate.prices.global-booster-pack.1}
       category: GAME_ITEM
-      display:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
       humanDescription: Большой набор бустеров
     - id: best-pet-sorter
+      display: ${simulator.donate.displays.best-pet-sorter}
       price:
         '1': ${simulator.donate.prices.best-pet-sorter.1}
       category: GAME_ITEM
       humanDescription: Автоматический выбор лучших питомцев
     - id: offline-income
+      display: ${simulator.donate.displays.offline-income}
       price:
         '1': ${simulator.donate.prices.offline-income.1}
       category: GAME_ITEM
       humanDescription: Офлайн-доход новогодней мастерской
     - id: auto-grower
+      display: ${simulator.donate.displays.auto-grower}
       price:
         '1': ${simulator.donate.prices.auto-grower.1}
       category: GAME_ITEM
       humanDescription: Автоматизация работы эльфов
     - id: cargo-module
+      display: ${simulator.donate.displays.cargo-module}
       price:
         '1': ${simulator.donate.prices.cargo-module.1}
       category: GAME_ITEM
       humanDescription: Дополнительные слоты в мешке подарков
     - id: auto-gift-delivery
+      display: ${simulator.donate.displays.auto-gift-delivery}
       price:
         '1': ${simulator.donate.prices.auto-gift-delivery.1}
       category: GAME_ITEM
       humanDescription: Автоматическая отправка подарков в центральный мешок
     - id: auto-event-gift-collection
+      display: ${simulator.donate.displays.auto-event-gift-collection}
       price:
         '1': ${simulator.donate.prices.auto-event-gift-collection.1}
       category: GAME_ITEM
       humanDescription: Автоматический сбор подарков новогодних событий
     - id: money-bag-small
+      display: ${simulator.donate.displays.money-bag-small}
       price:
         '1': ${simulator.donate.prices.money-bag-small.1}
       category: GAME_CURRENCY
       humanDescription: Маленький мешочек с деньгами
     - id: money-bag-medium
+      display: ${simulator.donate.displays.money-bag-medium}
       price:
         '1': ${simulator.donate.prices.money-bag-medium.1}
       category: GAME_CURRENCY
       humanDescription: Средний мешок с деньгами
     - id: money-bag-large
+      display: ${simulator.donate.displays.money-bag-large}
       price:
         '1': ${simulator.donate.prices.money-bag-large.1}
       category: GAME_CURRENCY
       humanDescription: Большой мешок с деньгами
     - id: global-profit-booster
+      display: ${simulator.donate.displays.global-profit-booster}
       price:
         '1': ${simulator.donate.prices.global-profit-booster.1}
       category: GAME_ITEM
       humanDescription: Глобальный бустер дохода
     - id: global-production-booster
+      display: ${simulator.donate.displays.global-production-booster}
       price:
         '1': ${simulator.donate.prices.global-production-booster.1}
       category: GAME_ITEM
       humanDescription: Глобальный бустер добычи
     - id: global-ore-respawn-booster
+      display: ${simulator.donate.displays.global-ore-respawn-booster}
       price:
         '1': ${simulator.donate.prices.global-ore-respawn-booster.1}
       category: GAME_ITEM
       humanDescription: Глобальный бустер скорости добычи
     - id: global-luck-booster
+      display: ${simulator.donate.displays.global-luck-booster}
       price:
         '1': ${simulator.donate.prices.global-luck-booster.1}
       category: GAME_ITEM
       humanDescription: Глобальный бустер подарков
     - id: global-snowflake-booster
+      display: ${simulator.donate.displays.global-snowflake-booster}
       price:
         '1': ${simulator.donate.prices.global-snowflake-booster.1}
       category: GAME_ITEM
@@ -338,21 +463,25 @@ simulator:
       category: GAME_ITEM
       humanDescription: Набор легендарных новогодних инструментов
     - id: starter-pack
+      display: ${simulator.donate.displays.starter-pack}
       price:
         '1': ${simulator.donate.prices.starter-pack.1}
       category: GAME_ITEM
       humanDescription: Стартовый набор новогоднего режима
     - id: advanced-pack
+      display: ${simulator.donate.displays.advanced-pack}
       price:
         '1': ${simulator.donate.prices.advanced-pack.1}
       category: GAME_ITEM
       humanDescription: Продвинутый набор новогоднего режима
     - id: angel-wings
+      display: ${simulator.donate.displays.angel-wings}
       price:
         '1': ${simulator.donate.prices.angel-wings.1}
       category: GAME_ITEM
       humanDescription: Крылья ангела с возможностью полёта
     - id: fast-nature-respawn
+      display: ${simulator.donate.displays.fast-nature-respawn}
       price:
         '1': ${simulator.donate.prices.fast-nature-respawn.1}
       category: GAME_ITEM
@@ -364,6 +493,7 @@ simulator:
       category: GAME_ITEM
       humanDescription: Повышенный шанс появления редких цветов
     - id: awakening-crystal
+      display: ${simulator.donate.displays.awakening-crystal}
       price:
         '1': ${simulator.donate.prices.awakening-crystal.1}
         '5': ${simulator.donate.prices.awakening-crystal.5}
@@ -371,6 +501,7 @@ simulator:
       category: GAME_ITEM
       humanDescription: Кристалл для пробуждения питомцев
     - id: pet-protection-catalyst
+      display: ${simulator.donate.displays.pet-protection-catalyst}
       price:
         '1': ${simulator.donate.prices.pet-protection-catalyst.1}
         '5': ${simulator.donate.prices.pet-protection-catalyst.5}
@@ -378,6 +509,7 @@ simulator:
       category: GAME_ITEM
       humanDescription: Защита питомца при неудачном пробуждении
     - id: tireless-elves
+      display: ${simulator.donate.displays.tireless-elves}
       price:
         '1': ${simulator.donate.prices.tireless-elves.1}
       category: GAME_ITEM
@@ -389,31 +521,37 @@ simulator:
       category: GAME_ITEM
       humanDescription: Второе рабочее место для эльфа на каждой локации
     - id: gift-storage-expansion
+      display: ${simulator.donate.displays.gift-storage-expansion}
       price:
         '1': ${simulator.donate.prices.gift-storage-expansion.1}
       category: GAME_ITEM
       humanDescription: Дополнительные места на складе готовых подарков
     - id: material-storage-expansion
+      display: ${simulator.donate.displays.material-storage-expansion}
       price:
         '1': ${simulator.donate.prices.material-storage-expansion.1}
       category: GAME_ITEM
       humanDescription: Дополнительные места в хранилище материалов
     - id: fast-order-refresh
+      display: ${simulator.donate.displays.fast-order-refresh}
       price:
         '1': ${simulator.donate.prices.fast-order-refresh.1}
       category: GAME_ITEM
       humanDescription: Ускоренное появление новых предложений заказов
     - id: courier-compass
+      display: ${simulator.donate.displays.courier-compass}
       price:
         '1': ${simulator.donate.prices.courier-compass.1}
       category: GAME_ITEM
       humanDescription: Направление и расстояние до дымохода выбранного заказа
     - id: festive-sleigh
+      display: ${simulator.donate.displays.festive-sleigh}
       price:
         '1': ${simulator.donate.prices.festive-sleigh.1}
       category: GAME_ITEM
       humanDescription: Праздничные сани для поездок по зимнему городу
     - id: offline-processing
+      display: ${simulator.donate.displays.offline-processing}
       price:
         '1': ${simulator.donate.prices.offline-processing.1}
       category: GAME_ITEM

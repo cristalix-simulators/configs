@@ -107,12 +107,7 @@ wada:
             description: §b• §fПозволяет открывать по §e5§f кейсов одновременно
             tags:
             - ${simulator.donate.tags.value}
-            display: &id002
-              type: bukkit-item
-              itemStack:
-                material: CLAY_BALL
-                nbt:
-                  nye: gift_sack
+            display: ${simulator.donate.displays.loot-box-x5-open}
             price:
               type: dynamic
               price:
@@ -135,7 +130,7 @@ wada:
               §b• §fОткройте мешок и получите случайные праздничные награды'
             tags:
             - ${simulator.donate.tags.new}
-            display: *id002
+            display: ${simulator.donate.displays.gift-sack}
             price:
               type: dynamic
               price:
@@ -148,7 +143,7 @@ wada:
             description: §b• §fУскоряет прокрутку и получение награды из кейса
             tags:
             - ${simulator.donate.tags.new}
-            display: *id002
+            display: ${simulator.donate.displays.loot-box-fast-open}
             price:
               type: dynamic
               price:
@@ -161,7 +156,7 @@ wada:
             description: §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
             tags:
             - ${simulator.donate.tags.booster}
-            display: *id002
+            display: ${simulator.donate.displays.loot-box-auto-open}
             price:
               type: dynamic
               price:
@@ -175,10 +170,7 @@ wada:
 
               §b• §fПозволяет одновременно использовать ещё одного питомца'
             tags: []
-            display: &id005
-              type: bukkit-item
-              itemStack:
-                material: MONSTER_EGG
+            display: ${simulator.donate.displays.pet-slot-1}
             price:
               type: dynamic
               price:
@@ -192,7 +184,7 @@ wada:
 
               §b• §fПозволяет одновременно использовать ещё одного питомца'
             tags: []
-            display: *id005
+            display: ${simulator.donate.displays.pet-slot-2}
             price:
               type: dynamic
               price:
@@ -208,10 +200,7 @@ wada:
               §b• §fЗаменяет резонит в новогоднем режиме'
             tags:
             - ${simulator.donate.tags.new}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: NETHER_STAR
+            display: ${simulator.donate.displays.awakening-crystal}
             price:
               type: dynamic
               price:
@@ -234,10 +223,7 @@ wada:
               §b• §fСохраняет питомца при неудачной попытке пробуждения'
             tags:
             - ${simulator.donate.tags.value}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: BLAZE_POWDER
+            display: ${simulator.donate.displays.pet-protection-catalyst}
             price:
               type: dynamic
               price:
@@ -257,9 +243,7 @@ wada:
               §b• §fДействует только на владельца'
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+            display: ${simulator.donate.displays.local-profit-booster}
             price:
               type: dynamic
               price:
@@ -282,9 +266,7 @@ wada:
               §b• §fДействует только на владельца'
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+            display: ${simulator.donate.displays.local-production-booster}
             price:
               type: dynamic
               price:
@@ -300,9 +282,7 @@ wada:
               §b• §fДействует только на владельца'
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png
+            display: ${simulator.donate.displays.local-ore-respawn-booster}
             price:
               type: dynamic
               price:
@@ -318,9 +298,7 @@ wada:
               §b• §fДействует только на владельца'
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/luck-booster.png
+            display: ${simulator.donate.displays.local-luck-booster}
             price:
               type: dynamic
               price:
@@ -336,10 +314,7 @@ wada:
               §b• §fДействует только на владельца'
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: SNOW_BALL
+            display: ${simulator.donate.displays.local-snowflake-booster}
             price:
               type: dynamic
               price:
@@ -355,9 +330,7 @@ wada:
               §b• §fДоход, добыча, скорость, подарки и снежинки'
             tags:
             - ${simulator.donate.tags.value}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
+            display: ${simulator.donate.displays.local-booster-pack}
             price:
               type: dynamic
               price:
@@ -370,9 +343,7 @@ wada:
             description: §b• §fУвеличивает получаемый доход для всех игроков
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+            display: ${simulator.donate.displays.global-profit-booster}
             price:
               type: dynamic
               price:
@@ -392,9 +363,7 @@ wada:
             description: §b• §fУвеличивает количество добываемых ресурсов для всех игроков
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+            display: ${simulator.donate.displays.global-production-booster}
             price:
               type: dynamic
               price:
@@ -407,9 +376,7 @@ wada:
             description: §b• §fУвеличивает скорость добычи ресурсов для всех игроков
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png
+            display: ${simulator.donate.displays.global-ore-respawn-booster}
             price:
               type: dynamic
               price:
@@ -422,9 +389,7 @@ wada:
             description: §b• §fУвеличивает количество получаемых подарков для всех игроков
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/luck-booster.png
+            display: ${simulator.donate.displays.global-luck-booster}
             price:
               type: dynamic
               price:
@@ -437,10 +402,7 @@ wada:
             description: §b• §fУвеличивает количество получаемых снежинок для всех игроков
             tags:
             - ${simulator.donate.tags.booster}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: SNOW_BALL
+            display: ${simulator.donate.displays.global-snowflake-booster}
             price:
               type: dynamic
               price:
@@ -461,9 +423,7 @@ wada:
             - 156
             - 194
             - 255
-            display:
-              type: texture
-              path: ${simulator.storage}/new-year/donate/boosters/booster_bundle.png
+            display: ${simulator.donate.displays.global-booster-pack}
             price:
               type: dynamic
               price:
@@ -477,10 +437,7 @@ wada:
             description: §b• §fАвтоматически выбирает лучших доступных питомцев
             tags:
             - ${simulator.donate.tags.automation}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: COMPASS
+            display: ${simulator.donate.displays.best-pet-sorter}
             price:
               type: dynamic
               price:
@@ -493,10 +450,7 @@ wada:
             description: §b• §fМастерская продолжает приносить доход, пока вы не на сервере
             tags:
             - ${simulator.donate.tags.offline}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: WATCH
+            display: ${simulator.donate.displays.offline-income}
             price:
               type: dynamic
               price:
@@ -512,10 +466,7 @@ wada:
               §b• §fРаботает, пока хватает сырья и свободного места'
             tags:
             - ${simulator.donate.tags.offline}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: FURNACE
+            display: ${simulator.donate.displays.offline-processing}
             price:
               type: dynamic
               price:
@@ -528,10 +479,7 @@ wada:
             description: §b• §fЭльфы автоматически выполняют рутинную работу в мастерской
             tags:
             - ${simulator.donate.tags.automation}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: SAPLING
+            display: ${simulator.donate.displays.auto-grower}
             price:
               type: dynamic
               price:
@@ -547,10 +495,7 @@ wada:
               §b• §fПозволяет хранить больше праздничной добычи'
             tags:
             - ${simulator.donate.tags.new}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: HOPPER
+            display: ${simulator.donate.displays.cargo-module}
             price:
               type: dynamic
               price:
@@ -566,10 +511,7 @@ wada:
               §b• §fНе требует переносить подарки вручную'
             tags:
             - ${simulator.donate.tags.automation}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: HOPPER
+            display: ${simulator.donate.displays.auto-gift-delivery}
             price:
               type: dynamic
               price:
@@ -592,10 +534,7 @@ wada:
               §b• §fПомогает не пропускать праздничные награды'
             tags:
             - ${simulator.donate.tags.automation}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: CHEST
+            display: ${simulator.donate.displays.auto-event-gift-collection}
             price:
               type: dynamic
               price:
@@ -611,10 +550,7 @@ wada:
               §b• §fПри заполненном хранилище помощники всё равно остановятся'
             tags:
             - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: SUGAR
+            display: ${simulator.donate.displays.tireless-elves}
             price:
               type: dynamic
               price:
@@ -646,10 +582,7 @@ wada:
               §b• §fПозволяет подготовить больше подарков к ночной доставке'
             tags:
             - ${simulator.donate.tags.value}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: CHEST
+            display: ${simulator.donate.displays.gift-storage-expansion}
             price:
               type: dynamic
               price:
@@ -665,10 +598,7 @@ wada:
               §b• §fЭльфы и переработчики реже останавливаются из-за заполнения'
             tags:
             - ${simulator.donate.tags.value}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: ENDER_CHEST
+            display: ${simulator.donate.displays.material-storage-expansion}
             price:
               type: dynamic
               price:
@@ -684,10 +614,7 @@ wada:
               §b• §fПозволяет быстрее подобрать подходящий заказ'
             tags:
             - ${simulator.donate.tags.new}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: WATCH
+            display: ${simulator.donate.displays.fast-order-refresh}
             price:
               type: dynamic
               price:
@@ -703,10 +630,7 @@ wada:
               §b• §fОтображает расстояние до выбранного заказа'
             tags:
             - ${simulator.donate.tags.value}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: COMPASS
+            display: ${simulator.donate.displays.courier-compass}
             price:
               type: dynamic
               price:
@@ -724,10 +648,7 @@ wada:
               §b• §fСумма зависит от текущего игрового прогресса'
             tags:
             - ${simulator.donate.tags.new}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: GOLD_NUGGET
+            display: ${simulator.donate.displays.money-bag-small}
             price:
               type: dynamic
               price:
@@ -743,10 +664,7 @@ wada:
               §b• §fСумма зависит от текущего игрового прогресса'
             tags:
             - ${simulator.donate.tags.value}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: GOLD_INGOT
+            display: ${simulator.donate.displays.money-bag-medium}
             price:
               type: dynamic
               price:
@@ -762,10 +680,7 @@ wada:
               §b• §fСумма зависит от текущего игрового прогресса'
             tags:
             - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: GOLD_BLOCK
+            display: ${simulator.donate.displays.money-bag-large}
             price:
               type: dynamic
               price:
@@ -783,10 +698,7 @@ wada:
               §b• §fРасправьте ангельские крылья над зимним миром'
             tags:
             - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: ELYTRA
+            display: ${simulator.donate.displays.angel-wings}
             price:
               type: dynamic
               price:
@@ -806,10 +718,7 @@ wada:
               §b• §fУскоряет восстановление срубленных деревьев'
             tags:
             - ${simulator.donate.tags.automation}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: SAPLING
+            display: ${simulator.donate.displays.fast-nature-respawn}
             price:
               type: dynamic
               price:
@@ -849,10 +758,7 @@ wada:
               §b• §fИспользуйте единую панель доступа из любой точки мира'
             tags:
             - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: TRIPWIRE_HOOK
+            display: ${simulator.donate.displays.winter-workshop-key}
             price:
               type: dynamic
               price:
@@ -872,10 +778,7 @@ wada:
               §b• §fДобирайтесь до домов и районов быстрее'
             tags:
             - ${simulator.donate.tags.exclusive}
-            display:
-              type: bukkit-item
-              itemStack:
-                material: MINECART
+            display: ${simulator.donate.displays.festive-sleigh}
             price:
               type: dynamic
               price:
@@ -1196,10 +1099,7 @@ wada:
           - 156
           - 194
           - 255
-          display:
-            type: bukkit-item
-            itemStack:
-              material: CHEST
+          display: ${simulator.donate.displays.starter-pack}
           price:
             type: dynamic
             price:
@@ -1221,10 +1121,7 @@ wada:
           - 154
           - 55
           - 255
-          display:
-            type: bukkit-item
-            itemStack:
-              material: ENDER_CHEST
+          display: ${simulator.donate.displays.advanced-pack}
           price:
             type: dynamic
             price:
