@@ -622,6 +622,25 @@ wada:
                   '1': 799
             amount: *id010
             rarityColor: *id011
+          - key: extra-elf-slot
+            name: Второй эльф
+            description: '§b• §fОткрывает второе рабочее место для эльфа на каждой локации
+
+
+              §b• §fДополнительного эльфа нужно купить у NPC'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: MONSTER_EGG
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 499
+            amount: *id010
+            rarityColor: *id011
           - key: gift-storage-expansion
             name: Большой склад
             description: '§b• §fДобавляет места на складе готовых подарков
@@ -804,6 +823,29 @@ wada:
             - 91
             - 190
             - 118
+            - 255
+          - key: rare-flower-luck
+            name: Удача цветовода
+            description: '§b• §fПовышает шанс появления более редких цветов
+
+
+              §b• §fДействует при каждом восстановлении цветков'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: RED_ROSE
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 399
+            amount: *id001
+            rarityColor:
+            - 210
+            - 154
+            - 55
             - 255
           - key: winter-workshop-key
             name: Зимний ключ
