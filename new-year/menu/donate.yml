@@ -312,22 +312,6 @@ wada:
                   '1': ${simulator.donate.prices.local-snowflake-booster.1}
             amount: *id006
             rarityColor: *id007
-          - key: local-booster-pack
-            name: Набор локальных бустеров
-            description: '§fВключает пять зимних бустеров:
-
-
-              §b• §fДоход, добыча, скорость, подарки и снежинки'
-            tags:
-            - ${simulator.donate.tags.value}
-            display: ${simulator.donate.displays.local-booster-pack}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.local-booster-pack.1}
-            amount: *id006
-            rarityColor: *id007
           - key: global-profit-booster
             name: Глобальный бустер дохода
             description: §b• §fУвеличивает получаемый доход для всех игроков
@@ -400,6 +384,22 @@ wada:
                   '1': ${simulator.donate.prices.global-snowflake-booster.1}
             amount: *id008
             rarityColor: *id009
+          - key: local-booster-pack
+            name: Набор локальных бустеров
+            description: '§fВключает пять зимних бустеров:
+
+
+              §b• §fДоход, добыча, скорость, подарки и снежинки'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.local-booster-pack}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.local-booster-pack.1}
+            amount: *id006
+            rarityColor: *id007
           - key: global-booster-pack
             name: Набор глобальных бустеров
             description: '§fКомплект глобальных зимних усилений:
