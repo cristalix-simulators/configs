@@ -74,7 +74,33 @@ wada:
             - 154
             - 55
             - 255
-        - name: Кейсы
+          - key: legendary-tool-pack
+            name: Набор легендарных инструментов
+            description: '§fВключает все легендарные инструменты:
+
+
+              §b• §fЛегендарный новогодний топор
+
+
+              §b• §fЛегендарные праздничные ножницы'
+            tags:
+            - ${simulator.donate.tags.value}
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+            display:
+              type: bukkit-item
+              itemStack:
+                material: CHEST
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 599
+            amount: *id001
+        - name: Питомцы и кейсы
           items:
           - key: loot-box-x5-open
             name: Открытие кейсов §bx5§f
@@ -143,8 +169,6 @@ wada:
                   '1': 299
             amount: *id003
             rarityColor: *id004
-        - name: Питомцы
-          items:
           - key: pet-slot-1
             name: Слот питомца I
             description: '§b• §fОткрывает первый дополнительный активный слот
@@ -733,34 +757,6 @@ wada:
                   '1': 249
             amount: *id010
             rarityColor: *id011
-        - name: Наборы
-          items:
-          - key: legendary-tool-pack
-            name: Набор легендарных инструментов
-            description: '§fВключает все легендарные инструменты:
-
-
-              §b• §fЛегендарный новогодний топор
-
-
-              §b• §fЛегендарные праздничные ножницы'
-            tags:
-            - ${simulator.donate.tags.value}
-            rarityColor:
-            - 210
-            - 154
-            - 55
-            - 255
-            display:
-              type: bukkit-item
-              itemStack:
-                material: CHEST
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': 599
-            amount: *id001
         - name: Возможности
           items:
           - key: angel-wings
@@ -859,7 +855,7 @@ wada:
         - tags:
           - ${simulator.donate.tags.value}
           image: ${simulator.storage}/new-year/donate/banners/winter_starter.png
-          type: Кейсы
+          type: Питомцы и кейсы
           title: Быстрое открытие
           description: Открывайте новогодние кейсы быстрее и удобнее
           clickAction: OPEN_CATEGORY
@@ -867,15 +863,15 @@ wada:
         - tags:
           - ${simulator.donate.tags.exclusive}
           image: ${simulator.storage}/new-year/donate/banners/frost_fox.png
-          type: Питомцы
+          type: Питомцы и кейсы
           title: Дополнительные слоты
           description: Берите с собой больше праздничных питомцев
           clickAction: OPEN_CATEGORY
-          clickValue: 1
+          clickValue: 0
         - tags:
           - ${simulator.donate.tags.new}
           image: ${simulator.storage}/new-year/donate/banners/magic_snow_globe.png
-          type: Кейсы
+          type: Питомцы и кейсы
           title: Открытие сразу пяти кейсов
           description: Получайте пять наград за одно открытие
           clickAction: OPEN_CATEGORY
