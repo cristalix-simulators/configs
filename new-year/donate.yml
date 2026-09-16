@@ -143,6 +143,9 @@ simulator:
           - 14
           - 0
         baseSize: 24
+      legendary-tool-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/tools/legendary-tool-pack.png
       pet-slot-1:
         type: texture
         path: ${simulator.storage}/new-year/donate/pets/pet-slot-1.png
@@ -464,6 +467,7 @@ simulator:
       category: GAME_ITEM
       humanDescription: Глобальный бустер снежинок
     - id: legendary-tool-pack
+      display: ${simulator.donate.displays.legendary-tool-pack}
       price:
         '1': ${simulator.donate.prices.legendary-tool-pack.1}
       category: GAME_ITEM
