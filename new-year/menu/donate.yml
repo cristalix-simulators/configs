@@ -101,6 +101,22 @@ wada:
             - 156
             - 194
             - 255
+          - key: gift-sack
+            name: Подарочный мешок
+            description: '§b• §fСодержит §e5 случайных подарков
+
+
+              §b• §fОткройте мешок и получите случайные праздничные награды'
+            tags:
+            - ${simulator.donate.tags.new}
+            display: *id002
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 149
+            amount: *id003
+            rarityColor: *id004
           - key: loot-box-fast-open
             name: Быстрое открытие кейсов
             description: §b• §fУскоряет прокрутку и получение награды из кейса
@@ -544,6 +560,101 @@ wada:
                   '1': 499
             amount: *id010
             rarityColor: *id011
+          - key: tireless-elves
+            name: Неутомимые эльфы
+            description: '§b• §fЭльфы больше не накапливают усталость
+
+
+              §b• §fПри заполненном хранилище помощники всё равно остановятся'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: SUGAR
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 799
+            amount: *id010
+            rarityColor: *id011
+          - key: gift-storage-expansion
+            name: Большой склад
+            description: '§b• §fДобавляет места на складе готовых подарков
+
+
+              §b• §fПозволяет подготовить больше подарков к ночной доставке'
+            tags:
+            - ${simulator.donate.tags.value}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: CHEST
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 399
+            amount: *id010
+            rarityColor: *id011
+          - key: material-storage-expansion
+            name: Большое хранилище
+            description: '§b• §fДобавляет места для сырья и компонентов
+
+
+              §b• §fЭльфы и переработчики реже останавливаются из-за заполнения'
+            tags:
+            - ${simulator.donate.tags.value}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: ENDER_CHEST
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 399
+            amount: *id010
+            rarityColor: *id011
+          - key: fast-order-refresh
+            name: Быстрый заказ
+            description: '§b• §fСокращает ожидание нового предложения
+
+
+              §b• §fПозволяет быстрее подобрать подходящий заказ'
+            tags:
+            - ${simulator.donate.tags.new}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: WATCH
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 249
+            amount: *id010
+            rarityColor: *id011
+          - key: courier-compass
+            name: Компас курьера
+            description: '§b• §fПоказывает направление к нужному дымоходу
+
+
+              §b• §fОтображает расстояние до выбранного заказа'
+            tags:
+            - ${simulator.donate.tags.value}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: COMPASS
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 199
+            amount: *id010
+            rarityColor: *id011
         - name: Деньги
           items:
           - key: money-bag-small
@@ -678,6 +789,52 @@ wada:
             - 91
             - 190
             - 118
+            - 255
+          - key: winter-workshop-key
+            name: Зимний ключ
+            description: '§b• §fОткрывает все меню новогоднего режима
+
+
+              §b• §fИспользуйте единую панель доступа из любой точки мира'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: TRIPWIRE_HOOK
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 499
+            amount: *id001
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+          - key: festive-sleigh
+            name: Праздничные сани
+            description: '§b• §fОткрывают сани для поездок по зимнему городу
+
+
+              §b• §fДобирайтесь до домов и районов быстрее'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: MINECART
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': 699
+            amount: *id001
+            rarityColor:
+            - 196
+            - 48
+            - 62
             - 255
         banners:
         - tags:
