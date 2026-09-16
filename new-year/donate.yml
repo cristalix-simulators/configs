@@ -125,8 +125,6 @@ simulator:
         '1': 249
       courier-compass:
         '1': 199
-      festive-sleigh:
-        '1': 699
       offline-processing:
         '1': 499
     displays:
@@ -270,9 +268,6 @@ simulator:
       courier-compass:
         type: texture
         path: ${simulator.storage}/new-year/donate/travel/courier-compass.png
-      festive-sleigh:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/perks/festive-sleigh.png
       offline-processing:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/offline-processing.png
@@ -555,12 +550,6 @@ simulator:
         '1': ${simulator.donate.prices.courier-compass.1}
       category: GAME_ITEM
       humanDescription: Направление и расстояние до дымохода выбранного заказа
-    - id: festive-sleigh
-      display: ${simulator.donate.displays.festive-sleigh}
-      price:
-        '1': ${simulator.donate.prices.festive-sleigh.1}
-      category: GAME_ITEM
-      humanDescription: Праздничные сани для поездок по зимнему городу
     - id: offline-processing
       display: ${simulator.donate.displays.offline-processing}
       price:
