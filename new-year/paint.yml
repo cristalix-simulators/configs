@@ -1,0 +1,57 @@
+newYear:
+  paint:
+    paints:
+      - name: common-paint
+        displayName: Обычная краска
+        description: Простая краска для создания подарков
+        rarity: COMMON
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: paint_jar_common
+
+      - name: rare-paint
+        displayName: Редкая краска
+        description: Качественная краска для создания подарков
+        rarity: RARE
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: paint_jar_rare
+
+      - name: epic-paint
+        displayName: Эпическая краска
+        description: Ценная краска для создания особых подарков
+        rarity: EPIC
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: paint_jar_epic
+
+      - name: legendary-paint
+        displayName: Легендарная краска
+        description: Редкая краска для создания ценных подарков
+        rarity: LEGENDARY
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: paint_jar_legendary
+
+      - name: mythic-paint
+        displayName: Мифическая краска
+        description: Уникальная краска для создания самых ценных подарков
+        rarity: MYTHIC
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: paint_jar_mythic
