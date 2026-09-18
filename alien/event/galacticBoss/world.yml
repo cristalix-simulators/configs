@@ -2,8 +2,10 @@ simulator:
   event:
     galacticBoss:
       world:
-        worlds:
-          - map:
-              group: AlienSimulator
-              name: e2
-            constantTime: 0
+worlds:
+           - map:
+               group: AlienSimulator
+               name: e2
+             constantTime: 0
+             previewTexture:
+               path: ${simulator.storage}/alien/locations/e2.png
