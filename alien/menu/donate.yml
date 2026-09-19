@@ -89,10 +89,10 @@ wada:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.ore-refresh-charge.1}
-                      '5': ${simulator.donate.prices.ore-refresh-charge.5}
-                      '10': ${simulator.donate.prices.ore-refresh-charge.10}
-                display: ${simulator.donate.displays.ore-refresh-charge}
+                      '1': ${simulator.donate.prices.mine-refresher.1}
+                      '5': ${simulator.donate.prices.mine-refresher.5}
+                      '10': ${simulator.donate.prices.mine-refresher.10}
+                display: ${simulator.donate.displays.mine-refresher}
                 amount: &donate-amount-dropDown
                   amounts:
                     - 1
@@ -104,7 +104,7 @@ wada:
 
                   §d• §fРаботает на всех шахтах
                 name: Восстановление шахты
-                key: ore-refresh-charge
+                key: mine-refresher
                 rarityColor:
                   - 120
                   - 150
@@ -1199,7 +1199,7 @@ wada:
 
               §d• §fОчиститель эволюции §7— §f ${simulator.donate.prices.evolution-cleanser.1}
 
-              §d• §fВосстановление шахты §7— §f ${simulator.donate.prices.ore-refresh-charge.1}
+              §d• §fВосстановление шахты §7— §f ${simulator.donate.prices.mine-refresher.1}
             name: Стартовый набор
             key: starter-pack
             rarityColor:

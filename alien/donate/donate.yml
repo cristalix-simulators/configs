@@ -189,7 +189,7 @@ simulator:
         '1': 399
       mineral-doubler:
         '1': 699
-      ore-refresh-charge:
+      mine-refresher:
         '1': 49
         '5': 237
         '10': 465
@@ -345,9 +345,9 @@ simulator:
       mineral-doubler:
         type: texture
         path: ${simulator.storage}/alien/donate/boosters/mineral-doubler.png
-      ore-refresh-charge:
+      mine-refresher:
         type: texture
-        path: ${simulator.storage}/alien/donate/boosters/ore-refresh-charge.png
+        path: ${simulator.storage}/alien/donate/boosters/mine-refresher.png
       mineral-box:
         type: texture
         path: ${simulator.storage}/alien/donate/mine/mineral-crate.png
@@ -721,12 +721,12 @@ simulator:
           '1': ${simulator.donate.prices.mineral-doubler.1}
         category: GAME_ITEM
         humanDescription: Удвоитель минералов — 50% шанс на х2
-      - id: ore-refresh-charge
-        display: ${simulator.donate.displays.ore-refresh-charge}
+      - id: mine-refresher
+        display: ${simulator.donate.displays.mine-refresher}
         price:
-          '1': ${simulator.donate.prices.ore-refresh-charge.1}
-          '5': ${simulator.donate.prices.ore-refresh-charge.5}
-          '10': ${simulator.donate.prices.ore-refresh-charge.10}
+          '1': ${simulator.donate.prices.mine-refresher.1}
+          '5': ${simulator.donate.prices.mine-refresher.5}
+          '10': ${simulator.donate.prices.mine-refresher.10}
         category: GAME_ITEM
         humanDescription: Восстановление руды в любой шахте
         limit: -1
@@ -897,7 +897,7 @@ simulator:
           jetpack: 1
           evolution-selector: 1
           evolution-cleanser: 1
-          ore-refresh-charge: 1
+          mine-refresher: 1
       - id: advanced-pack
         products:
           auto-merge: 1
