@@ -1,32 +1,31 @@
 newYear:
   toy:
+    minWeight: 0.2
+    maxWeight: 1.5
+
+    conditions:
+      TORN: 5
+      TATTERED: 15
+      WORN: 30
+      EXCELLENT: 35
+      NEW: 15
+
+    rarities:
+      COMMON: 60
+      RARE: 25
+      EPIC: 10
+      LEGENDARY: 4
+      MYTHIC: 1
+
     toys:
       - name: teddy-bear
         displayName: Плюшевый мишка
-        description: Мягкая игрушка для новогоднего подарка
-
+        description: Мягкая игрушка для подарка
         modelDisplay:
-          path: bedrock/flowers/flower_common.model
+          path: bedrock/toys/teddy_bear.model
           animation: idle
           scale: 1
           baseSize: 45
           pos: [0, 18, 0]
           rotation: [0, 0, 0]
           size: [1, 1, 1]
-
-        minWeight: 0.2
-        maxWeight: 1.5
-
-        conditions:
-          TORN: 35
-          TATTERED: 30
-          WORN: 20
-          EXCELLENT: 10
-          NEW: 5
-
-        rarities:
-          COMMON: 60
-          RARE: 25
-          EPIC: 10
-          LEGENDARY: 4
-          MYTHIC: 1
