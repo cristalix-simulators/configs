@@ -1,12 +1,29 @@
 newYear:
   toy:
+    minWeight: 0.2
+    maxWeight: 1.5
+
+    conditions:
+      TORN: 35
+      TATTERED: 30
+      WORN: 20
+      EXCELLENT: 10
+      NEW: 5
+
+    rarities:
+      COMMON: 60
+      RARE: 25
+      EPIC: 10
+      LEGENDARY: 4
+      MYTHIC: 1
+
     toys:
-      - name: teddy-bear
-        displayName: Плюшевый мишка
-        description: Мягкая игрушка для новогоднего подарка
+      - name: mini-elf-with-hat
+        displayName: Маленький эльф в шапке
+        description: Фигурка эльфа для новогоднего подарка
 
         modelDisplay:
-          path: bedrock/flowers/flower_common.model
+          path: bedrock/toys/nogs_nm_mini_elf_hat_you.model
           animation: idle
           scale: 1
           baseSize: 45
@@ -14,19 +31,330 @@ newYear:
           rotation: [0, 0, 0]
           size: [1, 1, 1]
 
-        minWeight: 0.2
-        maxWeight: 1.5
+      - name: mini-elf
+        displayName: Маленький эльф
+        description: Фигурка эльфа для новогоднего подарка
 
-        conditions:
-          TORN: 35
-          TATTERED: 30
-          WORN: 20
-          EXCELLENT: 10
-          NEW: 5
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_mini_elf_you.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
 
-        rarities:
-          COMMON: 60
-          RARE: 25
-          EPIC: 10
-          LEGENDARY: 4
-          MYTHIC: 1
+      - name: mini-santa-with-hat
+        displayName: Маленький Санта в шапке
+        description: Фигурка Санты для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_mini_santa_hat_you.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: mini-santa
+        displayName: Маленький Санта
+        description: Фигурка Санты для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_mini_santa_you.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-elf-with-hat
+        displayName: Плюшевый эльф в шапке
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_elf_hat_you.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-red-elf
+        displayName: Красный плюшевый эльф
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_elf_red.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-scarlet-elf
+        displayName: Алый плюшевый эльф
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_elf_red_d2ec25.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-yellow-elf
+        displayName: Жёлтый плюшевый эльф
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_elf_yellow.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-golden-elf
+        displayName: Золотистый плюшевый эльф
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_elf_yellow_949fe9.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-elf
+        displayName: Плюшевый эльф
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_elf_you.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-frosty
+        displayName: Плюшевый Фрости
+        description: Мягкий снеговик для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_frosty.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-snowman
+        displayName: Плюшевый снеговик
+        description: Мягкий снеговик для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_frosty_77a130.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-gingerbread-man
+        displayName: Плюшевый пряничный человечек
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_gingerbread_man.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-gingerbread-cookie
+        displayName: Плюшевая пряничная игрушка
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_gingerbread_man_f4267d.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-mrs-claus
+        displayName: Плюшевая миссис Клаус
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_mrs_claus.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-grandmother-claus
+        displayName: Плюшевая бабушка Клаус
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_mrs_claus_7a5939.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-penguin
+        displayName: Плюшевый пингвин
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_penguin.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-polar-penguin
+        displayName: Полярный плюшевый пингвин
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_penguin_81f2aa.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-reindeer
+        displayName: Плюшевый северный олень
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_reindeer.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-forest-reindeer
+        displayName: Плюшевый лесной олень
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_reindeer_248ca7.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-robin
+        displayName: Плюшевая малиновка
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_robin.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-winter-robin
+        displayName: Плюшевая зимняя малиновка
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_robin_073b5f.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-rudolph
+        displayName: Плюшевый Рудольф
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_rudolph.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-red-nosed-reindeer
+        displayName: Плюшевый красноносый олень
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_rudolph_2a6d38.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-santa
+        displayName: Плюшевый Санта
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_santa.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-father-christmas
+        displayName: Плюшевый Дед Мороз
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_santa_e67b2f.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-santa-with-hat
+        displayName: Плюшевый Санта в шапке
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_santa_hat_you.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: plush-santa-figure
+        displayName: Плюшевая фигурка Санты
+        description: Мягкая игрушка для новогоднего подарка
+
+        modelDisplay:
+          path: bedrock/toys/nogs_nm_plushie_santa_you.model
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
