@@ -1,13 +1,55 @@
 newYear:
   toyMachine:
     toyMachines:
-      - name: main-toy-machine-1
+      - name: emerald-toy-machine
         point: toy-machine-1
         cooldown: PT30S
-        displayName: Автомат игрушек
+        displayName: Изумрудный автомат игрушек
 
         modelDisplay:
-          path: bedrock/toys/toy_machine.model
+          path: bedrock/decorations/winner_claw_machine_v12_emerald_holiday.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: purple-toy-machine
+        point: toy-machine-2
+        cooldown: PT30S
+        displayName: Фиолетовый автомат игрушек
+
+        modelDisplay:
+          path: bedrock/decorations/winner_claw_machine_v12_purple_holiday.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: rose-toy-machine
+        point: toy-machine-3
+        cooldown: PT30S
+        displayName: Розовый автомат игрушек
+
+        modelDisplay:
+          path: bedrock/decorations/winner_claw_machine_v12_rose_holiday.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1, 1, 1]
+
+      - name: donate-gold-toy-machine
+        point: toy-dmachine-4
+        cooldown: PT30S
+        displayName: Золотой VIP-автомат игрушек
+
+        modelDisplay:
+          path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
           animation: idle
           scale: 1
           baseSize: 45
