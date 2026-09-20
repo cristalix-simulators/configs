@@ -4,6 +4,9 @@ wada:
       - key: lb-pet1
         location: lb-pet1
         text: Тестовый подарок
+      - key: lb-pet2
+        location: lb-pet2
+        text: Тестовый подарок
 
 simulator:
   lootBox:
@@ -16,6 +19,31 @@ simulator:
               nye: gift_sack
         location: lb-pet1
         textKey: lb-pet1
+        currency: money
+        price:
+          '1': 100
+        rewards:
+          - gameObjectId: money
+            probability: 1
+        settings:
+          title: Новогодний подарок
+          enableBan: false
+          enableDropHide: false
+          options:
+            - type: speed-roll
+              id: loot-box-default-open
+              speed: DEFAULT
+            - type: multiple-open
+              id: loot-box-x1-open
+              count: 1
+      - id: lb-pet2
+        itemDisplay:
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: gift_sack
+        location: lb-pet2
+        textKey: lb-pet2
         currency: money
         price:
           '1': 100

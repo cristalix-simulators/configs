@@ -1,8 +1,16 @@
 wada:
   board:
     boards:
-      - key: lb-money
-        location: lb-money
+      - key: lb-money1
+        location: lb-money1
+        title: Топ по балансу
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Монеты
+            size: 35
+      - key: lb-money2
+        location: lb-money2
         title: Топ по балансу
         columns:
           - name: Игрок
@@ -17,5 +25,11 @@ simulator:
         criterion: money
         entriesLimit: 100
         updateInterval: PT1M
-        boardKey: lb-money
+        boardKey: lb-money1
+        showSelfContent: true
+      - statisticPeriod: ALL
+        criterion: money
+        entriesLimit: 100
+        updateInterval: PT1M
+        boardKey: lb-money2
         showSelfContent: true
