@@ -1,5 +1,14 @@
 simulator:
   perk:
+    vip:
+      description: >-
+        §d• §fВыделенный тег возле ника
+        §d• §fВозможность сменить игровой реалм
+        §d• §fУдалённый доступ к игровым меню
+        §d• §fБольше опыта за выполнение заданий боевого пропуска
+        §d• §fПовышенный приоритет при входе на сервер и присоединении к
+        событиям
+        §d• §fГарантированно §53§f очка магазина за посещение события
     offline-recycler:
       name: offline-recycler
       displayName: Офлайн переработка
@@ -232,15 +241,8 @@ simulator:
       - name: vip-perk
         type: vip-perk
         displayName: VIP-подписка
-        description: >-
-          Подписка, дающая тег возле ника, возможность сменить реалм, удалённый доступ
-          к игровым меню, больше опыта за задания боевого пропуска, повышенный приоритет
-          при входе на сервер и присоединении к событиям, а также 3 очка магазина
-          за посещение события на время действия подписки
+        description: ${simulator.perk.vip.description}
         textureDisplay:
-          type: texture
-          path: ${simulator.storage}/alien/donate/packs/subscription.png
-        display:
           type: texture
           path: ${simulator.storage}/alien/donate/packs/subscription.png
       - name: ${simulator.perk.pet-slot-1.name}
@@ -249,126 +251,84 @@ simulator:
         textureDisplay:
           path: ${simulator.storage}/alien/donate/pets/pet_slot.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/pets/pet_slot.png
       - name: ${simulator.perk.pet-slot-2.name}
         displayName: ${simulator.perk.pet-slot-2.displayName}
         description: ${simulator.perk.pet-slot-2.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/pets/pet_slot.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/pets/pet_slot.png
       - name: ${simulator.perk.offline-recycler.name}
         displayName: ${simulator.perk.offline-recycler.displayName}
         description: ${simulator.perk.offline-recycler.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/automation/offline-recycler.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/automation/offline-recycler.png
       - name: ${simulator.perk.mineral-doubler.name}
         displayName: ${simulator.perk.mineral-doubler.displayName}
         description: ${simulator.perk.mineral-doubler.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/boosters/mineral-doubler.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/boosters/mineral-doubler.png
       - name: ${simulator.perk.remote-location-access.name}
         displayName: ${simulator.perk.remote-location-access.displayName}
         description: ${simulator.perk.remote-location-access.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/travel/remote-location-access.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/travel/remote-location-access.png
       - name: ${simulator.perk.control-panel-menu.name}
         displayName: ${simulator.perk.control-panel-menu.displayName}
         description: ${simulator.perk.control-panel-menu.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/utility/incubator-scanner.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/utility/incubator-scanner.png
       - name: ${simulator.perk.best-pet-sorter.name}
         displayName: ${simulator.perk.best-pet-sorter.displayName}
         description: ${simulator.perk.best-pet-sorter.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/pets/pet-sorter.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/pets/pet-sorter.png
       - name: ${simulator.perk.auto-grower.name}
         displayName: ${simulator.perk.auto-grower.displayName}
         description: ${simulator.perk.auto-grower.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/automation/auto-grower-v2.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/automation/auto-grower-v2.png
       - name: ${simulator.perk.auto-merge.name}
         displayName: ${simulator.perk.auto-merge.displayName}
         description: ${simulator.perk.auto-merge.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
       - name: ${simulator.perk.offline-income.name}
         displayName: ${simulator.perk.offline-income.displayName}
         description: ${simulator.perk.offline-income.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/automation/offline-earnings.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/automation/offline-earnings.png
       - name: ${simulator.perk.jetpack.name}
         displayName: ${simulator.perk.jetpack.displayName}
         description: ${simulator.perk.jetpack.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/travel/jetpack.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/travel/jetpack.png
       - name: ${simulator.perk.auto-sell.name}
         displayName: ${simulator.perk.auto-sell.displayName}
         description: ${simulator.perk.auto-sell.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/mine/autosell.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/mine/autosell.png
       - name: ${simulator.perk.loot-box-fast-open.name}
         displayName: ${simulator.perk.loot-box-fast-open.displayName}
         description: ${simulator.perk.loot-box-fast-open.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/automation/fast-open.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/automation/fast-open.png
       - name: ${simulator.perk.loot-box-auto-open.name}
         displayName: ${simulator.perk.loot-box-auto-open.displayName}
         description: ${simulator.perk.loot-box-auto-open.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/automation/auto-open.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/automation/auto-open.png
       - name: ${simulator.perk.loot-box-x3-open.name}
         displayName: ${simulator.perk.loot-box-x3-open.displayName}
         description: ${simulator.perk.loot-box-x3-open.description}
@@ -376,13 +336,9 @@ simulator:
           path: ${simulator.storage}/alien/donate/pets/pet_slot.png
           type: texture
         itemDisplay: ${simulator.lootBox.pet.itemDisplay}
-        display: ${simulator.perk.loot-box-x3-open.display}
       - name: ${simulator.perk.loot-box-x5-open.name}
         displayName: ${simulator.perk.loot-box-x5-open.displayName}
         description: ${simulator.perk.loot-box-x5-open.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/packs/lootbox-x5.png
           type: texture
-        display:
-          type: texture
-          path: ${simulator.storage}/alien/donate/packs/lootbox-x5.png
