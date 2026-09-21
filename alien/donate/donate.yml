@@ -296,9 +296,7 @@ simulator:
         '1': 399
       advanced-pack:
         '1': 1099
-      remote-location-access:
-        '1': 499
-      alien-scanner:
+      control-panel-menu:
         '1': 399
       miner-pack:
         '1': 1699
@@ -351,10 +349,7 @@ simulator:
       mineral-box:
         type: texture
         path: ${simulator.storage}/alien/donate/mine/mineral-crate.png
-      remote-location-access:
-        type: texture
-        path: ${simulator.storage}/alien/donate/travel/remote-location-access.png
-      alien-scanner:
+      control-panel-menu:
         type: texture
         path: ${simulator.storage}/alien/donate/utility/incubator-scanner.png
       miner-pack:
@@ -573,7 +568,7 @@ simulator:
         category: GAME_ITEM
         humanDescription: Выборщик эволюции
         limit: -1
-      - id: best-pet-sorter
+      - id: game-object-sorter
         display: ${simulator.donate.displays.best-pet-sorter}
         price:
           '1': ${simulator.donate.prices.best-pet-sorter.1}
@@ -807,16 +802,10 @@ simulator:
           '1': ${simulator.donate.prices.advanced-pack.1}
         category: GAME_ITEM
         humanDescription: Продвинутый набор
-      - id: remote-location-access
-        display: ${simulator.donate.displays.remote-location-access}
+      - id: control-panel-menu
+        display: ${simulator.donate.displays.control-panel-menu}
         price:
-          '1': ${simulator.donate.prices.remote-location-access.1}
-        category: GAME_ITEM
-        humanDescription: Удалённый доступ к меню
-      - id: alien-scanner
-        display: ${simulator.donate.displays.alien-scanner}
-        price:
-          '1': ${simulator.donate.prices.alien-scanner.1}
+          '1': ${simulator.donate.prices.control-panel-menu.1}
         category: GAME_ITEM
         humanDescription: Панель управления пришельцами
         metadata:

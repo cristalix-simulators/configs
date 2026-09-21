@@ -49,8 +49,8 @@ simulator:
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/travel/remote-location-access.png
-    alien-scanner:
-      name: alien-scanner
+    control-panel-menu:
+      name: control-panel-menu
       displayName: Панель управления
       description: >-
         §d• §fОткрывается через NPC §dНиксос
@@ -227,6 +227,8 @@ simulator:
         type: texture
         path: ${simulator.storage}/alien/donate/pets/pet_slot.png
     perks:
+      - name: vip-perk
+        type: vip-perk
       - name: ${simulator.perk.pet-slot-1.name}
         displayName: ${simulator.perk.pet-slot-1.displayName}
         description: ${simulator.perk.pet-slot-1.description}
@@ -272,9 +274,9 @@ simulator:
         display:
           type: texture
           path: ${simulator.storage}/alien/donate/travel/remote-location-access.png
-      - name: ${simulator.perk.alien-scanner.name}
-        displayName: ${simulator.perk.alien-scanner.displayName}
-        description: ${simulator.perk.alien-scanner.description}
+      - name: ${simulator.perk.control-panel-menu.name}
+        displayName: ${simulator.perk.control-panel-menu.displayName}
+        description: ${simulator.perk.control-panel-menu.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/utility/incubator-scanner.png
           type: texture

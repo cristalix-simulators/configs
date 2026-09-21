@@ -3,9 +3,8 @@ wada:
     donateMenu:
       settings:
         backgroundImage:
-          path: simulator:textures/donate/donate_theme.png # TODO: change it
-          frames: 0 # TODO: change it
-          fps: 0 # TODO: change it
+          type: texture
+          path: ${simulator.storage}/alien/donate/donate_theme.png
         allItemsCategory: true
         currencies:
           - key: donate
@@ -137,23 +136,12 @@ wada:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.remote-location-access.1}
-                display: ${simulator.donate.displays.remote-location-access}
+                      '1': ${simulator.donate.prices.control-panel-menu.1}
+                display: ${simulator.donate.displays.control-panel-menu}
                 amount: *donate-amount-dropDown-2
-                description: ${simulator.perk.remote-location-access.description}
-                name: ${simulator.perk.remote-location-access.displayName}
-                key: ${simulator.perk.remote-location-access.name}
-                rarityColor: *donate-rarityColor
-              - price:
-                  type: dynamic
-                  price:
-                    donate:
-                      '1': ${simulator.donate.prices.alien-scanner.1}
-                display: ${simulator.donate.displays.alien-scanner}
-                amount: *donate-amount-dropDown-2
-                description: ${simulator.perk.alien-scanner.description}
-                name: ${simulator.perk.alien-scanner.displayName}
-                key: ${simulator.perk.alien-scanner.name}
+                description: ${simulator.perk.control-panel-menu.description}
+                name: ${simulator.perk.control-panel-menu.displayName}
+                key: ${simulator.perk.control-panel-menu.name}
                 rarityColor: *donate-rarityColor
               - price:
                   type: dynamic
@@ -269,6 +257,8 @@ wada:
 
                   §d• §fВозможность сменить игровой реалм
 
+                  §d• §fУдалённый доступ к игровым меню
+
                   §d• §fБольше опыта за выполнение заданий боевого пропуска
 
                   §d• §fПовышенный приоритет при входе на сервер и присоединении к
@@ -294,6 +284,8 @@ wada:
 
                   §d• §fВозможность сменить игровой реалм
 
+                  §d• §fУдалённый доступ к игровым меню
+
                   §d• §fБольше опыта за выполнение заданий боевого пропуска
 
                   §d• §fПовышенный приоритет при входе на сервер и присоединении к
@@ -314,6 +306,8 @@ wada:
                   §d• §fВыделенный тег возле ника
 
                   §d• §fВозможность сменить игровой реалм
+
+                  §d• §fУдалённый доступ к игровым меню
 
                   §d• §fБольше опыта за выполнение заданий боевого пропуска
 
@@ -611,7 +605,7 @@ wada:
                 amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.best-pet-sorter.description}
                 name: ${simulator.perk.best-pet-sorter.displayName}
-                key: ${simulator.perk.best-pet-sorter.name}
+                key: game-object-sorter
                 rarityColor: *donate-rarityColor
           - name: Кейсы
             items:
