@@ -4,61 +4,61 @@ simulator:
       - type: percent
         name: speed
         displayName: Скорость
-        description: Скорость ходьбы
+        description: Определяет, как быстро вы передвигаетесь
         textureDisplay:
           path: simulator:textures/stat/speed.png
       - type: flat
         name: money
         displayName: Деньги
-        description: Деньги игрока
+        description: Средства на вашем балансе
         textureDisplay:
           path: simulator:textures/stat/money.png
       - type: percent
         name: production-amount
         displayName: Доход в тик
-        description: Количество материала или монет за тик производства
+        description: Количество ресурсов, которое пришелец производит за один цикл
         textureDisplay:
           path: simulator:textures/stat/production-amount.png
       - type: percent
         name: double-chance
         displayName: Шанс x2
-        description: Вероятность удвоить доход за тик
+        description: Вероятность получить двойной доход за один цикл производства
         textureDisplay:
           path: simulator:textures/stat/double-chance.png
       - type: percent
         name: luck
         displayName: Удача
-        description: Шанс получить более редкий или сильный результат при проке эволюции
+        description: Повышает шанс получить редкую или более сильную эволюцию
         textureDisplay:
           path: simulator:textures/stat/luck.png
       - type: flat
         name: sell-price
         displayName: Цена продажи
-        description: Цена продажи инопланетянина
+        description: Сумма, которую вы получите за продажу пришельца
         textureDisplay:
           path: simulator:textures/stat/sell-price.png
       - type: percent
         name: income-multiplier
         displayName: Множитель дохода
-        description: Процентный модификатор дохода
+        description: Изменяет доход пришельца на указанный процент
         textureDisplay:
           path: simulator:textures/stat/income-multiplier.png
       - type: percent
         name: recycler-speed
         displayName: Скорость переработки
-        description: Скорость переработки
+        description: Определяет, как быстро переработчик обрабатывает загруженную руду
         textureDisplay:
           path: simulator:textures/stat/recycler-speed.png
       - type: percent
         name: mineral-amount
         displayName: Количество минерала
-        description: Количество добываемого минерала
+        description: Влияет на количество минералов, получаемых при добыче
         textureDisplay:
           path: simulator:textures/stat/mineral-amount.png
       - type: percent
         name: ore-respawn-speed
         displayName: Скорость появления минералов
-        description: Скорость восстановления добытых минералов
+        description: Определяет, как быстро минералы появляются снова после добычи
         textureDisplay:
           path: simulator:textures/donate/boosters/ore-respawn-booster.png
     defaultStats:
