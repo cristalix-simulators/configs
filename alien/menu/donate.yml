@@ -2,7 +2,10 @@ wada:
   addons:
     donateMenu:
       settings:
-        backgroundImage: simulator:textures/donate/donate_theme.png
+        backgroundImage:
+          path: simulator:textures/donate/donate_theme.png # TODO: change it
+          frames: 0 # TODO: change it
+          fps: 0 # TODO: change it
         allItemsCategory: true
         currencies:
           - key: donate
