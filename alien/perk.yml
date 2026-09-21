@@ -229,6 +229,14 @@ simulator:
     perks:
       - name: vip-perk
         type: vip-perk
+        displayName: VIP-подписка
+        description: Преимущества активной VIP-подписки
+        textureDisplay:
+          type: texture
+          path: ${simulator.storage}/alien/donate/packs/subscription.png
+        display:
+          type: texture
+          path: ${simulator.storage}/alien/donate/packs/subscription.png
       - name: ${simulator.perk.pet-slot-1.name}
         displayName: ${simulator.perk.pet-slot-1.displayName}
         description: ${simulator.perk.pet-slot-1.description}
