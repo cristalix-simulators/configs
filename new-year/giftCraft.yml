@@ -1,6 +1,20 @@
 newYear:
   giftCraft:
     assetBaseUrl: ${simulator.storage}/new-year/menu/gift-craft-background.png
+
+    wrappingSpritesheets:
+      COMMON: ${simulator.storage}/new-year/menu/gift-craft-wrap-common.png
+      RARE: ${simulator.storage}/new-year/menu/gift-craft-wrap-rare.png
+      EPIC: ${simulator.storage}/new-year/menu/gift-craft-wrap-epic.png
+      LEGENDARY: ${simulator.storage}/new-year/menu/gift-craft-wrap-legendary.png
+      MYTHIC: ${simulator.storage}/new-year/menu/gift-craft-wrap-mythic.png
+
+    wrappingFrames:
+      frameWidth: 1920
+      frameHeight: 108
+      frameCount: 6
+      layout: VERTICAL
+
     stations:
       - point: gift-craft-l1
         level: 1
