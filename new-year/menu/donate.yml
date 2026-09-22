@@ -3,7 +3,11 @@ wada:
     donateMenu:
       settings:
         title: Новогодний магазин
-        backgroundImage: ${simulator.storage}/new-year/donate/donate_background.png
+        backgroundImage:
+          path: ${simulator.storage}/new-year/donate/donate_background_animated.gif
+          frames: 8
+          fps: 7
+          type: texture
         allItemsCategory: true
         promoCode: false
         discount: 0
