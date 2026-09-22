@@ -49,6 +49,15 @@ wada:
             - ${simulator.storage}/upgrade/decor/planet_30.png
           decorCount: 10
           decorFrames: 120
+          linkColors:
+            lockedFill: '#18232D'
+            lockedStroke: '#334A5E'
+            availableFill: '#245366'
+            availableStroke: '#42D9FF'
+            unlockedFill: '#42D9FF'
+            unlockedStroke: '#B5F2FF'
+            excludedFill: '#202328'
+            excludedStroke: '#454A52'
           coloredLinks: true
           animatedLinks: true
           dottedBackground: false
@@ -57,11 +66,11 @@ wada:
           linkColor: '#334A5E'
           activeLinkColor: '#42D9FF'
         texts:
-          points: 'Очки: %a'
-          progress: 'Прогресс: %a/%b'
-          pathCost: 'Стоимость пути: %a'
-          rank: Уровень %a/%b
-          cost: 'Стоимость: %a'
+          points: 'Доступно очков: %a'
+          progress: 'Изучено улучшений: %a/%b'
+          pathCost: 'Стоимость всех улучшений на пути: %a'
+          rank: 'Уровень улучшения: %a/%b'
+          cost: 'Стоимость улучшения: %a'
         nodes:
           - nodeId: '1'
             kind: START
@@ -626,3 +635,332 @@ wada:
           - buttonId: reset
             label: Сбросить улучшения
             colorName: RED
+
+simulator:
+  rebirth:
+    talentNodes:
+      '101':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: mineral-amount
+              value: 5
+      '102':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: mineral-amount
+              value: 10
+      '103':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: double-mineral-drop-chance
+              value: 3
+      '104':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: mineral-amount
+              value: 15
+      '105':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: recycler-speed
+              value: 10
+      '106':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: recycler-efficiency
+              value: 5
+      '107':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: double-mineral-drop-chance
+              value: 5
+      '108':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: mineral-amount
+              value: 20
+      '109':
+        rewards:
+          - type: stat
+            stat:
+              type: flat
+              name: recycler-capacity
+              value: 25
+      '110':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: recycler-efficiency
+              value: 10
+      '111':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: material-production-speed
+              value: 10
+      '112':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: recycler-speed
+              value: 20
+      '113':
+        rewards:
+          - type: stat
+            stat:
+              type: flat
+              name: recycler-capacity
+              value: 50
+      '114':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: mineral-amount
+              value: 15
+          - type: stat
+            stat:
+              type: percent
+              name: recycler-speed
+              value: 15
+      '118':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: mineral-amount
+              value: 25
+      '201':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 5
+      '202':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 10
+      '203':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: egg-price
+              value: -5
+      '204':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-speed
+              value: 10
+      '205':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: double-chance
+              value: 3
+      '206':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: luck
+              value: 5
+      '207':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: evolution-chance
+              value: 3
+      '208':
+        rewards:
+          - type: stat
+            stat:
+              type: flat
+              name: storage-capacity
+              value: 50
+      '209':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-speed
+              value: 15
+      '210':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: egg-price
+              value: -10
+      '211':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: evolution-chance
+              value: 5
+      '212':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: sell-price
+              value: 15
+      '213':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: merge-bonus
+              value: 10
+      '214':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: alien-base-stats
+              value: 10
+      '218':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: alien-all-income-multiplier
+              value: 20
+      '301':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-reward-multiplier
+              value: 5
+      '302':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-reward-multiplier
+              value: 10
+      '303':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-positive-reward-multiplier
+              value: 5
+      '304':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-reward-multiplier
+              value: 15
+      '305':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-positive-reward-multiplier
+              value: 10
+      '306':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: event-weapon-damage
+              value: 3
+      '307':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: event-weapon-damage
+              value: 5
+      '308':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-reward-multiplier
+              value: 20
+      '309':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-positive-reward-multiplier
+              value: 15
+      '310':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: event-weapon-damage
+              value: 7
+      '311':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-reward-multiplier
+              value: 25
+      '312':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-reward-multiplier
+              value: 30
+      '313':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-positive-reward-multiplier
+              value: 20
+      '314':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: event-weapon-damage
+              value: 10
+      '318':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-reward-multiplier
+              value: 25
+          - type: stat
+            stat:
+              type: percent
+              name: random-event-positive-reward-multiplier
+              value: 25
