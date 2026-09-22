@@ -1,67 +1,103 @@
 newYear:
   gift:
+    priceBonuses:
+      condition:
+        TORN: 0.00
+        TATTERED: 0.05
+        WORN: 0.10
+        EXCELLENT: 0.25
+        NEW: 0.40
+
+      weight:
+        bonusPerKg: 0.12
+
     gifts:
       - name: common-gift
         displayName: Обычный подарок
         description: Небольшой новогодний подарок
         rarity: COMMON
-        minPrice: 100
-        maxPrice: 200
         itemDisplay:
           type: bukkit-item
           itemStack:
             material: CLAY_BALL
             nbt:
               nye: gift_common
+        levels:
+          - level: 1
+            minPrice: 100
+            maxPrice: 200
+          - level: 2
+            minPrice: 300
+            maxPrice: 500
 
       - name: rare-gift
         displayName: Редкий подарок
         description: Новогодний подарок с повышенной стоимостью
         rarity: RARE
-        minPrice: 300
-        maxPrice: 500
         itemDisplay:
           type: bukkit-item
           itemStack:
             material: CLAY_BALL
             nbt:
               nye: gift_rare
+        levels:
+          - level: 1
+            minPrice: 250
+            maxPrice: 775
+          - level: 2
+            minPrice: 800
+            maxPrice: 1250
 
       - name: epic-gift
         displayName: Эпический подарок
         description: Дорогой новогодний подарок
         rarity: EPIC
-        minPrice: 750
-        maxPrice: 1200
         itemDisplay:
           type: bukkit-item
           itemStack:
             material: CLAY_BALL
             nbt:
               nye: gift_epic
+        levels:
+          - level: 1
+            minPrice: 750
+            maxPrice: 1200
+          - level: 2
+            minPrice: 1250
+            maxPrice: 1600
 
       - name: legendary-gift
         displayName: Легендарный подарок
         description: Очень ценный новогодний подарок
         rarity: LEGENDARY
-        minPrice: 2000
-        maxPrice: 3500
         itemDisplay:
           type: bukkit-item
           itemStack:
             material: CLAY_BALL
             nbt:
               nye: gift_legendary
+        levels:
+          - level: 1
+            minPrice: 2000
+            maxPrice: 3000
+          - level: 2
+            minPrice: 3500
+            maxPrice: 5000
 
       - name: mythic-gift
         displayName: Мифический подарок
         description: Самый ценный новогодний подарок
         rarity: MYTHIC
-        minPrice: 5000
-        maxPrice: 10000
         itemDisplay:
           type: bukkit-item
           itemStack:
             material: CLAY_BALL
             nbt:
               nye: gift_mythic
+        levels:
+          - level: 1
+            minPrice: 5500
+            maxPrice: 7500
+          - level: 2
+            minPrice: 8250
+            maxPrice: 12500
