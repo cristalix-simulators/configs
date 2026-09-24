@@ -80,7 +80,7 @@ wada:
             size: 104
             maxRank: 1
             title: Ядро перерождения
-            iconTexture: ${simulator.storage}/upgrade/icons/income-multiplier.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '101'
             kind: NOTABLE
@@ -92,7 +92,7 @@ wada:
             parents:
               - '1'
             title: Шахтёрский модуль
-            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '102'
             kind: NORMAL
@@ -104,7 +104,7 @@ wada:
             parents:
               - '101'
             title: Богатая жила I
-            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '103'
             kind: NORMAL
@@ -116,7 +116,7 @@ wada:
             parents:
               - '101'
             title: Кристальный резонанс I
-            iconTexture: ${simulator.storage}/upgrade/icons/double-mineral-drop-chance.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '104'
             kind: NORMAL
@@ -128,7 +128,7 @@ wada:
             parents:
               - '102'
             title: Богатая жила II
-            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '105'
             kind: NORMAL
@@ -140,7 +140,7 @@ wada:
             parents:
               - '102'
             title: Быстрая переработка I
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-speed.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '106'
             kind: NORMAL
@@ -152,7 +152,7 @@ wada:
             parents:
               - '103'
             title: Чистая переработка I
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-efficiency.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '107'
             kind: NORMAL
@@ -164,7 +164,7 @@ wada:
             parents:
               - '103'
             title: Кристальный резонанс II
-            iconTexture: ${simulator.storage}/upgrade/icons/double-mineral-drop-chance.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '108'
             kind: NORMAL
@@ -176,7 +176,7 @@ wada:
             parents:
               - '104'
             title: Глубокая добыча
-            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '109'
             kind: NORMAL
@@ -200,7 +200,7 @@ wada:
             parents:
               - '106'
             title: Чистая переработка II
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-efficiency.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '111'
             kind: NORMAL
@@ -225,7 +225,7 @@ wada:
               - '108'
               - '109'
             title: Быстрая переработка II
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-speed.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '113'
             kind: NORMAL
@@ -263,7 +263,7 @@ wada:
             parents:
               - '114'
             title: Сердце шахты
-            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '201'
             kind: NOTABLE
@@ -644,63 +644,63 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: income-multiplier
+              name: speed
               value: 1
       '101':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: mineral-amount
+              name: speed
               value: 5
       '102':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: mineral-amount
+              name: speed
               value: 10
       '103':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: double-mineral-drop-chance
+              name: speed
               value: 3
       '104':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: mineral-amount
+              name: speed
               value: 15
       '105':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: recycler-speed
+              name: speed
               value: 10
       '106':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: recycler-efficiency
+              name: speed
               value: 5
       '107':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: double-mineral-drop-chance
+              name: speed
               value: 5
       '108':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: mineral-amount
+              name: speed
               value: 20
       '109':
         rewards:
@@ -728,7 +728,7 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: recycler-speed
+              name: speed
               value: 20
       '113':
         rewards:
@@ -742,19 +742,19 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: mineral-amount
+              name: speed
               value: 15
           - type: stat
             stat:
               type: percent
-              name: recycler-speed
+              name: speed
               value: 15
       '118':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: mineral-amount
+              name: speed
               value: 25
       '201':
         rewards:
