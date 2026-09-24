@@ -188,7 +188,7 @@ wada:
             parents:
               - '105'
             title: Расширенный бункер I
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-capacity.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '110'
             kind: NORMAL
@@ -212,7 +212,7 @@ wada:
             parents:
               - '107'
             title: Поток материала I
-            iconTexture: ${simulator.storage}/upgrade/icons/material-production-speed.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '112'
             kind: NORMAL
@@ -238,7 +238,7 @@ wada:
               - '110'
               - '111'
             title: Расширенный бункер II
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-capacity.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '114'
             kind: NOTABLE
@@ -251,7 +251,7 @@ wada:
               - '112'
               - '113'
             title: Промышленный комплекс
-            iconTexture: ${simulator.storage}/upgrade/icons/material-production-speed.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '118'
             kind: KEYSTONE
@@ -299,7 +299,7 @@ wada:
             parents:
               - '201'
             title: Доступные яйца I
-            iconTexture: ${simulator.storage}/upgrade/icons/egg-price.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '204'
             kind: NORMAL
@@ -311,7 +311,7 @@ wada:
             parents:
               - '202'
             title: Темп колонии I
-            iconTexture: ${simulator.storage}/upgrade/icons/production-speed.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '205'
             kind: NORMAL
@@ -347,7 +347,7 @@ wada:
             parents:
               - '203'
             title: Эволюционный импульс I
-            iconTexture: ${simulator.storage}/upgrade/icons/evolution-chance.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '208'
             kind: NORMAL
@@ -359,7 +359,7 @@ wada:
             parents:
               - '204'
             title: Расширенное хранилище
-            iconTexture: ${simulator.storage}/upgrade/icons/storage-capacity.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '209'
             kind: NORMAL
@@ -371,7 +371,7 @@ wada:
             parents:
               - '205'
             title: Темп колонии II
-            iconTexture: ${simulator.storage}/upgrade/icons/production-speed.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '210'
             kind: NORMAL
@@ -383,7 +383,7 @@ wada:
             parents:
               - '206'
             title: Доступные яйца II
-            iconTexture: ${simulator.storage}/upgrade/icons/egg-price.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '211'
             kind: NORMAL
@@ -395,7 +395,7 @@ wada:
             parents:
               - '207'
             title: Эволюционный импульс II
-            iconTexture: ${simulator.storage}/upgrade/icons/evolution-chance.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '212'
             kind: NORMAL
@@ -421,7 +421,7 @@ wada:
               - '210'
               - '211'
             title: Сильное потомство
-            iconTexture: ${simulator.storage}/upgrade/icons/merge-bonus.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '214'
             kind: NOTABLE
@@ -434,7 +434,7 @@ wada:
               - '212'
               - '213'
             title: Совершенная инкубация
-            iconTexture: ${simulator.storage}/upgrade/icons/alien-base-stats.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '218'
             kind: KEYSTONE
@@ -446,7 +446,7 @@ wada:
             parents:
               - '214'
             title: Сердце колонии
-            iconTexture: ${simulator.storage}/upgrade/icons/alien-all-income-multiplier.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '301'
             kind: NOTABLE
@@ -482,7 +482,7 @@ wada:
             parents:
               - '301'
             title: Призовой фонд I
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '304'
             kind: NORMAL
@@ -506,7 +506,7 @@ wada:
             parents:
               - '302'
             title: Призовой фонд II
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '306'
             kind: NORMAL
@@ -554,7 +554,7 @@ wada:
             parents:
               - '305'
             title: Призовой фонд III
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '310'
             kind: NORMAL
@@ -604,7 +604,7 @@ wada:
               - '310'
               - '311'
             title: Галактические трофеи
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
+            iconTexture: ${simulator.storage}/upgrade/icons/speed.png
             iconScale: 1
           - nodeId: '314'
             kind: NOTABLE
@@ -707,21 +707,21 @@ simulator:
           - type: stat
             stat:
               type: flat
-              name: recycler-capacity
+              name: speed
               value: 25
       '110':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: recycler-efficiency
+              name: speed
               value: 10
       '111':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: material-production-speed
+              name: speed
               value: 10
       '112':
         rewards:
@@ -735,7 +735,7 @@ simulator:
           - type: stat
             stat:
               type: flat
-              name: recycler-capacity
+              name: speed
               value: 50
       '114':
         rewards:
@@ -775,14 +775,14 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: egg-price
+              name: speed
               value: -5
       '204':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: production-speed
+              name: speed
               value: 10
       '205':
         rewards:
@@ -803,35 +803,35 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: evolution-chance
+              name: speed
               value: 3
       '208':
         rewards:
           - type: stat
             stat:
               type: flat
-              name: storage-capacity
+              name: speed
               value: 50
       '209':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: production-speed
+              name: speed
               value: 15
       '210':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: egg-price
+              name: speed
               value: -10
       '211':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: evolution-chance
+              name: speed
               value: 5
       '212':
         rewards:
@@ -845,21 +845,21 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: merge-bonus
+              name: speed
               value: 10
       '214':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: alien-base-stats
+              name: speed
               value: 10
       '218':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: alien-all-income-multiplier
+              name: speed
               value: 20
       '301':
         rewards:
@@ -880,7 +880,7 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: random-event-positive-reward-multiplier
+              name: speed
               value: 5
       '304':
         rewards:
@@ -894,21 +894,21 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: random-event-positive-reward-multiplier
+              name: speed
               value: 10
       '306':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: event-weapon-damage
+              name: speed
               value: 3
       '307':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: event-weapon-damage
+              name: speed
               value: 5
       '308':
         rewards:
@@ -922,14 +922,14 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: random-event-positive-reward-multiplier
+              name: speed
               value: 15
       '310':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: event-weapon-damage
+              name: speed
               value: 7
       '311':
         rewards:
@@ -950,14 +950,14 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: random-event-positive-reward-multiplier
+              name: speed
               value: 20
       '314':
         rewards:
           - type: stat
             stat:
               type: percent
-              name: event-weapon-damage
+              name: speed
               value: 10
       '318':
         rewards:
@@ -969,5 +969,5 @@ simulator:
           - type: stat
             stat:
               type: percent
-              name: random-event-positive-reward-multiplier
+              name: speed
               value: 25
