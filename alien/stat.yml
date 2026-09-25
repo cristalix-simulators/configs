@@ -7,6 +7,12 @@ simulator:
         description: Определяет, как быстро вы передвигаетесь
         textureDisplay:
           path: simulator:textures/stat/speed.png
+      - type: flat
+        name: money # todo: remove
+        displayName: Деньги
+        description: Средства на вашем балансе
+        textureDisplay:
+          path: simulator:textures/stat/money.png
       - type: percent
         name: production-amount
         displayName: Доход в тик
@@ -25,6 +31,24 @@ simulator:
         description: Повышает шанс получить редкую или более сильную эволюцию
         textureDisplay:
           path: simulator:textures/stat/luck.png
+      - type: flat
+        name: sell-price # todo: remove
+        displayName: Цена продажи
+        description: Сумма, которую вы получите за продажу пришельца
+        textureDisplay:
+          path: simulator:textures/stat/sell-price.png
+      - type: percent
+        name: income-multiplier # todo: remove
+        displayName: Множитель дохода
+        description: Изменяет доход пришельца на указанный процент
+        textureDisplay:
+          path: simulator:textures/stat/income-multiplier.png
+      - type: percent
+        name: recycler-speed # todo: remove
+        displayName: Скорость переработки
+        description: Определяет, как быстро переработчик обрабатывает загруженную руду
+        textureDisplay:
+          path: simulator:textures/stat/recycler-speed.png
       - type: percent
         name: mineral-amount
         displayName: Количество минерала
