@@ -31,6 +31,8 @@ simulator:
                 type: game-object
                 name: base-egg-0
                 quantity: 5
+            parents:
+              - location-0-egg-supply
 
           - id: location-0-alien-merge
             displayName: Сильнее вместе
@@ -44,6 +46,8 @@ simulator:
                 type: game-object
                 name: rare-egg-0
                 quantity: 2
+            parents:
+              - location-0-alien-merge
 
           - id: location-0-ore-stock
             displayName: Запасы кристаллов
@@ -57,6 +61,8 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 1000
+            parents:
+              - location-0-egg-supply
 
           - id: location-0-recycling
             displayName: Работа переработчика
@@ -70,6 +76,8 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 1500
+            parents:
+              - location-0-recycling
 
           - id: location-0-evolution
             displayName: Новая особенность
@@ -83,6 +91,9 @@ simulator:
                 type: game-object
                 name: rare-egg-0
                 quantity: 3
+            parents:
+              - location-0-incubation
+              - location-0-recycling
 
           - id: location-0-pet-case
             displayName: Космический спутник
@@ -110,6 +121,8 @@ simulator:
                 type: game-object
                 name: epic-egg-0
                 quantity: 1
+            parents:
+              - location-0-incubation
 
           - id: location-0-merge-expert
             displayName: Мастер объединения
@@ -123,52 +136,54 @@ simulator:
                 type: game-object
                 name: epic-egg-0
                 quantity: 2
+            parents:
+              - location-0-alien-merge
 
-          - id: location-0-mining-shift
-            displayName: Шахтёрская смена
-            description: Добудьте §e50 блоков руды§r и переработайте §e30 единиц§r
-            requirements:
-              - id: quest-location-0-mining-shift-requirement-1
-                type: mine-ore
-                quantity: 50
-              - id: quest-location-0-mining-shift-requirement-2
-                type: recycle-ore
-                quantity: 30
-            rewards:
-              - id: quest-location-0-mining-shift-reward-1
-                type: game-object
-                name: money
-                quantity: 2500
-              - id: quest-location-0-mining-shift-reward-2
-                type: game-object
-                name: rezonit
-                quantity: 1
-
-          - id: location-0-pet-collection
-            displayName: Коллекция спутников
-            description: Откройте §e3 кейса с питомцами§r в локации §b«Лунный аванпост»§r
-            requirements:
-              - id: quest-location-0-pet-collection-requirement-1
-                type: open-loot-box
-                lootBoxId: pet0
-                count: 3
-            rewards:
-              - id: quest-location-0-pet-collection-reward-1
-                type: game-object
-                name: rezonit
-                quantity: 2
-
-          - id: location-0-rare-egg-supply
-            displayName: Редкая партия
-            description: Купите §e10 редких яиц§r в магазине локации §b«Лунный аванпост»§r
-            requirements:
-              - id: quest-location-0-rare-egg-supply-requirement-1
-                type: buy-shop-product
-                shopName: egg-shop-0
-                productId: rare-egg-0
-                quantity: 10
-            rewards:
-              - id: quest-location-0-rare-egg-supply-reward-1
-                type: game-object
-                name: epic-egg-0
-                quantity: 2
+#          - id: location-0-mining-shift
+#            displayName: Шахтёрская смена
+#            description: Добудьте §e50 блоков руды§r и переработайте §e30 единиц§r
+#            requirements:
+#              - id: quest-location-0-mining-shift-requirement-1
+#                type: mine-ore
+#                quantity: 50
+#              - id: quest-location-0-mining-shift-requirement-2
+#                type: recycle-ore
+#                quantity: 30
+#            rewards:
+#              - id: quest-location-0-mining-shift-reward-1
+#                type: game-object
+#                name: money
+#                quantity: 2500
+#              - id: quest-location-0-mining-shift-reward-2
+#                type: game-object
+#                name: rezonit
+#                quantity: 1
+#
+#          - id: location-0-pet-collection
+#            displayName: Коллекция спутников
+#            description: Откройте §e3 кейса с питомцами§r в локации §b«Лунный аванпост»§r
+#            requirements:
+#              - id: quest-location-0-pet-collection-requirement-1
+#                type: open-loot-box
+#                lootBoxId: pet0
+#                count: 3
+#            rewards:
+#              - id: quest-location-0-pet-collection-reward-1
+#                type: game-object
+#                name: rezonit
+#                quantity: 2
+#
+#          - id: location-0-rare-egg-supply
+#            displayName: Редкая партия
+#            description: Купите §e10 редких яиц§r в магазине локации §b«Лунный аванпост»§r
+#            requirements:
+#              - id: quest-location-0-rare-egg-supply-requirement-1
+#                type: buy-shop-product
+#                shopName: egg-shop-0
+#                productId: rare-egg-0
+#                quantity: 10
+#            rewards:
+#              - id: quest-location-0-rare-egg-supply-reward-1
+#                type: game-object
+#                name: epic-egg-0
+#                quantity: 2
