@@ -35,24 +35,24 @@ simulator:
     menuSettings:
       backgroundTexture:
         type: texture
-        path: simulator:textures/quest/background.png
+        path: ${simulator.storage}/upgrade/background/skillbackground_scene_16.png
       backgroundMode: FILL
       backgroundParallax: 0.25
       backgroundWidth: 1280
       backgroundHeight: 1080
       decorTextures:
-        - simulator:textures/quest/planet_01.png
-        - simulator:textures/quest/planet_02.png
-        - simulator:textures/quest/planet_03.png
-        - simulator:textures/quest/planet_04.png
-        - simulator:textures/quest/planet_05.png
-        - simulator:textures/quest/planet_06.png
-        - simulator:textures/quest/planet_07.png
-        - simulator:textures/quest/planet_08.png
-        - simulator:textures/quest/planet_09.png
-        - simulator:textures/quest/planet_10.png
+        - ${simulator.storage}/upgrade/decor/planet_01.png
+        - ${simulator.storage}/upgrade/decor/planet_02.png
+        - ${simulator.storage}/upgrade/decor/planet_03.png
+        - ${simulator.storage}/upgrade/decor/planet_04.png
+        - ${simulator.storage}/upgrade/decor/planet_05.png
+        - ${simulator.storage}/upgrade/decor/planet_06.png
+        - ${simulator.storage}/upgrade/decor/planet_07.png
+        - ${simulator.storage}/upgrade/decor/planet_08.png
+        - ${simulator.storage}/upgrade/decor/planet_09.png
+        - ${simulator.storage}/upgrade/decor/planet_10.png
       decorCount: 10
-      decorFrames: 60
+      decorFrames: 120
       dottedBackground: false
       linkColors:
         lockedFill: '#18232D'
