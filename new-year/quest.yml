@@ -1,6 +1,16 @@
 simulator:
   quest:
     branches:
-      - id: main
-        displayName: Основные задания
-        quests: []
+      - displayName: Основные задания
+        quests:
+          - id: test-money
+            requirements:
+              - type: resource
+                id: test-money-requirement
+                resourceName: money
+                value: 1
+            rewards:
+              - type: game-object
+                id: test-money-reward
+                name: money
+                quantity: 1
