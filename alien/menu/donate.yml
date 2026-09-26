@@ -171,8 +171,8 @@ wada:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.event-start-meteor-shower.1}
-                display: ${simulator.donate.displays.event-start-meteor-shower}
+                      '1': ${simulator.donate.prices.meteor-shower.1}
+                display: ${simulator.donate.displays.meteor-shower}
                 amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fЗапускает глобальное событие для всех игроков
@@ -183,7 +183,7 @@ wada:
                   §d• Цель: §fнаберите как можно больше очков за §515 минут§f и займите
                   место в общем рейтинге
                 name: Метеоритный дождь
-                key: event-start-meteor-shower
+                key: meteor-shower
                 rarityColor: &donate-rarityColor-4
                   - 255
                   - 214
@@ -193,8 +193,8 @@ wada:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.event-start-galactic-boss.1}
-                display: ${simulator.donate.displays.event-start-galactic-boss}
+                      '1': ${simulator.donate.prices.galactic-boss.1}
+                display: ${simulator.donate.displays.galactic-boss}
                 amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fЗапускает глобальное событие для всех игроков
@@ -205,14 +205,14 @@ wada:
                   §d• Цель: §fнанесите как можно больше урона за §515 минут§f и получите
                   очки за свой вклад в сражение
                 name: Галактический босс
-                key: event-start-galactic-boss
+                key: galactic-boss
                 rarityColor: *donate-rarityColor-4
               - price:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.event-start-egg-rescue.1}
-                display: ${simulator.donate.displays.event-start-egg-rescue}
+                      '1': ${simulator.donate.prices.egg-rescue.1}
+                display: ${simulator.donate.displays.egg-rescue}
                 amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fЗапускает глобальное событие для всех игроков
@@ -223,14 +223,14 @@ wada:
                   §d• Цель: §fдоставьте как можно больше найденных яиц в аварийные
                   инкубаторы за §515 минут§f
                 name: Спасение яиц
-                key: event-start-egg-rescue
+                key: egg-rescue
                 rarityColor: *donate-rarityColor-4
               - price:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.event-start-star-expedition.1}
-                display: ${simulator.donate.displays.event-start-star-expedition}
+                      '1': ${simulator.donate.prices.star-expedition.1}
+                display: ${simulator.donate.displays.star-expedition}
                 amount: *donate-amount-dropDown-2
                 description: >-
                   §d• §fЗапускает глобальное событие для всех игроков
@@ -241,7 +241,7 @@ wada:
                   §d• Цель: §fнаберите как можно больше очков за §515 минут§f и поднимитесь
                   в общем рейтинге
                 name: Звёздная экспедиция
-                key: event-start-star-expedition
+                key: star-expedition
                 rarityColor: *donate-rarityColor-4
           - name: Подписка
             items:
@@ -735,17 +735,9 @@ wada:
                       '1': ${simulator.donate.prices.cargo-module.1}
                 display: ${simulator.donate.displays.cargo-module}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §d• §fДобавляет §5100§f слотов для хранения яиц
-
-                  §d• §fДобавляет §5100§f слотов для хранения питомцев
-
-                  §d• §fДобавляет §5100§f слотов для хранения пришельцев
-
-
-                  §c• Действует только до конца текущего сезона
-                name: Грузовой модуль
-                key: cargo-module
+                description: ${simulator.perk.cargo-module.description}
+                name: ${simulator.perk.cargo-module.displayName}
+                key: ${simulator.perk.cargo-module.name}
                 rarityColor: *donate-rarityColor
               - price:
                   type: dynamic

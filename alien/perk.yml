@@ -126,6 +126,21 @@ simulator:
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
+    cargo-module:
+      name: cargo-module
+      displayName: Грузовой модуль
+      description: >-
+        §d• §fДобавляет §5100§f слотов для хранения яиц
+
+        §d• §fДобавляет §5100§f слотов для хранения питомцев
+
+        §d• §fДобавляет §5100§f слотов для хранения пришельцев
+
+
+        §c• Действует только до конца текущего сезона
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/mine/cargo-module.png
     offline-income:
       name: offline-income
       displayName: Офлайн-доход
@@ -300,6 +315,12 @@ simulator:
         description: ${simulator.perk.auto-merge.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
+          type: texture
+      - name: ${simulator.perk.cargo-module.name}
+        displayName: ${simulator.perk.cargo-module.displayName}
+        description: ${simulator.perk.cargo-module.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/mine/cargo-module.png
           type: texture
       - name: ${simulator.perk.offline-income.name}
         displayName: ${simulator.perk.offline-income.displayName}

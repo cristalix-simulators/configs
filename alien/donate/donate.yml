@@ -300,13 +300,13 @@ simulator:
         '1': 399
       miner-pack:
         '1': 1699
-      event-start-meteor-shower:
+      meteor-shower:
         '1': 159
-      event-start-galactic-boss:
+      galactic-boss:
         '1': 159
-      event-start-egg-rescue:
+      egg-rescue:
         '1': 159
-      event-start-star-expedition:
+      star-expedition:
         '1': 159
       rezonit:
         '1': 89
@@ -355,16 +355,16 @@ simulator:
       miner-pack:
         type: texture
         path: ${simulator.storage}/alien/donate/mine/mine_upgrade.png
-      event-start-meteor-shower:
+      meteor-shower:
         type: texture
         path: ${simulator.storage}/alien/donate/events/event-meteor-shower.png
-      event-start-galactic-boss:
+      galactic-boss:
         type: texture
         path: ${simulator.storage}/alien/donate/events/event-galactic-boss.png
-      event-start-egg-rescue:
+      egg-rescue:
         type: texture
         path: ${simulator.storage}/alien/donate/events/event-egg-rescue.png
-      event-start-star-expedition:
+      star-expedition:
         type: texture
         path: ${simulator.storage}/alien/donate/events/event-star-expedition.png
       subscription-1d:
@@ -816,31 +816,31 @@ simulator:
           '1': ${simulator.donate.prices.miner-pack.1}
         category: GAME_ITEM
         humanDescription: Набор шахтёра
-      - id: event-start-meteor-shower
-        display: ${simulator.donate.displays.event-start-meteor-shower}
+      - id: meteor-shower
+        display: ${simulator.donate.displays.meteor-shower}
         price:
-          '1': ${simulator.donate.prices.event-start-meteor-shower.1}
+          '1': ${simulator.donate.prices.meteor-shower.1}
         category: GAME_ITEM
         humanDescription: Запуск события «Метеоритный дождь»
         limit: -1
-      - id: event-start-galactic-boss
-        display: ${simulator.donate.displays.event-start-galactic-boss}
+      - id: galactic-boss
+        display: ${simulator.donate.displays.galactic-boss}
         price:
-          '1': ${simulator.donate.prices.event-start-galactic-boss.1}
+          '1': ${simulator.donate.prices.galactic-boss.1}
         category: GAME_ITEM
         humanDescription: Запуск события «Галактический босс»
         limit: -1
-      - id: event-start-egg-rescue
-        display: ${simulator.donate.displays.event-start-egg-rescue}
+      - id: egg-rescue
+        display: ${simulator.donate.displays.egg-rescue}
         price:
-          '1': ${simulator.donate.prices.event-start-egg-rescue.1}
+          '1': ${simulator.donate.prices.egg-rescue.1}
         category: GAME_ITEM
         humanDescription: Запуск события «Спасение яиц»
         limit: -1
-      - id: event-start-star-expedition
-        display: ${simulator.donate.displays.event-start-star-expedition}
+      - id: star-expedition
+        display: ${simulator.donate.displays.star-expedition}
         price:
-          '1': ${simulator.donate.prices.event-start-star-expedition.1}
+          '1': ${simulator.donate.prices.star-expedition.1}
         category: GAME_ITEM
         humanDescription: Запуск события «Звёздная экспедиция»
         limit: -1
