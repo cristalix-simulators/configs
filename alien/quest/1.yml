@@ -1,8 +1,7 @@
 simulator:
   quest:
     branches:
-      - id: location-0
-        displayName: Лунный аванпост
+      - displayName: Лунный аванпост
         quests:
           - id: location-0-egg-supply
             displayName: Поставка яиц
@@ -18,6 +17,7 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 500
+            pos: [0, 0]
 
           - id: location-0-incubation
             displayName: Работа инкубатора
@@ -33,6 +33,7 @@ simulator:
                 quantity: 5
             parents:
               - location-0-egg-supply
+            pos: [50, 0]
 
           - id: location-0-alien-merge
             displayName: Сильнее вместе
@@ -48,6 +49,7 @@ simulator:
                 quantity: 2
             parents:
               - location-0-alien-merge
+            pos: [100, 0]
 
           - id: location-0-ore-stock
             displayName: Запасы кристаллов
@@ -63,6 +65,7 @@ simulator:
                 quantity: 1000
             parents:
               - location-0-egg-supply
+            pos: [-50, 0]
 
           - id: location-0-recycling
             displayName: Работа переработчика
@@ -78,6 +81,7 @@ simulator:
                 quantity: 1500
             parents:
               - location-0-recycling
+            pos: [-100, 0]
 
           - id: location-0-evolution
             displayName: Новая особенность
@@ -94,6 +98,7 @@ simulator:
             parents:
               - location-0-incubation
               - location-0-recycling
+            pos: [0, -100]
 
           - id: location-0-pet-case
             displayName: Космический спутник
@@ -108,36 +113,37 @@ simulator:
                 type: game-object
                 name: rezonit
                 quantity: 1
+            pos: [0, 100]
 
-          - id: location-0-growing-base
-            displayName: Пополнение базы
-            description: Вырастите §e20 пришельцев§r
-            requirements:
-              - id: quest-location-0-growing-base-requirement-1
-                type: grow-alien
-                quantity: 20
-            rewards:
-              - id: quest-location-0-growing-base-reward-1
-                type: game-object
-                name: epic-egg-0
-                quantity: 1
-            parents:
-              - location-0-incubation
-
-          - id: location-0-merge-expert
-            displayName: Мастер объединения
-            description: Выполните §e10 объединений§r пришельцев
-            requirements:
-              - id: quest-location-0-merge-expert-requirement-1
-                type: merge-alien
-                quantity: 10
-            rewards:
-              - id: quest-location-0-merge-expert-reward-1
-                type: game-object
-                name: epic-egg-0
-                quantity: 2
-            parents:
-              - location-0-alien-merge
+#          - id: location-0-growing-base
+#            displayName: Пополнение базы
+#            description: Вырастите §e20 пришельцев§r
+#            requirements:
+#              - id: quest-location-0-growing-base-requirement-1
+#                type: grow-alien
+#                quantity: 20
+#            rewards:
+#              - id: quest-location-0-growing-base-reward-1
+#                type: game-object
+#                name: epic-egg-0
+#                quantity: 1
+#            parents:
+#              - location-0-incubation
+#
+#          - id: location-0-merge-expert
+#            displayName: Мастер объединения
+#            description: Выполните §e10 объединений§r пришельцев
+#            requirements:
+#              - id: quest-location-0-merge-expert-requirement-1
+#                type: merge-alien
+#                quantity: 10
+#            rewards:
+#              - id: quest-location-0-merge-expert-reward-1
+#                type: game-object
+#                name: epic-egg-0
+#                quantity: 2
+#            parents:
+#              - location-0-alien-merge
 
 #          - id: location-0-mining-shift
 #            displayName: Шахтёрская смена
