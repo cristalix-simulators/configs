@@ -46,20 +46,24 @@ newYear:
                   - type: rebirth
                     value: 2
 
-          test:
-            displayName: Тестовое
-            description: Тестик
+          snowflake-drop:
+            displayName: Снежная удача
+            description: Увеличивает количество получаемых снежинок
             format: MULTIPLIER
             initialValue: 1.0
             levels:
               - level: 1
-                value: 1.1
+                value: 1.25
                 cost:
-                  money: 150
+                  money: 500
               - level: 2
                 value: 1.5
                 cost:
-                  money: 550
+                  money: 2500
+              - level: 3
+                value: 2.0
+                cost:
+                  money: 10000
 
           double-drop:
             displayName: Двойной урожай
@@ -169,3 +173,22 @@ newYear:
                 value: 0.05
                 cost:
                   money: 600
+
+          snowflake-drop:
+            displayName: Снежная удача
+            description: Увеличивает количество получаемых снежинок
+            format: MULTIPLIER
+            initialValue: 1.0
+            levels:
+              - level: 1
+                value: 1.25
+                cost:
+                  money: 500
+              - level: 2
+                value: 1.5
+                cost:
+                  money: 2500
+              - level: 3
+                value: 2.0
+                cost:
+                  money: 10000
