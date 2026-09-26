@@ -17,7 +17,8 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 500
-            pos: [0, 0]
+            nodeSettings:
+              pos: [0, 0]
 
           - id: location-0-incubation
             displayName: Работа инкубатора
@@ -33,7 +34,8 @@ simulator:
                 quantity: 5
             parents:
               - location-0-egg-supply
-            pos: [50, 0]
+            nodeSettings:
+              pos: [50, 0]
 
           - id: location-0-alien-merge
             displayName: Сильнее вместе
@@ -48,8 +50,9 @@ simulator:
                 name: rare-egg-0
                 quantity: 2
             parents:
-              - location-0-alien-merge
-            pos: [100, 0]
+              - location-0-incubation
+            nodeSettings:
+              pos: [100, 0]
 
           - id: location-0-ore-stock
             displayName: Запасы кристаллов
@@ -65,7 +68,8 @@ simulator:
                 quantity: 1000
             parents:
               - location-0-egg-supply
-            pos: [-50, 0]
+            nodeSettings:
+              pos: [-50, 0]
 
           - id: location-0-recycling
             displayName: Работа переработчика
@@ -80,8 +84,9 @@ simulator:
                 name: money
                 quantity: 1500
             parents:
-              - location-0-recycling
-            pos: [-100, 0]
+              - location-0-ore-stock
+            nodeSettings:
+              pos: [-100, 0]
 
           - id: location-0-evolution
             displayName: Новая особенность
@@ -98,7 +103,8 @@ simulator:
             parents:
               - location-0-incubation
               - location-0-recycling
-            pos: [0, -100]
+            nodeSettings:
+              pos: [0, -100]
 
           - id: location-0-pet-case
             displayName: Космический спутник
@@ -113,7 +119,8 @@ simulator:
                 type: game-object
                 name: rezonit
                 quantity: 1
-            pos: [0, 100]
+            nodeSettings:
+              pos: [0, 100]
 
 #          - id: location-0-growing-base
 #            displayName: Пополнение базы
