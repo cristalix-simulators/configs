@@ -115,6 +115,10 @@ simulator:
         '10': 750
       tireless-elves:
         '1': 799
+      extra-energy:
+        '1': 399
+      fast-energy-recovery:
+        '1': 399
       extra-elf-slot:
         '1': 499
       gift-storage-expansion:
@@ -253,6 +257,14 @@ simulator:
       tireless-elves:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/tireless-elves.png
+      extra-energy:
+        type: bukkit-item
+        itemStack:
+          material: REDSTONE
+      fast-energy-recovery:
+        type: bukkit-item
+        itemStack:
+          material: CLOCK
       extra-elf-slot:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/extra-elf-slot.png
@@ -520,6 +532,18 @@ simulator:
         '1': ${simulator.donate.prices.tireless-elves.1}
       category: GAME_ITEM
       humanDescription: Эльфы работают без накопления усталости
+    - id: extra-energy
+      display: ${simulator.donate.displays.extra-energy}
+      price:
+        '1': ${simulator.donate.prices.extra-energy.1}
+      category: GAME_ITEM
+      humanDescription: Увеличенный запас энергии для заданий эльфов
+    - id: fast-energy-recovery
+      display: ${simulator.donate.displays.fast-energy-recovery}
+      price:
+        '1': ${simulator.donate.prices.fast-energy-recovery.1}
+      category: GAME_ITEM
+      humanDescription: Ускоренное восстановление энергии заданий
     - id: extra-elf-slot
       display: ${simulator.donate.displays.extra-elf-slot}
       price:

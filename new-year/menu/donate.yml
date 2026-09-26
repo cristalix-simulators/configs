@@ -551,6 +551,38 @@ wada:
                   '1': ${simulator.donate.prices.tireless-elves.1}
             amount: *id010
             rarityColor: *id011
+          - key: extra-energy
+            name: Больше энергии
+            description: '§b• §fУвеличивает максимальный запас энергии для заданий эльфов
+
+
+              §b• §fУлучшение сохраняется после перерождения'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.extra-energy}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.extra-energy.1}
+            amount: *id010
+            rarityColor: *id011
+          - key: fast-energy-recovery
+            name: Быстрое восстановление энергии
+            description: '§b• §fУскоряет естественное восстановление энергии заданий эльфов
+
+
+              §b• §fУлучшение сохраняется после перерождения'
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.fast-energy-recovery}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.fast-energy-recovery.1}
+            amount: *id010
+            rarityColor: *id011
           - key: extra-elf-slot
             name: Второй эльф
             description: '§b• §fОткрывает второе рабочее место для эльфа на каждой локации
