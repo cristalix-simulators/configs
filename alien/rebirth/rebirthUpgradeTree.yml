@@ -413,19 +413,6 @@ wada:
             title: Эволюционный импульс II
             iconTexture: ${simulator.storage}/upgrade/icons/evolution-chance.png
             iconScale: 1
-          - nodeId: '212'
-            kind: NORMAL
-            pos:
-              - -685
-              - -110
-            size: 64
-            maxRank: 1
-            parents:
-              - '208'
-              - '209'
-            title: Выгодная колония
-            iconTexture: ${simulator.storage}/upgrade/icons/sell-price.png
-            iconScale: 1
           - nodeId: '213'
             kind: NORMAL
             pos:
@@ -447,7 +434,6 @@ wada:
             size: 80
             maxRank: 1
             parents:
-              - '212'
               - '213'
             title: Совершенная инкубация
             iconTexture: ${simulator.storage}/upgrade/icons/alien-base-stats.png
@@ -849,13 +835,6 @@ simulator:
               type: percent
               name: speed
               value: 5
-      '212':
-        rewards:
-          - type: stat
-            stat:
-              type: percent
-              name: sell-price
-              value: 15
       '213':
         rewards:
           - type: stat
