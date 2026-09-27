@@ -1,5 +1,12 @@
 simulator:
   quest:
+    nodeSettings: &nodeSettings
+      locked: simulator:textures/upgrade/frames/start-locked.png
+      excluded: simulator:textures/upgrade/frames/start-excluded.png
+      available: simulator:textures/upgrade/frames/start-available.png
+      affordable: simulator:textures/upgrade/frames/start-affordable.png
+      unlocked: simulator:textures/upgrade/frames/start-unlocked.png
+
     branches:
       - displayName: Лунный аванпост
         quests:
@@ -18,7 +25,11 @@ simulator:
                 name: money
                 quantity: 500
             nodeSettings:
+              <<: *nodeSettings
               pos: [0, 0]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
 
           - id: location-0-incubation
             displayName: Работа инкубатора
@@ -36,6 +47,9 @@ simulator:
               - location-0-egg-supply
             nodeSettings:
               pos: [50, 0]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
 
           - id: location-0-alien-merge
             displayName: Сильнее вместе
@@ -53,6 +67,9 @@ simulator:
               - location-0-incubation
             nodeSettings:
               pos: [100, 0]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
 
           - id: location-0-ore-stock
             displayName: Запасы кристаллов
@@ -70,6 +87,9 @@ simulator:
               - location-0-egg-supply
             nodeSettings:
               pos: [-50, 0]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
 
           - id: location-0-recycling
             displayName: Работа переработчика
@@ -87,6 +107,9 @@ simulator:
               - location-0-ore-stock
             nodeSettings:
               pos: [-100, 0]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
 
           - id: location-0-evolution
             displayName: Новая особенность
@@ -105,6 +128,9 @@ simulator:
               - location-0-recycling
             nodeSettings:
               pos: [0, -100]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
 
           - id: location-0-pet-case
             displayName: Космический спутник
@@ -121,6 +147,9 @@ simulator:
                 quantity: 1
             nodeSettings:
               pos: [0, 100]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
 
 #          - id: location-0-growing-base
 #            displayName: Пополнение базы
