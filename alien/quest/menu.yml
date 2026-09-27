@@ -6,17 +6,27 @@ simulator:
       backgroundParallax: 0.25
       backgroundWidth: 1280
       backgroundHeight: 1080
-      decorTextures:
-        - ${simulator.storage}/upgrade/quest/planet_01.png
-        - ${simulator.storage}/upgrade/quest/planet_02.png
-        - ${simulator.storage}/upgrade/quest/planet_03.png
-        - ${simulator.storage}/upgrade/quest/planet_04.png
-        - ${simulator.storage}/upgrade/quest/planet_05.png
-        - ${simulator.storage}/upgrade/quest/planet_06.png
-        - ${simulator.storage}/upgrade/quest/planet_07.png
-        - ${simulator.storage}/upgrade/quest/planet_08.png
-        - ${simulator.storage}/upgrade/quest/planet_09.png
-        - ${simulator.storage}/upgrade/quest/planet_10.png
+      decorDisplays:
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_01.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_02.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_03.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_04.pn
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_05.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_06.pn
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_07.pn
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_08.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_09.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/quest/planet_10.png
       decorCount: 10
       decorFrames: 60
       dottedBackground: false
