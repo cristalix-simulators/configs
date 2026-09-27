@@ -25,6 +25,7 @@ newYear:
 
     locations:
       - worldId: '1'
+        displayName: Снежная локация
         enabled: true
 
         sections:
@@ -39,6 +40,8 @@ newYear:
             availableResourceNames:
               - wood
 
+            resourceLevel: 1
+
             initialSlots: 2
             maximumSlots: 3
 
@@ -49,16 +52,12 @@ newYear:
             initialCycleDuration: PT12S
             initialDeliveryDuration: PT30S
 
-            # Первые три значения относятся к обычным слотам.
-            # Четвёртое используется для дополнительного донатного слота.
             elfPurchaseCosts:
               - 250
               - 750
               - 2500
               - 10000
 
-            # Цена третьего обычного слота.
-            # Первые два открыты изначально.
             slotPurchaseCosts:
               - 5000
 
@@ -71,19 +70,15 @@ newYear:
                   - level: 1
                     value: 2
                     cost: 100
-
                   - level: 2
                     value: 3
                     cost: 300
-
                   - level: 3
                     value: 5
                     cost: 900
-
                   - level: 4
                     value: 8
                     cost: 2500
-
                   - level: 5
                     value: 12
                     cost: 7000
@@ -96,19 +91,15 @@ newYear:
                   - level: 1
                     value: 10
                     cost: 150
-
                   - level: 2
                     value: 8
                     cost: 500
-
                   - level: 3
                     value: 6
                     cost: 1500
-
                   - level: 4
                     value: 4
                     cost: 4500
-
                   - level: 5
                     value: 3
                     cost: 12000
@@ -121,19 +112,15 @@ newYear:
                   - level: 1
                     value: 10
                     cost: 100
-
                   - level: 2
                     value: 20
                     cost: 400
-
                   - level: 3
                     value: 40
                     cost: 1200
-
                   - level: 4
                     value: 75
                     cost: 3500
-
                   - level: 5
                     value: 125
                     cost: 10000
@@ -146,19 +133,15 @@ newYear:
                   - level: 1
                     value: 24
                     cost: 100
-
                   - level: 2
                     value: 18
                     cost: 400
-
                   - level: 3
                     value: 13
                     cost: 1200
-
                   - level: 4
                     value: 9
                     cost: 3500
-
                   - level: 5
                     value: 6
                     cost: 10000
@@ -174,6 +157,8 @@ newYear:
             availableResourceNames:
               - azure-bluet
               - poppy
+
+            resourceLevel: 1
 
             initialSlots: 2
             maximumSlots: 3
@@ -203,19 +188,15 @@ newYear:
                   - level: 1
                     value: 2
                     cost: 100
-
                   - level: 2
                     value: 3
                     cost: 300
-
                   - level: 3
                     value: 5
                     cost: 900
-
                   - level: 4
                     value: 8
                     cost: 2500
-
                   - level: 5
                     value: 12
                     cost: 7000
@@ -228,19 +209,15 @@ newYear:
                   - level: 1
                     value: 8
                     cost: 150
-
                   - level: 2
                     value: 6
                     cost: 500
-
                   - level: 3
                     value: 4
                     cost: 1500
-
                   - level: 4
                     value: 3
                     cost: 4500
-
                   - level: 5
                     value: 2
                     cost: 12000
@@ -253,19 +230,15 @@ newYear:
                   - level: 1
                     value: 10
                     cost: 100
-
                   - level: 2
                     value: 20
                     cost: 400
-
                   - level: 3
                     value: 40
                     cost: 1200
-
                   - level: 4
                     value: 75
                     cost: 3500
-
                   - level: 5
                     value: 125
                     cost: 10000
@@ -278,24 +251,21 @@ newYear:
                   - level: 1
                     value: 24
                     cost: 100
-
                   - level: 2
                     value: 18
                     cost: 400
-
                   - level: 3
                     value: 13
                     cost: 1200
-
                   - level: 4
                     value: 9
                     cost: 3500
-
                   - level: 5
                     value: 6
                     cost: 10000
 
       - worldId: '2'
+        displayName: Зачарованный лес
         enabled: true
 
         sections:
@@ -309,6 +279,8 @@ newYear:
             defaultResourceName: wood
             availableResourceNames:
               - wood
+
+            resourceLevel: 2
 
             initialSlots: 2
             maximumSlots: 3
@@ -338,19 +310,15 @@ newYear:
                   - level: 1
                     value: 5
                     cost: 3000
-
                   - level: 2
                     value: 8
                     cost: 9000
-
                   - level: 3
                     value: 12
                     cost: 25000
-
                   - level: 4
                     value: 18
                     cost: 70000
-
                   - level: 5
                     value: 26
                     cost: 180000
@@ -363,19 +331,15 @@ newYear:
                   - level: 1
                     value: 8
                     cost: 4000
-
                   - level: 2
                     value: 6
                     cost: 12000
-
                   - level: 3
                     value: 4
                     cost: 35000
-
                   - level: 4
                     value: 3
                     cost: 90000
-
                   - level: 5
                     value: 2
                     cost: 225000
@@ -388,19 +352,15 @@ newYear:
                   - level: 1
                     value: 25
                     cost: 3000
-
                   - level: 2
                     value: 45
                     cost: 10000
-
                   - level: 3
                     value: 80
                     cost: 30000
-
                   - level: 4
                     value: 140
                     cost: 80000
-
                   - level: 5
                     value: 225
                     cost: 200000
@@ -413,19 +373,15 @@ newYear:
                   - level: 1
                     value: 20
                     cost: 3000
-
                   - level: 2
                     value: 14
                     cost: 10000
-
                   - level: 3
                     value: 9
                     cost: 30000
-
                   - level: 4
                     value: 6
                     cost: 80000
-
                   - level: 5
                     value: 4
                     cost: 200000
@@ -442,6 +398,8 @@ newYear:
               - blue-orchid
               - red-tulip
               - allium
+
+            resourceLevel: 2
 
             initialSlots: 2
             maximumSlots: 3
@@ -471,19 +429,15 @@ newYear:
                   - level: 1
                     value: 4
                     cost: 3000
-
                   - level: 2
                     value: 7
                     cost: 9000
-
                   - level: 3
                     value: 11
                     cost: 25000
-
                   - level: 4
                     value: 17
                     cost: 70000
-
                   - level: 5
                     value: 25
                     cost: 180000
@@ -496,19 +450,15 @@ newYear:
                   - level: 1
                     value: 6
                     cost: 4000
-
                   - level: 2
                     value: 5
                     cost: 12000
-
                   - level: 3
                     value: 3.5
                     cost: 35000
-
                   - level: 4
                     value: 2.5
                     cost: 90000
-
                   - level: 5
                     value: 1.5
                     cost: 225000
@@ -521,19 +471,15 @@ newYear:
                   - level: 1
                     value: 20
                     cost: 3000
-
                   - level: 2
                     value: 40
                     cost: 10000
-
                   - level: 3
                     value: 75
                     cost: 30000
-
                   - level: 4
                     value: 130
                     cost: 80000
-
                   - level: 5
                     value: 210
                     cost: 200000
@@ -546,19 +492,15 @@ newYear:
                   - level: 1
                     value: 20
                     cost: 3000
-
                   - level: 2
                     value: 14
                     cost: 10000
-
                   - level: 3
                     value: 9
                     cost: 30000
-
                   - level: 4
                     value: 6
                     cost: 80000
-
                   - level: 5
                     value: 4
                     cost: 200000
