@@ -51,17 +51,17 @@ wada:
           decorFrames: 120
           frames:
             START: &start-frames
-              locked: ${simulator.storage}/upgrade/frames/start-locked.png
-              excluded: ${simulator.storage}/upgrade/frames/start-excluded.png
-              available: ${simulator.storage}/upgrade/frames/start-available.png
-              affordable: ${simulator.storage}/upgrade/frames/start-affordable.png
-              unlocked: ${simulator.storage}/upgrade/frames/start-unlocked.png
+              locked: simulator:textures/upgrade/frames/start-locked.png
+              excluded: simulator:textures/upgrade/frames/start-excluded.png
+              available: simulator:textures/upgrade/frames/start-available.png
+              affordable: simulator:textures/upgrade/frames/start-affordable.png
+              unlocked: simulator:textures/upgrade/frames/start-unlocked.png
             NORMAL: &normal-frames
-              locked: ${simulator.storage}/upgrade/frames/normal-locked.png
-              excluded: ${simulator.storage}/upgrade/frames/normal-excluded.png
-              available: ${simulator.storage}/upgrade/frames/normal-available.png
-              affordable: ${simulator.storage}/upgrade/frames/normal-affordable.png
-              unlocked: ${simulator.storage}/upgrade/frames/normal-unlocked.png
+              locked: simulator:textures/upgrade/frames/normal-locked.png
+              excluded: simulator:textures/upgrade/frames/normal-excluded.png
+              available: simulator:textures/upgrade/frames/normal-available.png
+              affordable: simulator:textures/upgrade/frames/normal-affordable.png
+              unlocked: simulator:textures/upgrade/frames/normal-unlocked.png
             NOTABLE: *normal-frames
             KEYSTONE: *start-frames
             DECORATION: *normal-frames
