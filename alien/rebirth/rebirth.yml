@@ -37,7 +37,12 @@ simulator:
           resourceName: money
           value: 10000
         requirements: []
-        rewards: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 25
       - rebirth: 2
         mainRequirement:
           type: resource
@@ -92,21 +97,36 @@ simulator:
           resourceName: money
           value: 1000000
         requirements: []
-        rewards: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 50
       - rebirth: 7
         mainRequirement:
           type: resource
           resourceName: money
           value: 2500000
         requirements: []
-        rewards: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: ore-respawn-speed
+              value: 15
       - rebirth: 8
         mainRequirement:
           type: resource
           resourceName: money
           value: 6000000
         requirements: []
-        rewards: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 15
       - rebirth: 9
         mainRequirement:
           type: resource
@@ -125,4 +145,9 @@ simulator:
           resourceName: money
           value: 40000000
         requirements: []
-        rewards: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 25
