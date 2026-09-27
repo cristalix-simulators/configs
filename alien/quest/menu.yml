@@ -1,41 +1,7 @@
-wada:
-  npc:
-    npcs:
-      - &npc-quest
-        location: quest-npc0
-        modelResourcePath: bedrock/npc/npc_quest.model
-        modelVersion: bedrockModel2
-        currentModelAnimationId: animation.grievous.idle
-        customName: >-
-          ¨4ccfb0Гривус
-
-          §9<Квесты>
-        metadata:
-          worldEntity: quest-npc
-          questMenu: true
-      - <<: *npc-quest
-        location: quest-npc1
-      - <<: *npc-quest
-        location: quest-npc2
-      - <<: *npc-quest
-        location: quest-npc3
-      - <<: *npc-quest
-        location: quest-npc4
-      - <<: *npc-quest
-        location: quest-npc5
-      - <<: *npc-quest
-        location: quest-npc6
-      - <<: *npc-quest
-        location: quest-npc7
-      - <<: *npc-quest
-        location: quest-npc8
-
 simulator:
   quest:
     menuSettings:
-      backgroundTexture:
-        type: texture
-        path: ${simulator.storage}/upgrade/quest/background.png
+      backgroundTexture: ${simulator.storage}/upgrade/quest/background.png
       backgroundMode: FILL
       backgroundParallax: 0.25
       backgroundWidth: 1280
@@ -63,5 +29,5 @@ simulator:
         unlockedStroke: '#B5F2FF'
         excludedFill: '#202328'
         excludedStroke: '#454A52'
-      minScale: 0.1
-      maxScale: 1.4
+      minScale: 0.35
+      maxScale: 1.35
