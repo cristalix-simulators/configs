@@ -3,8 +3,35 @@ simulator:
     joinMessage:
       type: chat
       id: join-message
-      text: text-goes-here
+      text:
+        - text: "Добро пожаловать в Alien Simulator, "
+          color: green
+        - text: "%player%"
+          color: gold
+          bold: true
+        - text: "!"
+          color: green
     randomMessages:
       - type: chat
-        id: socials
-        text: text with tg, ds links
+        id: feedback
+        text:
+          - text: "Хотите повлиять на развитие режима? Оставьте отзыв\n➜ "
+            color: gray
+          - text: "/fb-review-open"
+            color: aqua
+            underlined: true
+            clickEvent:
+              action: run_command
+              value: "/fb-review-open" # TODO: set game name later
+      - type: chat
+        id: telegram
+        text:
+          - text: "Следите за обновлениями, конкурсами и спойлерами в Telegram\n➜ "
+            color: gray
+          - text: "t.me/cristalixbeeswarm"
+            color: aqua
+            underlined: true
+            clickEvent:
+              action: open_url
+              value: "https://t.me/cristalixbeeswarm"
+    randomMessageInterval: PT5M
