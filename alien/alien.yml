@@ -46,8 +46,8 @@ simulator:
         productionAmount: 111
         stats: &alien-stats-3-3
           count: &alien-count-3-3
-            min: 3
-            max: 3
+            min: 6
+            max: 6
           stats:
             - type: flat
               name: production-amount
@@ -61,6 +61,21 @@ simulator:
                 max: 0.03
             - type: percent
               name: luck
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: speed
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0
+                max: 0.02
+            - type: percent
+              name: ore-respawn-speed
               value:
                 min: 0
                 max: 0.02
@@ -100,6 +115,21 @@ simulator:
               value:
                 min: 0.02
                 max: 0.05
+            - type: percent
+              name: speed
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.02
+                max: 0.05
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.02
+                max: 0.05
       - name: epic-alien-0
         displayName: Марсианский инженер
         description: Изобретательный пришелец с набором марсианских инструментов
@@ -136,6 +166,21 @@ simulator:
               value:
                 min: 0.05
                 max: 0.09
+            - type: percent
+              name: speed
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.05
+                max: 0.09
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.05
+                max: 0.09
       - name: legendary-alien-0
         displayName: Орбитальный архонт
         description: Древний пришелец, наблюдающий за орбитальными потоками
@@ -169,6 +214,21 @@ simulator:
               value:
                 min: 0.09
                 max: 0.15
+            - type: percent
+              name: speed
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.09
+                max: 0.15
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.09
+                max: 0.15
       - name: mythic-alien-0
         displayName: Ксено-квант
         description: Пришелец, управляющий нестабильной квантовой энергией
@@ -199,6 +259,21 @@ simulator:
                 max: 0.38
             - type: percent
               name: luck
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: speed
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.15
+                max: 0.24
+            - type: percent
+              name: ore-respawn-speed
               value:
                 min: 0.15
                 max: 0.24
