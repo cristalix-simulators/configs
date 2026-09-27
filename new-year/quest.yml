@@ -2,15 +2,24 @@ simulator:
   quest:
     branches:
       - displayName: Основные задания
+
         quests:
           - id: test-money
+            displayName: Первые деньги
+
             nodeSettings:
               pos: [0, 0]
+
+              texture:
+                type: texture
+                path: simulator:textures/resource/money.png
+
             requirements:
               - type: resource
                 id: test-money-requirement
                 resourceName: money
                 value: 1
+
             rewards:
               - type: game-object
                 id: test-money-reward
