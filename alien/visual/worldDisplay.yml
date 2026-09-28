@@ -381,3 +381,21 @@ simulator:
           location: autom-dis7
         - <<: *display-7
           location: autom-dis8
+        - &display-qr-discord
+          location: qr-ds1-dis0
+          display:
+            type: texture
+            path: ${simulator.storage}/alien/social/discord-qr-c7xmulators.png
+          size: &display-qr-size
+            - 32
+            - 35
+        - <<: *display-qr-discord
+          location: qr-ds2-dis0
+        - &display-qr-telegram
+          location: qr-tg1-dis0
+          display:
+            type: texture
+            path: ${simulator.storage}/alien/social/telegram-qr-c7xmulators.png
+          size: *display-qr-size
+        - <<: *display-qr-telegram
+          location: qr-tg2-dis0
