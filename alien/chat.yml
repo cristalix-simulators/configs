@@ -4,19 +4,25 @@ simulator:
       type: chat
       id: join-message
       text:
-        - text: "Добро пожаловать в Alien Simulator, "
+        - text: "Добро пожаловать,"
           color: green
         - text: "%player%"
           color: gold
           bold: true
         - text: "!"
           color: green
-        - text: "\nСервер запущен: [дата запуска]"
+        - text: "\nСервер запущен: 06.07.2067 в 16:00 по Мск!"
           color: gold
-        - text: "\nВайп длиться примерно 2 месяца после старта сезона"
+        - text: "\nВайп длиться 2 месяца после старта сезона"
           color: gray
-        - text: "\nГайд на форуме: ссылка появится позже"
+        - text: "\nГайд на форуме: "
           color: gray
+        - text: "forum.cristalix.gg/threads/306630/"
+          color: aqua
+          underlined: true
+          clickEvent:
+            action: open_url
+            value: "https://forum.cristalix.gg/threads/306630/"
         - text: "\nDiscord: "
           color: gray
         - text: "discord.gg/9sQ4Xfczz"
