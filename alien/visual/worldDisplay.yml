@@ -385,7 +385,7 @@ simulator:
           location: qr-ds1-dis0
           display:
             type: texture
-            path: ${simulator.storage}/alien/social/discord-qr-c7xmulators.png
+            path: simulator:textures/social/discord-qr.png
           size: &display-qr-size
             - 32
             - 35
@@ -395,7 +395,7 @@ simulator:
           location: qr-tg1-dis0
           display:
             type: texture
-            path: ${simulator.storage}/alien/social/telegram-qr-c7xmulators.png
+            path: simulator:textures/social/telegram-qr.png
           size: *display-qr-size
         - <<: *display-qr-telegram
           location: qr-tg2-dis0
