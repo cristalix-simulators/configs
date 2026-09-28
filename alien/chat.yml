@@ -40,11 +40,10 @@ simulator:
       - type: chat
         id: feedback
         text:
-          - text: "Хотите повлиять на развитие режима? Оставьте отзыв\n➜ "
+          - text: "Хотите повлиять на развитие режима?\n"
             color: gray
-          - text: "/fb-review-open"
-            color: aqua
-            underlined: true
+          - text: " Оставить отзыв"
+            color: gold
             clickEvent:
               action: run_command
               value: "/fb-review-open" # TODO: set game name later
