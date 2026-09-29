@@ -7,10 +7,9 @@ profiles:
           - f2953ad1-f197-11eb-acca-1cb72caa35fd
           - 0c121da0-38fb-11ee-9a84-a620890c036c
   test:
-    dev:
-      simulator:
-        whitelist:
-          whitelistedPermissions:
-            - core.role.TESTER
-            - core.role.HELPER
-            - core.role.DEVELOPER
+    simulator:
+      whitelist:
+        whitelistedPermissions:
+          - core.role.TESTER
+          - core.role.HELPER
+          - core.role.DEVELOPER
