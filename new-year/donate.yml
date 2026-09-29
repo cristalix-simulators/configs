@@ -121,6 +121,8 @@ simulator:
         '1': 399
       extra-elf-slot:
         '1': 499
+      elf-skin:
+        '1': 399
       gift-storage-expansion:
         '1': 399
       material-storage-expansion:
@@ -266,6 +268,11 @@ simulator:
       extra-elf-slot:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/extra-elf-slot.png
+      elf-skin:
+        type: model
+        path: bedrock/npcs/elf6.model
+        texturePath: texture
+        animation: idle
       gift-storage-expansion:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/gift-storage-expansion.png
@@ -548,6 +555,12 @@ simulator:
         '1': ${simulator.donate.prices.extra-elf-slot.1}
       category: GAME_ITEM
       humanDescription: Второе рабочее место для эльфа на каждой локации
+    - id: elf-skin
+      display: ${simulator.donate.displays.elf-skin}
+      price:
+        '1': ${simulator.donate.prices.elf-skin.1}
+      category: GAME_ITEM
+      humanDescription: Постоянный праздничный облик для нанятых эльфов
     - id: gift-storage-expansion
       display: ${simulator.donate.displays.gift-storage-expansion}
       price:
