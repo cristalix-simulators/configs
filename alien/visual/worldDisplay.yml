@@ -381,3 +381,73 @@ simulator:
           location: autom-dis7
         - <<: *display-7
           location: autom-dis8
+        - &display-qr-discord
+          location: qr-ds1-dis0
+          display:
+            type: texture
+            path: simulator:textures/social/discord-qr.png
+          size: &display-qr-size
+            - 32
+            - 35
+        - &display-qr-telegram
+          location: qr-tg1-dis0
+          display:
+            type: texture
+            path: simulator:textures/social/telegram-qr.png
+          size: *display-qr-size
+        - <<: *display-qr-telegram
+          location: qr-tg2-dis0
+        - <<: *display-qr-discord
+          location: qr-ds1-dis1
+        - <<: *display-qr-discord
+          location: qr-ds2-dis1
+        - <<: *display-qr-telegram
+          location: qr-tg1-dis1
+        - <<: *display-qr-discord
+          location: qr-ds1-dis2
+        - <<: *display-qr-discord
+          location: qr-ds2-dis2
+        - <<: *display-qr-telegram
+          location: qr-tg1-dis2
+        - <<: *display-qr-discord
+          location: qr-ds1-dis3
+        - <<: *display-qr-discord
+          location: qr-ds2-dis3
+        - <<: *display-qr-telegram
+          location: qr-tg1-dis3
+        - <<: *display-qr-discord
+          location: qr-ds1-dis4
+        - <<: *display-qr-discord
+          location: qr-ds2-dis4
+        - <<: *display-qr-telegram
+          location: qr-tg1-dis4
+        - <<: *display-qr-telegram
+          location: qr-tg2-dis4
+        - <<: *display-qr-discord
+          location: qr-ds1-dis5
+        - <<: *display-qr-discord
+          location: qr-ds2-dis5
+        - <<: *display-qr-telegram
+          location: qr-tg1-dis5
+        - <<: *display-qr-telegram
+          location: qr-tg2-dis5
+        - <<: *display-qr-discord
+          location: qr-ds1-dis6
+        - <<: *display-qr-telegram
+          location: qr-tg1-dis6
+        - <<: *display-qr-telegram
+          location: qr-tg2-dis6
+        - <<: *display-qr-discord
+          location: qr-ds1-dis7
+        - <<: *display-qr-discord
+          location: qr-ds2-dis7
+        - <<: *display-qr-telegram
+          location: qr-tg1-dis7
+        - <<: *display-qr-telegram
+          location: qr-tg2-dis7
+        - <<: *display-qr-discord
+          location: qr-ds1-dis8
+        - <<: *display-qr-telegram
+          location: qr-tg1-dis8
+        - <<: *display-qr-telegram
+          location: qr-tg2-dis8

@@ -1,11 +1,11 @@
 simulator:
   quest:
     nodeSettings: &nodeSettings
-      locked: simulator:textures/upgrade/frames/start-locked.png
-      excluded: simulator:textures/upgrade/frames/start-excluded.png
-      available: simulator:textures/upgrade/frames/start-available.png
-      affordable: simulator:textures/upgrade/frames/start-affordable.png
-      unlocked: simulator:textures/upgrade/frames/start-unlocked.png
+      locked: ${simulator.storage}/upgrade/frames/start-locked.png
+      excluded: ${simulator.storage}/upgrade/frames/start-excluded.png
+      available: ${simulator.storage}/upgrade/frames/start-available.png
+      affordable: ${simulator.storage}/upgrade/frames/start-affordable.png
+      unlocked: ${simulator.storage}/upgrade/frames/start-unlocked.png
 
     branches:
       - displayName: Лунный аванпост
