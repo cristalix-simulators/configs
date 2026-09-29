@@ -9,38 +9,59 @@ simulator:
         - text: "\n     §7Следующий вайп: §aчерез 2 месяца после старта"
         - text: "\n"
         - text: "\n     §7Гайд на форуме: §bforum.cristalix.gg/threads/306630/"
+          hoverEvent:
+            action: SHOW_TEXT
+            value: " Открыть ссылку"
           clickEvent:
-            action: open_url
+            action: OPEN_URL
             value: "https://forum.cristalix.gg/threads/306630/"
         - text: "\n     §7Discord: §bdiscord.gg/9sQ4Xfczz"
+          hoverEvent:
+            action: SHOW_TEXT
+            value: " Открыть ссылку"
           clickEvent:
-            action: open_url
+            action: OPEN_URL
             value: "https://discord.gg/9sQ4Xfczz"
         - text: "\n     §7Telegram: §bt.me/+QxCn-8UqR0ozYWMy"
+          hoverEvent:
+            action: SHOW_TEXT
+            value: " Открыть ссылку"
           clickEvent:
-            action: open_url
+            action: OPEN_URL
             value: "https://t.me/+QxCn-8UqR0ozYWMy"
         - text: "\n"
     randomMessages:
       - type: chat
         id: feedback
         text:
-          - text: "Хотите повлиять на развитие режима?\n"
-            color: gray
-          - text: " Оставить отзыв"
-            color: gold
+          - text: "\n"
+          - text: "\n    §7Хотите повлиять на развитие режима?"
+          - text: "\n    §6§l[ОСТАВИТЬ ОТЗЫВ]"
+            hoverEvent:
+              action: SHOW_TEXT
+              value: " Открыть"
             clickEvent:
-              action: run_command
+              action: RUN_COMMAND
               value: "/fb-review-open" # TODO: set game name later
+          - text: "\n"
       - type: chat
         id: telegram
         text:
-          - text: "Следите за обновлениями, конкурсами и спойлерами в Telegram\n➜ "
-            color: gray
-          - text: "t.me/+QxCn-8UqR0ozYWMy"
-            color: aqua
-            underlined: true
+          - text: "\n"
+          - text: "\n    §7Следите за обновлениями, конкурсами и спойлерами в наших соц. сетях!"
+          - text: "\n     §7Discord: §bdiscord.gg/9sQ4Xfczz"
+            hoverEvent:
+              action: SHOW_TEXT
+              value: " Открыть ссылку"
             clickEvent:
-              action: open_url
+              action: OPEN_URL
+              value: "https://discord.gg/9sQ4Xfczz"
+          - text: "\n     §7Telegram: §bt.me/+QxCn-8UqR0ozYWMy"
+            hoverEvent:
+              action: SHOW_TEXT
+              value: " Открыть ссылку"
+            clickEvent:
+              action: OPEN_URL
               value: "https://t.me/+QxCn-8UqR0ozYWMy"
+          - text: "\n"
     randomMessageInterval: PT5M
