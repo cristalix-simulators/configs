@@ -64,4 +64,18 @@ simulator:
               action: OPEN_URL
               value: "https://t.me/+QxCn-8UqR0ozYWMy"
           - text: "\n"
+      - type: chat
+        id: bugbot
+        text:
+          - text: "\n"
+          - text: "\n     §7Нашёл баг или странность?"
+          - text: "\n     §7Пиши в Баг-Бота!"
+          - text: "\n     §c@c7xbugs_bot"
+            hoverEvent:
+              action: SHOW_TEXT
+              value: " Открыть ссылку"
+            clickEvent:
+              action: OPEN_URL
+              value: "https://t.me/c7xbugs_bot"
+          - text: "\n"
     randomMessageInterval: PT5M
