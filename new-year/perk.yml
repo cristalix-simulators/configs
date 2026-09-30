@@ -17,46 +17,56 @@ simulator:
         displayName: Дополнительное место для эльфов
         description: Открывает дополнительное рабочее место в каждой секции каждой локации
         textureDisplay:
-          path: ${simulator.storage}/new-year/donate/workshop/extra-elf-slot.png
+          path: simulator:textures/donate/upgrades/elf-slot.png
 
       - name: gift-storage-donate-slots
         displayName: Расширение хранилища подарков
         description: Добавляет 100 мест в хранилище подарков
         textureDisplay:
-          path: ${simulator.storage}/new-year/donate/workshop/gift-storage-expansion.png
+          path: simulator:textures/donate/upgrades/gift-storage-plus100.png
 
       - name: toy-inventory-donate-slots
         displayName: Расширение инвентаря игрушек
         description: Добавляет 100 слотов для игрушек
         textureDisplay:
-          path: ${simulator.storage}/new-year/donate/workshop/material-storage-expansion.png
+          path: simulator:textures/donate/upgrades/toy-inventory-plus100.png
 
       - name: gift-inventory-donate-slots
         displayName: Вместительный мешок
         description: Удваивает вместимость мешка с учётом обычных улучшений
         textureDisplay:
-          path: ${simulator.storage}/new-year/donate/workshop/cargo-module.png
+          path: simulator:textures/donate/upgrades/gift-inventory-x2.png
 
       - name: toy-machine-l1
         displayName: Автомат игрушек первого уровня
         description: Открывает доступ к донатному автомату игрушек первого уровня
         textureDisplay:
-          path: simulator:textures/resource/money.png
+          path: simulator:textures/menu/menu_toys.png
+        display:
+          type: model
+          path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+          animation: idle
+          baseSize: 45
 
       - name: toy-machine-l2
         displayName: Автомат игрушек второго уровня
         description: Открывает доступ к донатному автомату игрушек второго уровня
         textureDisplay:
-          path: simulator:textures/resource/money.png
+          path: simulator:textures/menu/menu_toys.png
+        display:
+          type: model
+          path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+          animation: idle
+          baseSize: 45
 
       - name: extra-energy
         displayName: Больше энергии
         description: Удваивает максимальную энергию эльфов с учётом обычных улучшений
         textureDisplay:
-          path: ${simulator.storage}/new-year/donate/workshop/elf-energy-capacity.png
+          path: simulator:textures/donate/upgrades/elf-energy-x2.png
 
       - name: fast-energy-recovery
         displayName: Быстрое восстановление энергии
         description: Удваивает скорость восстановления энергии эльфов с учётом обычных улучшений
         textureDisplay:
-          path: ${simulator.storage}/new-year/donate/workshop/elf-fast-recovery.png
+          path: simulator:textures/donate/upgrades/elf-energy-recovery.png
