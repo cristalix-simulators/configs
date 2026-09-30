@@ -206,9 +206,6 @@ simulator:
       best-pet-sorter:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/best-pet-sorter.png
-      offline-income:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/workshop/offline-income.png
       offline-elf-income:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/offline-income.png
@@ -467,11 +464,12 @@ simulator:
       category: GAME_ITEM
       humanDescription: Автоматический выбор лучших питомцев
     - id: offline-elf-income
-      display: ${simulator.donate.displays.offline-income}
+      display: ${simulator.donate.displays.offline-elf-income}
       price:
-        '1': ${simulator.donate.prices.offline-income.1}
+        '1': ${simulator.donate.prices.offline-elf-income.1}
       category: GAME_ITEM
-      humanDescription: Офлайн-доход новогодней мастерской
+      humanDescription: Эльфы работают офлайн с половиной обычной скорости
+      limit: 1
 
     - id: extra-energy
       display: ${simulator.donate.displays.extra-energy}
