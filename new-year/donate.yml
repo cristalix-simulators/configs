@@ -165,6 +165,12 @@ simulator:
       pet-slot-2:
         type: texture
         path: ${simulator.storage}/new-year/donate/pets/pet-slot-2.png
+      gift-storage-donate-slots:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/gift-storage-plus100.png
+      toy-inventory-donate-slots:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/toy-inventory-plus100.png
       loot-box-fast-open:
         type: texture
         path: ${simulator.storage}/new-year/donate/cases/loot-box-fast-open.png
@@ -212,7 +218,7 @@ simulator:
         path: ${simulator.storage}/new-year/donate/workshop/auto-grower.png
       cargo-module:
         type: texture
-        path: ${simulator.storage}/new-year/donate/workshop/cargo-module.png
+        path: ${simulator.storage}/new-year/donate/upgrades/gift-inventory-x2.png
       auto-gift-delivery:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/auto-gift-delivery.png
@@ -269,13 +275,13 @@ simulator:
         path: ${simulator.storage}/new-year/donate/workshop/tireless-elves.png
       extra-energy:
         type: texture
-        path: ${simulator.storage}/new-year/donate/workshop/elf-energy-capacity.png
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-x2.png
       fast-energy-recovery:
         type: texture
-        path: ${simulator.storage}/new-year/donate/workshop/elf-fast-recovery.png
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-recovery.png
       extra-elf-slot:
         type: texture
-        path: ${simulator.storage}/new-year/donate/workshop/extra-elf-slot.png
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-slot.png
       elf-skin:
         type: model
         path: bedrock/npcs/elf6.model
@@ -315,20 +321,14 @@ simulator:
       category: GAME_ITEM
       humanDescription: Дополнительные 100 слотов в хранилище подарков
       limit: 1
-      display:
-        type: bukkit-item
-        itemStack:
-          material: CHEST
+      display: ${simulator.donate.displays.gift-storage-donate-slots}
     - id: toy-inventory-donate-slots
       price:
         '1': ${simulator.donate.prices.toy-inventory-donate-slots.1}
       category: GAME_ITEM
       humanDescription: Дополнительные 100 слотов в инвентаре игрушек
       limit: 1
-      display:
-        type: bukkit-item
-        itemStack:
-          material: CHEST
+      display: ${simulator.donate.displays.toy-inventory-donate-slots}
     - id: loot-box-fast-open
       display: ${simulator.donate.displays.loot-box-fast-open}
       price:

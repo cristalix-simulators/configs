@@ -822,10 +822,7 @@ wada:
               limit: 1
               name: Расширение хранилища подарков
               description: Постоянно добавляет 100 слотов в хранилище подарков
-              display:
-                type: bukkit-item
-                itemStack:
-                  material: CHEST
+              display: ${simulator.donate.displays.gift-storage-donate-slots}
               price:
                 type: dynamic
                 price:
@@ -839,10 +836,7 @@ wada:
               limit: 1
               name: Расширение инвентаря игрушек
               description: Постоянно добавляет 100 слотов в инвентарь игрушек
-              display:
-                type: bukkit-item
-                itemStack:
-                  material: CHEST
+              display: ${simulator.donate.displays.toy-inventory-donate-slots}
               price:
                 type: dynamic
                 price:
