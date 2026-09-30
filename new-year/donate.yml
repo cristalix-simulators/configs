@@ -37,6 +37,8 @@ simulator:
         '1': 199
       pet-slot-2:
         '1': 299
+      gift-storage-donate-slots:
+        '1': 249
       loot-box-fast-open:
         '1': 199
       loot-box-auto-open:
@@ -305,6 +307,16 @@ simulator:
         '1': ${simulator.donate.prices.pet-slot-2.1}
       category: GAME_ITEM
       humanDescription: Второй дополнительный активный слот питомца
+    - id: gift-storage-plus-100
+      price:
+        '1': ${simulator.donate.prices.gift-storage-plus-100.1}
+      category: GAME_ITEM
+      humanDescription: Дополнительные 100 слотов в хранилище подарков
+      limit: 1
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CHEST
     - id: loot-box-fast-open
       display: ${simulator.donate.displays.loot-box-fast-open}
       price:

@@ -816,6 +816,25 @@ wada:
             - 154
             - 55
             - 255
+        - name: Вместимость
+          items:
+            - key: gift-storage-plus-100
+              limit: 1
+              name: Расширение хранилища подарков
+              description: Постоянно добавляет 100 слотов в хранилище подарков
+              display:
+                type: bukkit-item
+                itemStack:
+                  material: CHEST
+              price:
+                type: dynamic
+                price:
+                  donate:
+                    '1': ${simulator.donate.prices.gift-storage-plus-100.1}
+              amount:
+                type: dropDown
+                amounts: [ 1 ]
+              rarityColor: [ 210, 154, 55, 255 ]
         banners:
         - tags:
           - ${simulator.donate.tags.value}
