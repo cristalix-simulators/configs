@@ -39,6 +39,8 @@ simulator:
         '1': 299
       gift-storage-donate-slots:
         '1': 249
+      toy-inventory-donate-slots:
+        '1': 249
       loot-box-fast-open:
         '1': 199
       loot-box-auto-open:
@@ -312,6 +314,16 @@ simulator:
         '1': ${simulator.donate.prices.gift-storage-donate-slots.1}
       category: GAME_ITEM
       humanDescription: Дополнительные 100 слотов в хранилище подарков
+      limit: 1
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CHEST
+    - id: toy-inventory-donate-slots
+      price:
+        '1': ${simulator.donate.prices.toy-inventory-donate-slots.1}
+      category: GAME_ITEM
+      humanDescription: Дополнительные 100 слотов в инвентаре игрушек
       limit: 1
       display:
         type: bukkit-item

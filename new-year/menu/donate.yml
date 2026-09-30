@@ -835,6 +835,23 @@ wada:
                 type: dropDown
                 amounts: [ 1 ]
               rarityColor: [ 210, 154, 55, 255 ]
+            - key: toy-inventory-donate-slots
+              limit: 1
+              name: Расширение инвентаря игрушек
+              description: Постоянно добавляет 100 слотов в инвентарь игрушек
+              display:
+                type: bukkit-item
+                itemStack:
+                  material: CHEST
+              price:
+                type: dynamic
+                price:
+                  donate:
+                    '1': ${simulator.donate.prices.toy-inventory-donate-slots.1}
+              amount:
+                type: dropDown
+                amounts: [ 1 ]
+              rarityColor: [ 210, 154, 55, 255 ]
         banners:
         - tags:
           - ${simulator.donate.tags.value}
