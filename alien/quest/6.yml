@@ -47,6 +47,7 @@ simulator:
             parents:
               - location-5-egg-supply
             nodeSettings:
+              <<: *nodeSettings
               pos: [50, 0]
               texture:
                 type: texture
@@ -67,6 +68,7 @@ simulator:
             parents:
               - location-5-incubation
             nodeSettings:
+              <<: *nodeSettings
               pos: [100, 0]
               texture:
                 type: texture
@@ -87,6 +89,7 @@ simulator:
             parents:
               - location-5-egg-supply
             nodeSettings:
+              <<: *nodeSettings
               pos: [-50, 0]
               texture:
                 type: texture
@@ -107,6 +110,7 @@ simulator:
             parents:
               - location-5-ore-stock
             nodeSettings:
+              <<: *nodeSettings
               pos: [-100, 0]
               texture:
                 type: texture
@@ -128,6 +132,7 @@ simulator:
               - location-5-incubation
               - location-5-recycling
             nodeSettings:
+              <<: *nodeSettings
               pos: [0, -100]
               texture:
                 type: texture
@@ -147,6 +152,7 @@ simulator:
                 name: rezonit
                 quantity: 1
             nodeSettings:
+              <<: *nodeSettings
               pos: [0, 100]
               texture:
                 type: texture

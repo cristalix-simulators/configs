@@ -1,5 +1,12 @@
 simulator:
   quest:
+    nodeSettings:
+      locked: ${simulator.storage}/upgrade/frames/start-locked.png
+      excluded: ${simulator.storage}/upgrade/frames/start-excluded.png
+      available: ${simulator.storage}/upgrade/frames/start-available.png
+      affordable: ${simulator.storage}/upgrade/frames/start-affordable.png
+      unlocked: ${simulator.storage}/upgrade/frames/start-unlocked.png
+
     menuSettings:
       backgroundTexture: ${simulator.storage}/upgrade/quest/background.png
       backgroundMode: FILL
