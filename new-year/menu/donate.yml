@@ -818,7 +818,7 @@ wada:
             - 255
         - name: Вместимость
           items:
-            - key: gift-storage-plus-100
+            - key: gift-storage-donate-slots
               limit: 1
               name: Расширение хранилища подарков
               description: Постоянно добавляет 100 слотов в хранилище подарков
@@ -830,7 +830,7 @@ wada:
                 type: dynamic
                 price:
                   donate:
-                    '1': ${simulator.donate.prices.gift-storage-plus-100.1}
+                    '1': ${simulator.donate.prices.gift-storage-donate-slots.1}
               amount:
                 type: dropDown
                 amounts: [ 1 ]
