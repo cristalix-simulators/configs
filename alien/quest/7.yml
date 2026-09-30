@@ -26,12 +26,15 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
             nodeSettings:
               <<: *nodeSettings
-              pos: [0, 0]
+              pos: [-192, -192]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/egg-price.png
 
           - id: location-6-incubation
             displayName: Работа инкубатора
@@ -45,14 +48,20 @@ simulator:
                 type: game-object
                 name: base-egg-6
                 quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture1
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
             parents:
               - location-6-egg-supply
             nodeSettings:
               <<: *nodeSettings
-              pos: [50, 0]
+              pos: [-192, 0]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/alien-base-stats.png
 
           - id: location-6-alien-merge
             displayName: Сильнее вместе
@@ -66,14 +75,20 @@ simulator:
                 type: game-object
                 name: rare-egg-6
                 quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
             parents:
               - location-6-incubation
             nodeSettings:
               <<: *nodeSettings
-              pos: [100, 0]
+              pos: [-192, 192]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/merge-bonus.png
 
           - id: location-6-ore-stock
             displayName: Запасы кристаллов
@@ -87,14 +102,17 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 1000
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
             parents:
               - location-6-egg-supply
             nodeSettings:
               <<: *nodeSettings
-              pos: [-50, 0]
+              pos: [0, -192]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/mineral-amount.png
 
           - id: location-6-recycling
             displayName: Работа переработчика
@@ -108,14 +126,17 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 1500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
             parents:
               - location-6-ore-stock
             nodeSettings:
               <<: *nodeSettings
-              pos: [-100, 0]
+              pos: [192, -192]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/recycler-speed.png
 
           - id: location-6-evolution
             displayName: Новая особенность
@@ -129,15 +150,21 @@ simulator:
                 type: game-object
                 name: rare-egg-6
                 quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
             parents:
               - location-6-incubation
               - location-6-recycling
             nodeSettings:
               <<: *nodeSettings
-              pos: [0, -100]
+              pos: [192, 0]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/evolution-chance.png
 
           - id: location-6-pet-case
             displayName: Космический спутник
@@ -152,12 +179,15 @@ simulator:
                 type: game-object
                 name: rezonit
                 quantity: 1
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
             nodeSettings:
               <<: *nodeSettings
-              pos: [0, 100]
+              pos: [192, 192]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/menu/menu_pet.png
 
 #          - id: location-6-growing-base
 #            displayName: Пополнение базы
@@ -171,6 +201,12 @@ simulator:
 #                type: game-object
 #                name: epic-egg-6
 #                quantity: 1
+#                display:
+#                  type: model
+#                  path: bedrock/egg/egg1.model
+#                  texturePath: texture3
+#                  baseSize: 11
+#                  pos: [0, 6.5, 0]
 #            parents:
 #              - location-6-incubation
 #
@@ -186,6 +222,12 @@ simulator:
 #                type: game-object
 #                name: epic-egg-6
 #                quantity: 2
+#                display:
+#                  type: model
+#                  path: bedrock/egg/egg1.model
+#                  texturePath: texture3
+#                  baseSize: 11
+#                  pos: [0, 6.5, 0]
 #            parents:
 #              - location-6-alien-merge
 
@@ -204,10 +246,16 @@ simulator:
 #                type: game-object
 #                name: money
 #                quantity: 2500
+#                display:
+#                  type: texture
+#                  path: simulator:textures/resource/money.png
 #              - id: quest-location-6-mining-shift-reward-2
 #                type: game-object
 #                name: rezonit
 #                quantity: 1
+#                display:
+#                  type: texture
+#                  path: simulator:textures/resource/rezonit.png
 #
 #          - id: location-6-pet-collection
 #            displayName: Коллекция спутников
@@ -222,6 +270,9 @@ simulator:
 #                type: game-object
 #                name: rezonit
 #                quantity: 2
+#                display:
+#                  type: texture
+#                  path: simulator:textures/resource/rezonit.png
 #
 #          - id: location-6-rare-egg-supply
 #            displayName: Редкая партия
@@ -237,3 +288,9 @@ simulator:
 #                type: game-object
 #                name: epic-egg-6
 #                quantity: 2
+#                display:
+#                  type: model
+#                  path: bedrock/egg/egg1.model
+#                  texturePath: texture3
+#                  baseSize: 11
+#                  pos: [0, 6.5, 0]
