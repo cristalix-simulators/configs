@@ -1,6 +1,7 @@
 simulator:
   quest:
     nodeSettings: &nodeSettings
+      size: ${simulator.quest.nodeSettings.size}
       locked: ${simulator.quest.nodeSettings.locked}
       excluded: ${simulator.quest.nodeSettings.excluded}
       available: ${simulator.quest.nodeSettings.available}
