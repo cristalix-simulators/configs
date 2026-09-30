@@ -41,6 +41,8 @@ simulator:
         '1': 249
       toy-inventory-donate-slots:
         '1': 249
+      gift-inventory-donate-slots:
+        '1': 299
       loot-box-fast-open:
         '1': 199
       loot-box-auto-open:
@@ -165,12 +167,6 @@ simulator:
       pet-slot-2:
         type: texture
         path: ${simulator.storage}/new-year/donate/pets/pet-slot-2.png
-      gift-storage-donate-slots:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/upgrades/gift-storage-plus100.png
-      toy-inventory-donate-slots:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/upgrades/toy-inventory-plus100.png
       loot-box-fast-open:
         type: texture
         path: ${simulator.storage}/new-year/donate/cases/loot-box-fast-open.png
@@ -218,7 +214,7 @@ simulator:
         path: ${simulator.storage}/new-year/donate/workshop/auto-grower.png
       cargo-module:
         type: texture
-        path: ${simulator.storage}/new-year/donate/upgrades/gift-inventory-x2.png
+        path: ${simulator.storage}/new-year/donate/workshop/cargo-module.png
       auto-gift-delivery:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/auto-gift-delivery.png
@@ -275,13 +271,13 @@ simulator:
         path: ${simulator.storage}/new-year/donate/workshop/tireless-elves.png
       extra-energy:
         type: texture
-        path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-x2.png
+        path: ${simulator.storage}/new-year/donate/workshop/elf-energy-capacity.png
       fast-energy-recovery:
         type: texture
-        path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-recovery.png
+        path: ${simulator.storage}/new-year/donate/workshop/elf-fast-recovery.png
       extra-elf-slot:
         type: texture
-        path: ${simulator.storage}/new-year/donate/upgrades/elf-slot.png
+        path: ${simulator.storage}/new-year/donate/workshop/extra-elf-slot.png
       elf-skin:
         type: model
         path: bedrock/npcs/elf6.model
@@ -321,14 +317,27 @@ simulator:
       category: GAME_ITEM
       humanDescription: Дополнительные 100 слотов в хранилище подарков
       limit: 1
-      display: ${simulator.donate.displays.gift-storage-donate-slots}
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CHEST
     - id: toy-inventory-donate-slots
       price:
         '1': ${simulator.donate.prices.toy-inventory-donate-slots.1}
       category: GAME_ITEM
       humanDescription: Дополнительные 100 слотов в инвентаре игрушек
       limit: 1
-      display: ${simulator.donate.displays.toy-inventory-donate-slots}
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CHEST
+    - id: gift-inventory-donate-slots
+      display: ${simulator.donate.displays.cargo-module}
+      price:
+        '1': ${simulator.donate.prices.gift-inventory-donate-slots.1}
+      category: GAME_ITEM
+      humanDescription: Удваивает количество слотов для переноса подарков
+      limit: 1
     - id: loot-box-fast-open
       display: ${simulator.donate.displays.loot-box-fast-open}
       price:
@@ -460,18 +469,23 @@ simulator:
         '1': ${simulator.donate.prices.offline-income.1}
       category: GAME_ITEM
       humanDescription: Офлайн-доход новогодней мастерской
-    - id: auto-grower
-      display: ${simulator.donate.displays.auto-grower}
+
+    - id: extra-energy
+      display: ${simulator.donate.displays.extra-energy}
       price:
-        '1': ${simulator.donate.prices.auto-grower.1}
+        '1': ${simulator.donate.prices.extra-energy.1}
       category: GAME_ITEM
-      humanDescription: Автоматизация работы эльфов
-    - id: cargo-module
-      display: ${simulator.donate.displays.cargo-module}
+      humanDescription: Удвоенный максимальный запас энергии эльфов
+      limit: 1
+
+    - id: fast-energy-recovery
+      display: ${simulator.donate.displays.fast-energy-recovery}
       price:
-        '1': ${simulator.donate.prices.cargo-module.1}
+        '1': ${simulator.donate.prices.fast-energy-recovery.1}
       category: GAME_ITEM
-      humanDescription: Дополнительные слоты в мешке подарков
+      humanDescription: Удвоенная скорость восстановления энергии эльфов
+      limit: 1
+
     - id: auto-gift-delivery
       display: ${simulator.donate.displays.auto-gift-delivery}
       price:
@@ -607,7 +621,8 @@ simulator:
       price:
         '1': ${simulator.donate.prices.extra-elf-slot.1}
       category: GAME_ITEM
-      humanDescription: Второе рабочее место для эльфа на каждой локации
+      humanDescription: Дополнительное рабочее место для эльфа в каждой секции каждой локации
+      limit: 1
     - id: elf-skin
       display: ${simulator.donate.displays.elf-skin}
       price:

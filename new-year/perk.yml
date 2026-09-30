@@ -12,3 +12,51 @@ simulator:
         description: Эльфы продолжают работать и восстанавливать энергию, пока вас нет в игре
         textureDisplay:
           path: ${simulator.storage}/new-year/donate/workshop/offline-income.png
+
+      - name: extra-elf-slot
+        displayName: Дополнительное место для эльфов
+        description: Открывает дополнительное рабочее место в каждой секции каждой локации
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/workshop/extra-elf-slot.png
+
+      - name: gift-storage-donate-slots
+        displayName: Расширение хранилища подарков
+        description: Добавляет 100 мест в хранилище подарков
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/workshop/gift-storage-expansion.png
+
+      - name: toy-inventory-donate-slots
+        displayName: Расширение инвентаря игрушек
+        description: Добавляет 100 слотов для игрушек
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/workshop/material-storage-expansion.png
+
+      - name: gift-inventory-donate-slots
+        displayName: Вместительный мешок
+        description: Удваивает вместимость мешка с учётом обычных улучшений
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/workshop/cargo-module.png
+
+      - name: toy-machine-l1
+        displayName: Автомат игрушек первого уровня
+        description: Открывает доступ к донатному автомату игрушек первого уровня
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+
+      - name: toy-machine-l2
+        displayName: Автомат игрушек второго уровня
+        description: Открывает доступ к донатному автомату игрушек второго уровня
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+
+      - name: extra-energy
+        displayName: Больше энергии
+        description: Удваивает максимальную энергию эльфов с учётом обычных улучшений
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/workshop/elf-energy-capacity.png
+
+      - name: fast-energy-recovery
+        displayName: Быстрое восстановление энергии
+        description: Удваивает скорость восстановления энергии эльфов с учётом обычных улучшений
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/workshop/elf-fast-recovery.png

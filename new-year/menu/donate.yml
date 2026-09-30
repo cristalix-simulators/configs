@@ -482,22 +482,6 @@ wada:
                   '1': ${simulator.donate.prices.auto-grower.1}
             amount: *id006
             rarityColor: *id007
-          - key: cargo-module
-            name: Бездонный мешок
-            description: '§b• §fДобавляет дополнительные слоты в мешок подарков
-
-
-              §b• §fПозволяет хранить больше праздничной добычи'
-            tags:
-            - ${simulator.donate.tags.new}
-            display: ${simulator.donate.displays.cargo-module}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.cargo-module.1}
-            amount: *id006
-            rarityColor: *id007
           - key: auto-gift-delivery
             name: Почта Деда Мороза
             description: '§b• §fАвтоматически отправляет собранные подарки в центральный мешок
@@ -554,11 +538,9 @@ wada:
             amount: *id010
             rarityColor: *id011
           - key: extra-energy
+            limit: 1
             name: Больше энергии
-            description: '§b• §fУвеличивает максимальный запас энергии для заданий эльфов
-
-
-              §b• §fУлучшение сохраняется после перерождения'
+            description: Удваивает максимальную энергию эльфов с учётом обычных улучшений персонажа.
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.extra-energy}
@@ -570,11 +552,9 @@ wada:
             amount: *id010
             rarityColor: *id011
           - key: fast-energy-recovery
+            limit: 1
             name: Быстрое восстановление энергии
-            description: '§b• §fУскоряет естественное восстановление энергии заданий эльфов
-
-
-              §b• §fУлучшение сохраняется после перерождения'
+            description: Удваивает скорость восстановления энергии эльфов с учётом обычных улучшений персонажа.
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.fast-energy-recovery}
@@ -586,11 +566,9 @@ wada:
             amount: *id010
             rarityColor: *id011
           - key: extra-elf-slot
-            name: Второй эльф
-            description: '§b• §fОткрывает второе рабочее место для эльфа на каждой локации
-
-
-              §b• §fДополнительного эльфа нужно купить у NPC'
+            limit: 1
+            name: Дополнительное место для эльфов
+            description: Открывает дополнительное место в каждой секции каждой локации. Эльфа нужно купить отдельно.
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.extra-elf-slot}
@@ -842,6 +820,20 @@ wada:
                 price:
                   donate:
                     '1': ${simulator.donate.prices.toy-inventory-donate-slots.1}
+              amount:
+                type: dropDown
+                amounts: [ 1 ]
+              rarityColor: [ 210, 154, 55, 255 ]
+            - key: gift-inventory-donate-slots
+              limit: 1
+              name: Вместительный мешок
+              description: Удваивает количество слотов для переноса подарков с учётом улучшений персонажа
+              display: ${simulator.donate.displays.cargo-module}
+              price:
+                type: dynamic
+                price:
+                  donate:
+                    '1': ${simulator.donate.prices.gift-inventory-donate-slots.1}
               amount:
                 type: dropDown
                 amounts: [ 1 ]
