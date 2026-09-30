@@ -196,3 +196,127 @@ newYear:
                 value: 2.0
                 cost:
                   money: 10000
+
+      - name: legendary-shears
+        category: shears
+        displayName: Легендарные ножницы
+        description: Донатные ножницы с отдельной прокачкой
+
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: SHEARS
+            nbt:
+              nye: shears_donate
+              NoEquipped: "1"
+            unbreakable: true
+
+        upgrades:
+          efficiency:
+            displayName: Эффективность
+            description: Увеличивает скорость сбора цветов
+            format: MULTIPLIER
+            initialValue: 2.0
+            levels:
+              - level: 1
+                value: 2.5
+                cost:
+                  money: 1000
+              - level: 2
+                value: 3.0
+                cost:
+                  money: 5000
+
+          snowflake-drop:
+            displayName: Снежная удача
+            description: Увеличивает количество снежинок
+            format: MULTIPLIER
+            initialValue: 1.5
+            levels:
+              - level: 1
+                value: 2.0
+                cost:
+                  money: 1000
+              - level: 2
+                value: 2.5
+                cost:
+                  money: 5000
+
+          double-drop:
+            displayName: Двойной урожай
+            description: Повышает шанс двойной награды
+            format: PERCENT
+            initialValue: 0.1
+            levels:
+              - level: 1
+                value: 0.2
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.3
+                cost:
+                  money: 5000
+
+      - name: legendary-axe
+        category: axe
+        useCooldown: PT1S
+        displayName: Легендарный топор
+        description: Донатный топор с отдельной прокачкой
+
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: DIAMOND_AXE
+            nbt:
+              nye: axe_donate
+              NoEquipped: "1"
+              CanDestroy:
+                - minecraft:log
+                - minecraft:log2
+            unbreakable: true
+
+        upgrades:
+          efficiency:
+            displayName: Эффективность
+            description: Увеличивает скорость рубки
+            format: MULTIPLIER
+            initialValue: 2.0
+            levels:
+              - level: 1
+                value: 2.5
+                cost:
+                  money: 1000
+              - level: 2
+                value: 3.0
+                cost:
+                  money: 5000
+
+          strength:
+            displayName: Сила
+            description: Увеличивает добычу древесины за удар
+            format: NUMBER
+            initialValue: 2
+            levels:
+              - level: 1
+                value: 3
+                cost:
+                  money: 1000
+              - level: 2
+                value: 4
+                cost:
+                  money: 5000
+
+          snowflake-drop:
+            displayName: Снежная удача
+            description: Увеличивает количество снежинок
+            format: MULTIPLIER
+            initialValue: 1.5
+            levels:
+              - level: 1
+                value: 2.0
+                cost:
+                  money: 1000
+              - level: 2
+                value: 2.5
+                cost:
+                  money: 5000
