@@ -1,11 +1,11 @@
 simulator:
   quest:
     nodeSettings: &nodeSettings
-      locked: ${simulator.storage}/upgrade/frames/start-locked.png
-      excluded: ${simulator.storage}/upgrade/frames/start-excluded.png
-      available: ${simulator.storage}/upgrade/frames/start-available.png
-      affordable: ${simulator.storage}/upgrade/frames/start-affordable.png
-      unlocked: ${simulator.storage}/upgrade/frames/start-unlocked.png
+      locked: ${simulator.quest.nodeSettings.locked}
+      excluded: ${simulator.quest.nodeSettings.excluded}
+      available: ${simulator.quest.nodeSettings.available}
+      affordable: ${simulator.quest.nodeSettings.affordable}
+      unlocked: ${simulator.quest.nodeSettings.unlocked}
 
     branches:
       - id: location-1
