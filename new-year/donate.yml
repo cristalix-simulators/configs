@@ -51,6 +51,10 @@ simulator:
         '1': 349
       legendary-axe:
         '1': 349
+      toy-machine-l1:
+        '1': 199
+      toy-machine-l2:
+        '1': 299
       local-profit-booster:
         '1': 129
       local-production-booster:
@@ -353,6 +357,31 @@ simulator:
             CanDestroy:
             - minecraft:log
             - minecraft:log2
+
+    - id: toy-machine-l1
+      price:
+        '1': ${simulator.donate.prices.toy-machine-l1.1}
+      category: GAME_ITEM
+      humanDescription: Доступ к автомату игрушек первого уровня
+      limit: 1
+      display:
+        type: model
+        path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+        animation: idle
+        baseSize: 45
+
+    - id: toy-machine-l2
+      price:
+        '1': ${simulator.donate.prices.toy-machine-l2.1}
+      category: GAME_ITEM
+      humanDescription: Доступ к автомату игрушек второго уровня
+      limit: 1
+      display:
+        type: model
+        path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+        animation: idle
+        baseSize: 45
+
     - id: local-profit-booster
       display: ${simulator.donate.displays.local-profit-booster}
       price:
