@@ -37,6 +37,10 @@ simulator:
         '1': 199
       pet-slot-2:
         '1': 299
+      gift-storage-donate-slots:
+        '1': 249
+      toy-inventory-donate-slots:
+        '1': 249
       loot-box-fast-open:
         '1': 199
       loot-box-auto-open:
@@ -51,6 +55,10 @@ simulator:
         '1': 349
       legendary-axe:
         '1': 349
+      toy-machine-l1:
+        '1': 199
+      toy-machine-l2:
+        '1': 299
       local-profit-booster:
         '1': 129
       local-production-booster:
@@ -301,6 +309,26 @@ simulator:
         '1': ${simulator.donate.prices.pet-slot-2.1}
       category: GAME_ITEM
       humanDescription: Второй дополнительный активный слот питомца
+    - id: gift-storage-donate-slots
+      price:
+        '1': ${simulator.donate.prices.gift-storage-donate-slots.1}
+      category: GAME_ITEM
+      humanDescription: Дополнительные 100 слотов в хранилище подарков
+      limit: 1
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CHEST
+    - id: toy-inventory-donate-slots
+      price:
+        '1': ${simulator.donate.prices.toy-inventory-donate-slots.1}
+      category: GAME_ITEM
+      humanDescription: Дополнительные 100 слотов в инвентаре игрушек
+      limit: 1
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CHEST
     - id: loot-box-fast-open
       display: ${simulator.donate.displays.loot-box-fast-open}
       price:
@@ -353,6 +381,31 @@ simulator:
             CanDestroy:
             - minecraft:log
             - minecraft:log2
+
+    - id: toy-machine-l1
+      price:
+        '1': ${simulator.donate.prices.toy-machine-l1.1}
+      category: GAME_ITEM
+      humanDescription: Доступ к автомату игрушек первого уровня
+      limit: 1
+      display:
+        type: model
+        path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+        animation: idle
+        baseSize: 45
+
+    - id: toy-machine-l2
+      price:
+        '1': ${simulator.donate.prices.toy-machine-l2.1}
+      category: GAME_ITEM
+      humanDescription: Доступ к автомату игрушек второго уровня
+      limit: 1
+      display:
+        type: model
+        path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+        animation: idle
+        baseSize: 45
+
     - id: local-profit-booster
       display: ${simulator.donate.displays.local-profit-booster}
       price:
