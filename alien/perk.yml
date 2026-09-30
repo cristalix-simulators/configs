@@ -154,6 +154,19 @@ simulator:
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/automation/offline-earnings.png
+    offline-egg-grow:
+      name: offline-egg-grow
+      displayName: Офлайн-рост яиц
+      description: >-
+        §d• §fЯйца продолжают расти, пока вы не на сервере
+
+        §d• §fВ офлайне яйца растут со скоростью §5${method:dev.matswuuu.simulator.util.NumberUtils.formatPercent(${simulator.egg.offlineGrowPercent}):-1}§f от обычной
+
+
+        §c• Действует только до конца текущего сезона
+      display:
+        type: texture
+        path: ${simulator.storage}/alien/donate/automation/auto-grower-v2.png
     jetpack:
       name: jetpack
       displayName: Джетпак
@@ -327,6 +340,12 @@ simulator:
         description: ${simulator.perk.offline-income.description}
         textureDisplay:
           path: ${simulator.storage}/alien/donate/automation/offline-earnings.png
+          type: texture
+      - name: ${simulator.perk.offline-egg-grow.name}
+        displayName: ${simulator.perk.offline-egg-grow.displayName}
+        description: ${simulator.perk.offline-egg-grow.description}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/automation/auto-grower-v2.png
           type: texture
       - name: ${simulator.perk.jetpack.name}
         displayName: ${simulator.perk.jetpack.displayName}
