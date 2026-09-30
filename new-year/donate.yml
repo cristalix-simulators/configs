@@ -77,8 +77,8 @@ simulator:
         '1': 699
       best-pet-sorter:
         '1': 349
-      offline-income:
-        '1': 499
+      offline-elf-income:
+        '1': 599
       auto-grower:
         '1': 599
       cargo-module:
@@ -207,6 +207,9 @@ simulator:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/best-pet-sorter.png
       offline-income:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/offline-income.png
+      offline-elf-income:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/offline-income.png
       auto-grower:
@@ -463,7 +466,7 @@ simulator:
         '1': ${simulator.donate.prices.best-pet-sorter.1}
       category: GAME_ITEM
       humanDescription: Автоматический выбор лучших питомцев
-    - id: offline-income
+    - id: offline-elf-income
       display: ${simulator.donate.displays.offline-income}
       price:
         '1': ${simulator.donate.prices.offline-income.1}
