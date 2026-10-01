@@ -189,6 +189,99 @@ simulator:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
 
+          - id: location-1-brainrot-selection
+            displayName: Безумный выводок
+            description: В локации §b«Планета брейнротов»§r купите §e50 обычных яиц§r и §e10 редких яиц§r
+            requirements:
+              - id: quest-location-1-brainrot-selection-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-1
+                productId: base-egg-1
+                quantity: 50
+              - id: quest-location-1-brainrot-selection-requirement-2
+                type: buy-shop-product
+                shopName: egg-shop-1
+                productId: rare-egg-1
+                quantity: 10
+            rewards:
+              - id: quest-location-1-brainrot-selection-reward-1
+                type: game-object
+                name: epic-egg-1
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture3
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-1-brainrot-selection-reward-2
+                type: game-object
+                name: rezonit
+                quantity: 4
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-1-egg-supply
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-1-pet-awakening
+            displayName: Пробуждение хаоса
+            description: Выполните §e2 пробуждения§r питомцев
+            requirements:
+              - id: quest-location-1-pet-awakening-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 2
+            rewards:
+              - id: quest-location-1-pet-awakening-reward-1
+                type: game-object
+                name: epic-egg-1
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture3
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-1-brainrot-selection
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-1-event-participation
+            displayName: Безумный вылет
+            description: Примите участие в §e2 глобальных ивентах§r
+            requirements:
+              - id: quest-location-1-event-participation-requirement-1
+                type: join-event
+                times: 2
+            rewards:
+              - id: quest-location-1-event-participation-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 5
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-1-brainrot-selection
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
 #          - id: location-1-growing-base
 #            displayName: Пополнение базы
 #            description: Вырастите §e20 пришельцев§r

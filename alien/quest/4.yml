@@ -189,6 +189,99 @@ simulator:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
 
+          - id: location-3-acid-adaptation
+            displayName: Кислотная адаптация
+            description: В локации §b«Кислотные болота»§r купите §e150 редких яиц§r и §e15 эпических яиц§r
+            requirements:
+              - id: quest-location-3-acid-adaptation-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-3
+                productId: rare-egg-3
+                quantity: 150
+              - id: quest-location-3-acid-adaptation-requirement-2
+                type: buy-shop-product
+                shopName: egg-shop-3
+                productId: epic-egg-3
+                quantity: 15
+            rewards:
+              - id: quest-location-3-acid-adaptation-reward-1
+                type: game-object
+                name: legendary-egg-3
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture4
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-3-acid-adaptation-reward-2
+                type: game-object
+                name: legendary-evolite
+                quantity: 2
+                display:
+                  type: texture
+                  path: simulator:textures/menu/evolite_legendary.png
+            parents:
+              - location-3-egg-supply
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-3-pet-awakening
+            displayName: Сила болот
+            description: Выполните §e5 пробуждений§r питомцев
+            requirements:
+              - id: quest-location-3-pet-awakening-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 5
+            rewards:
+              - id: quest-location-3-pet-awakening-reward-1
+                type: game-object
+                name: legendary-egg-3
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture4
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-3-acid-adaptation
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-3-event-participation
+            displayName: Опасная вылазка
+            description: Примите участие в §e4 глобальных ивентах§r
+            requirements:
+              - id: quest-location-3-event-participation-requirement-1
+                type: join-event
+                times: 4
+            rewards:
+              - id: quest-location-3-event-participation-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 12
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-3-acid-adaptation
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
 #          - id: location-3-growing-base
 #            displayName: Пополнение базы
 #            description: Вырастите §e20 пришельцев§r

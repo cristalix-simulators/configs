@@ -189,6 +189,99 @@ simulator:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
 
+          - id: location-7-supernova-genesis
+            displayName: Генезис Суперновы
+            description: В локации §b«Супернова»§r купите §e1000 эпических яиц§r и §e50 легендарных яиц§r
+            requirements:
+              - id: quest-location-7-supernova-genesis-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-7
+                productId: epic-egg-7
+                quantity: 1000
+              - id: quest-location-7-supernova-genesis-requirement-2
+                type: buy-shop-product
+                shopName: egg-shop-7
+                productId: legendary-egg-7
+                quantity: 50
+            rewards:
+              - id: quest-location-7-supernova-genesis-reward-1
+                type: game-object
+                name: mythic-egg-7
+                quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-7-supernova-genesis-reward-2
+                type: game-object
+                name: mythic-evolite
+                quantity: 3
+                display:
+                  type: texture
+                  path: simulator:textures/menu/evolite_mythic.png
+            parents:
+              - location-7-egg-supply
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-7-pet-awakening
+            displayName: Звёздное пробуждение
+            description: Выполните §e30 пробуждений§r питомцев
+            requirements:
+              - id: quest-location-7-pet-awakening-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 30
+            rewards:
+              - id: quest-location-7-pet-awakening-reward-1
+                type: game-object
+                name: mythic-egg-7
+                quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-7-supernova-genesis
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-7-event-participation
+            displayName: На пике Суперновы
+            description: Примите участие в §e10 глобальных ивентах§r
+            requirements:
+              - id: quest-location-7-event-participation-requirement-1
+                type: join-event
+                times: 10
+            rewards:
+              - id: quest-location-7-event-participation-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 48
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-7-supernova-genesis
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
 #          - id: location-7-growing-base
 #            displayName: Пополнение базы
 #            description: Вырастите §e20 пришельцев§r
