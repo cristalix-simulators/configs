@@ -30,6 +30,35 @@ simulator:
               name: harvest-speed
               value: 0.05
 
+      - rebirth: 2
+        mainRequirement:
+          type: resource
+          id: second-rebirth
+          resourceName: money
+          value: 25000
+        requirements: [ ]
+        rewards:
+          - type: stat
+            id: second-rebirth-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: second-rebirth-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: second-rebirth-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
     talentNodes:
       '1':
         rewards:
