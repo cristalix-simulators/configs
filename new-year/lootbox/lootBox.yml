@@ -1,0 +1,57 @@
+simulator:
+  lootBox:
+    settings:
+      enableBan: false
+      enableDropHide: false
+      options:
+        - type: speed-roll
+          id: loot-box-default-open
+          speed: DEFAULT
+
+        - type: speed-roll
+          id: loot-box-fast-open
+          modalType: DONATE
+          speed: FAST
+
+        - type: speed-roll
+          id: loot-box-auto-open
+          modalType: DONATE
+          speed: AUTO
+
+        - type: multiple-open
+          id: loot-box-x1-open
+          count: 1
+
+        - type: multiple-open
+          id: loot-box-x3-open
+          modalType: DONATE
+          count: 3
+
+        - type: multiple-open
+          id: loot-box-x5-open
+          modalType: DONATE
+          count: 5
+
+    pet:
+      text: >-
+        Питомцы
+
+        %price%
+      title: Новогодние питомцы
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            nye: christmas_2025_chest
+
+    aura:
+      text: >-
+        Ауры
+
+        %price%
+      title: Новогодние ауры
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            nye: chest_aura
