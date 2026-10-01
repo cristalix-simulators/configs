@@ -9,10 +9,26 @@ simulator:
           value: 10000
         requirements: []
         rewards:
-          - type: game-object
-            id: first-rebirth-reward
-            name: money
-            quantity: 1000
+          - type: stat
+            id: first-rebirth-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: first-rebirth-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: first-rebirth-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
 
     talentNodes:
       '1':
@@ -20,6 +36,6 @@ simulator:
           - type: stat
             id: rebirth-talent-start
             stat:
-              type: flat
-              name: money
-              value: 1
+              type: percent
+              name: income-bonus
+              value: 0
