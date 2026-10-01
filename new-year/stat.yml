@@ -2,25 +2,40 @@ simulator:
   stat:
     stats:
       - type: percent
+        name: income-bonus
+        displayName: Бонус к деньгам
+        description: Увеличивает заработок за доставку подарков
+        textureDisplay:
+          path: simulator:textures/stat/money.png
+        defaultValue: 0
+        minValue: 0
+
+      - type: percent
+        name: snowflake-bonus
+        displayName: Бонус к снежинкам
+        description: Увеличивает количество снежинок за добычу
+        textureDisplay:
+          path: simulator:textures/stat/money.png
+        defaultValue: 0
+        minValue: 0
+
+      - type: percent
+        name: harvest-speed
+        displayName: Скорость добычи
+        description: Ускоряет сбор цветов и удары по деревьям
+        textureDisplay:
+          path: simulator:textures/stat/speed.png
+        defaultValue: 0
+        minValue: 0
+
+      - type: percent
         name: speed
-        displayName: Скорость
-        description: Скорость передвижения игрока
+        displayName: Скорость передвижения
+        description: Увеличивает скорость передвижения игрока
         textureDisplay:
           path: simulator:textures/stat/speed.png
         defaultValue: 0
         minValue: 0
         maxValue: 1
 
-      - type: flat
-        name: money
-        displayName: Деньги
-        description: Основная валюта
-        textureDisplay:
-          path: simulator:textures/stat/money.png
-        defaultValue: 0
-        minValue: 0
-
-    defaultStats:
-      - type: percent
-        name: speed
-        value: 0
+    defaultStats: []

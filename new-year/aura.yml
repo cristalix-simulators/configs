@@ -3,17 +3,35 @@ simulator:
     auras:
       - name: starter-aura
         displayName: Новогоднее сияние
-        description: Начальная тестовая аура
+        description: Помогает зарабатывать и добывать ресурсы
         textureDisplay:
           name: DISAPPEARING_TRUTH
         rarity: COMMON
         stats:
           count:
             min: 1
-            max: 1
+            max: 4
           stats:
+            - type: percent
+              name: income-bonus
+              value:
+                min: 0.05
+                max: 0.10
+
+            - type: percent
+              name: snowflake-bonus
+              value:
+                min: 0.05
+                max: 0.10
+
+            - type: percent
+              name: harvest-speed
+              value:
+                min: 0.05
+                max: 0.10
+
             - type: percent
               name: speed
               value:
-                min: 0.01
-                max: 0.01
+                min: 0.02
+                max: 0.05

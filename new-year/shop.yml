@@ -6,9 +6,15 @@ simulator:
         paymentResources:
           - money
         categories:
-          - displayName: Основное
+          - displayName: Питомцы и ауры
             products:
               - name: starter-pet
+                quantity: 1
+                price:
+                  money: 100
+                limit: -1
+
+              - name: starter-aura
                 quantity: 1
                 price:
                   money: 100
