@@ -13,11 +13,11 @@ simulator:
   lootBox:
     lootBoxes:
       - id: lb-pet1
-        itemDisplay:
-          itemStack:
-            material: CLAY_BALL
-            nbt:
-              nye: gift_sack
+        modelDisplay:
+          path: bedrock/chests/christmas_2025_chest.model
+          animation: idle
+          scale: 1
+          baseSize: 45
         location: lb-pet1
         textKey: lb-pet1
         currency: money
@@ -40,11 +40,11 @@ simulator:
               count: 1
 
       - id: lb-aura1
-        itemDisplay:
-          itemStack:
-            material: CLAY_BALL
-            nbt:
-              nye: gift_sack
+        modelDisplay:
+          path: bedrock/chests/chest_aura.model
+          animation: idle
+          scale: 1
+          baseSize: 45
         location: lb-aura1
         textKey: lb-aura1
         currency: money
@@ -52,65 +52,65 @@ simulator:
           '1': 100
         rewards:
           - gameObjectId: frost-rosette
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: polar-star
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: ice-crown
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: frozen-lake
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: icicle-wheel
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: comet-wishes
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: ice-palace
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: festive-confetti
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: glacier-lotus
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: snow-spiral-stair
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: frost-butterfly
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: iceberg-cluster
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: frozen-roots
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: frozen-tide
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: winter-sun
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: ribbon-diamonds
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: glass-teardrops
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: frost-lace
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: tree-topper
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: spool-of-wishes
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: music-box
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: winter-starfall
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: seven-wishes
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: winter-nebula
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: north-portal
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: confetti-vortex
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: golden-hourglass
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: festive-mandala
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: winter-heart
-            probability: 0.03333333333333333
+            probability: 0.0333
           - gameObjectId: hundred-wishes-tree
-            probability: 0.03333333333333333
+            probability: 0.0333
         settings:
           title: Новогодние ауры
           enableBan: false
