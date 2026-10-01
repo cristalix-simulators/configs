@@ -189,6 +189,99 @@ simulator:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
 
+          - id: location-5-polar-expedition
+            displayName: Полярная экспедиция
+            description: В локации §b«Ледяная станция»§r купите §e500 редких яиц§r и откройте §e20 кейсов с питомцами§r
+            requirements:
+              - id: quest-location-5-polar-expedition-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-5
+                productId: rare-egg-5
+                quantity: 500
+              - id: quest-location-5-polar-expedition-requirement-2
+                type: open-loot-box
+                lootBoxId: pet5
+                count: 20
+            rewards:
+              - id: quest-location-5-polar-expedition-reward-1
+                type: game-object
+                name: mythic-egg-5
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-5-polar-expedition-reward-2
+                type: game-object
+                name: rezonit
+                quantity: 15
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-5-egg-supply
+              - location-5-pet-case
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-5-pet-awakening
+            displayName: Выход из криосна
+            description: Выполните §e12 пробуждений§r питомцев
+            requirements:
+              - id: quest-location-5-pet-awakening-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 12
+            rewards:
+              - id: quest-location-5-pet-awakening-reward-1
+                type: game-object
+                name: mythic-egg-5
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-5-polar-expedition
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-5-event-participation
+            displayName: Полярная вахта
+            description: Примите участие в §e6 глобальных ивентах§r
+            requirements:
+              - id: quest-location-5-event-participation-requirement-1
+                type: join-event
+                times: 6
+            rewards:
+              - id: quest-location-5-event-participation-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 24
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-5-polar-expedition
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
 #          - id: location-5-growing-base
 #            displayName: Пополнение базы
 #            description: Вырастите §e20 пришельцев§r

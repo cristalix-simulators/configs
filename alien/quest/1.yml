@@ -189,6 +189,99 @@ simulator:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
 
+          - id: location-0-lunar-colony
+            displayName: Лунная колония
+            description: В локации §b«Лунный аванпост»§r купите §e10 обычных яиц§r и откройте §e2 кейса с питомцами§r
+            requirements:
+              - id: quest-location-0-lunar-colony-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-0
+                productId: base-egg-0
+                quantity: 10
+              - id: quest-location-0-lunar-colony-requirement-2
+                type: open-loot-box
+                lootBoxId: pet0
+                count: 2
+            rewards:
+              - id: quest-location-0-lunar-colony-reward-1
+                type: game-object
+                name: rare-egg-0
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-0-lunar-colony-reward-2
+                type: game-object
+                name: rezonit
+                quantity: 2
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-0-egg-supply
+              - location-0-pet-case
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-0-pet-awakening
+            displayName: Лунное пробуждение
+            description: Выполните §e1 пробуждение§r питомца
+            requirements:
+              - id: quest-location-0-pet-awakening-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 1
+            rewards:
+              - id: quest-location-0-pet-awakening-reward-1
+                type: game-object
+                name: epic-egg-0
+                quantity: 1
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture3
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-0-lunar-colony
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-0-event-participation
+            displayName: Первый вылет
+            description: Примите участие в §e1 глобальном ивенте§r
+            requirements:
+              - id: quest-location-0-event-participation-requirement-1
+                type: join-event
+                times: 1
+            rewards:
+              - id: quest-location-0-event-participation-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 3
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-0-lunar-colony
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
 #          - id: location-0-growing-base
 #            displayName: Пополнение базы
 #            description: Вырастите §e20 пришельцев§r
