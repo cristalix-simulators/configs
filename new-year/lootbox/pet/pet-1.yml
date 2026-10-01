@@ -1,85 +1,27 @@
 wada:
   worldText:
     worldTexts:
-      - key: lb-aura1
-        location: t-aura1
-        text: ${simulator.lootBox.aura.text}
+      - key: lb-pet1
+        location: t-pet1
+        text: ${simulator.lootBox.pet.text}
 
 simulator:
   lootBox:
     lootBoxes:
-      - id: lb-aura1
-        itemDisplay: ${simulator.lootBox.aura.itemDisplay}
-        location: lb-aura1
-        textKey: lb-aura1
+      - id: lb-pet1
+        itemDisplay: ${simulator.lootBox.pet.itemDisplay}
+        location: lb-pet1
+        textKey: lb-pet1
         currency: money
         price:
           '1': 100
           '3': 300
           '5': 500
         rewards:
-          - gameObjectId: frost-rosette
-            probability: 0.0333
-          - gameObjectId: polar-star
-            probability: 0.0333
-          - gameObjectId: ice-crown
-            probability: 0.0333
-          - gameObjectId: frozen-lake
-            probability: 0.0333
-          - gameObjectId: icicle-wheel
-            probability: 0.0333
-          - gameObjectId: comet-wishes
-            probability: 0.0333
-          - gameObjectId: ice-palace
-            probability: 0.0333
-          - gameObjectId: festive-confetti
-            probability: 0.0333
-          - gameObjectId: glacier-lotus
-            probability: 0.0333
-          - gameObjectId: snow-spiral-stair
-            probability: 0.0333
-          - gameObjectId: frost-butterfly
-            probability: 0.0333
-          - gameObjectId: iceberg-cluster
-            probability: 0.0333
-          - gameObjectId: frozen-roots
-            probability: 0.0333
-          - gameObjectId: frozen-tide
-            probability: 0.0333
-          - gameObjectId: winter-sun
-            probability: 0.0333
-          - gameObjectId: ribbon-diamonds
-            probability: 0.0333
-          - gameObjectId: glass-teardrops
-            probability: 0.0333
-          - gameObjectId: frost-lace
-            probability: 0.0333
-          - gameObjectId: tree-topper
-            probability: 0.0333
-          - gameObjectId: spool-of-wishes
-            probability: 0.0333
-          - gameObjectId: music-box
-            probability: 0.0333
-          - gameObjectId: winter-starfall
-            probability: 0.0333
-          - gameObjectId: seven-wishes
-            probability: 0.0333
-          - gameObjectId: winter-nebula
-            probability: 0.0333
-          - gameObjectId: north-portal
-            probability: 0.0333
-          - gameObjectId: confetti-vortex
-            probability: 0.0333
-          - gameObjectId: golden-hourglass
-            probability: 0.0333
-          - gameObjectId: festive-mandala
-            probability: 0.0333
-          - gameObjectId: winter-heart
-            probability: 0.0333
-          - gameObjectId: hundred-wishes-tree
-            probability: 0.0333
+          - gameObjectId: starter-pet
+            probability: 1
         settings:
-          title: ${simulator.lootBox.aura.title}
+          title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}
           enableDropHide: ${simulator.lootBox.settings.enableDropHide}
           options: ${simulator.lootBox.settings.options}
