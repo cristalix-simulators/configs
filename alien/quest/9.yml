@@ -1,19 +1,24 @@
 simulator:
   quest:
     nodeSettings: &nodeSettings
-      locked: ${simulator.storage}/upgrade/frames/start-locked.png
-      excluded: ${simulator.storage}/upgrade/frames/start-excluded.png
-      available: ${simulator.storage}/upgrade/frames/start-available.png
-      affordable: ${simulator.storage}/upgrade/frames/start-affordable.png
-      unlocked: ${simulator.storage}/upgrade/frames/start-unlocked.png
+      size: ${simulator.quest.nodeSettings.size}
+      locked: ${simulator.quest.nodeSettings.locked}
+      excluded: ${simulator.quest.nodeSettings.excluded}
+      available: ${simulator.quest.nodeSettings.available}
+      affordable: ${simulator.quest.nodeSettings.affordable}
+      unlocked: ${simulator.quest.nodeSettings.unlocked}
 
     branches:
       - id: location-8
         displayName: Планета улья
+        requirements:
+          - id: quest-location-8-branch-requirement-1
+            type: world
+            worldId: '9'
         quests:
           - id: location-8-egg-supply
-            displayName: Поставка яиц
-            description: Купите §e5 обычных яиц§r в магазине локации §b«Планета улья»§r
+            displayName: Поставка яиц I
+            description: Купленные обычные яйца — §e5§r в локации §b«Планета улья»§r
             requirements:
               - id: quest-location-8-egg-supply-requirement-1
                 type: buy-shop-product
@@ -25,16 +30,45 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
             nodeSettings:
               <<: *nodeSettings
-              pos: [0, 0]
+              pos: [-432, 256]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-8-egg-supply-stage-2
+            displayName: Поставка яиц II
+            description: Купленные обычные яйца — §e15§r в локации §b«Планета улья»§r
+            requirements:
+              - id: quest-location-8-egg-supply-stage-2-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-8
+                productId: base-egg-8
+                quantity: 15
+            rewards:
+              - id: quest-location-8-egg-supply-stage-2-reward-1
+                type: game-object
+                name: money
+                quantity: 500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-8-egg-supply
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-432, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
 
           - id: location-8-incubation
-            displayName: Работа инкубатора
-            description: Вырастите §e5 пришельцев§r в инкубаторе
+            displayName: Работа инкубатора I
+            description: Выращенные пришельцы — §e5§r
             requirements:
               - id: quest-location-8-incubation-requirement-1
                 type: grow-alien
@@ -44,17 +78,51 @@ simulator:
                 type: game-object
                 name: base-egg-8
                 quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture1
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
             parents:
               - location-8-egg-supply
             nodeSettings:
-              pos: [50, 0]
+              <<: *nodeSettings
+              pos: [-752, -32]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/alien-base-stats.png
+
+          - id: location-8-incubation-stage-2
+            displayName: Работа инкубатора II
+            description: Выращенные пришельцы — §e15§r
+            requirements:
+              - id: quest-location-8-incubation-stage-2-requirement-1
+                type: grow-alien
+                quantity: 15
+            rewards:
+              - id: quest-location-8-incubation-stage-2-reward-1
+                type: game-object
+                name: base-egg-8
+                quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture1
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-8-incubation
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-1008, 32]
+              texture:
+                type: texture
+                path: simulator:textures/stat/alien-base-stats.png
 
           - id: location-8-alien-merge
-            displayName: Сильнее вместе
-            description: Выполните §e2 объединения§r пришельцев
+            displayName: Сильнее вместе I
+            description: Объединения пришельцев — §e2§r
             requirements:
               - id: quest-location-8-alien-merge-requirement-1
                 type: merge-alien
@@ -64,17 +132,51 @@ simulator:
                 type: game-object
                 name: rare-egg-8
                 quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
             parents:
               - location-8-incubation
             nodeSettings:
-              pos: [100, 0]
+              <<: *nodeSettings
+              pos: [-752, -320]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/merge-bonus.png
+
+          - id: location-8-alien-merge-stage-2
+            displayName: Сильнее вместе II
+            description: Объединения пришельцев — §e5§r
+            requirements:
+              - id: quest-location-8-alien-merge-stage-2-requirement-1
+                type: merge-alien
+                quantity: 5
+            rewards:
+              - id: quest-location-8-alien-merge-stage-2-reward-1
+                type: game-object
+                name: rare-egg-8
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-8-alien-merge
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-688, -704]
+              texture:
+                type: texture
+                path: simulator:textures/stat/merge-bonus.png
 
           - id: location-8-ore-stock
-            displayName: Запасы кристаллов
-            description: Добудьте §e20 блоков руды§r в шахте
+            displayName: Запасы кристаллов I
+            description: Добытые блоки руды — §e20§r
             requirements:
               - id: quest-location-8-ore-stock-requirement-1
                 type: mine-ore
@@ -84,17 +186,45 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 1000
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
             parents:
               - location-8-egg-supply
             nodeSettings:
-              pos: [-50, 0]
+              <<: *nodeSettings
+              pos: [-144, -32]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/mineral-amount.png
+
+          - id: location-8-ore-stock-stage-2
+            displayName: Запасы кристаллов II
+            description: Добытые блоки руды — §e50§r
+            requirements:
+              - id: quest-location-8-ore-stock-stage-2-requirement-1
+                type: mine-ore
+                quantity: 50
+            rewards:
+              - id: quest-location-8-ore-stock-stage-2-reward-1
+                type: game-object
+                name: money
+                quantity: 1000
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-8-ore-stock
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [144, -64]
+              texture:
+                type: texture
+                path: simulator:textures/stat/mineral-amount.png
 
           - id: location-8-recycling
-            displayName: Работа переработчика
-            description: Переработайте §e15 единиц руды§r
+            displayName: Работа переработчика I
+            description: Переработанные единицы руды — §e15§r
             requirements:
               - id: quest-location-8-recycling-requirement-1
                 type: recycle-ore
@@ -104,17 +234,45 @@ simulator:
                 type: game-object
                 name: money
                 quantity: 1500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
             parents:
               - location-8-ore-stock
             nodeSettings:
-              pos: [-100, 0]
+              <<: *nodeSettings
+              pos: [-144, -320]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/recycler-speed.png
+
+          - id: location-8-recycling-stage-2
+            displayName: Работа переработчика II
+            description: Переработанные единицы руды — §e40§r
+            requirements:
+              - id: quest-location-8-recycling-stage-2-requirement-1
+                type: recycle-ore
+                quantity: 40
+            rewards:
+              - id: quest-location-8-recycling-stage-2-reward-1
+                type: game-object
+                name: money
+                quantity: 1500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-8-recycling
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-208, -704]
+              texture:
+                type: texture
+                path: simulator:textures/stat/recycler-speed.png
 
           - id: location-8-evolution
-            displayName: Новая особенность
-            description: Примените §e1 Эволит§r для эволюции пришельца
+            displayName: Новая особенность I
+            description: Применения Эволита — §e1§r
             requirements:
               - id: quest-location-8-evolution-requirement-1
                 type: apply-evolite
@@ -124,33 +282,281 @@ simulator:
                 type: game-object
                 name: rare-egg-8
                 quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
             parents:
               - location-8-incubation
               - location-8-recycling
             nodeSettings:
-              pos: [0, -100]
+              <<: *nodeSettings
+              pos: [-432, -640]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/stat/evolution-chance.png
+
+          - id: location-8-evolution-stage-2
+            displayName: Новая особенность II
+            description: Применения Эволита — §e3§r
+            requirements:
+              - id: quest-location-8-evolution-stage-2-requirement-1
+                type: apply-evolite
+                quantity: 3
+            rewards:
+              - id: quest-location-8-evolution-stage-2-reward-1
+                type: game-object
+                name: rare-egg-8
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-8-evolution
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-432, -864]
+              texture:
+                type: texture
+                path: simulator:textures/stat/evolution-chance.png
 
           - id: location-8-pet-case
-            displayName: Космический спутник
-            description: Откройте §e1 кейс с питомцами§r в локации §b«Планета улья»§r
+            displayName: Космический спутник I
+            description: Открытые кейсы с питомцами — §e5§r в локации §b«Планета улья»§r
             requirements:
               - id: quest-location-8-pet-case-requirement-1
                 type: open-loot-box
                 lootBoxId: pet8
-                count: 1
+                count: 5
             rewards:
               - id: quest-location-8-pet-case-reward-1
                 type: game-object
                 name: rezonit
                 quantity: 1
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
             nodeSettings:
-              pos: [0, 100]
+              <<: *nodeSettings
+              pos: [368, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/upgrade/icons/income-multiplier.png
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-8-pet-case-stage-2
+            displayName: Космический спутник II
+            description: Открытые кейсы с питомцами — §e50§r в локации §b«Планета улья»§r
+            requirements:
+              - id: quest-location-8-pet-case-stage-2-requirement-1
+                type: open-loot-box
+                lootBoxId: pet8
+                count: 50
+            rewards:
+              - id: quest-location-8-pet-case-stage-2-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 1
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-8-pet-case
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [304, 864]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-8-hive-overmind
+            displayName: Сверхразум улья I
+            description: Купленные обычные яйца — §e5§r; Открытые кейсы с питомцами — §e5§r в локации §b«Планета улья»§r
+            requirements:
+              - id: quest-location-8-hive-overmind-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-8
+                productId: legendary-egg-8
+                quantity: 5
+              - id: quest-location-8-hive-overmind-requirement-2
+                type: open-loot-box
+                lootBoxId: pet8
+                count: 5
+            rewards:
+              - id: quest-location-8-hive-overmind-reward-1
+                type: game-object
+                name: mythic-egg-8
+                quantity: 8
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-8-hive-overmind-reward-2
+                type: game-object
+                name: evolution-selector
+                quantity: 1
+                display:
+                  type: texture
+                  path: ${simulator.donate.displays.evolution-selector.path}
+            parents:
+              - location-8-egg-supply
+              - location-8-pet-case
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [368, 256]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-8-hive-overmind-stage-2
+            displayName: Сверхразум улья II
+            description: Купленные обычные яйца — §e15§r; Открытые кейсы с питомцами — §e50§r в локации §b«Планета улья»§r
+            requirements:
+              - id: quest-location-8-hive-overmind-stage-2-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-8
+                productId: legendary-egg-8
+                quantity: 15
+              - id: quest-location-8-hive-overmind-stage-2-requirement-2
+                type: open-loot-box
+                lootBoxId: pet8
+                count: 50
+            rewards:
+              - id: quest-location-8-hive-overmind-stage-2-reward-1
+                type: game-object
+                name: mythic-egg-8
+                quantity: 8
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-8-hive-overmind-stage-2-reward-2
+                type: game-object
+                name: evolution-selector
+                quantity: 1
+                display:
+                  type: texture
+                  path: ${simulator.donate.displays.evolution-selector.path}
+            parents:
+              - location-8-hive-overmind
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [624, 256]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-8-pet-awakening
+            displayName: Воля улья I
+            description: Пробуждения питомцев — §e1§r
+            requirements:
+              - id: quest-location-8-pet-awakening-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 1
+            rewards:
+              - id: quest-location-8-pet-awakening-reward-1
+                type: game-object
+                name: mythic-egg-8
+                quantity: 8
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-8-hive-overmind
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [368, -32]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-8-pet-awakening-stage-2
+            displayName: Воля улья II
+            description: Пробуждения питомцев — §e2§r
+            requirements:
+              - id: quest-location-8-pet-awakening-stage-2-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 2
+            rewards:
+              - id: quest-location-8-pet-awakening-stage-2-reward-1
+                type: game-object
+                name: mythic-egg-8
+                quantity: 8
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-8-pet-awakening
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [432, -256]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-8-event-participation
+            displayName: Зов улья I
+            description: Участия в глобальных ивентах — §e1§r
+            requirements:
+              - id: quest-location-8-event-participation-requirement-1
+                type: join-event
+                times: 1
+            rewards:
+              - id: quest-location-8-event-participation-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 80
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-8-hive-overmind
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [944, -32]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
+          - id: location-8-event-participation-stage-2
+            displayName: Зов улья II
+            description: Участия в глобальных ивентах — §e3§r
+            requirements:
+              - id: quest-location-8-event-participation-stage-2-requirement-1
+                type: join-event
+                times: 3
+            rewards:
+              - id: quest-location-8-event-participation-stage-2-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 80
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-8-event-participation
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1008, -320]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
 
 #          - id: location-8-growing-base
 #            displayName: Пополнение базы
@@ -164,6 +570,12 @@ simulator:
 #                type: game-object
 #                name: epic-egg-8
 #                quantity: 1
+#                display:
+#                  type: model
+#                  path: bedrock/egg/egg1.model
+#                  texturePath: texture3
+#                  baseSize: 11
+#                  pos: [0, 6.5, 0]
 #            parents:
 #              - location-8-incubation
 #
@@ -179,6 +591,12 @@ simulator:
 #                type: game-object
 #                name: epic-egg-8
 #                quantity: 2
+#                display:
+#                  type: model
+#                  path: bedrock/egg/egg1.model
+#                  texturePath: texture3
+#                  baseSize: 11
+#                  pos: [0, 6.5, 0]
 #            parents:
 #              - location-8-alien-merge
 
@@ -197,10 +615,16 @@ simulator:
 #                type: game-object
 #                name: money
 #                quantity: 2500
+#                display:
+#                  type: texture
+#                  path: simulator:textures/resource/money.png
 #              - id: quest-location-8-mining-shift-reward-2
 #                type: game-object
 #                name: rezonit
 #                quantity: 1
+#                display:
+#                  type: texture
+#                  path: simulator:textures/resource/rezonit.png
 #
 #          - id: location-8-pet-collection
 #            displayName: Коллекция спутников
@@ -215,6 +639,9 @@ simulator:
 #                type: game-object
 #                name: rezonit
 #                quantity: 2
+#                display:
+#                  type: texture
+#                  path: simulator:textures/resource/rezonit.png
 #
 #          - id: location-8-rare-egg-supply
 #            displayName: Редкая партия
@@ -230,3 +657,9 @@ simulator:
 #                type: game-object
 #                name: epic-egg-8
 #                quantity: 2
+#                display:
+#                  type: model
+#                  path: bedrock/egg/egg1.model
+#                  texturePath: texture3
+#                  baseSize: 11
+#                  pos: [0, 6.5, 0]

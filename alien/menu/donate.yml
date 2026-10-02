@@ -699,15 +699,9 @@ wada:
                       '1': ${simulator.donate.prices.offline-egg-grow.1}
                 display: ${simulator.donate.displays.offline-egg-grow}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §d• §fЯйца продолжают расти, пока вы не на сервере
-
-                  §d• §fВ офлайне яйца растут на §550%§f медленнее
-
-
-                  §c• Действует только до конца текущего сезона
-                name: Офлайн-рост яиц
-                key: offline-egg-grow
+                description: ${simulator.perk.offline-egg-grow.description}
+                name: ${simulator.perk.offline-egg-grow.displayName}
+                key: ${simulator.perk.offline-egg-grow.name}
                 rarityColor: *donate-rarityColor
               - price:
                   type: dynamic

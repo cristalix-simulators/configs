@@ -221,6 +221,24 @@ simulator:
             - 0
           texturePath: texture_5
     pickaxes:
+      - name: bad-pickaxe
+        displayName: Доисторическая кирка
+        description: Кирка для добычи руды в шахте
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: IRON_PICKAXE
+            nbt:
+#              sim_pickaxe: pickaxe TODO: set texture
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 0
       - name: default-pickaxe
         displayName: Космическая кирка
         description: Кирка для добычи руды в шахте

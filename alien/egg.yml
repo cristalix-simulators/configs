@@ -1,8 +1,9 @@
 simulator:
   egg:
+    offlineGrowPercent: 0.5
     eggs:
       - name: base-egg-0
-        displayName: Обычное яйцо
+        displayName: Обычное яйцо I
         description: >-
           Яйцо из локации «Лунный аванпост». Используется в инкубаторе
           для выращивания пришельца
@@ -23,7 +24,7 @@ simulator:
         evolutions: &egg-evolutions
           - fragile
       - name: rare-egg-0
-        displayName: Редкое яйцо
+        displayName: Редкое яйцо I
         description: >-
           Яйцо из локации «Лунный аванпост». Используется в инкубаторе
           для выращивания пришельца
@@ -39,7 +40,7 @@ simulator:
         evolutions: &egg-evolutions-2
           - extraction
       - name: epic-egg-0
-        displayName: Эпическое яйцо
+        displayName: Эпическое яйцо I
         description: >-
           Яйцо из локации «Лунный аванпост». Используется в инкубаторе
           для выращивания пришельца
@@ -56,7 +57,7 @@ simulator:
           - aurora
           - plasmoid
       - name: legendary-egg-0
-        displayName: Легендарное яйцо
+        displayName: Легендарное яйцо I
         description: >-
           Яйцо из локации «Лунный аванпост». Используется в инкубаторе
           для выращивания пришельца
@@ -72,7 +73,7 @@ simulator:
         evolutions:
           - eclipse
       - name: mythic-egg-0
-        displayName: Мифическое яйцо
+        displayName: Мифическое яйцо I
         description: >-
           Яйцо из локации «Лунный аванпост». Используется в инкубаторе
           для выращивания пришельца
@@ -88,7 +89,7 @@ simulator:
         evolutions:
           - genesis
       - name: base-egg-1
-        displayName: Обычное яйцо
+        displayName: Обычное яйцо II
         description: >-
           Яйцо из локации «Планета брейнротов». Используется в инкубаторе
           для выращивания пришельца
@@ -103,7 +104,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions
       - name: rare-egg-1
-        displayName: Редкое яйцо
+        displayName: Редкое яйцо II
         description: >-
           Яйцо из локации «Планета брейнротов». Используется в инкубаторе
           для выращивания пришельца
@@ -114,7 +115,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-2
       - name: epic-egg-1
-        displayName: Эпическое яйцо
+        displayName: Эпическое яйцо II
         description: >-
           Яйцо из локации «Планета брейнротов». Используется в инкубаторе
           для выращивания пришельца
@@ -125,7 +126,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-3
       - name: legendary-egg-1
-        displayName: Легендарное яйцо
+        displayName: Легендарное яйцо II
         description: >-
           Яйцо из локации «Планета брейнротов». Используется в инкубаторе
           для выращивания пришельца
@@ -137,7 +138,7 @@ simulator:
         evolutions:
           - eclipse
       - name: mythic-egg-1
-        displayName: Мифическое яйцо
+        displayName: Мифическое яйцо II
         description: >-
           Яйцо из локации «Планета брейнротов». Используется в инкубаторе
           для выращивания пришельца
@@ -149,7 +150,7 @@ simulator:
         evolutions:
           - genesis
       - name: base-egg-2
-        displayName: Обычное яйцо
+        displayName: Обычное яйцо III
         description: >-
           Яйцо из локации «Планета SCP». Используется в инкубаторе для
           выращивания пришельца
@@ -160,7 +161,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions
       - name: rare-egg-2
-        displayName: Редкое яйцо
+        displayName: Редкое яйцо III
         description: >-
           Яйцо из локации «Планета SCP». Используется в инкубаторе для
           выращивания пришельца
@@ -171,7 +172,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-2
       - name: epic-egg-2
-        displayName: Эпическое яйцо
+        displayName: Эпическое яйцо III
         description: >-
           Яйцо из локации «Планета SCP». Используется в инкубаторе для
           выращивания пришельца
@@ -182,7 +183,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-3
       - name: legendary-egg-2
-        displayName: Легендарное яйцо
+        displayName: Легендарное яйцо III
         description: >-
           Яйцо из локации «Планета SCP». Используется в инкубаторе для
           выращивания пришельца
@@ -194,7 +195,7 @@ simulator:
         evolutions:
           - eclipse
       - name: mythic-egg-2
-        displayName: Мифическое яйцо
+        displayName: Мифическое яйцо III
         description: >-
           Яйцо из локации «Планета SCP». Используется в инкубаторе для
           выращивания пришельца
@@ -206,7 +207,7 @@ simulator:
         evolutions:
           - genesis
       - name: base-egg-3
-        displayName: Обычное яйцо
+        displayName: Обычное яйцо IV
         description: >-
           Яйцо из локации «Кислотные болота». Используется в инкубаторе
           для выращивания пришельца
@@ -217,7 +218,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions
       - name: rare-egg-3
-        displayName: Редкое яйцо
+        displayName: Редкое яйцо IV
         description: >-
           Яйцо из локации «Кислотные болота». Используется в инкубаторе
           для выращивания пришельца
@@ -228,7 +229,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-2
       - name: epic-egg-3
-        displayName: Эпическое яйцо
+        displayName: Эпическое яйцо IV
         description: >-
           Яйцо из локации «Кислотные болота». Используется в инкубаторе
           для выращивания пришельца
@@ -239,7 +240,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-3
       - name: legendary-egg-3
-        displayName: Легендарное яйцо
+        displayName: Легендарное яйцо IV
         description: >-
           Яйцо из локации «Кислотные болота». Используется в инкубаторе
           для выращивания пришельца
@@ -251,7 +252,7 @@ simulator:
         evolutions:
           - eclipse
       - name: mythic-egg-3
-        displayName: Мифическое яйцо
+        displayName: Мифическое яйцо IV
         description: >-
           Яйцо из локации «Кислотные болота». Используется в инкубаторе
           для выращивания пришельца
@@ -263,7 +264,7 @@ simulator:
         evolutions:
           - genesis
       - name: base-egg-4
-        displayName: Обычное яйцо
+        displayName: Обычное яйцо V
         description: >-
           Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
           для выращивания пришельца
@@ -274,7 +275,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions
       - name: rare-egg-4
-        displayName: Редкое яйцо
+        displayName: Редкое яйцо V
         description: >-
           Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
           для выращивания пришельца
@@ -285,7 +286,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-2
       - name: epic-egg-4
-        displayName: Эпическое яйцо
+        displayName: Эпическое яйцо V
         description: >-
           Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
           для выращивания пришельца
@@ -296,7 +297,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-3
       - name: legendary-egg-4
-        displayName: Легендарное яйцо
+        displayName: Легендарное яйцо V
         description: >-
           Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
           для выращивания пришельца
@@ -308,7 +309,7 @@ simulator:
         evolutions:
           - eclipse
       - name: mythic-egg-4
-        displayName: Мифическое яйцо
+        displayName: Мифическое яйцо V
         description: >-
           Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
           для выращивания пришельца
@@ -320,7 +321,7 @@ simulator:
         evolutions:
           - genesis
       - name: base-egg-5
-        displayName: Обычное яйцо
+        displayName: Обычное яйцо VI
         description: >-
           Яйцо из локации «Ледяная станция». Используется в инкубаторе
           для выращивания пришельца
@@ -331,7 +332,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions
       - name: rare-egg-5
-        displayName: Редкое яйцо
+        displayName: Редкое яйцо VI
         description: >-
           Яйцо из локации «Ледяная станция». Используется в инкубаторе
           для выращивания пришельца
@@ -342,7 +343,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-2
       - name: epic-egg-5
-        displayName: Эпическое яйцо
+        displayName: Эпическое яйцо VI
         description: >-
           Яйцо из локации «Ледяная станция». Используется в инкубаторе
           для выращивания пришельца
@@ -353,7 +354,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-3
       - name: legendary-egg-5
-        displayName: Легендарное яйцо
+        displayName: Легендарное яйцо VI
         description: >-
           Яйцо из локации «Ледяная станция». Используется в инкубаторе
           для выращивания пришельца
@@ -365,7 +366,7 @@ simulator:
         evolutions:
           - eclipse
       - name: mythic-egg-5
-        displayName: Мифическое яйцо
+        displayName: Мифическое яйцо VI
         description: >-
           Яйцо из локации «Ледяная станция». Используется в инкубаторе
           для выращивания пришельца
@@ -377,7 +378,7 @@ simulator:
         evolutions:
           - genesis
       - name: base-egg-6
-        displayName: Обычное яйцо
+        displayName: Обычное яйцо VII
         description: >-
           Яйцо из локации «Марсианские руины». Используется в инкубаторе
           для выращивания пришельца
@@ -388,7 +389,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions
       - name: rare-egg-6
-        displayName: Редкое яйцо
+        displayName: Редкое яйцо VII
         description: >-
           Яйцо из локации «Марсианские руины». Используется в инкубаторе
           для выращивания пришельца
@@ -399,7 +400,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-2
       - name: epic-egg-6
-        displayName: Эпическое яйцо
+        displayName: Эпическое яйцо VII
         description: >-
           Яйцо из локации «Марсианские руины». Используется в инкубаторе
           для выращивания пришельца
@@ -410,7 +411,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-3
       - name: legendary-egg-6
-        displayName: Легендарное яйцо
+        displayName: Легендарное яйцо VII
         description: >-
           Яйцо из локации «Марсианские руины». Используется в инкубаторе
           для выращивания пришельца
@@ -422,7 +423,7 @@ simulator:
         evolutions:
           - eclipse
       - name: mythic-egg-6
-        displayName: Мифическое яйцо
+        displayName: Мифическое яйцо VII
         description: >-
           Яйцо из локации «Марсианские руины». Используется в инкубаторе
           для выращивания пришельца
@@ -434,7 +435,7 @@ simulator:
         evolutions:
           - genesis
       - name: base-egg-7
-        displayName: Обычное яйцо
+        displayName: Обычное яйцо VIII
         description: >-
           Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
           пришельца
@@ -445,7 +446,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions
       - name: rare-egg-7
-        displayName: Редкое яйцо
+        displayName: Редкое яйцо VIII
         description: >-
           Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
           пришельца
@@ -456,7 +457,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-2
       - name: epic-egg-7
-        displayName: Эпическое яйцо
+        displayName: Эпическое яйцо VIII
         description: >-
           Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
           пришельца
@@ -467,7 +468,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-3
       - name: legendary-egg-7
-        displayName: Легендарное яйцо
+        displayName: Легендарное яйцо VIII
         description: >-
           Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
           пришельца
@@ -479,7 +480,7 @@ simulator:
         evolutions:
           - eclipse
       - name: mythic-egg-7
-        displayName: Мифическое яйцо
+        displayName: Мифическое яйцо VIII
         description: >-
           Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
           пришельца
@@ -491,7 +492,7 @@ simulator:
         evolutions:
           - genesis
       - name: base-egg-8
-        displayName: Обычное яйцо
+        displayName: Обычное яйцо IX
         description: >-
           Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
           пришельца
@@ -502,7 +503,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions
       - name: rare-egg-8
-        displayName: Редкое яйцо
+        displayName: Редкое яйцо IX
         description: >-
           Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
           пришельца
@@ -513,7 +514,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-2
       - name: epic-egg-8
-        displayName: Эпическое яйцо
+        displayName: Эпическое яйцо IX
         description: >-
           Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
           пришельца
@@ -524,7 +525,7 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: *egg-evolutions-3
       - name: legendary-egg-8
-        displayName: Легендарное яйцо
+        displayName: Легендарное яйцо IX
         description: >-
           Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
           пришельца
@@ -536,7 +537,7 @@ simulator:
         evolutions:
           - eclipse
       - name: mythic-egg-8
-        displayName: Мифическое яйцо
+        displayName: Мифическое яйцо IX
         description: >-
           Яйцо из локации «Планета улья». Используется в инкубаторе для выращивания
           пришельца
