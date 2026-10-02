@@ -11,6 +11,10 @@ simulator:
     branches:
       - id: location-7
         displayName: Супернова
+        requirements:
+          - id: quest-location-7-branch-requirement-1
+            type: world
+            worldId: '8'
         quests:
           - id: location-7-egg-supply
             displayName: Поставка яиц

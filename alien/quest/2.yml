@@ -11,6 +11,10 @@ simulator:
     branches:
       - id: location-1
         displayName: Планета брейнротов
+        requirements:
+          - id: quest-location-1-branch-requirement-1
+            type: world
+            worldId: '2'
         quests:
           - id: location-1-egg-supply
             displayName: Поставка яиц

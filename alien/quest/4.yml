@@ -11,6 +11,10 @@ simulator:
     branches:
       - id: location-3
         displayName: Кислотные болота
+        requirements:
+          - id: quest-location-3-branch-requirement-1
+            type: world
+            worldId: '4'
         quests:
           - id: location-3-egg-supply
             displayName: Поставка яиц

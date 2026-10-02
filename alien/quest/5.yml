@@ -11,6 +11,10 @@ simulator:
     branches:
       - id: location-4
         displayName: Заброшенный корабль
+        requirements:
+          - id: quest-location-4-branch-requirement-1
+            type: world
+            worldId: '5'
         quests:
           - id: location-4-egg-supply
             displayName: Поставка яиц

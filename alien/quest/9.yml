@@ -11,6 +11,10 @@ simulator:
     branches:
       - id: location-8
         displayName: Планета улья
+        requirements:
+          - id: quest-location-8-branch-requirement-1
+            type: world
+            worldId: '9'
         quests:
           - id: location-8-egg-supply
             displayName: Поставка яиц

@@ -11,6 +11,10 @@ simulator:
     branches:
       - id: location-6
         displayName: Марсианские руины
+        requirements:
+          - id: quest-location-6-branch-requirement-1
+            type: world
+            worldId: '7'
         quests:
           - id: location-6-egg-supply
             displayName: Поставка яиц

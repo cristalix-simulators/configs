@@ -11,6 +11,10 @@ simulator:
     branches:
       - id: location-2
         displayName: Планета SCP
+        requirements:
+          - id: quest-location-2-branch-requirement-1
+            type: world
+            worldId: '3'
         quests:
           - id: location-2-egg-supply
             displayName: Поставка яиц

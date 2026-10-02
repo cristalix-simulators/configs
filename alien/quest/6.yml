@@ -11,6 +11,10 @@ simulator:
     branches:
       - id: location-5
         displayName: Ледяная станция
+        requirements:
+          - id: quest-location-5-branch-requirement-1
+            type: world
+            worldId: '6'
         quests:
           - id: location-5-egg-supply
             displayName: Поставка яиц
