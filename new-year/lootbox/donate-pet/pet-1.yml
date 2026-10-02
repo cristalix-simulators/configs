@@ -1,0 +1,27 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: lb-dpet1
+        location: t-dpet1
+        text: ${simulator.lootBox.donatePet.text}
+
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: lb-dpet1
+        itemDisplay: ${simulator.lootBox.donatePet.itemDisplay}
+        location: lb-dpet1
+        textKey: lb-dpet1
+        currency: donate
+        price:
+          '1': 99
+          '3': 297
+          '5': 495
+        rewards:
+          - gameObjectId: starter-pet
+            probability: 1
+        settings:
+          title: ${simulator.lootBox.donatePet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          enableDropHide: ${simulator.lootBox.settings.enableDropHide}
+          options: ${simulator.lootBox.settings.options}
