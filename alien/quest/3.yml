@@ -18,7 +18,7 @@ simulator:
         quests:
           - id: location-2-egg-supply
             displayName: Поставка яиц 1/6
-            description: Купите §e5 обычных яиц§r в локации §b«Планета SCP»§r
+            description: Купленные обычные яйца — §e5§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-egg-supply-requirement-1
                 type: buy-shop-product
@@ -42,13 +42,13 @@ simulator:
 
           - id: location-2-egg-supply-stage-2
             displayName: Поставка яиц 2/6
-            description: Купите §e50 обычных яиц§r в локации §b«Планета SCP»§r
+            description: Купленные обычные яйца — §e25§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-egg-supply-stage-2-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: base-egg-2
-                quantity: 50
+                quantity: 25
             rewards:
               - id: quest-location-2-egg-supply-stage-2-reward-1
                 type: game-object
@@ -68,13 +68,13 @@ simulator:
 
           - id: location-2-egg-supply-stage-3
             displayName: Поставка яиц 3/6
-            description: Купите §e500 обычных яиц§r в локации §b«Планета SCP»§r
+            description: Купленные обычные яйца — §e100§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-egg-supply-stage-3-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: base-egg-2
-                quantity: 500
+                quantity: 100
             rewards:
               - id: quest-location-2-egg-supply-stage-3-reward-1
                 type: game-object
@@ -94,13 +94,13 @@ simulator:
 
           - id: location-2-egg-supply-stage-4
             displayName: Поставка яиц 4/6
-            description: Купите §e5 000 обычных яиц§r в локации §b«Планета SCP»§r
+            description: Купленные обычные яйца — §e500§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-egg-supply-stage-4-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: base-egg-2
-                quantity: 5000
+                quantity: 500
             rewards:
               - id: quest-location-2-egg-supply-stage-4-reward-1
                 type: game-object
@@ -120,13 +120,13 @@ simulator:
 
           - id: location-2-egg-supply-stage-5
             displayName: Поставка яиц 5/6
-            description: Купите §e50 000 обычных яиц§r в локации §b«Планета SCP»§r
+            description: Купленные обычные яйца — §e2 500§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-egg-supply-stage-5-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: base-egg-2
-                quantity: 50000
+                quantity: 2500
             rewards:
               - id: quest-location-2-egg-supply-stage-5-reward-1
                 type: game-object
@@ -146,13 +146,13 @@ simulator:
 
           - id: location-2-egg-supply-stage-6
             displayName: Поставка яиц 6/6
-            description: Купите §e500 000 обычных яиц§r в локации §b«Планета SCP»§r
+            description: Купленные обычные яйца — §e10 000§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-egg-supply-stage-6-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: base-egg-2
-                quantity: 500000
+                quantity: 10000
             rewards:
               - id: quest-location-2-egg-supply-stage-6-reward-1
                 type: game-object
@@ -172,7 +172,7 @@ simulator:
 
           - id: location-2-incubation
             displayName: Работа инкубатора 1/6
-            description: Вырастите §e5 пришельцев§r
+            description: Выращенные пришельцы — §e5§r
             requirements:
               - id: quest-location-2-incubation-requirement-1
                 type: grow-alien
@@ -199,11 +199,11 @@ simulator:
 
           - id: location-2-incubation-stage-2
             displayName: Работа инкубатора 2/6
-            description: Вырастите §e50 пришельцев§r
+            description: Выращенные пришельцы — §e20§r
             requirements:
               - id: quest-location-2-incubation-stage-2-requirement-1
                 type: grow-alien
-                quantity: 50
+                quantity: 20
             rewards:
               - id: quest-location-2-incubation-stage-2-reward-1
                 type: game-object
@@ -226,11 +226,11 @@ simulator:
 
           - id: location-2-incubation-stage-3
             displayName: Работа инкубатора 3/6
-            description: Вырастите §e500 пришельцев§r
+            description: Выращенные пришельцы — §e75§r
             requirements:
               - id: quest-location-2-incubation-stage-3-requirement-1
                 type: grow-alien
-                quantity: 500
+                quantity: 75
             rewards:
               - id: quest-location-2-incubation-stage-3-reward-1
                 type: game-object
@@ -253,11 +253,11 @@ simulator:
 
           - id: location-2-incubation-stage-4
             displayName: Работа инкубатора 4/6
-            description: Вырастите §e5 000 пришельцев§r
+            description: Выращенные пришельцы — §e250§r
             requirements:
               - id: quest-location-2-incubation-stage-4-requirement-1
                 type: grow-alien
-                quantity: 5000
+                quantity: 250
             rewards:
               - id: quest-location-2-incubation-stage-4-reward-1
                 type: game-object
@@ -280,11 +280,11 @@ simulator:
 
           - id: location-2-incubation-stage-5
             displayName: Работа инкубатора 5/6
-            description: Вырастите §e50 000 пришельцев§r
+            description: Выращенные пришельцы — §e1 000§r
             requirements:
               - id: quest-location-2-incubation-stage-5-requirement-1
                 type: grow-alien
-                quantity: 50000
+                quantity: 1000
             rewards:
               - id: quest-location-2-incubation-stage-5-reward-1
                 type: game-object
@@ -307,11 +307,11 @@ simulator:
 
           - id: location-2-incubation-stage-6
             displayName: Работа инкубатора 6/6
-            description: Вырастите §e500 000 пришельцев§r
+            description: Выращенные пришельцы — §e5 000§r
             requirements:
               - id: quest-location-2-incubation-stage-6-requirement-1
                 type: grow-alien
-                quantity: 500000
+                quantity: 5000
             rewards:
               - id: quest-location-2-incubation-stage-6-reward-1
                 type: game-object
@@ -334,11 +334,11 @@ simulator:
 
           - id: location-2-alien-merge
             displayName: Сильнее вместе 1/6
-            description: Выполните §e5 объединений§r пришельцев
+            description: Объединения пришельцев — §e2§r
             requirements:
               - id: quest-location-2-alien-merge-requirement-1
                 type: merge-alien
-                quantity: 5
+                quantity: 2
             rewards:
               - id: quest-location-2-alien-merge-reward-1
                 type: game-object
@@ -361,11 +361,11 @@ simulator:
 
           - id: location-2-alien-merge-stage-2
             displayName: Сильнее вместе 2/6
-            description: Выполните §e50 объединений§r пришельцев
+            description: Объединения пришельцев — §e10§r
             requirements:
               - id: quest-location-2-alien-merge-stage-2-requirement-1
                 type: merge-alien
-                quantity: 50
+                quantity: 10
             rewards:
               - id: quest-location-2-alien-merge-stage-2-reward-1
                 type: game-object
@@ -388,11 +388,11 @@ simulator:
 
           - id: location-2-alien-merge-stage-3
             displayName: Сильнее вместе 3/6
-            description: Выполните §e500 объединений§r пришельцев
+            description: Объединения пришельцев — §e25§r
             requirements:
               - id: quest-location-2-alien-merge-stage-3-requirement-1
                 type: merge-alien
-                quantity: 500
+                quantity: 25
             rewards:
               - id: quest-location-2-alien-merge-stage-3-reward-1
                 type: game-object
@@ -415,11 +415,11 @@ simulator:
 
           - id: location-2-alien-merge-stage-4
             displayName: Сильнее вместе 4/6
-            description: Выполните §e5 000 объединений§r пришельцев
+            description: Объединения пришельцев — §e100§r
             requirements:
               - id: quest-location-2-alien-merge-stage-4-requirement-1
                 type: merge-alien
-                quantity: 5000
+                quantity: 100
             rewards:
               - id: quest-location-2-alien-merge-stage-4-reward-1
                 type: game-object
@@ -442,11 +442,11 @@ simulator:
 
           - id: location-2-alien-merge-stage-5
             displayName: Сильнее вместе 5/6
-            description: Выполните §e50 000 объединений§r пришельцев
+            description: Объединения пришельцев — §e250§r
             requirements:
               - id: quest-location-2-alien-merge-stage-5-requirement-1
                 type: merge-alien
-                quantity: 50000
+                quantity: 250
             rewards:
               - id: quest-location-2-alien-merge-stage-5-reward-1
                 type: game-object
@@ -469,11 +469,11 @@ simulator:
 
           - id: location-2-alien-merge-stage-6
             displayName: Сильнее вместе 6/6
-            description: Выполните §e500 000 объединений§r пришельцев
+            description: Объединения пришельцев — §e1 000§r
             requirements:
               - id: quest-location-2-alien-merge-stage-6-requirement-1
                 type: merge-alien
-                quantity: 500000
+                quantity: 1000
             rewards:
               - id: quest-location-2-alien-merge-stage-6-reward-1
                 type: game-object
@@ -496,11 +496,11 @@ simulator:
 
           - id: location-2-ore-stock
             displayName: Запасы кристаллов 1/6
-            description: Добудьте §e5 блоков руды§r в шахте
+            description: Добытые блоки руды — §e20§r
             requirements:
               - id: quest-location-2-ore-stock-requirement-1
                 type: mine-ore
-                quantity: 5
+                quantity: 20
             rewards:
               - id: quest-location-2-ore-stock-reward-1
                 type: game-object
@@ -520,11 +520,11 @@ simulator:
 
           - id: location-2-ore-stock-stage-2
             displayName: Запасы кристаллов 2/6
-            description: Добудьте §e50 блоков руды§r в шахте
+            description: Добытые блоки руды — §e100§r
             requirements:
               - id: quest-location-2-ore-stock-stage-2-requirement-1
                 type: mine-ore
-                quantity: 50
+                quantity: 100
             rewards:
               - id: quest-location-2-ore-stock-stage-2-reward-1
                 type: game-object
@@ -544,7 +544,7 @@ simulator:
 
           - id: location-2-ore-stock-stage-3
             displayName: Запасы кристаллов 3/6
-            description: Добудьте §e500 блоков руды§r в шахте
+            description: Добытые блоки руды — §e500§r
             requirements:
               - id: quest-location-2-ore-stock-stage-3-requirement-1
                 type: mine-ore
@@ -568,11 +568,11 @@ simulator:
 
           - id: location-2-ore-stock-stage-4
             displayName: Запасы кристаллов 4/6
-            description: Добудьте §e5 000 блоков руды§r в шахте
+            description: Добытые блоки руды — §e2 500§r
             requirements:
               - id: quest-location-2-ore-stock-stage-4-requirement-1
                 type: mine-ore
-                quantity: 5000
+                quantity: 2500
             rewards:
               - id: quest-location-2-ore-stock-stage-4-reward-1
                 type: game-object
@@ -592,11 +592,11 @@ simulator:
 
           - id: location-2-ore-stock-stage-5
             displayName: Запасы кристаллов 5/6
-            description: Добудьте §e50 000 блоков руды§r в шахте
+            description: Добытые блоки руды — §e10 000§r
             requirements:
               - id: quest-location-2-ore-stock-stage-5-requirement-1
                 type: mine-ore
-                quantity: 50000
+                quantity: 10000
             rewards:
               - id: quest-location-2-ore-stock-stage-5-reward-1
                 type: game-object
@@ -616,11 +616,11 @@ simulator:
 
           - id: location-2-ore-stock-stage-6
             displayName: Запасы кристаллов 6/6
-            description: Добудьте §e500 000 блоков руды§r в шахте
+            description: Добытые блоки руды — §e50 000§r
             requirements:
               - id: quest-location-2-ore-stock-stage-6-requirement-1
                 type: mine-ore
-                quantity: 500000
+                quantity: 50000
             rewards:
               - id: quest-location-2-ore-stock-stage-6-reward-1
                 type: game-object
@@ -640,11 +640,11 @@ simulator:
 
           - id: location-2-recycling
             displayName: Работа переработчика 1/6
-            description: Переработайте §e5 единиц руды§r
+            description: Переработанные единицы руды — §e15§r
             requirements:
               - id: quest-location-2-recycling-requirement-1
                 type: recycle-ore
-                quantity: 5
+                quantity: 15
             rewards:
               - id: quest-location-2-recycling-reward-1
                 type: game-object
@@ -664,11 +664,11 @@ simulator:
 
           - id: location-2-recycling-stage-2
             displayName: Работа переработчика 2/6
-            description: Переработайте §e50 единиц руды§r
+            description: Переработанные единицы руды — §e75§r
             requirements:
               - id: quest-location-2-recycling-stage-2-requirement-1
                 type: recycle-ore
-                quantity: 50
+                quantity: 75
             rewards:
               - id: quest-location-2-recycling-stage-2-reward-1
                 type: game-object
@@ -688,11 +688,11 @@ simulator:
 
           - id: location-2-recycling-stage-3
             displayName: Работа переработчика 3/6
-            description: Переработайте §e500 единиц руды§r
+            description: Переработанные единицы руды — §e300§r
             requirements:
               - id: quest-location-2-recycling-stage-3-requirement-1
                 type: recycle-ore
-                quantity: 500
+                quantity: 300
             rewards:
               - id: quest-location-2-recycling-stage-3-reward-1
                 type: game-object
@@ -712,11 +712,11 @@ simulator:
 
           - id: location-2-recycling-stage-4
             displayName: Работа переработчика 4/6
-            description: Переработайте §e5 000 единиц руды§r
+            description: Переработанные единицы руды — §e1 500§r
             requirements:
               - id: quest-location-2-recycling-stage-4-requirement-1
                 type: recycle-ore
-                quantity: 5000
+                quantity: 1500
             rewards:
               - id: quest-location-2-recycling-stage-4-reward-1
                 type: game-object
@@ -736,11 +736,11 @@ simulator:
 
           - id: location-2-recycling-stage-5
             displayName: Работа переработчика 5/6
-            description: Переработайте §e50 000 единиц руды§r
+            description: Переработанные единицы руды — §e6 000§r
             requirements:
               - id: quest-location-2-recycling-stage-5-requirement-1
                 type: recycle-ore
-                quantity: 50000
+                quantity: 6000
             rewards:
               - id: quest-location-2-recycling-stage-5-reward-1
                 type: game-object
@@ -760,11 +760,11 @@ simulator:
 
           - id: location-2-recycling-stage-6
             displayName: Работа переработчика 6/6
-            description: Переработайте §e500 000 единиц руды§r
+            description: Переработанные единицы руды — §e30 000§r
             requirements:
               - id: quest-location-2-recycling-stage-6-requirement-1
                 type: recycle-ore
-                quantity: 500000
+                quantity: 30000
             rewards:
               - id: quest-location-2-recycling-stage-6-reward-1
                 type: game-object
@@ -784,11 +784,11 @@ simulator:
 
           - id: location-2-evolution
             displayName: Новая особенность 1/6
-            description: Примените §e5 Эволитов§r для эволюции пришельцев
+            description: Применения Эволита — §e1§r
             requirements:
               - id: quest-location-2-evolution-requirement-1
                 type: apply-evolite
-                quantity: 5
+                quantity: 1
             rewards:
               - id: quest-location-2-evolution-reward-1
                 type: game-object
@@ -812,11 +812,11 @@ simulator:
 
           - id: location-2-evolution-stage-2
             displayName: Новая особенность 2/6
-            description: Примените §e50 Эволитов§r для эволюции пришельцев
+            description: Применения Эволита — §e3§r
             requirements:
               - id: quest-location-2-evolution-stage-2-requirement-1
                 type: apply-evolite
-                quantity: 50
+                quantity: 3
             rewards:
               - id: quest-location-2-evolution-stage-2-reward-1
                 type: game-object
@@ -839,11 +839,11 @@ simulator:
 
           - id: location-2-evolution-stage-3
             displayName: Новая особенность 3/6
-            description: Примените §e500 Эволитов§r для эволюции пришельцев
+            description: Применения Эволита — §e10§r
             requirements:
               - id: quest-location-2-evolution-stage-3-requirement-1
                 type: apply-evolite
-                quantity: 500
+                quantity: 10
             rewards:
               - id: quest-location-2-evolution-stage-3-reward-1
                 type: game-object
@@ -866,11 +866,11 @@ simulator:
 
           - id: location-2-evolution-stage-4
             displayName: Новая особенность 4/6
-            description: Примените §e5 000 Эволитов§r для эволюции пришельцев
+            description: Применения Эволита — §e25§r
             requirements:
               - id: quest-location-2-evolution-stage-4-requirement-1
                 type: apply-evolite
-                quantity: 5000
+                quantity: 25
             rewards:
               - id: quest-location-2-evolution-stage-4-reward-1
                 type: game-object
@@ -893,11 +893,11 @@ simulator:
 
           - id: location-2-evolution-stage-5
             displayName: Новая особенность 5/6
-            description: Примените §e50 000 Эволитов§r для эволюции пришельцев
+            description: Применения Эволита — §e75§r
             requirements:
               - id: quest-location-2-evolution-stage-5-requirement-1
                 type: apply-evolite
-                quantity: 50000
+                quantity: 75
             rewards:
               - id: quest-location-2-evolution-stage-5-reward-1
                 type: game-object
@@ -920,11 +920,11 @@ simulator:
 
           - id: location-2-evolution-stage-6
             displayName: Новая особенность 6/6
-            description: Примените §e500 000 Эволитов§r для эволюции пришельцев
+            description: Применения Эволита — §e200§r
             requirements:
               - id: quest-location-2-evolution-stage-6-requirement-1
                 type: apply-evolite
-                quantity: 500000
+                quantity: 200
             rewards:
               - id: quest-location-2-evolution-stage-6-reward-1
                 type: game-object
@@ -947,7 +947,7 @@ simulator:
 
           - id: location-2-pet-case
             displayName: Космический спутник 1/6
-            description: Откройте §e5 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Открытые кейсы с питомцами — §e5§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-pet-case-requirement-1
                 type: open-loot-box
@@ -970,7 +970,7 @@ simulator:
 
           - id: location-2-pet-case-stage-2
             displayName: Космический спутник 2/6
-            description: Откройте §e50 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Открытые кейсы с питомцами — §e50§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-pet-case-stage-2-requirement-1
                 type: open-loot-box
@@ -995,7 +995,7 @@ simulator:
 
           - id: location-2-pet-case-stage-3
             displayName: Космический спутник 3/6
-            description: Откройте §e500 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Открытые кейсы с питомцами — §e500§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-pet-case-stage-3-requirement-1
                 type: open-loot-box
@@ -1020,7 +1020,7 @@ simulator:
 
           - id: location-2-pet-case-stage-4
             displayName: Космический спутник 4/6
-            description: Откройте §e5 000 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Открытые кейсы с питомцами — §e5 000§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-pet-case-stage-4-requirement-1
                 type: open-loot-box
@@ -1034,10 +1034,6 @@ simulator:
                 display:
                   type: texture
                   path: simulator:textures/resource/rezonit.png
-              - id: quest-location-2-pet-case-stage-4-reward-x3
-                type: perk
-                name: loot-box-x3-open
-                display: ${simulator.perk.loot-box-x3-open.display}
             parents:
               - location-2-pet-case-stage-3
             nodeSettings:
@@ -1049,7 +1045,7 @@ simulator:
 
           - id: location-2-pet-case-stage-5
             displayName: Космический спутник 5/6
-            description: Откройте §e50 000 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Открытые кейсы с питомцами — §e50 000§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-pet-case-stage-5-requirement-1
                 type: open-loot-box
@@ -1074,7 +1070,7 @@ simulator:
 
           - id: location-2-pet-case-stage-6
             displayName: Космический спутник 6/6
-            description: Откройте §e500 000 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Открытые кейсы с питомцами — §e500 000§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-pet-case-stage-6-requirement-1
                 type: open-loot-box
@@ -1099,13 +1095,13 @@ simulator:
 
           - id: location-2-anomaly-research
             displayName: Каталог аномалий 1/6
-            description: Купите §e5 редких яиц§r и откройте §e5 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Купленные редкие яйца — §e2§r; Открытые кейсы с питомцами — §e5§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-anomaly-research-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: rare-egg-2
-                quantity: 5
+                quantity: 2
               - id: quest-location-2-anomaly-research-requirement-2
                 type: open-loot-box
                 lootBoxId: pet2
@@ -1140,13 +1136,13 @@ simulator:
 
           - id: location-2-anomaly-research-stage-2
             displayName: Каталог аномалий 2/6
-            description: Купите §e50 редких яиц§r и откройте §e50 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Купленные редкие яйца — §e10§r; Открытые кейсы с питомцами — §e50§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-anomaly-research-stage-2-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: rare-egg-2
-                quantity: 50
+                quantity: 10
               - id: quest-location-2-anomaly-research-stage-2-requirement-2
                 type: open-loot-box
                 lootBoxId: pet2
@@ -1180,13 +1176,13 @@ simulator:
 
           - id: location-2-anomaly-research-stage-3
             displayName: Каталог аномалий 3/6
-            description: Купите §e500 редких яиц§r и откройте §e500 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Купленные редкие яйца — §e30§r; Открытые кейсы с питомцами — §e500§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-anomaly-research-stage-3-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: rare-egg-2
-                quantity: 500
+                quantity: 30
               - id: quest-location-2-anomaly-research-stage-3-requirement-2
                 type: open-loot-box
                 lootBoxId: pet2
@@ -1220,13 +1216,13 @@ simulator:
 
           - id: location-2-anomaly-research-stage-4
             displayName: Каталог аномалий 4/6
-            description: Купите §e5 000 редких яиц§r и откройте §e5 000 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Купленные редкие яйца — §e100§r; Открытые кейсы с питомцами — §e5 000§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-anomaly-research-stage-4-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: rare-egg-2
-                quantity: 5000
+                quantity: 100
               - id: quest-location-2-anomaly-research-stage-4-requirement-2
                 type: open-loot-box
                 lootBoxId: pet2
@@ -1260,13 +1256,13 @@ simulator:
 
           - id: location-2-anomaly-research-stage-5
             displayName: Каталог аномалий 5/6
-            description: Купите §e50 000 редких яиц§r и откройте §e50 000 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Купленные редкие яйца — §e300§r; Открытые кейсы с питомцами — §e50 000§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-anomaly-research-stage-5-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: rare-egg-2
-                quantity: 50000
+                quantity: 300
               - id: quest-location-2-anomaly-research-stage-5-requirement-2
                 type: open-loot-box
                 lootBoxId: pet2
@@ -1300,13 +1296,13 @@ simulator:
 
           - id: location-2-anomaly-research-stage-6
             displayName: Каталог аномалий 6/6
-            description: Купите §e500 000 редких яиц§r и откройте §e500 000 кейсов с питомцами§r в локации §b«Планета SCP»§r
+            description: Купленные редкие яйца — §e1 000§r; Открытые кейсы с питомцами — §e500 000§r в локации §b«Планета SCP»§r
             requirements:
               - id: quest-location-2-anomaly-research-stage-6-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-2
                 productId: rare-egg-2
-                quantity: 500000
+                quantity: 1000
               - id: quest-location-2-anomaly-research-stage-6-requirement-2
                 type: open-loot-box
                 lootBoxId: pet2
@@ -1340,12 +1336,12 @@ simulator:
 
           - id: location-2-pet-awakening
             displayName: Пробуждение аномалии 1/6
-            description: Выполните §e5 пробуждений§r питомцев
+            description: Пробуждения питомцев — §e1§r
             requirements:
               - id: quest-location-2-pet-awakening-requirement-1
                 type: awake-object
                 objectType: pet
-                count: 5
+                count: 1
             rewards:
               - id: quest-location-2-pet-awakening-reward-1
                 type: game-object
@@ -1368,12 +1364,12 @@ simulator:
 
           - id: location-2-pet-awakening-stage-2
             displayName: Пробуждение аномалии 2/6
-            description: Выполните §e50 пробуждений§r питомцев
+            description: Пробуждения питомцев — §e2§r
             requirements:
               - id: quest-location-2-pet-awakening-stage-2-requirement-1
                 type: awake-object
                 objectType: pet
-                count: 50
+                count: 2
             rewards:
               - id: quest-location-2-pet-awakening-stage-2-reward-1
                 type: game-object
@@ -1396,12 +1392,12 @@ simulator:
 
           - id: location-2-pet-awakening-stage-3
             displayName: Пробуждение аномалии 3/6
-            description: Выполните §e500 пробуждений§r питомцев
+            description: Пробуждения питомцев — §e5§r
             requirements:
               - id: quest-location-2-pet-awakening-stage-3-requirement-1
                 type: awake-object
                 objectType: pet
-                count: 500
+                count: 5
             rewards:
               - id: quest-location-2-pet-awakening-stage-3-reward-1
                 type: game-object
@@ -1424,12 +1420,12 @@ simulator:
 
           - id: location-2-pet-awakening-stage-4
             displayName: Пробуждение аномалии 4/6
-            description: Выполните §e5 000 пробуждений§r питомцев
+            description: Пробуждения питомцев — §e10§r
             requirements:
               - id: quest-location-2-pet-awakening-stage-4-requirement-1
                 type: awake-object
                 objectType: pet
-                count: 5000
+                count: 10
             rewards:
               - id: quest-location-2-pet-awakening-stage-4-reward-1
                 type: game-object
@@ -1452,12 +1448,12 @@ simulator:
 
           - id: location-2-pet-awakening-stage-5
             displayName: Пробуждение аномалии 5/6
-            description: Выполните §e50 000 пробуждений§r питомцев
+            description: Пробуждения питомцев — §e25§r
             requirements:
               - id: quest-location-2-pet-awakening-stage-5-requirement-1
                 type: awake-object
                 objectType: pet
-                count: 50000
+                count: 25
             rewards:
               - id: quest-location-2-pet-awakening-stage-5-reward-1
                 type: game-object
@@ -1480,12 +1476,12 @@ simulator:
 
           - id: location-2-pet-awakening-stage-6
             displayName: Пробуждение аномалии 6/6
-            description: Выполните §e500 000 пробуждений§r питомцев
+            description: Пробуждения питомцев — §e50§r
             requirements:
               - id: quest-location-2-pet-awakening-stage-6-requirement-1
                 type: awake-object
                 objectType: pet
-                count: 500000
+                count: 50
             rewards:
               - id: quest-location-2-pet-awakening-stage-6-reward-1
                 type: game-object
@@ -1508,11 +1504,11 @@ simulator:
 
           - id: location-2-event-participation
             displayName: Полевые испытания 1/6
-            description: Примите участие в §e5 глобальных ивентах§r
+            description: Участия в глобальных ивентах — §e1§r
             requirements:
               - id: quest-location-2-event-participation-requirement-1
                 type: join-event
-                times: 5
+                times: 1
             rewards:
               - id: quest-location-2-event-participation-reward-1
                 type: game-object
@@ -1532,11 +1528,11 @@ simulator:
 
           - id: location-2-event-participation-stage-2
             displayName: Полевые испытания 2/6
-            description: Примите участие в §e50 глобальных ивентах§r
+            description: Участия в глобальных ивентах — §e3§r
             requirements:
               - id: quest-location-2-event-participation-stage-2-requirement-1
                 type: join-event
-                times: 50
+                times: 3
             rewards:
               - id: quest-location-2-event-participation-stage-2-reward-1
                 type: game-object
@@ -1556,11 +1552,11 @@ simulator:
 
           - id: location-2-event-participation-stage-3
             displayName: Полевые испытания 3/6
-            description: Примите участие в §e500 глобальных ивентах§r
+            description: Участия в глобальных ивентах — §e5§r
             requirements:
               - id: quest-location-2-event-participation-stage-3-requirement-1
                 type: join-event
-                times: 500
+                times: 5
             rewards:
               - id: quest-location-2-event-participation-stage-3-reward-1
                 type: game-object
@@ -1580,11 +1576,11 @@ simulator:
 
           - id: location-2-event-participation-stage-4
             displayName: Полевые испытания 4/6
-            description: Примите участие в §e5 000 глобальных ивентах§r
+            description: Участия в глобальных ивентах — §e10§r
             requirements:
               - id: quest-location-2-event-participation-stage-4-requirement-1
                 type: join-event
-                times: 5000
+                times: 10
             rewards:
               - id: quest-location-2-event-participation-stage-4-reward-1
                 type: game-object
@@ -1604,11 +1600,11 @@ simulator:
 
           - id: location-2-event-participation-stage-5
             displayName: Полевые испытания 5/6
-            description: Примите участие в §e50 000 глобальных ивентах§r
+            description: Участия в глобальных ивентах — §e25§r
             requirements:
               - id: quest-location-2-event-participation-stage-5-requirement-1
                 type: join-event
-                times: 50000
+                times: 25
             rewards:
               - id: quest-location-2-event-participation-stage-5-reward-1
                 type: game-object
@@ -1628,11 +1624,11 @@ simulator:
 
           - id: location-2-event-participation-stage-6
             displayName: Полевые испытания 6/6
-            description: Примите участие в §e500 000 глобальных ивентах§r
+            description: Участия в глобальных ивентах — §e50§r
             requirements:
               - id: quest-location-2-event-participation-stage-6-requirement-1
                 type: join-event
-                times: 500000
+                times: 50
             rewards:
               - id: quest-location-2-event-participation-stage-6-reward-1
                 type: game-object
