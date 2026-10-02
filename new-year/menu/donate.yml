@@ -160,6 +160,7 @@ wada:
             amount: *id003
             rarityColor: *id004
           - key: pet-slot-1
+            limit: 1
             name: Слот питомца I
             description: '§b• §fОткрывает первый дополнительный активный слот
 
@@ -174,6 +175,7 @@ wada:
             amount: *id003
             rarityColor: *id004
           - key: pet-slot-2
+            limit: 1
             name: Слот питомца II
             description: '§b• §fОткрывает второй дополнительный активный слот
 
@@ -454,11 +456,9 @@ wada:
             amount: *id006
             rarityColor: *id007
           - key: offline-processing
-            name: Оффлайн-переработка
-            description: '§b• §fПереработчики продолжают работу после выхода
-
-
-              §b• §fРаботает, пока хватает сырья и свободного места'
+            limit: 1
+            name: Офлайн-переработка
+            description: Переработчики работают вне игры на половине обычной скорости. Перерабатывают сырьё игрока и эльфов.
             tags:
             - ${simulator.donate.tags.offline}
             display: ${simulator.donate.displays.offline-processing}
@@ -469,6 +469,22 @@ wada:
                   '1': ${simulator.donate.prices.offline-processing.1}
             amount: *id006
             rarityColor: *id007
+          - key: recycler-speed-x2
+            limit: 1
+            name: Быстрая переработка
+            description: Удваивает скорость переработки дерева и цветов. Действует вместе с улучшениями персонажа.
+            tags:
+              - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.recycler-speed-x2}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.recycler-speed-x2.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
           - key: auto-grower
             name: Бригада эльфов
             description: §b• §fЭльфы автоматически выполняют рутинную работу в мастерской

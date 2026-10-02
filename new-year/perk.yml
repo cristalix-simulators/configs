@@ -1,15 +1,21 @@
 simulator:
   perk:
     perks:
-      - name: starter-perk
-        displayName: Начальный бонус
-        description: Тестовый бонус
+      - name: pet-slot-1
+        displayName: Слот питомца I
+        description: Добавляет один активный слот питомца
         textureDisplay:
-          path: simulator:textures/resource/money.png
+          path: ${simulator.donate.displays.pet-slot-1.path}
+
+      - name: pet-slot-2
+        displayName: Слот питомца II
+        description: Добавляет ещё один активный слот питомца
+        textureDisplay:
+          path: ${simulator.donate.displays.pet-slot-2.path}
 
       - name: offline-elf-income
         displayName: Офлайн-работа эльфов
-        description: Эльфы продолжают работать и восстанавливать энергию, пока вас нет в игре
+        description: Эльфы продолжают работать и восстанавливать энергию, пока вас нет в игре на половине обычной скорости
         textureDisplay:
           path: ${simulator.storage}/new-year/donate/workshop/offline-income.png
 
@@ -70,3 +76,15 @@ simulator:
         description: Удваивает скорость восстановления энергии эльфов с учётом обычных улучшений
         textureDisplay:
           path: simulator:textures/donate/upgrades/elf-energy-recovery.png
+
+      - name: recycler-speed-x2
+        displayName: Быстрая переработка
+        description: Удваивает скорость переработки дерева и цветов
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+
+      - name: offline-processing
+        displayName: Офлайн-переработка
+        description: Перерабатывает дерево и цветы вне игры на половине обычной скорости
+        textureDisplay:
+          path: ${simulator.donate.displays.offline-processing.path}
