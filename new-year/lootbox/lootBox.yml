@@ -52,7 +52,11 @@ simulator:
 
         %price%
       title: Донатный кейс
-      itemDisplay: ${simulator.lootBox.pet.itemDisplay}
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            nye: gold_chest
 
     aura:
       text: >-
