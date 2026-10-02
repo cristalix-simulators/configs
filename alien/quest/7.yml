@@ -17,8 +17,8 @@ simulator:
             worldId: '7'
         quests:
           - id: location-6-egg-supply
-            displayName: Поставка яиц
-            description: Купите §e5 обычных яиц§r в магазине локации §b«Марсианские руины»§r
+            displayName: Поставка яиц 1/6
+            description: Купите §e5 обычных яиц§r в локации §b«Марсианские руины»§r
             requirements:
               - id: quest-location-6-egg-supply-requirement-1
                 type: buy-shop-product
@@ -40,9 +40,139 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/egg-price.png
 
+          - id: location-6-egg-supply-stage-2
+            displayName: Поставка яиц 2/6
+            description: Купите §e50 обычных яиц§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-egg-supply-stage-2-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: base-egg-6
+                quantity: 50
+            rewards:
+              - id: quest-location-6-egg-supply-stage-2-reward-1
+                type: game-object
+                name: money
+                quantity: 500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-egg-supply
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [576, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-6-egg-supply-stage-3
+            displayName: Поставка яиц 3/6
+            description: Купите §e500 обычных яиц§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-egg-supply-stage-3-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: base-egg-6
+                quantity: 500
+            rewards:
+              - id: quest-location-6-egg-supply-stage-3-reward-1
+                type: game-object
+                name: money
+                quantity: 500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-egg-supply-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1344, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-6-egg-supply-stage-4
+            displayName: Поставка яиц 4/6
+            description: Купите §e5 000 обычных яиц§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-egg-supply-stage-4-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: base-egg-6
+                quantity: 5000
+            rewards:
+              - id: quest-location-6-egg-supply-stage-4-reward-1
+                type: game-object
+                name: money
+                quantity: 500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-egg-supply-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2112, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-6-egg-supply-stage-5
+            displayName: Поставка яиц 5/6
+            description: Купите §e50 000 обычных яиц§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-egg-supply-stage-5-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: base-egg-6
+                quantity: 50000
+            rewards:
+              - id: quest-location-6-egg-supply-stage-5-reward-1
+                type: game-object
+                name: money
+                quantity: 500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-egg-supply-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2880, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-6-egg-supply-stage-6
+            displayName: Поставка яиц 6/6
+            description: Купите §e500 000 обычных яиц§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-egg-supply-stage-6-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: base-egg-6
+                quantity: 500000
+            rewards:
+              - id: quest-location-6-egg-supply-stage-6-reward-1
+                type: game-object
+                name: money
+                quantity: 500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-egg-supply-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3648, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
           - id: location-6-incubation
-            displayName: Работа инкубатора
-            description: Вырастите §e5 пришельцев§r в инкубаторе
+            displayName: Работа инкубатора 1/6
+            description: Вырастите §e5 пришельцев§r
             requirements:
               - id: quest-location-6-incubation-requirement-1
                 type: grow-alien
@@ -67,13 +197,148 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/alien-base-stats.png
 
+          - id: location-6-incubation-stage-2
+            displayName: Работа инкубатора 2/6
+            description: Вырастите §e50 пришельцев§r
+            requirements:
+              - id: quest-location-6-incubation-stage-2-requirement-1
+                type: grow-alien
+                quantity: 50
+            rewards:
+              - id: quest-location-6-incubation-stage-2-reward-1
+                type: game-object
+                name: base-egg-6
+                quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture1
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-incubation
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [576, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/alien-base-stats.png
+
+          - id: location-6-incubation-stage-3
+            displayName: Работа инкубатора 3/6
+            description: Вырастите §e500 пришельцев§r
+            requirements:
+              - id: quest-location-6-incubation-stage-3-requirement-1
+                type: grow-alien
+                quantity: 500
+            rewards:
+              - id: quest-location-6-incubation-stage-3-reward-1
+                type: game-object
+                name: base-egg-6
+                quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture1
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-incubation-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1344, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/alien-base-stats.png
+
+          - id: location-6-incubation-stage-4
+            displayName: Работа инкубатора 4/6
+            description: Вырастите §e5 000 пришельцев§r
+            requirements:
+              - id: quest-location-6-incubation-stage-4-requirement-1
+                type: grow-alien
+                quantity: 5000
+            rewards:
+              - id: quest-location-6-incubation-stage-4-reward-1
+                type: game-object
+                name: base-egg-6
+                quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture1
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-incubation-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2112, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/alien-base-stats.png
+
+          - id: location-6-incubation-stage-5
+            displayName: Работа инкубатора 5/6
+            description: Вырастите §e50 000 пришельцев§r
+            requirements:
+              - id: quest-location-6-incubation-stage-5-requirement-1
+                type: grow-alien
+                quantity: 50000
+            rewards:
+              - id: quest-location-6-incubation-stage-5-reward-1
+                type: game-object
+                name: base-egg-6
+                quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture1
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-incubation-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2880, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/alien-base-stats.png
+
+          - id: location-6-incubation-stage-6
+            displayName: Работа инкубатора 6/6
+            description: Вырастите §e500 000 пришельцев§r
+            requirements:
+              - id: quest-location-6-incubation-stage-6-requirement-1
+                type: grow-alien
+                quantity: 500000
+            rewards:
+              - id: quest-location-6-incubation-stage-6-reward-1
+                type: game-object
+                name: base-egg-6
+                quantity: 5
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture1
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-incubation-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3648, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/alien-base-stats.png
+
           - id: location-6-alien-merge
-            displayName: Сильнее вместе
-            description: Выполните §e2 объединения§r пришельцев
+            displayName: Сильнее вместе 1/6
+            description: Выполните §e5 объединений§r пришельцев
             requirements:
               - id: quest-location-6-alien-merge-requirement-1
                 type: merge-alien
-                quantity: 2
+                quantity: 5
             rewards:
               - id: quest-location-6-alien-merge-reward-1
                 type: game-object
@@ -94,13 +359,148 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/merge-bonus.png
 
+          - id: location-6-alien-merge-stage-2
+            displayName: Сильнее вместе 2/6
+            description: Выполните §e50 объединений§r пришельцев
+            requirements:
+              - id: quest-location-6-alien-merge-stage-2-requirement-1
+                type: merge-alien
+                quantity: 50
+            rewards:
+              - id: quest-location-6-alien-merge-stage-2-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-alien-merge
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [576, 192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/merge-bonus.png
+
+          - id: location-6-alien-merge-stage-3
+            displayName: Сильнее вместе 3/6
+            description: Выполните §e500 объединений§r пришельцев
+            requirements:
+              - id: quest-location-6-alien-merge-stage-3-requirement-1
+                type: merge-alien
+                quantity: 500
+            rewards:
+              - id: quest-location-6-alien-merge-stage-3-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-alien-merge-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1344, 192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/merge-bonus.png
+
+          - id: location-6-alien-merge-stage-4
+            displayName: Сильнее вместе 4/6
+            description: Выполните §e5 000 объединений§r пришельцев
+            requirements:
+              - id: quest-location-6-alien-merge-stage-4-requirement-1
+                type: merge-alien
+                quantity: 5000
+            rewards:
+              - id: quest-location-6-alien-merge-stage-4-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-alien-merge-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2112, 192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/merge-bonus.png
+
+          - id: location-6-alien-merge-stage-5
+            displayName: Сильнее вместе 5/6
+            description: Выполните §e50 000 объединений§r пришельцев
+            requirements:
+              - id: quest-location-6-alien-merge-stage-5-requirement-1
+                type: merge-alien
+                quantity: 50000
+            rewards:
+              - id: quest-location-6-alien-merge-stage-5-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-alien-merge-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2880, 192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/merge-bonus.png
+
+          - id: location-6-alien-merge-stage-6
+            displayName: Сильнее вместе 6/6
+            description: Выполните §e500 000 объединений§r пришельцев
+            requirements:
+              - id: quest-location-6-alien-merge-stage-6-requirement-1
+                type: merge-alien
+                quantity: 500000
+            rewards:
+              - id: quest-location-6-alien-merge-stage-6-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 2
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-alien-merge-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3648, 192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/merge-bonus.png
+
           - id: location-6-ore-stock
-            displayName: Запасы кристаллов
-            description: Добудьте §e20 блоков руды§r в шахте
+            displayName: Запасы кристаллов 1/6
+            description: Добудьте §e5 блоков руды§r в шахте
             requirements:
               - id: quest-location-6-ore-stock-requirement-1
                 type: mine-ore
-                quantity: 20
+                quantity: 5
             rewards:
               - id: quest-location-6-ore-stock-reward-1
                 type: game-object
@@ -118,13 +518,133 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/mineral-amount.png
 
+          - id: location-6-ore-stock-stage-2
+            displayName: Запасы кристаллов 2/6
+            description: Добудьте §e50 блоков руды§r в шахте
+            requirements:
+              - id: quest-location-6-ore-stock-stage-2-requirement-1
+                type: mine-ore
+                quantity: 50
+            rewards:
+              - id: quest-location-6-ore-stock-stage-2-reward-1
+                type: game-object
+                name: money
+                quantity: 1000
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-ore-stock
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [768, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/mineral-amount.png
+
+          - id: location-6-ore-stock-stage-3
+            displayName: Запасы кристаллов 3/6
+            description: Добудьте §e500 блоков руды§r в шахте
+            requirements:
+              - id: quest-location-6-ore-stock-stage-3-requirement-1
+                type: mine-ore
+                quantity: 500
+            rewards:
+              - id: quest-location-6-ore-stock-stage-3-reward-1
+                type: game-object
+                name: money
+                quantity: 1000
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-ore-stock-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1536, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/mineral-amount.png
+
+          - id: location-6-ore-stock-stage-4
+            displayName: Запасы кристаллов 4/6
+            description: Добудьте §e5 000 блоков руды§r в шахте
+            requirements:
+              - id: quest-location-6-ore-stock-stage-4-requirement-1
+                type: mine-ore
+                quantity: 5000
+            rewards:
+              - id: quest-location-6-ore-stock-stage-4-reward-1
+                type: game-object
+                name: money
+                quantity: 1000
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-ore-stock-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2304, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/mineral-amount.png
+
+          - id: location-6-ore-stock-stage-5
+            displayName: Запасы кристаллов 5/6
+            description: Добудьте §e50 000 блоков руды§r в шахте
+            requirements:
+              - id: quest-location-6-ore-stock-stage-5-requirement-1
+                type: mine-ore
+                quantity: 50000
+            rewards:
+              - id: quest-location-6-ore-stock-stage-5-reward-1
+                type: game-object
+                name: money
+                quantity: 1000
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-ore-stock-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3072, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/mineral-amount.png
+
+          - id: location-6-ore-stock-stage-6
+            displayName: Запасы кристаллов 6/6
+            description: Добудьте §e500 000 блоков руды§r в шахте
+            requirements:
+              - id: quest-location-6-ore-stock-stage-6-requirement-1
+                type: mine-ore
+                quantity: 500000
+            rewards:
+              - id: quest-location-6-ore-stock-stage-6-reward-1
+                type: game-object
+                name: money
+                quantity: 1000
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-ore-stock-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3840, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/mineral-amount.png
+
           - id: location-6-recycling
-            displayName: Работа переработчика
-            description: Переработайте §e15 единиц руды§r
+            displayName: Работа переработчика 1/6
+            description: Переработайте §e5 единиц руды§r
             requirements:
               - id: quest-location-6-recycling-requirement-1
                 type: recycle-ore
-                quantity: 15
+                quantity: 5
             rewards:
               - id: quest-location-6-recycling-reward-1
                 type: game-object
@@ -142,13 +662,133 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/recycler-speed.png
 
+          - id: location-6-recycling-stage-2
+            displayName: Работа переработчика 2/6
+            description: Переработайте §e50 единиц руды§r
+            requirements:
+              - id: quest-location-6-recycling-stage-2-requirement-1
+                type: recycle-ore
+                quantity: 50
+            rewards:
+              - id: quest-location-6-recycling-stage-2-reward-1
+                type: game-object
+                name: money
+                quantity: 1500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-recycling
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [960, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/recycler-speed.png
+
+          - id: location-6-recycling-stage-3
+            displayName: Работа переработчика 3/6
+            description: Переработайте §e500 единиц руды§r
+            requirements:
+              - id: quest-location-6-recycling-stage-3-requirement-1
+                type: recycle-ore
+                quantity: 500
+            rewards:
+              - id: quest-location-6-recycling-stage-3-reward-1
+                type: game-object
+                name: money
+                quantity: 1500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-recycling-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1728, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/recycler-speed.png
+
+          - id: location-6-recycling-stage-4
+            displayName: Работа переработчика 4/6
+            description: Переработайте §e5 000 единиц руды§r
+            requirements:
+              - id: quest-location-6-recycling-stage-4-requirement-1
+                type: recycle-ore
+                quantity: 5000
+            rewards:
+              - id: quest-location-6-recycling-stage-4-reward-1
+                type: game-object
+                name: money
+                quantity: 1500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-recycling-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2496, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/recycler-speed.png
+
+          - id: location-6-recycling-stage-5
+            displayName: Работа переработчика 5/6
+            description: Переработайте §e50 000 единиц руды§r
+            requirements:
+              - id: quest-location-6-recycling-stage-5-requirement-1
+                type: recycle-ore
+                quantity: 50000
+            rewards:
+              - id: quest-location-6-recycling-stage-5-reward-1
+                type: game-object
+                name: money
+                quantity: 1500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-recycling-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3264, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/recycler-speed.png
+
+          - id: location-6-recycling-stage-6
+            displayName: Работа переработчика 6/6
+            description: Переработайте §e500 000 единиц руды§r
+            requirements:
+              - id: quest-location-6-recycling-stage-6-requirement-1
+                type: recycle-ore
+                quantity: 500000
+            rewards:
+              - id: quest-location-6-recycling-stage-6-reward-1
+                type: game-object
+                name: money
+                quantity: 1500
+                display:
+                  type: texture
+                  path: simulator:textures/resource/money.png
+            parents:
+              - location-6-recycling-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [4032, -192]
+              texture:
+                type: texture
+                path: simulator:textures/stat/recycler-speed.png
+
           - id: location-6-evolution
-            displayName: Новая особенность
-            description: Примените §e1 Эволит§r для эволюции пришельца
+            displayName: Новая особенность 1/6
+            description: Примените §e5 Эволитов§r для эволюции пришельцев
             requirements:
               - id: quest-location-6-evolution-requirement-1
                 type: apply-evolite
-                quantity: 1
+                quantity: 5
             rewards:
               - id: quest-location-6-evolution-reward-1
                 type: game-object
@@ -170,14 +810,149 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/evolution-chance.png
 
+          - id: location-6-evolution-stage-2
+            displayName: Новая особенность 2/6
+            description: Примените §e50 Эволитов§r для эволюции пришельцев
+            requirements:
+              - id: quest-location-6-evolution-stage-2-requirement-1
+                type: apply-evolite
+                quantity: 50
+            rewards:
+              - id: quest-location-6-evolution-stage-2-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-evolution
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [960, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/evolution-chance.png
+
+          - id: location-6-evolution-stage-3
+            displayName: Новая особенность 3/6
+            description: Примените §e500 Эволитов§r для эволюции пришельцев
+            requirements:
+              - id: quest-location-6-evolution-stage-3-requirement-1
+                type: apply-evolite
+                quantity: 500
+            rewards:
+              - id: quest-location-6-evolution-stage-3-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-evolution-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1728, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/evolution-chance.png
+
+          - id: location-6-evolution-stage-4
+            displayName: Новая особенность 4/6
+            description: Примените §e5 000 Эволитов§r для эволюции пришельцев
+            requirements:
+              - id: quest-location-6-evolution-stage-4-requirement-1
+                type: apply-evolite
+                quantity: 5000
+            rewards:
+              - id: quest-location-6-evolution-stage-4-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-evolution-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2496, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/evolution-chance.png
+
+          - id: location-6-evolution-stage-5
+            displayName: Новая особенность 5/6
+            description: Примените §e50 000 Эволитов§r для эволюции пришельцев
+            requirements:
+              - id: quest-location-6-evolution-stage-5-requirement-1
+                type: apply-evolite
+                quantity: 50000
+            rewards:
+              - id: quest-location-6-evolution-stage-5-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-evolution-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3264, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/evolution-chance.png
+
+          - id: location-6-evolution-stage-6
+            displayName: Новая особенность 6/6
+            description: Примените §e500 000 Эволитов§r для эволюции пришельцев
+            requirements:
+              - id: quest-location-6-evolution-stage-6-requirement-1
+                type: apply-evolite
+                quantity: 500000
+            rewards:
+              - id: quest-location-6-evolution-stage-6-reward-1
+                type: game-object
+                name: rare-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture2
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-evolution-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [4032, 0]
+              texture:
+                type: texture
+                path: simulator:textures/stat/evolution-chance.png
+
           - id: location-6-pet-case
-            displayName: Космический спутник
-            description: Откройте §e1 кейс с питомцами§r в локации §b«Марсианские руины»§r
+            displayName: Космический спутник 1/6
+            description: Откройте §e5 кейсов с питомцами§r в локации §b«Марсианские руины»§r
             requirements:
               - id: quest-location-6-pet-case-requirement-1
                 type: open-loot-box
                 lootBoxId: pet6
-                count: 1
+                count: 5
             rewards:
               - id: quest-location-6-pet-case-reward-1
                 type: game-object
@@ -193,19 +968,144 @@ simulator:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
 
+          - id: location-6-pet-case-stage-2
+            displayName: Космический спутник 2/6
+            description: Откройте §e50 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-pet-case-stage-2-requirement-1
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 50
+            rewards:
+              - id: quest-location-6-pet-case-stage-2-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 1
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-pet-case
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [960, 192]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-6-pet-case-stage-3
+            displayName: Космический спутник 3/6
+            description: Откройте §e500 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-pet-case-stage-3-requirement-1
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 500
+            rewards:
+              - id: quest-location-6-pet-case-stage-3-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 1
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-pet-case-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1728, 192]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-6-pet-case-stage-4
+            displayName: Космический спутник 4/6
+            description: Откройте §e5 000 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-pet-case-stage-4-requirement-1
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 5000
+            rewards:
+              - id: quest-location-6-pet-case-stage-4-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 1
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-pet-case-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2496, 192]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-6-pet-case-stage-5
+            displayName: Космический спутник 5/6
+            description: Откройте §e50 000 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-pet-case-stage-5-requirement-1
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 50000
+            rewards:
+              - id: quest-location-6-pet-case-stage-5-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 1
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-pet-case-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3264, 192]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-6-pet-case-stage-6
+            displayName: Космический спутник 6/6
+            description: Откройте §e500 000 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-pet-case-stage-6-requirement-1
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 500000
+            rewards:
+              - id: quest-location-6-pet-case-stage-6-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 1
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-pet-case-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [4032, 192]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
           - id: location-6-martian-legion
-            displayName: Марсианский легион
-            description: В локации §b«Марсианские руины»§r купите §e750 эпических яиц§r и откройте §e30 кейсов с питомцами§r
+            displayName: Марсианский легион 1/6
+            description: Купите §e5 эпических яиц§r и откройте §e5 кейсов с питомцами§r в локации §b«Марсианские руины»§r
             requirements:
               - id: quest-location-6-martian-legion-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-6
                 productId: epic-egg-6
-                quantity: 750
+                quantity: 5
               - id: quest-location-6-martian-legion-requirement-2
                 type: open-loot-box
                 lootBoxId: pet6
-                count: 30
+                count: 5
             rewards:
               - id: quest-location-6-martian-legion-reward-1
                 type: game-object
@@ -234,14 +1134,214 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/egg-price.png
 
+          - id: location-6-martian-legion-stage-2
+            displayName: Марсианский легион 2/6
+            description: Купите §e50 эпических яиц§r и откройте §e50 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-martian-legion-stage-2-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: epic-egg-6
+                quantity: 50
+              - id: quest-location-6-martian-legion-stage-2-requirement-2
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 50
+            rewards:
+              - id: quest-location-6-martian-legion-stage-2-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-6-martian-legion-stage-2-reward-2
+                type: game-object
+                name: legendary-evolite
+                quantity: 5
+                display:
+                  type: texture
+                  path: simulator:textures/menu/evolite_legendary.png
+            parents:
+              - location-6-martian-legion
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [768, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-6-martian-legion-stage-3
+            displayName: Марсианский легион 3/6
+            description: Купите §e500 эпических яиц§r и откройте §e500 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-martian-legion-stage-3-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: epic-egg-6
+                quantity: 500
+              - id: quest-location-6-martian-legion-stage-3-requirement-2
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 500
+            rewards:
+              - id: quest-location-6-martian-legion-stage-3-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-6-martian-legion-stage-3-reward-2
+                type: game-object
+                name: legendary-evolite
+                quantity: 5
+                display:
+                  type: texture
+                  path: simulator:textures/menu/evolite_legendary.png
+            parents:
+              - location-6-martian-legion-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1536, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-6-martian-legion-stage-4
+            displayName: Марсианский легион 4/6
+            description: Купите §e5 000 эпических яиц§r и откройте §e5 000 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-martian-legion-stage-4-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: epic-egg-6
+                quantity: 5000
+              - id: quest-location-6-martian-legion-stage-4-requirement-2
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 5000
+            rewards:
+              - id: quest-location-6-martian-legion-stage-4-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-6-martian-legion-stage-4-reward-2
+                type: game-object
+                name: legendary-evolite
+                quantity: 5
+                display:
+                  type: texture
+                  path: simulator:textures/menu/evolite_legendary.png
+            parents:
+              - location-6-martian-legion-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2304, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-6-martian-legion-stage-5
+            displayName: Марсианский легион 5/6
+            description: Купите §e50 000 эпических яиц§r и откройте §e50 000 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-martian-legion-stage-5-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: epic-egg-6
+                quantity: 50000
+              - id: quest-location-6-martian-legion-stage-5-requirement-2
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 50000
+            rewards:
+              - id: quest-location-6-martian-legion-stage-5-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-6-martian-legion-stage-5-reward-2
+                type: game-object
+                name: legendary-evolite
+                quantity: 5
+                display:
+                  type: texture
+                  path: simulator:textures/menu/evolite_legendary.png
+            parents:
+              - location-6-martian-legion-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3072, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
+          - id: location-6-martian-legion-stage-6
+            displayName: Марсианский легион 6/6
+            description: Купите §e500 000 эпических яиц§r и откройте §e500 000 кейсов с питомцами§r в локации §b«Марсианские руины»§r
+            requirements:
+              - id: quest-location-6-martian-legion-stage-6-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-6
+                productId: epic-egg-6
+                quantity: 500000
+              - id: quest-location-6-martian-legion-stage-6-requirement-2
+                type: open-loot-box
+                lootBoxId: pet6
+                count: 500000
+            rewards:
+              - id: quest-location-6-martian-legion-stage-6-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+              - id: quest-location-6-martian-legion-stage-6-reward-2
+                type: game-object
+                name: legendary-evolite
+                quantity: 5
+                display:
+                  type: texture
+                  path: simulator:textures/menu/evolite_legendary.png
+            parents:
+              - location-6-martian-legion-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3840, 384]
+              texture:
+                type: texture
+                path: simulator:textures/stat/egg-price.png
+
           - id: location-6-pet-awakening
-            displayName: Наследие древних
-            description: Выполните §e20 пробуждений§r питомцев
+            displayName: Наследие древних 1/6
+            description: Выполните §e5 пробуждений§r питомцев
             requirements:
               - id: quest-location-6-pet-awakening-requirement-1
                 type: awake-object
                 objectType: pet
-                count: 20
+                count: 5
             rewards:
               - id: quest-location-6-pet-awakening-reward-1
                 type: game-object
@@ -262,13 +1362,153 @@ simulator:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
 
+          - id: location-6-pet-awakening-stage-2
+            displayName: Наследие древних 2/6
+            description: Выполните §e50 пробуждений§r питомцев
+            requirements:
+              - id: quest-location-6-pet-awakening-stage-2-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 50
+            rewards:
+              - id: quest-location-6-pet-awakening-stage-2-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-pet-awakening
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [576, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-6-pet-awakening-stage-3
+            displayName: Наследие древних 3/6
+            description: Выполните §e500 пробуждений§r питомцев
+            requirements:
+              - id: quest-location-6-pet-awakening-stage-3-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 500
+            rewards:
+              - id: quest-location-6-pet-awakening-stage-3-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-pet-awakening-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1344, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-6-pet-awakening-stage-4
+            displayName: Наследие древних 4/6
+            description: Выполните §e5 000 пробуждений§r питомцев
+            requirements:
+              - id: quest-location-6-pet-awakening-stage-4-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 5000
+            rewards:
+              - id: quest-location-6-pet-awakening-stage-4-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-pet-awakening-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2112, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-6-pet-awakening-stage-5
+            displayName: Наследие древних 5/6
+            description: Выполните §e50 000 пробуждений§r питомцев
+            requirements:
+              - id: quest-location-6-pet-awakening-stage-5-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 50000
+            rewards:
+              - id: quest-location-6-pet-awakening-stage-5-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-pet-awakening-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2880, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-6-pet-awakening-stage-6
+            displayName: Наследие древних 6/6
+            description: Выполните §e500 000 пробуждений§r питомцев
+            requirements:
+              - id: quest-location-6-pet-awakening-stage-6-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 500000
+            rewards:
+              - id: quest-location-6-pet-awakening-stage-6-reward-1
+                type: game-object
+                name: mythic-egg-6
+                quantity: 3
+                display:
+                  type: model
+                  path: bedrock/egg/egg1.model
+                  texturePath: texture5
+                  baseSize: 11
+                  pos: [0, 6.5, 0]
+            parents:
+              - location-6-pet-awakening-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3648, 576]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
           - id: location-6-event-participation
-            displayName: Марсианский поход
-            description: Примите участие в §e8 глобальных ивентах§r
+            displayName: Марсианский поход 1/6
+            description: Примите участие в §e5 глобальных ивентах§r
             requirements:
               - id: quest-location-6-event-participation-requirement-1
                 type: join-event
-                times: 8
+                times: 5
             rewards:
               - id: quest-location-6-event-participation-reward-1
                 type: game-object
@@ -282,6 +1522,126 @@ simulator:
             nodeSettings:
               <<: *nodeSettings
               pos: [192, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
+          - id: location-6-event-participation-stage-2
+            displayName: Марсианский поход 2/6
+            description: Примите участие в §e50 глобальных ивентах§r
+            requirements:
+              - id: quest-location-6-event-participation-stage-2-requirement-1
+                type: join-event
+                times: 50
+            rewards:
+              - id: quest-location-6-event-participation-stage-2-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 32
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-event-participation
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [960, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
+          - id: location-6-event-participation-stage-3
+            displayName: Марсианский поход 3/6
+            description: Примите участие в §e500 глобальных ивентах§r
+            requirements:
+              - id: quest-location-6-event-participation-stage-3-requirement-1
+                type: join-event
+                times: 500
+            rewards:
+              - id: quest-location-6-event-participation-stage-3-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 32
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-event-participation-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [1728, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
+          - id: location-6-event-participation-stage-4
+            displayName: Марсианский поход 4/6
+            description: Примите участие в §e5 000 глобальных ивентах§r
+            requirements:
+              - id: quest-location-6-event-participation-stage-4-requirement-1
+                type: join-event
+                times: 5000
+            rewards:
+              - id: quest-location-6-event-participation-stage-4-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 32
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-event-participation-stage-3
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [2496, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
+          - id: location-6-event-participation-stage-5
+            displayName: Марсианский поход 5/6
+            description: Примите участие в §e50 000 глобальных ивентах§r
+            requirements:
+              - id: quest-location-6-event-participation-stage-5-requirement-1
+                type: join-event
+                times: 50000
+            rewards:
+              - id: quest-location-6-event-participation-stage-5-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 32
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-event-participation-stage-4
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [3264, 576]
+              texture:
+                type: texture
+                path: simulator:textures/stat/event-chance.png
+
+          - id: location-6-event-participation-stage-6
+            displayName: Марсианский поход 6/6
+            description: Примите участие в §e500 000 глобальных ивентах§r
+            requirements:
+              - id: quest-location-6-event-participation-stage-6-requirement-1
+                type: join-event
+                times: 500000
+            rewards:
+              - id: quest-location-6-event-participation-stage-6-reward-1
+                type: game-object
+                name: rezonit
+                quantity: 32
+                display:
+                  type: texture
+                  path: simulator:textures/resource/rezonit.png
+            parents:
+              - location-6-event-participation-stage-5
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [4032, 576]
               texture:
                 type: texture
                 path: simulator:textures/stat/event-chance.png
