@@ -17,7 +17,7 @@ simulator:
             worldId: '7'
         quests:
           - id: location-6-egg-supply
-            displayName: Поставка яиц 1/6
+            displayName: Поставка яиц 1/2
             description: Купленные обычные яйца — §e5§r в локации §b«Марсианские руины»§r
             requirements:
               - id: quest-location-6-egg-supply-requirement-1
@@ -41,14 +41,14 @@ simulator:
                 path: simulator:textures/stat/egg-price.png
 
           - id: location-6-egg-supply-stage-2
-            displayName: Поставка яиц 2/6
-            description: Купленные обычные яйца — §e25§r в локации §b«Марсианские руины»§r
+            displayName: Поставка яиц 2/2
+            description: Купленные обычные яйца — §e15§r в локации §b«Марсианские руины»§r
             requirements:
               - id: quest-location-6-egg-supply-stage-2-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-6
                 productId: base-egg-6
-                quantity: 25
+                quantity: 15
             rewards:
               - id: quest-location-6-egg-supply-stage-2-reward-1
                 type: game-object
@@ -66,112 +66,8 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/egg-price.png
 
-          - id: location-6-egg-supply-stage-3
-            displayName: Поставка яиц 3/6
-            description: Купленные обычные яйца — §e100§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-egg-supply-stage-3-requirement-1
-                type: buy-shop-product
-                shopName: egg-shop-6
-                productId: base-egg-6
-                quantity: 100
-            rewards:
-              - id: quest-location-6-egg-supply-stage-3-reward-1
-                type: game-object
-                name: money
-                quantity: 500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-egg-supply-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1344, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/egg-price.png
-
-          - id: location-6-egg-supply-stage-4
-            displayName: Поставка яиц 4/6
-            description: Купленные обычные яйца — §e500§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-egg-supply-stage-4-requirement-1
-                type: buy-shop-product
-                shopName: egg-shop-6
-                productId: base-egg-6
-                quantity: 500
-            rewards:
-              - id: quest-location-6-egg-supply-stage-4-reward-1
-                type: game-object
-                name: money
-                quantity: 500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-egg-supply-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2112, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/egg-price.png
-
-          - id: location-6-egg-supply-stage-5
-            displayName: Поставка яиц 5/6
-            description: Купленные обычные яйца — §e2 500§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-egg-supply-stage-5-requirement-1
-                type: buy-shop-product
-                shopName: egg-shop-6
-                productId: base-egg-6
-                quantity: 2500
-            rewards:
-              - id: quest-location-6-egg-supply-stage-5-reward-1
-                type: game-object
-                name: money
-                quantity: 500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-egg-supply-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2880, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/egg-price.png
-
-          - id: location-6-egg-supply-stage-6
-            displayName: Поставка яиц 6/6
-            description: Купленные обычные яйца — §e10 000§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-egg-supply-stage-6-requirement-1
-                type: buy-shop-product
-                shopName: egg-shop-6
-                productId: base-egg-6
-                quantity: 10000
-            rewards:
-              - id: quest-location-6-egg-supply-stage-6-reward-1
-                type: game-object
-                name: money
-                quantity: 500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-egg-supply-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3648, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/egg-price.png
-
           - id: location-6-incubation
-            displayName: Работа инкубатора 1/6
+            displayName: Работа инкубатора 1/2
             description: Выращенные пришельцы — §e5§r
             requirements:
               - id: quest-location-6-incubation-requirement-1
@@ -198,12 +94,12 @@ simulator:
                 path: simulator:textures/stat/alien-base-stats.png
 
           - id: location-6-incubation-stage-2
-            displayName: Работа инкубатора 2/6
-            description: Выращенные пришельцы — §e20§r
+            displayName: Работа инкубатора 2/2
+            description: Выращенные пришельцы — §e15§r
             requirements:
               - id: quest-location-6-incubation-stage-2-requirement-1
                 type: grow-alien
-                quantity: 20
+                quantity: 15
             rewards:
               - id: quest-location-6-incubation-stage-2-reward-1
                 type: game-object
@@ -224,116 +120,8 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/alien-base-stats.png
 
-          - id: location-6-incubation-stage-3
-            displayName: Работа инкубатора 3/6
-            description: Выращенные пришельцы — §e75§r
-            requirements:
-              - id: quest-location-6-incubation-stage-3-requirement-1
-                type: grow-alien
-                quantity: 75
-            rewards:
-              - id: quest-location-6-incubation-stage-3-reward-1
-                type: game-object
-                name: base-egg-6
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture1
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-incubation-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1344, 0]
-              texture:
-                type: texture
-                path: simulator:textures/stat/alien-base-stats.png
-
-          - id: location-6-incubation-stage-4
-            displayName: Работа инкубатора 4/6
-            description: Выращенные пришельцы — §e250§r
-            requirements:
-              - id: quest-location-6-incubation-stage-4-requirement-1
-                type: grow-alien
-                quantity: 250
-            rewards:
-              - id: quest-location-6-incubation-stage-4-reward-1
-                type: game-object
-                name: base-egg-6
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture1
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-incubation-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2112, 0]
-              texture:
-                type: texture
-                path: simulator:textures/stat/alien-base-stats.png
-
-          - id: location-6-incubation-stage-5
-            displayName: Работа инкубатора 5/6
-            description: Выращенные пришельцы — §e1 000§r
-            requirements:
-              - id: quest-location-6-incubation-stage-5-requirement-1
-                type: grow-alien
-                quantity: 1000
-            rewards:
-              - id: quest-location-6-incubation-stage-5-reward-1
-                type: game-object
-                name: base-egg-6
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture1
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-incubation-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2880, 0]
-              texture:
-                type: texture
-                path: simulator:textures/stat/alien-base-stats.png
-
-          - id: location-6-incubation-stage-6
-            displayName: Работа инкубатора 6/6
-            description: Выращенные пришельцы — §e5 000§r
-            requirements:
-              - id: quest-location-6-incubation-stage-6-requirement-1
-                type: grow-alien
-                quantity: 5000
-            rewards:
-              - id: quest-location-6-incubation-stage-6-reward-1
-                type: game-object
-                name: base-egg-6
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture1
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-incubation-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3648, 0]
-              texture:
-                type: texture
-                path: simulator:textures/stat/alien-base-stats.png
-
           - id: location-6-alien-merge
-            displayName: Сильнее вместе 1/6
+            displayName: Сильнее вместе 1/2
             description: Объединения пришельцев — §e2§r
             requirements:
               - id: quest-location-6-alien-merge-requirement-1
@@ -360,12 +148,12 @@ simulator:
                 path: simulator:textures/stat/merge-bonus.png
 
           - id: location-6-alien-merge-stage-2
-            displayName: Сильнее вместе 2/6
-            description: Объединения пришельцев — §e10§r
+            displayName: Сильнее вместе 2/2
+            description: Объединения пришельцев — §e5§r
             requirements:
               - id: quest-location-6-alien-merge-stage-2-requirement-1
                 type: merge-alien
-                quantity: 10
+                quantity: 5
             rewards:
               - id: quest-location-6-alien-merge-stage-2-reward-1
                 type: game-object
@@ -386,116 +174,8 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/merge-bonus.png
 
-          - id: location-6-alien-merge-stage-3
-            displayName: Сильнее вместе 3/6
-            description: Объединения пришельцев — §e25§r
-            requirements:
-              - id: quest-location-6-alien-merge-stage-3-requirement-1
-                type: merge-alien
-                quantity: 25
-            rewards:
-              - id: quest-location-6-alien-merge-stage-3-reward-1
-                type: game-object
-                name: rare-egg-6
-                quantity: 2
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-alien-merge-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1344, 192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/merge-bonus.png
-
-          - id: location-6-alien-merge-stage-4
-            displayName: Сильнее вместе 4/6
-            description: Объединения пришельцев — §e100§r
-            requirements:
-              - id: quest-location-6-alien-merge-stage-4-requirement-1
-                type: merge-alien
-                quantity: 100
-            rewards:
-              - id: quest-location-6-alien-merge-stage-4-reward-1
-                type: game-object
-                name: rare-egg-6
-                quantity: 2
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-alien-merge-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2112, 192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/merge-bonus.png
-
-          - id: location-6-alien-merge-stage-5
-            displayName: Сильнее вместе 5/6
-            description: Объединения пришельцев — §e250§r
-            requirements:
-              - id: quest-location-6-alien-merge-stage-5-requirement-1
-                type: merge-alien
-                quantity: 250
-            rewards:
-              - id: quest-location-6-alien-merge-stage-5-reward-1
-                type: game-object
-                name: rare-egg-6
-                quantity: 2
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-alien-merge-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2880, 192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/merge-bonus.png
-
-          - id: location-6-alien-merge-stage-6
-            displayName: Сильнее вместе 6/6
-            description: Объединения пришельцев — §e1 000§r
-            requirements:
-              - id: quest-location-6-alien-merge-stage-6-requirement-1
-                type: merge-alien
-                quantity: 1000
-            rewards:
-              - id: quest-location-6-alien-merge-stage-6-reward-1
-                type: game-object
-                name: rare-egg-6
-                quantity: 2
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-alien-merge-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3648, 192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/merge-bonus.png
-
           - id: location-6-ore-stock
-            displayName: Запасы кристаллов 1/6
+            displayName: Запасы кристаллов 1/2
             description: Добытые блоки руды — §e20§r
             requirements:
               - id: quest-location-6-ore-stock-requirement-1
@@ -519,12 +199,12 @@ simulator:
                 path: simulator:textures/stat/mineral-amount.png
 
           - id: location-6-ore-stock-stage-2
-            displayName: Запасы кристаллов 2/6
-            description: Добытые блоки руды — §e100§r
+            displayName: Запасы кристаллов 2/2
+            description: Добытые блоки руды — §e50§r
             requirements:
               - id: quest-location-6-ore-stock-stage-2-requirement-1
                 type: mine-ore
-                quantity: 100
+                quantity: 50
             rewards:
               - id: quest-location-6-ore-stock-stage-2-reward-1
                 type: game-object
@@ -542,104 +222,8 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/mineral-amount.png
 
-          - id: location-6-ore-stock-stage-3
-            displayName: Запасы кристаллов 3/6
-            description: Добытые блоки руды — §e500§r
-            requirements:
-              - id: quest-location-6-ore-stock-stage-3-requirement-1
-                type: mine-ore
-                quantity: 500
-            rewards:
-              - id: quest-location-6-ore-stock-stage-3-reward-1
-                type: game-object
-                name: money
-                quantity: 1000
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-ore-stock-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1536, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/mineral-amount.png
-
-          - id: location-6-ore-stock-stage-4
-            displayName: Запасы кристаллов 4/6
-            description: Добытые блоки руды — §e2 500§r
-            requirements:
-              - id: quest-location-6-ore-stock-stage-4-requirement-1
-                type: mine-ore
-                quantity: 2500
-            rewards:
-              - id: quest-location-6-ore-stock-stage-4-reward-1
-                type: game-object
-                name: money
-                quantity: 1000
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-ore-stock-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2304, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/mineral-amount.png
-
-          - id: location-6-ore-stock-stage-5
-            displayName: Запасы кристаллов 5/6
-            description: Добытые блоки руды — §e10 000§r
-            requirements:
-              - id: quest-location-6-ore-stock-stage-5-requirement-1
-                type: mine-ore
-                quantity: 10000
-            rewards:
-              - id: quest-location-6-ore-stock-stage-5-reward-1
-                type: game-object
-                name: money
-                quantity: 1000
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-ore-stock-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3072, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/mineral-amount.png
-
-          - id: location-6-ore-stock-stage-6
-            displayName: Запасы кристаллов 6/6
-            description: Добытые блоки руды — §e50 000§r
-            requirements:
-              - id: quest-location-6-ore-stock-stage-6-requirement-1
-                type: mine-ore
-                quantity: 50000
-            rewards:
-              - id: quest-location-6-ore-stock-stage-6-reward-1
-                type: game-object
-                name: money
-                quantity: 1000
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-ore-stock-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3840, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/mineral-amount.png
-
           - id: location-6-recycling
-            displayName: Работа переработчика 1/6
+            displayName: Работа переработчика 1/2
             description: Переработанные единицы руды — §e15§r
             requirements:
               - id: quest-location-6-recycling-requirement-1
@@ -663,12 +247,12 @@ simulator:
                 path: simulator:textures/stat/recycler-speed.png
 
           - id: location-6-recycling-stage-2
-            displayName: Работа переработчика 2/6
-            description: Переработанные единицы руды — §e75§r
+            displayName: Работа переработчика 2/2
+            description: Переработанные единицы руды — §e40§r
             requirements:
               - id: quest-location-6-recycling-stage-2-requirement-1
                 type: recycle-ore
-                quantity: 75
+                quantity: 40
             rewards:
               - id: quest-location-6-recycling-stage-2-reward-1
                 type: game-object
@@ -686,104 +270,8 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/recycler-speed.png
 
-          - id: location-6-recycling-stage-3
-            displayName: Работа переработчика 3/6
-            description: Переработанные единицы руды — §e300§r
-            requirements:
-              - id: quest-location-6-recycling-stage-3-requirement-1
-                type: recycle-ore
-                quantity: 300
-            rewards:
-              - id: quest-location-6-recycling-stage-3-reward-1
-                type: game-object
-                name: money
-                quantity: 1500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-recycling-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1728, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/recycler-speed.png
-
-          - id: location-6-recycling-stage-4
-            displayName: Работа переработчика 4/6
-            description: Переработанные единицы руды — §e1 500§r
-            requirements:
-              - id: quest-location-6-recycling-stage-4-requirement-1
-                type: recycle-ore
-                quantity: 1500
-            rewards:
-              - id: quest-location-6-recycling-stage-4-reward-1
-                type: game-object
-                name: money
-                quantity: 1500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-recycling-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2496, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/recycler-speed.png
-
-          - id: location-6-recycling-stage-5
-            displayName: Работа переработчика 5/6
-            description: Переработанные единицы руды — §e6 000§r
-            requirements:
-              - id: quest-location-6-recycling-stage-5-requirement-1
-                type: recycle-ore
-                quantity: 6000
-            rewards:
-              - id: quest-location-6-recycling-stage-5-reward-1
-                type: game-object
-                name: money
-                quantity: 1500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-recycling-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3264, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/recycler-speed.png
-
-          - id: location-6-recycling-stage-6
-            displayName: Работа переработчика 6/6
-            description: Переработанные единицы руды — §e30 000§r
-            requirements:
-              - id: quest-location-6-recycling-stage-6-requirement-1
-                type: recycle-ore
-                quantity: 30000
-            rewards:
-              - id: quest-location-6-recycling-stage-6-reward-1
-                type: game-object
-                name: money
-                quantity: 1500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-            parents:
-              - location-6-recycling-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [4032, -192]
-              texture:
-                type: texture
-                path: simulator:textures/stat/recycler-speed.png
-
           - id: location-6-evolution
-            displayName: Новая особенность 1/6
+            displayName: Новая особенность 1/2
             description: Применения Эволита — §e1§r
             requirements:
               - id: quest-location-6-evolution-requirement-1
@@ -811,7 +299,7 @@ simulator:
                 path: simulator:textures/stat/evolution-chance.png
 
           - id: location-6-evolution-stage-2
-            displayName: Новая особенность 2/6
+            displayName: Новая особенность 2/2
             description: Применения Эволита — §e3§r
             requirements:
               - id: quest-location-6-evolution-stage-2-requirement-1
@@ -837,116 +325,8 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/evolution-chance.png
 
-          - id: location-6-evolution-stage-3
-            displayName: Новая особенность 3/6
-            description: Применения Эволита — §e10§r
-            requirements:
-              - id: quest-location-6-evolution-stage-3-requirement-1
-                type: apply-evolite
-                quantity: 10
-            rewards:
-              - id: quest-location-6-evolution-stage-3-reward-1
-                type: game-object
-                name: rare-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-evolution-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1728, 0]
-              texture:
-                type: texture
-                path: simulator:textures/stat/evolution-chance.png
-
-          - id: location-6-evolution-stage-4
-            displayName: Новая особенность 4/6
-            description: Применения Эволита — §e25§r
-            requirements:
-              - id: quest-location-6-evolution-stage-4-requirement-1
-                type: apply-evolite
-                quantity: 25
-            rewards:
-              - id: quest-location-6-evolution-stage-4-reward-1
-                type: game-object
-                name: rare-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-evolution-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2496, 0]
-              texture:
-                type: texture
-                path: simulator:textures/stat/evolution-chance.png
-
-          - id: location-6-evolution-stage-5
-            displayName: Новая особенность 5/6
-            description: Применения Эволита — §e75§r
-            requirements:
-              - id: quest-location-6-evolution-stage-5-requirement-1
-                type: apply-evolite
-                quantity: 75
-            rewards:
-              - id: quest-location-6-evolution-stage-5-reward-1
-                type: game-object
-                name: rare-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-evolution-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3264, 0]
-              texture:
-                type: texture
-                path: simulator:textures/stat/evolution-chance.png
-
-          - id: location-6-evolution-stage-6
-            displayName: Новая особенность 6/6
-            description: Применения Эволита — §e200§r
-            requirements:
-              - id: quest-location-6-evolution-stage-6-requirement-1
-                type: apply-evolite
-                quantity: 200
-            rewards:
-              - id: quest-location-6-evolution-stage-6-reward-1
-                type: game-object
-                name: rare-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-evolution-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [4032, 0]
-              texture:
-                type: texture
-                path: simulator:textures/stat/evolution-chance.png
-
           - id: location-6-pet-case
-            displayName: Космический спутник 1/6
+            displayName: Космический спутник 1/2
             description: Открытые кейсы с питомцами — §e5§r в локации §b«Марсианские руины»§r
             requirements:
               - id: quest-location-6-pet-case-requirement-1
@@ -969,7 +349,7 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-6-pet-case-stage-2
-            displayName: Космический спутник 2/6
+            displayName: Космический спутник 2/2
             description: Открытые кейсы с питомцами — §e50§r в локации §b«Марсианские руины»§r
             requirements:
               - id: quest-location-6-pet-case-stage-2-requirement-1
@@ -993,108 +373,8 @@ simulator:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
 
-          - id: location-6-pet-case-stage-3
-            displayName: Космический спутник 3/6
-            description: Открытые кейсы с питомцами — §e500§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-pet-case-stage-3-requirement-1
-                type: open-loot-box
-                lootBoxId: pet6
-                count: 500
-            rewards:
-              - id: quest-location-6-pet-case-stage-3-reward-1
-                type: game-object
-                name: rezonit
-                quantity: 1
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
-            parents:
-              - location-6-pet-case-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1728, 192]
-              texture:
-                type: texture
-                path: simulator:textures/menu/menu_pet.png
-
-          - id: location-6-pet-case-stage-4
-            displayName: Космический спутник 4/6
-            description: Открытые кейсы с питомцами — §e5 000§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-pet-case-stage-4-requirement-1
-                type: open-loot-box
-                lootBoxId: pet6
-                count: 5000
-            rewards:
-              - id: quest-location-6-pet-case-stage-4-reward-1
-                type: game-object
-                name: rezonit
-                quantity: 1
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
-            parents:
-              - location-6-pet-case-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2496, 192]
-              texture:
-                type: texture
-                path: simulator:textures/menu/menu_pet.png
-
-          - id: location-6-pet-case-stage-5
-            displayName: Космический спутник 5/6
-            description: Открытые кейсы с питомцами — §e50 000§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-pet-case-stage-5-requirement-1
-                type: open-loot-box
-                lootBoxId: pet6
-                count: 50000
-            rewards:
-              - id: quest-location-6-pet-case-stage-5-reward-1
-                type: game-object
-                name: rezonit
-                quantity: 1
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
-            parents:
-              - location-6-pet-case-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3264, 192]
-              texture:
-                type: texture
-                path: simulator:textures/menu/menu_pet.png
-
-          - id: location-6-pet-case-stage-6
-            displayName: Космический спутник 6/6
-            description: Открытые кейсы с питомцами — §e500 000§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-pet-case-stage-6-requirement-1
-                type: open-loot-box
-                lootBoxId: pet6
-                count: 500000
-            rewards:
-              - id: quest-location-6-pet-case-stage-6-reward-1
-                type: game-object
-                name: rezonit
-                quantity: 1
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
-            parents:
-              - location-6-pet-case-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [4032, 192]
-              texture:
-                type: texture
-                path: simulator:textures/menu/menu_pet.png
-
           - id: location-6-martian-legion
-            displayName: Марсианский легион 1/6
+            displayName: Марсианский легион 1/2
             description: Купленные эпические яйца — §e1§r; Открытые кейсы с питомцами — §e5§r в локации §b«Марсианские руины»§r
             requirements:
               - id: quest-location-6-martian-legion-requirement-1
@@ -1135,14 +415,14 @@ simulator:
                 path: simulator:textures/stat/egg-price.png
 
           - id: location-6-martian-legion-stage-2
-            displayName: Марсианский легион 2/6
-            description: Купленные эпические яйца — §e5§r; Открытые кейсы с питомцами — §e50§r в локации §b«Марсианские руины»§r
+            displayName: Марсианский легион 2/2
+            description: Купленные эпические яйца — §e3§r; Открытые кейсы с питомцами — §e50§r в локации §b«Марсианские руины»§r
             requirements:
               - id: quest-location-6-martian-legion-stage-2-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-6
                 productId: epic-egg-6
-                quantity: 5
+                quantity: 3
               - id: quest-location-6-martian-legion-stage-2-requirement-2
                 type: open-loot-box
                 lootBoxId: pet6
@@ -1174,168 +454,8 @@ simulator:
                 type: texture
                 path: simulator:textures/stat/egg-price.png
 
-          - id: location-6-martian-legion-stage-3
-            displayName: Марсианский легион 3/6
-            description: Купленные эпические яйца — §e15§r; Открытые кейсы с питомцами — §e500§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-martian-legion-stage-3-requirement-1
-                type: buy-shop-product
-                shopName: egg-shop-6
-                productId: epic-egg-6
-                quantity: 15
-              - id: quest-location-6-martian-legion-stage-3-requirement-2
-                type: open-loot-box
-                lootBoxId: pet6
-                count: 500
-            rewards:
-              - id: quest-location-6-martian-legion-stage-3-reward-1
-                type: game-object
-                name: mythic-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-              - id: quest-location-6-martian-legion-stage-3-reward-2
-                type: game-object
-                name: legendary-evolite
-                quantity: 5
-                display:
-                  type: texture
-                  path: simulator:textures/menu/evolite_legendary.png
-            parents:
-              - location-6-martian-legion-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1536, 384]
-              texture:
-                type: texture
-                path: simulator:textures/stat/egg-price.png
-
-          - id: location-6-martian-legion-stage-4
-            displayName: Марсианский легион 4/6
-            description: Купленные эпические яйца — §e50§r; Открытые кейсы с питомцами — §e5 000§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-martian-legion-stage-4-requirement-1
-                type: buy-shop-product
-                shopName: egg-shop-6
-                productId: epic-egg-6
-                quantity: 50
-              - id: quest-location-6-martian-legion-stage-4-requirement-2
-                type: open-loot-box
-                lootBoxId: pet6
-                count: 5000
-            rewards:
-              - id: quest-location-6-martian-legion-stage-4-reward-1
-                type: game-object
-                name: mythic-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-              - id: quest-location-6-martian-legion-stage-4-reward-2
-                type: game-object
-                name: legendary-evolite
-                quantity: 5
-                display:
-                  type: texture
-                  path: simulator:textures/menu/evolite_legendary.png
-            parents:
-              - location-6-martian-legion-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2304, 384]
-              texture:
-                type: texture
-                path: simulator:textures/stat/egg-price.png
-
-          - id: location-6-martian-legion-stage-5
-            displayName: Марсианский легион 5/6
-            description: Купленные эпические яйца — §e150§r; Открытые кейсы с питомцами — §e50 000§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-martian-legion-stage-5-requirement-1
-                type: buy-shop-product
-                shopName: egg-shop-6
-                productId: epic-egg-6
-                quantity: 150
-              - id: quest-location-6-martian-legion-stage-5-requirement-2
-                type: open-loot-box
-                lootBoxId: pet6
-                count: 50000
-            rewards:
-              - id: quest-location-6-martian-legion-stage-5-reward-1
-                type: game-object
-                name: mythic-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-              - id: quest-location-6-martian-legion-stage-5-reward-2
-                type: game-object
-                name: legendary-evolite
-                quantity: 5
-                display:
-                  type: texture
-                  path: simulator:textures/menu/evolite_legendary.png
-            parents:
-              - location-6-martian-legion-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3072, 384]
-              texture:
-                type: texture
-                path: simulator:textures/stat/egg-price.png
-
-          - id: location-6-martian-legion-stage-6
-            displayName: Марсианский легион 6/6
-            description: Купленные эпические яйца — §e500§r; Открытые кейсы с питомцами — §e500 000§r в локации §b«Марсианские руины»§r
-            requirements:
-              - id: quest-location-6-martian-legion-stage-6-requirement-1
-                type: buy-shop-product
-                shopName: egg-shop-6
-                productId: epic-egg-6
-                quantity: 500
-              - id: quest-location-6-martian-legion-stage-6-requirement-2
-                type: open-loot-box
-                lootBoxId: pet6
-                count: 500000
-            rewards:
-              - id: quest-location-6-martian-legion-stage-6-reward-1
-                type: game-object
-                name: mythic-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-              - id: quest-location-6-martian-legion-stage-6-reward-2
-                type: game-object
-                name: legendary-evolite
-                quantity: 5
-                display:
-                  type: texture
-                  path: simulator:textures/menu/evolite_legendary.png
-            parents:
-              - location-6-martian-legion-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3840, 384]
-              texture:
-                type: texture
-                path: simulator:textures/stat/egg-price.png
-
           - id: location-6-pet-awakening
-            displayName: Наследие древних 1/6
+            displayName: Наследие древних 1/2
             description: Пробуждения питомцев — §e1§r
             requirements:
               - id: quest-location-6-pet-awakening-requirement-1
@@ -1363,7 +483,7 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-6-pet-awakening-stage-2
-            displayName: Наследие древних 2/6
+            displayName: Наследие древних 2/2
             description: Пробуждения питомцев — §e2§r
             requirements:
               - id: quest-location-6-pet-awakening-stage-2-requirement-1
@@ -1390,120 +510,8 @@ simulator:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
 
-          - id: location-6-pet-awakening-stage-3
-            displayName: Наследие древних 3/6
-            description: Пробуждения питомцев — §e5§r
-            requirements:
-              - id: quest-location-6-pet-awakening-stage-3-requirement-1
-                type: awake-object
-                objectType: pet
-                count: 5
-            rewards:
-              - id: quest-location-6-pet-awakening-stage-3-reward-1
-                type: game-object
-                name: mythic-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-pet-awakening-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1344, 576]
-              texture:
-                type: texture
-                path: simulator:textures/menu/menu_pet.png
-
-          - id: location-6-pet-awakening-stage-4
-            displayName: Наследие древних 4/6
-            description: Пробуждения питомцев — §e10§r
-            requirements:
-              - id: quest-location-6-pet-awakening-stage-4-requirement-1
-                type: awake-object
-                objectType: pet
-                count: 10
-            rewards:
-              - id: quest-location-6-pet-awakening-stage-4-reward-1
-                type: game-object
-                name: mythic-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-pet-awakening-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2112, 576]
-              texture:
-                type: texture
-                path: simulator:textures/menu/menu_pet.png
-
-          - id: location-6-pet-awakening-stage-5
-            displayName: Наследие древних 5/6
-            description: Пробуждения питомцев — §e25§r
-            requirements:
-              - id: quest-location-6-pet-awakening-stage-5-requirement-1
-                type: awake-object
-                objectType: pet
-                count: 25
-            rewards:
-              - id: quest-location-6-pet-awakening-stage-5-reward-1
-                type: game-object
-                name: mythic-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-pet-awakening-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2880, 576]
-              texture:
-                type: texture
-                path: simulator:textures/menu/menu_pet.png
-
-          - id: location-6-pet-awakening-stage-6
-            displayName: Наследие древних 6/6
-            description: Пробуждения питомцев — §e50§r
-            requirements:
-              - id: quest-location-6-pet-awakening-stage-6-requirement-1
-                type: awake-object
-                objectType: pet
-                count: 50
-            rewards:
-              - id: quest-location-6-pet-awakening-stage-6-reward-1
-                type: game-object
-                name: mythic-egg-6
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-            parents:
-              - location-6-pet-awakening-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3648, 576]
-              texture:
-                type: texture
-                path: simulator:textures/menu/menu_pet.png
-
           - id: location-6-event-participation
-            displayName: Марсианский поход 1/6
+            displayName: Марсианский поход 1/2
             description: Участия в глобальных ивентах — §e1§r
             requirements:
               - id: quest-location-6-event-participation-requirement-1
@@ -1527,7 +535,7 @@ simulator:
                 path: simulator:textures/stat/event-chance.png
 
           - id: location-6-event-participation-stage-2
-            displayName: Марсианский поход 2/6
+            displayName: Марсианский поход 2/2
             description: Участия в глобальных ивентах — §e3§r
             requirements:
               - id: quest-location-6-event-participation-stage-2-requirement-1
@@ -1546,102 +554,6 @@ simulator:
             nodeSettings:
               <<: *nodeSettings
               pos: [960, 576]
-              texture:
-                type: texture
-                path: simulator:textures/stat/event-chance.png
-
-          - id: location-6-event-participation-stage-3
-            displayName: Марсианский поход 3/6
-            description: Участия в глобальных ивентах — §e5§r
-            requirements:
-              - id: quest-location-6-event-participation-stage-3-requirement-1
-                type: join-event
-                times: 5
-            rewards:
-              - id: quest-location-6-event-participation-stage-3-reward-1
-                type: game-object
-                name: rezonit
-                quantity: 32
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
-            parents:
-              - location-6-event-participation-stage-2
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [1728, 576]
-              texture:
-                type: texture
-                path: simulator:textures/stat/event-chance.png
-
-          - id: location-6-event-participation-stage-4
-            displayName: Марсианский поход 4/6
-            description: Участия в глобальных ивентах — §e10§r
-            requirements:
-              - id: quest-location-6-event-participation-stage-4-requirement-1
-                type: join-event
-                times: 10
-            rewards:
-              - id: quest-location-6-event-participation-stage-4-reward-1
-                type: game-object
-                name: rezonit
-                quantity: 32
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
-            parents:
-              - location-6-event-participation-stage-3
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [2496, 576]
-              texture:
-                type: texture
-                path: simulator:textures/stat/event-chance.png
-
-          - id: location-6-event-participation-stage-5
-            displayName: Марсианский поход 5/6
-            description: Участия в глобальных ивентах — §e25§r
-            requirements:
-              - id: quest-location-6-event-participation-stage-5-requirement-1
-                type: join-event
-                times: 25
-            rewards:
-              - id: quest-location-6-event-participation-stage-5-reward-1
-                type: game-object
-                name: rezonit
-                quantity: 32
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
-            parents:
-              - location-6-event-participation-stage-4
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [3264, 576]
-              texture:
-                type: texture
-                path: simulator:textures/stat/event-chance.png
-
-          - id: location-6-event-participation-stage-6
-            displayName: Марсианский поход 6/6
-            description: Участия в глобальных ивентах — §e50§r
-            requirements:
-              - id: quest-location-6-event-participation-stage-6-requirement-1
-                type: join-event
-                times: 50
-            rewards:
-              - id: quest-location-6-event-participation-stage-6-reward-1
-                type: game-object
-                name: rezonit
-                quantity: 32
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
-            parents:
-              - location-6-event-participation-stage-5
-            nodeSettings:
-              <<: *nodeSettings
-              pos: [4032, 576]
               texture:
                 type: texture
                 path: simulator:textures/stat/event-chance.png
