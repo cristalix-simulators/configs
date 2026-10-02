@@ -143,6 +143,8 @@ simulator:
         '1': 199
       offline-processing:
         '1': 499
+      recycler-speed-x2:
+        '1': 499
     displays:
       gift-storage-donate-slots:
         type: texture
@@ -316,6 +318,9 @@ simulator:
       offline-processing:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/offline-processing.png
+      recycler-speed-x2:
+        type: texture
+        path: simulator:textures/resource/money.png
     products:
     - id: pet-slot-1
       display: ${simulator.donate.displays.pet-slot-1}
@@ -323,12 +328,14 @@ simulator:
         '1': ${simulator.donate.prices.pet-slot-1.1}
       category: GAME_ITEM
       humanDescription: Первый дополнительный активный слот питомца
+      limit: 1
     - id: pet-slot-2
       display: ${simulator.donate.displays.pet-slot-2}
       price:
         '1': ${simulator.donate.prices.pet-slot-2.1}
       category: GAME_ITEM
       humanDescription: Второй дополнительный активный слот питомца
+      limit: 1
     - id: gift-storage-donate-slots
       display: ${simulator.donate.displays.gift-storage-donate-slots}
       price:
