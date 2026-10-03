@@ -1,0 +1,46 @@
+simulator:
+  battlePass:
+    menu:
+      startTime: '2026-10-01 00:00:00 Europe/Moscow'
+      endTime: '2027-02-01 00:00:00 Europe/Moscow'
+
+      settings:
+        levelBroadcastButtonEnabled: false
+        claimAllRewardsButtonEnabled: false
+        shouldGroupRewardsByQuality: false
+        pinnedPreviewLevel: 1
+        battlePassResetButtonEnabled: false
+        battlePassResetLevel: 3
+        shouldAdaptQuestContainerHeightToY: true
+        questRefreshButtonEnabled: false
+
+      economy:
+        discountPercent: 0
+        stackableDiscount: false
+
+        purchase:
+          basePrice: ${simulator.donate.prices.premium-battle-pass.1}
+
+        gift:
+          basePrice: ${simulator.donate.prices.gift-battle-pass.1}
+
+        special:
+          basePrice: ${simulator.donate.prices.special-battle-pass.1}
+
+        levelSkips:
+          - level: 1
+            price:
+              basePrice: ${simulator.donate.prices.battle-pass-skip-level.1}
+              discountPercent: 0
+              stackable: false
+
+      purchaseModalSettings:
+        description: Тестовый новогодний батлпасс на 3 уровня
+
+        regularOffer:
+          title: Премиум
+          benefits: Доступ ко всем премиум наградам
+
+        specialOffer:
+          title: Премиум + 1 уровень
+          benefits: Премиум награды и один дополнительный уровень

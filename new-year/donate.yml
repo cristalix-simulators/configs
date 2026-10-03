@@ -145,6 +145,14 @@ simulator:
         '1': 499
       recycler-speed-x2:
         '1': 499
+      premium-battle-pass:
+        '1': 1
+      gift-battle-pass:
+        '1': 1
+      special-battle-pass:
+        '1': 2
+      battle-pass-skip-level:
+        '1': 1
     displays:
       gift-storage-donate-slots:
         type: texture
@@ -686,3 +694,38 @@ simulator:
       category: GAME_ITEM
       humanDescription: Удвоенная скорость переработки дерева и цветов
       limit: 1
+    - id: premium-battle-pass
+      display:
+        type: texture
+        path: simulator:textures/resource/money.png
+      price:
+        '1': ${simulator.donate.prices.premium-battle-pass.1}
+      category: GAME_ITEM
+      humanDescription: Тестовый премиум батлпасс
+
+    - id: special-battle-pass
+      display:
+        type: texture
+        path: simulator:textures/resource/money.png
+      price:
+        '1': ${simulator.donate.prices.special-battle-pass.1}
+      category: GAME_ITEM
+      humanDescription: Тестовый премиум батлпасс с дополнительным уровнем
+
+    - id: gift-battle-pass
+      display:
+        type: texture
+        path: simulator:textures/resource/money.png
+      price:
+        '1': ${simulator.donate.prices.gift-battle-pass.1}
+      category: GAME_ITEM
+      humanDescription: Тестовый батлпасс в подарок
+
+    - id: battle-pass-skip-level
+      display:
+        type: texture
+        path: simulator:textures/resource/money.png
+      price:
+        '1': ${simulator.donate.prices.battle-pass-skip-level.1}
+      category: GAME_ITEM
+      humanDescription: Пропуск одного уровня тестового батлпасса
