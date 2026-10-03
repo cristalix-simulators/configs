@@ -116,12 +116,10 @@ simulator:
             quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
-        premiumRewardType: DIRECT
-        premiumRewards:
+        rewards:
           - reward:
               type: game-object
-              id: bp-premium-04-01
+              id: bp-free-04-01
               name: local-profit-booster
               quantity: 1
             icon:
@@ -129,6 +127,21 @@ simulator:
               texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
               scale: 1.0
             quality: *epic-quality
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-04-01
+              name: legendary-evolite
+              quantity: 1
+            icon:
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: legendary-evolite
+              scale: 1.0
+            quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -253,13 +266,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-09-01
-              name: local-luck-booster
+              name: legendary-evolite
               quantity: 1
             icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: legendary-evolite
               scale: 1.0
-            quality: *epic-quality
+            quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -399,7 +415,17 @@ simulator:
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-15-01
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -414,7 +440,17 @@ simulator:
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-16-01
+              name: local-luck-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -501,13 +537,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-19-01
-              name: local-mineral-booster
+              name: legendary-evolite
               quantity: 1
             icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: legendary-evolite
               scale: 1.0
-            quality: *epic-quality
+            quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -638,13 +677,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-24-01
-              name: local-ore-respawn-booster
+              name: legendary-evolite
               quantity: 1
             icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: legendary-evolite
               scale: 1.0
-            quality: *epic-quality
+            quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -672,7 +714,17 @@ simulator:
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-26-01
+              name: local-mineral-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -768,7 +820,17 @@ simulator:
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-30-02
+              name: local-luck-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -886,13 +948,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-34-01
-              name: local-profit-booster
+              name: legendary-evolite
               quantity: 1
             icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: legendary-evolite
               scale: 1.0
-            quality: *epic-quality
+            quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -920,7 +985,17 @@ simulator:
             quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-36-01
+              name: local-ore-respawn-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1007,13 +1082,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-39-01
-              name: local-luck-booster
+              name: legendary-evolite
               quantity: 1
             icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: legendary-evolite
               scale: 1.0
-            quality: *epic-quality
+            quality: *legendary-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1141,16 +1219,29 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-44-01
-              name: local-mineral-booster
+              name: legendary-evolite
+              quantity: 1
+            icon:
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: legendary-evolite
+              scale: 1.0
+            quality: *legendary-quality
+      - requiredXp: 1500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-45-02
+              name: local-ore-respawn-booster
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
               scale: 1.0
             quality: *epic-quality
-      - requiredXp: 1500
-        rewardType: DIRECT
-        rewards: []
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1399,13 +1490,16 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-54-01
-              name: local-ore-respawn-booster
+              name: mythic-evolite
               quantity: 1
             icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: mythic-evolite
               scale: 1.0
-            quality: *epic-quality
+            quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1517,19 +1611,32 @@ simulator:
             quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-59-01
+              name: local-mineral-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-59-01
-              name: local-profit-booster
+              name: mythic-evolite
               quantity: 1
             icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: mythic-evolite
               scale: 1.0
-            quality: *epic-quality
+            quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1772,22 +1879,45 @@ simulator:
             quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-69-01
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-69-01
-              name: local-luck-booster
+              name: mythic-evolite
+              quantity: 1
+            icon:
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: mythic-evolite
+              scale: 1.0
+            quality: *mythic-quality
+      - requiredXp: 1500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-70-01
+              name: local-mineral-booster
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
               scale: 1.0
             quality: *epic-quality
-      - requiredXp: 1500
-        rewardType: DIRECT
-        rewards: []
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1886,19 +2016,32 @@ simulator:
             quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
-        rewards: []
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-74-01
+              name: local-ore-respawn-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-74-01
-              name: local-mineral-booster
+              name: mythic-evolite
               quantity: 1
             icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              type: item
+              itemStack:
+                material: CLAY_BALL
+                nbt:
+                  aliensimulator: mythic-evolite
               scale: 1.0
-            quality: *epic-quality
+            quality: *mythic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
