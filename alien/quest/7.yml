@@ -111,6 +111,13 @@ simulator:
                   texturePath: texture1
                   baseSize: 11
                   pos: [0, 6.5, 0]
+              - id: quest-location-6-incubation-stage-2-reward-local-booster
+                type: game-object
+                name: local-luck-booster
+                quantity: 1
+                display:
+                  type: texture
+                  path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
             parents:
               - location-6-incubation
             nodeSettings:
@@ -213,6 +220,13 @@ simulator:
                 display:
                   type: texture
                   path: simulator:textures/resource/money.png
+              - id: quest-location-6-ore-stock-stage-2-reward-local-booster
+                type: game-object
+                name: local-mineral-booster
+                quantity: 1
+                display:
+                  type: texture
+                  path: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
             parents:
               - location-6-ore-stock
             nodeSettings:
@@ -261,6 +275,13 @@ simulator:
                 display:
                   type: texture
                   path: simulator:textures/resource/money.png
+              - id: quest-location-6-recycling-stage-2-reward-local-booster
+                type: game-object
+                name: local-profit-booster
+                quantity: 1
+                display:
+                  type: texture
+                  path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
             parents:
               - location-6-recycling
             nodeSettings:
@@ -288,6 +309,13 @@ simulator:
                   texturePath: texture2
                   baseSize: 11
                   pos: [0, 6.5, 0]
+              - id: quest-location-6-evolution-reward-evolution-item
+                type: game-object
+                name: evolution-selector
+                quantity: 1
+                display:
+                  type: texture
+                  path: ${simulator.donate.displays.evolution-selector.path}
             parents:
               - location-6-incubation
               - location-6-recycling
@@ -316,6 +344,13 @@ simulator:
                   texturePath: texture2
                   baseSize: 11
                   pos: [0, 6.5, 0]
+              - id: quest-location-6-evolution-stage-2-reward-evolution-item
+                type: game-object
+                name: evolution-cleanser
+                quantity: 1
+                display:
+                  type: texture
+                  path: ${simulator.donate.displays.evolution-cleanser.path}
             parents:
               - location-6-evolution
             nodeSettings:
@@ -399,11 +434,11 @@ simulator:
                   pos: [0, 6.5, 0]
               - id: quest-location-6-martian-legion-reward-2
                 type: game-object
-                name: legendary-evolite
-                quantity: 5
+                name: evolution-selector
+                quantity: 1
                 display:
                   type: texture
-                  path: simulator:textures/menu/evolite_legendary.png
+                  path: ${simulator.donate.displays.evolution-selector.path}
             parents:
               - location-6-egg-supply
               - location-6-pet-case
@@ -440,11 +475,11 @@ simulator:
                   pos: [0, 6.5, 0]
               - id: quest-location-6-martian-legion-stage-2-reward-2
                 type: game-object
-                name: legendary-evolite
-                quantity: 5
+                name: evolution-cleanser
+                quantity: 1
                 display:
                   type: texture
-                  path: simulator:textures/menu/evolite_legendary.png
+                  path: ${simulator.donate.displays.evolution-cleanser.path}
             parents:
               - location-6-martian-legion
             nodeSettings:
@@ -549,6 +584,13 @@ simulator:
                 display:
                   type: texture
                   path: simulator:textures/resource/rezonit.png
+              - id: quest-location-6-event-participation-stage-2-reward-local-booster
+                type: game-object
+                name: local-ore-respawn-booster
+                quantity: 1
+                display:
+                  type: texture
+                  path: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
             parents:
               - location-6-event-participation
             nodeSettings:

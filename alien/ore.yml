@@ -227,9 +227,10 @@ simulator:
         itemDisplay:
           type: bukkit-item
           itemStack:
+            displayName: §7Доисторическая кирка
             material: IRON_PICKAXE
             nbt:
-#              sim_pickaxe: pickaxe TODO: set texture
+              sim_pickaxe: bad_pickaxe
               NoEquipped: '1'
               CanDestroy:
                 - minecraft:green_crystal_block
@@ -245,6 +246,7 @@ simulator:
         itemDisplay:
           type: bukkit-item
           itemStack:
+            displayName: §bКосмическая кирка
             material: IRON_PICKAXE
             nbt:
               sim_pickaxe: pickaxe
@@ -262,6 +264,7 @@ simulator:
         itemDisplay:
           type: bukkit-item
           itemStack:
+            displayName: §eКвантовая кирка
             material: DIAMOND_PICKAXE
             nbt:
               sim_pickaxe: donate_pickaxe

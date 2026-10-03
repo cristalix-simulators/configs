@@ -3,29 +3,25 @@ simulator:
     galacticBoss:
       hydra:
         displayName: Галактическая гидра
-        entityType: MAGMA_CUBE
         hitboxSize: 5
         maxHealth: 2500
         modelDisplay:
-          path: bedrock/alien/hydra/hydra.model
-          texturePath: texture1
-          scale: 3.0
-          baseSize: 6.0
+          path: bedrock/boss/void_hydra.model
         spawnAnimation: spawn
         spawnDuration: PT14S
         invulnerableDuration: PT8S
         leftHeadOffset:
-          - 0
-          - 0
-          - 0
+          - -5
+          - 5
+          - -5
         midHeadOffset:
           - 0
-          - 0
+          - 5
           - 0
         rightHeadOffset:
-          - 0
-          - 0
-          - 0
+          - 5
+          - 5
+          - 5
         attackPauseMinTicks: 80
         attackPauseMaxTicks: 100
         phase2Threshold: 0.75
