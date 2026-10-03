@@ -1,11 +1,15 @@
 simulator:
   aura:
     auras:
-      - name: starter-aura
-        displayName: Новогоднее сияние
-        description: Помогает зарабатывать и добывать ресурсы
+      # Aura gallery 003
+      - name: frost-rosette
+        displayName: Морозный узор
+        description: Ледяные ветви раскрываются волной от центра к краям
         textureDisplay:
-          name: DISAPPEARING_TRUTH
+          path: ${simulator.storage}/new-year/aura/animated/frost-rosette.png
+          frames: 64
+          fps: 16
+          hash: 7ffa7fb2117c3cde5f5b736166257fd7c6c07c9b
         rarity: COMMON
         stats: &new-year-aura-stats
           count:
@@ -35,18 +39,6 @@ simulator:
               value:
                 min: 0.02
                 max: 0.05
-
-      # Aura gallery 003
-      - name: frost-rosette
-        displayName: Морозный узор
-        description: Ледяные ветви раскрываются волной от центра к краям
-        textureDisplay:
-          path: ${simulator.storage}/new-year/aura/animated/frost-rosette.png
-          frames: 64
-          fps: 16
-          hash: 7ffa7fb2117c3cde5f5b736166257fd7c6c07c9b
-        rarity: COMMON
-        stats: *new-year-aura-stats
 
       # Aura gallery 004
       - name: polar-star
