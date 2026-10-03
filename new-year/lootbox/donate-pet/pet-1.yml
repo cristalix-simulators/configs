@@ -18,8 +18,22 @@ simulator:
           '3': 297
           '5': 495
         rewards:
-          - gameObjectId: starter-pet
-            probability: 1
+          - gameObjectId: sergeant-santa
+            probability: 0.2
+          - gameObjectId: festive-fox
+            probability: 0.2
+          - gameObjectId: little-grinch
+            probability: 0.2
+          - gameObjectId: living-gift
+            probability: 0.125
+          - gameObjectId: snow-golem
+            probability: 0.125
+          - gameObjectId: ice-spirit
+            probability: 0.075
+          - gameObjectId: snowman-in-hat
+            probability: 0.05
+          - gameObjectId: winter-snowman
+            probability: 0.025
         settings:
           title: ${simulator.lootBox.donatePet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}
