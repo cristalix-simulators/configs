@@ -7,8 +7,8 @@ simulator:
         description: Увеличивает заработок за доставку подарков
         textureDisplay:
           path: simulator:textures/stat/income-bonus.png
-        defaultValue: 0
-        minValue: 0
+        defaultValue: 1
+        minValue: 1
 
       - type: percent
         name: snowflake-bonus
@@ -16,8 +16,8 @@ simulator:
         description: Увеличивает количество снежинок за добычу
         textureDisplay:
           path: simulator:textures/stat/snowflake-bonus.png
-        defaultValue: 0
-        minValue: 0
+        defaultValue: 1
+        minValue: 1
 
       - type: percent
         name: harvest-speed
@@ -25,8 +25,8 @@ simulator:
         description: Ускоряет сбор цветов и удары по деревьям
         textureDisplay:
           path: simulator:textures/stat/harvest-speed.png
-        defaultValue: 0
-        minValue: 0
+        defaultValue: 1
+        minValue: 1
 
       - type: percent
         name: speed
@@ -44,7 +44,7 @@ simulator:
         description: Увеличивает количество добываемой древесины и цветов
         textureDisplay:
           path: ${simulator.donate.displays.local-production-booster.path}
-        defaultValue: 0
-        minValue: 0
+        defaultValue: 1
+        minValue: 1
 
     defaultStats: []
