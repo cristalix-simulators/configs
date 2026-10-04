@@ -63,18 +63,32 @@ simulator:
         '1': 299
       local-profit-booster:
         '1': 129
+        '5': 645
+        '10': 1290
       local-production-booster:
         '1': 129
+        '5': 645
+        '10': 1290
       local-ore-respawn-booster:
         '1': 129
+        '5': 645
+        '10': 1290
       local-luck-booster:
         '1': 129
+        '5': 645
+        '10': 1290
       local-snowflake-booster:
         '1': 129
+        '5': 645
+        '10': 1290
       local-booster-pack:
         '1': 399
+        '5': 1899
+        '10': 3499
       global-booster-pack:
         '1': 699
+        '5': 3299
+        '10': 6399
       best-pet-sorter:
         '1': 349
       offline-elf-income:
@@ -446,49 +460,70 @@ simulator:
       display: ${simulator.donate.displays.local-profit-booster}
       price:
         '1': ${simulator.donate.prices.local-profit-booster.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.local-profit-booster.5}
+        '10': ${simulator.donate.prices.local-profit-booster.10}
+      category: BOOSTER
       humanDescription: Локальный бустер дохода
+      limit: -1
     - id: local-production-booster
       display: ${simulator.donate.displays.local-production-booster}
       price:
         '1': ${simulator.donate.prices.local-production-booster.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.local-production-booster.5}
+        '10': ${simulator.donate.prices.local-production-booster.10}
+      category: BOOSTER
       humanDescription: Локальный бустер добычи
+      limit: -1
     - id: local-ore-respawn-booster
       display: ${simulator.donate.displays.local-ore-respawn-booster}
       price:
         '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
+        '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
+      category: BOOSTER
       humanDescription: Локальный бустер скорости добычи
+      limit: -1
     - id: local-luck-booster
       display: ${simulator.donate.displays.local-luck-booster}
       price:
         '1': ${simulator.donate.prices.local-luck-booster.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.local-luck-booster.5}
+        '10': ${simulator.donate.prices.local-luck-booster.10}
+      category: BOOSTER
       humanDescription: Локальный бустер подарков
+      limit: -1
     - id: local-snowflake-booster
       display: ${simulator.donate.displays.local-snowflake-booster}
       price:
         '1': ${simulator.donate.prices.local-snowflake-booster.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.local-snowflake-booster.5}
+        '10': ${simulator.donate.prices.local-snowflake-booster.10}
+      category: BOOSTER
       humanDescription: Локальный бустер снежинок
+      limit: -1
     - id: local-booster-pack
       display: ${simulator.donate.displays.local-booster-pack}
       price:
         '1': ${simulator.donate.prices.local-booster-pack.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.local-booster-pack.5}
+        '10': ${simulator.donate.prices.local-booster-pack.10}
+      category: BOOSTER
       humanDescription: Набор локальных бустеров
+      limit: -1
     - id: global-booster-pack
       display: ${simulator.donate.displays.global-booster-pack}
       price:
         '1': ${simulator.donate.prices.global-booster-pack.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.global-booster-pack.5}
+        '10': ${simulator.donate.prices.global-booster-pack.10}
+      category: BOOSTER
       humanDescription: Набор глобальных бустеров
+      limit: -1
     - id: best-pet-sorter
       display: ${simulator.donate.displays.best-pet-sorter}
       price:
         '1': ${simulator.donate.prices.best-pet-sorter.1}
-      category: GAME_ITEM
+      category: BOOSTER
       humanDescription: Автоматический выбор лучших питомцев
     - id: offline-elf-income
       display: ${simulator.donate.displays.offline-elf-income}
