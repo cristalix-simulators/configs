@@ -17,6 +17,22 @@ wada:
             size: 35
           - name: Монеты
             size: 35
+      - key: lb-gift1
+        location: lb-gift1
+        title: Топ по подаркам
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Подарки
+            size: 35
+      - key: lb-rebirth1
+        location: lb-rebirth1
+        title: Топ по перерождениям
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Перерождения
+            size: 35
 
 simulator:
   leaderboard:
@@ -32,4 +48,16 @@ simulator:
         entriesLimit: 100
         updateInterval: PT1M
         boardKey: lb-money2
+        showSelfContent: true
+      - statisticPeriod: ALL
+        criterion: gift
+        entriesLimit: 100
+        updateInterval: PT1M
+        boardKey: lb-gift1
+        showSelfContent: true
+      - statisticPeriod: ALL
+        criterion: rebirth
+        entriesLimit: 100
+        updateInterval: PT1M
+        boardKey: lb-rebirth1
         showSelfContent: true
