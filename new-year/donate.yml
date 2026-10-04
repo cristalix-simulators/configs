@@ -73,10 +73,6 @@ simulator:
         '1': 129
         '5': 645
         '10': 1290
-      local-luck-booster:
-        '1': 129
-        '5': 645
-        '10': 1290
       local-snowflake-booster:
         '1': 129
         '5': 645
@@ -116,10 +112,6 @@ simulator:
         '5': 995
         '10': 1990
       global-ore-respawn-booster:
-        '1': 199
-        '5': 995
-        '10': 1990
-      global-luck-booster:
         '1': 199
         '5': 995
         '10': 1990
@@ -234,9 +226,6 @@ simulator:
       local-ore-respawn-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png?t=1
-      local-luck-booster:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/luck-booster.png?t=1
       local-snowflake-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/snowflake-booster.png?t=1
@@ -282,9 +271,6 @@ simulator:
       global-ore-respawn-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png?t=1
-      global-luck-booster:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/luck-booster.png?t=1
       global-snowflake-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/snowflake-booster.png?t=1
@@ -493,15 +479,6 @@ simulator:
       category: BOOSTER
       humanDescription: Локальный бустер скорости добычи
       limit: -1
-    - id: local-luck-booster
-      display: ${simulator.donate.displays.local-luck-booster}
-      price:
-        '1': ${simulator.donate.prices.local-luck-booster.1}
-        '5': ${simulator.donate.prices.local-luck-booster.5}
-        '10': ${simulator.donate.prices.local-luck-booster.10}
-      category: BOOSTER
-      humanDescription: Локальный бустер подарков
-      limit: -1
     - id: local-snowflake-booster
       display: ${simulator.donate.displays.local-snowflake-booster}
       price:
@@ -593,32 +570,38 @@ simulator:
       display: ${simulator.donate.displays.global-profit-booster}
       price:
         '1': ${simulator.donate.prices.global-profit-booster.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.global-profit-booster.5}
+        '10': ${simulator.donate.prices.global-profit-booster.10}
+      category: BOOSTER
       humanDescription: Глобальный бустер дохода
+      limit: -1
     - id: global-production-booster
       display: ${simulator.donate.displays.global-production-booster}
       price:
         '1': ${simulator.donate.prices.global-production-booster.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.global-production-booster.5}
+        '10': ${simulator.donate.prices.global-production-booster.10}
+      category: BOOSTER
       humanDescription: Глобальный бустер добычи
+      limit: -1
     - id: global-ore-respawn-booster
       display: ${simulator.donate.displays.global-ore-respawn-booster}
       price:
         '1': ${simulator.donate.prices.global-ore-respawn-booster.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.global-ore-respawn-booster.5}
+        '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
+      category: BOOSTER
       humanDescription: Глобальный бустер скорости добычи
-    - id: global-luck-booster
-      display: ${simulator.donate.displays.global-luck-booster}
-      price:
-        '1': ${simulator.donate.prices.global-luck-booster.1}
-      category: GAME_ITEM
-      humanDescription: Глобальный бустер подарков
+      limit: -1
     - id: global-snowflake-booster
       display: ${simulator.donate.displays.global-snowflake-booster}
       price:
         '1': ${simulator.donate.prices.global-snowflake-booster.1}
-      category: GAME_ITEM
+        '5': ${simulator.donate.prices.global-snowflake-booster.5}
+        '10': ${simulator.donate.prices.global-snowflake-booster.10}
+      category: BOOSTER
       humanDescription: Глобальный бустер снежинок
+      limit: -1
     - id: legendary-tool-pack
       display: ${simulator.donate.displays.legendary-tool-pack}
       price:

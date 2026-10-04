@@ -233,6 +233,7 @@ wada:
         - name: Бустеры
           items:
           - key: local-profit-booster
+            limit: -1
             name: Локальный бустер дохода
             description: '§b• §fУвеличивает количество получаемых денег
 
@@ -252,12 +253,15 @@ wada:
               type: dropDown
               amounts:
               - 1
+              - 5
+              - 10
             rarityColor: &id007
             - 72
             - 156
             - 194
             - 255
           - key: local-production-booster
+            limit: -1
             name: Локальный бустер добычи
             description: '§b• §fУвеличивает количество добываемых ресурсов
 
@@ -276,6 +280,7 @@ wada:
             amount: *id006
             rarityColor: *id007
           - key: local-ore-respawn-booster
+            limit: -1
             name: Локальный бустер скорости добычи
             description: '§b• §fУвеличивает скорость добычи ресурсов
 
@@ -293,25 +298,8 @@ wada:
                   '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
             amount: *id006
             rarityColor: *id007
-          - key: local-luck-booster
-            name: Локальный бустер подарков
-            description: '§b• §fУвеличивает количество получаемых подарков
-
-
-              §b• §fДействует только на владельца'
-            tags:
-            - ${simulator.donate.tags.booster}
-            display: ${simulator.donate.displays.local-luck-booster}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.local-luck-booster.1}
-                  '5': ${simulator.donate.prices.local-luck-booster.5}
-                  '10': ${simulator.donate.prices.local-luck-booster.10}
-            amount: *id006
-            rarityColor: *id007
           - key: local-snowflake-booster
+            limit: -1
             name: Локальный бустер снежинок
             description: '§b• §fУвеличивает количество получаемых снежинок
 
@@ -330,6 +318,7 @@ wada:
             amount: *id006
             rarityColor: *id007
           - key: global-profit-booster
+            limit: -1
             name: Глобальный бустер дохода
             description: §b• §fУвеличивает получаемый доход для всех игроков
             tags:
@@ -346,12 +335,15 @@ wada:
               type: dropDown
               amounts:
               - 1
+              - 5
+              - 10
             rarityColor: &id009
             - 72
             - 156
             - 194
             - 255
           - key: global-production-booster
+            limit: -1
             name: Глобальный бустер добычи
             description: §b• §fУвеличивает количество добываемых ресурсов для всех игроков
             tags:
@@ -367,6 +359,7 @@ wada:
             amount: *id008
             rarityColor: *id009
           - key: global-ore-respawn-booster
+            limit: -1
             name: Глобальный бустер скорости добычи
             description: §b• §fУвеличивает скорость добычи ресурсов для всех игроков
             tags:
@@ -381,22 +374,8 @@ wada:
                   '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
             amount: *id008
             rarityColor: *id009
-          - key: global-luck-booster
-            name: Глобальный бустер подарков
-            description: §b• §fУвеличивает количество получаемых подарков для всех игроков
-            tags:
-            - ${simulator.donate.tags.booster}
-            display: ${simulator.donate.displays.global-luck-booster}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.global-luck-booster.1}
-                  '5': ${simulator.donate.prices.global-luck-booster.5}
-                  '10': ${simulator.donate.prices.global-luck-booster.10}
-            amount: *id008
-            rarityColor: *id009
           - key: global-snowflake-booster
+            limit: -1
             name: Глобальный бустер снежинок
             description: §b• §fУвеличивает количество получаемых снежинок для всех игроков
             tags:
@@ -412,11 +391,12 @@ wada:
             amount: *id008
             rarityColor: *id009
           - key: local-booster-pack
+            limit: -1
             name: Набор локальных бустеров
-            description: '§fВключает пять зимних бустеров:
+            description: '§fВключает четыре зимних бустера:
 
 
-              §b• §fДоход, добыча, скорость, подарки и снежинки'
+              §b• §fДоход, добыча, скорость и снежинки'
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.local-booster-pack}
@@ -430,11 +410,12 @@ wada:
             amount: *id006
             rarityColor: *id007
           - key: global-booster-pack
+            limit: -1
             name: Набор глобальных бустеров
             description: '§fКомплект глобальных зимних усилений:
 
 
-              §b• §fДоход, добыча, скорость, подарки и снежинки'
+              §b• §fДоход, добыча, скорость и снежинки'
             tags:
             - ${simulator.donate.tags.exclusive}
             rarityColor:
