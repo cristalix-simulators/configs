@@ -2,44 +2,6 @@ simulator:
   pet:
     maxActivePets: 4
     pets:
-      - name: starter-pet
-        displayName: Новогодний питомец
-        description: Помогает зарабатывать и добывать ресурсы
-        modelDisplay:
-          path: bedrock/pets/pet.model
-          texturePath: texture
-          baseSize: 20
-          pos: [0, 8, 0]
-        rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 4
-          stats:
-            - type: percent
-              name: income-bonus
-              value:
-                min: 0.05
-                max: 0.10
-
-            - type: percent
-              name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.10
-
-            - type: percent
-              name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.10
-
-            - type: percent
-              name: speed
-              value:
-                min: 0.02
-                max: 0.05
-
       - name: festive-duck
         displayName: Праздничный утёнок
         description: Обычный питомец первой локации
