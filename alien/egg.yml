@@ -23,6 +23,11 @@ simulator:
           max: 100
         evolutions: &egg-evolutions
           - fragile
+          - greed
+          - common-extraction
+          - fortune
+          - impulse
+          - recovery
       - name: rare-egg-0
         displayName: Редкое яйцо I
         description: >-
@@ -39,6 +44,11 @@ simulator:
         skipGrowPrice: *egg-skipGrowPrice-10-100
         evolutions: &egg-evolutions-2
           - extraction
+          - accumulation
+          - lucky-orbit
+          - momentum
+          - enrichment
+          - reactivation
       - name: epic-egg-0
         displayName: Эпическое яйцо I
         description: >-
@@ -56,6 +66,10 @@ simulator:
         evolutions: &egg-evolutions-3
           - aurora
           - plasmoid
+          - monolith
+          - acceleration
+          - crystallization
+          - resurgence
       - name: legendary-egg-0
         displayName: Легендарное яйцо I
         description: >-
@@ -70,8 +84,13 @@ simulator:
         growDuration: pt5s
         alienId: legendary-alien-0
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
+        evolutions: &egg-evolutions-4
           - eclipse
+          - singularity
+          - stellar-fortune
+          - warp
+          - prism
+          - pulsar
       - name: mythic-egg-0
         displayName: Мифическое яйцо I
         description: >-
@@ -86,8 +105,13 @@ simulator:
         growDuration: pt5s
         alienId: mythic-alien-0
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
+        evolutions: &egg-evolutions-5
           - genesis
+          - absolute-zero
+          - quasar
+          - recursion
+          - hyperspace
+          - transmutation
       - name: base-egg-1
         displayName: Обычное яйцо II
         description: >-
@@ -135,8 +159,7 @@ simulator:
         growDuration: pt5s
         alienId: legendary-alien-1
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - eclipse
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-1
         displayName: Мифическое яйцо II
         description: >-
@@ -147,8 +170,7 @@ simulator:
         growDuration: pt5s
         alienId: mythic-alien-1
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genesis
+        evolutions: *egg-evolutions-5
       - name: base-egg-2
         displayName: Обычное яйцо III
         description: >-
@@ -192,8 +214,7 @@ simulator:
         growDuration: pt5s
         alienId: legendary-alien-2
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - eclipse
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-2
         displayName: Мифическое яйцо III
         description: >-
@@ -204,8 +225,7 @@ simulator:
         growDuration: pt5s
         alienId: mythic-alien-2
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genesis
+        evolutions: *egg-evolutions-5
       - name: base-egg-3
         displayName: Обычное яйцо IV
         description: >-
@@ -249,8 +269,7 @@ simulator:
         growDuration: pt5s
         alienId: legendary-alien-3
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - eclipse
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-3
         displayName: Мифическое яйцо IV
         description: >-
@@ -261,8 +280,7 @@ simulator:
         growDuration: pt5s
         alienId: mythic-alien-3
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genesis
+        evolutions: *egg-evolutions-5
       - name: base-egg-4
         displayName: Обычное яйцо V
         description: >-
@@ -306,8 +324,7 @@ simulator:
         growDuration: pt5s
         alienId: legendary-alien-4
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - eclipse
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-4
         displayName: Мифическое яйцо V
         description: >-
@@ -318,8 +335,7 @@ simulator:
         growDuration: pt5s
         alienId: mythic-alien-4
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genesis
+        evolutions: *egg-evolutions-5
       - name: base-egg-5
         displayName: Обычное яйцо VI
         description: >-
@@ -363,8 +379,7 @@ simulator:
         growDuration: pt5s
         alienId: legendary-alien-5
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - eclipse
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-5
         displayName: Мифическое яйцо VI
         description: >-
@@ -375,8 +390,7 @@ simulator:
         growDuration: pt5s
         alienId: mythic-alien-5
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genesis
+        evolutions: *egg-evolutions-5
       - name: base-egg-6
         displayName: Обычное яйцо VII
         description: >-
@@ -420,8 +434,7 @@ simulator:
         growDuration: pt5s
         alienId: legendary-alien-6
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - eclipse
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-6
         displayName: Мифическое яйцо VII
         description: >-
@@ -432,8 +445,7 @@ simulator:
         growDuration: pt5s
         alienId: mythic-alien-6
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genesis
+        evolutions: *egg-evolutions-5
       - name: base-egg-7
         displayName: Обычное яйцо VIII
         description: >-
@@ -477,8 +489,7 @@ simulator:
         growDuration: pt5s
         alienId: legendary-alien-7
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - eclipse
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-7
         displayName: Мифическое яйцо VIII
         description: >-
@@ -489,8 +500,7 @@ simulator:
         growDuration: pt5s
         alienId: mythic-alien-7
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genesis
+        evolutions: *egg-evolutions-5
       - name: base-egg-8
         displayName: Обычное яйцо IX
         description: >-
@@ -534,8 +544,7 @@ simulator:
         growDuration: pt5s
         alienId: legendary-alien-8
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - eclipse
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-8
         displayName: Мифическое яйцо IX
         description: >-
@@ -546,5 +555,4 @@ simulator:
         growDuration: pt5s
         alienId: mythic-alien-8
         skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genesis
+        evolutions: *egg-evolutions-5

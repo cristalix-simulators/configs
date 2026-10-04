@@ -12,11 +12,11 @@ simulator:
           stats:
             - type: percent
               name: double-chance
-              value:
+              value: &evo-rare-stat-bonus
                 min: 0.03
                 max: 0.12
       - name: fragile
-        displayName: Хрупкий
+        displayName: Кристальный
         rarity: COMMON
         probability: 0.042
         stats:
@@ -26,9 +26,9 @@ simulator:
           stats:
             - type: percent
               name: mineral-amount
-              value:
-                min: -0.25
-                max: -0.08
+              value: &evo-common-stat-bonus
+                min: 0.01
+                max: 0.03
       - name: eclipse
         displayName: Затмение
         rarity: LEGENDARY
@@ -40,9 +40,9 @@ simulator:
           stats:
             - type: percent
               name: double-chance
-              value:
-                min: 0.08
-                max: 0.2
+              value: &evo-legendary-stat-bonus
+                min: 0.1
+                max: 0.25
       - name: genesis
         displayName: Генезис
         rarity: MYTHIC
@@ -54,8 +54,8 @@ simulator:
           stats:
             - type: percent
               name: luck
-              value:
-                min: 0.1
+              value: &evo-mythic-stat-bonus
+                min: 0.15
                 max: 0.3
       - name: aurora
         displayName: Аврора
@@ -68,7 +68,7 @@ simulator:
           stats:
             - type: percent
               name: luck
-              value:
+              value: &evo-epic-stat-bonus
                 min: 0.08
                 max: 0.22
       - name: plasmoid
@@ -90,3 +90,243 @@ simulator:
               value:
                 min: 0.08
                 max: 0.2
+      - name: greed
+        displayName: Жадность
+        rarity: COMMON
+        probability: 0.042
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: production-amount
+              value: *evo-common-stat-bonus
+      - name: common-extraction
+        displayName: Удвоение
+        rarity: COMMON
+        probability: 0.042
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: double-chance
+              value: *evo-common-stat-bonus
+      - name: fortune
+        displayName: Фортуна
+        rarity: COMMON
+        probability: 0.042
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: luck
+              value: *evo-common-stat-bonus
+      - name: impulse
+        displayName: Проворный
+        rarity: COMMON
+        probability: 0.042
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: speed
+              value: *evo-common-stat-bonus
+      - name: recovery
+        displayName: Восстановление
+        rarity: COMMON
+        probability: 0.042
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value: *evo-common-stat-bonus
+      - name: accumulation
+        displayName: Накопление
+        rarity: RARE
+        probability: 0.057
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: production-amount
+              value: *evo-rare-stat-bonus
+      - name: lucky-orbit
+        displayName: Удачливый
+        rarity: RARE
+        probability: 0.057
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: luck
+              value: *evo-rare-stat-bonus
+      - name: momentum
+        displayName: Импульс
+        rarity: RARE
+        probability: 0.057
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: speed
+              value: *evo-rare-stat-bonus
+      - name: enrichment
+        displayName: Обогащение
+        rarity: RARE
+        probability: 0.057
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: mineral-amount
+              value: *evo-rare-stat-bonus
+      - name: reactivation
+        displayName: Регенерация
+        rarity: RARE
+        probability: 0.057
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value: *evo-rare-stat-bonus
+      - name: monolith
+        displayName: Монолит
+        rarity: EPIC
+        probability: 0.03
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: production-amount
+              value: *evo-epic-stat-bonus
+      - name: acceleration
+        displayName: Ускорение
+        rarity: EPIC
+        probability: 0.03
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: speed
+              value: *evo-epic-stat-bonus
+      - name: crystallization
+        displayName: Кристаллизация
+        rarity: EPIC
+        probability: 0.03
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: mineral-amount
+              value: *evo-epic-stat-bonus
+      - name: resurgence
+        displayName: Возрождение
+        rarity: EPIC
+        probability: 0.03
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value: *evo-epic-stat-bonus
+      - name: singularity
+        displayName: Сингулярность
+        rarity: LEGENDARY
+        probability: 0.022
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: production-amount
+              value: *evo-legendary-stat-bonus
+      - name: stellar-fortune
+        displayName: Звёздная удача
+        rarity: LEGENDARY
+        probability: 0.022
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: luck
+              value: *evo-legendary-stat-bonus
+      - name: warp
+        displayName: Искривление
+        rarity: LEGENDARY
+        probability: 0.022
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: speed
+              value: *evo-legendary-stat-bonus
+      - name: prism
+        displayName: Призма
+        rarity: LEGENDARY
+        probability: 0.022
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: mineral-amount
+              value: *evo-legendary-stat-bonus
+      - name: pulsar
+        displayName: Пульсар
+        rarity: LEGENDARY
+        probability: 0.022
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value: *evo-legendary-stat-bonus
+      - name: absolute-zero
+        displayName: Абсолютный ноль
+        rarity: MYTHIC
+        probability: 0.018
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value: *evo-mythic-stat-bonus
+      - name: quasar
+        displayName: Квазар
+        rarity: MYTHIC
+        probability: 0.018
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: production-amount
+              value: *evo-mythic-stat-bonus
+      - name: recursion
+        displayName: Рекурсия
+        rarity: MYTHIC
+        probability: 0.018
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: double-chance
+              value: *evo-mythic-stat-bonus
+      - name: hyperspace
+        displayName: Гиперпространство
+        rarity: MYTHIC
+        probability: 0.018
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: speed
+              value: *evo-mythic-stat-bonus
+      - name: transmutation
+        displayName: Трансмутация
+        rarity: MYTHIC
+        probability: 0.018
+        stats:
+          count: *evo-count-1-1
+          stats:
+            - type: percent
+              name: mineral-amount
+              value: *evo-mythic-stat-bonus
