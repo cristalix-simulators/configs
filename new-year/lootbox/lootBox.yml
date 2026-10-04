@@ -1,5 +1,29 @@
 simulator:
   lootBox:
+    dropSounds:
+      common: &new-year-lootbox-drop-sound
+        url: minecraft:sounds/nye/opencase_common.ogg
+        volume: 1.0
+        pitch: 1.0
+        category: MASTER
+        attenuation: NONE
+        skipIfAlreadyPlaying: true
+      rare:
+        <<: *new-year-lootbox-drop-sound
+        url: minecraft:sounds/nye/opencase_rare.ogg
+      epic:
+        <<: *new-year-lootbox-drop-sound
+        url: minecraft:sounds/nye/opencase_epic.ogg
+      legendary:
+        <<: *new-year-lootbox-drop-sound
+        url: minecraft:sounds/nye/opencase_legendary.ogg
+      mythic:
+        <<: *new-year-lootbox-drop-sound
+        url: minecraft:sounds/nye/opencase_mythic.ogg
+      secret:
+        <<: *new-year-lootbox-drop-sound
+        url: minecraft:sounds/nye/opencase_secret.ogg
+
     settings:
       enableBan: false
       enableDropHide: false

@@ -20,20 +20,28 @@ simulator:
         rewards:
           - gameObjectId: sergeant-santa
             probability: 0.2
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: festive-fox
             probability: 0.2
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: little-grinch
             probability: 0.2
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: living-gift
             probability: 0.125
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: snow-golem
             probability: 0.125
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: ice-spirit
             probability: 0.075
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: snowman-in-hat
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: winter-snowman
             probability: 0.025
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.donatePet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}
