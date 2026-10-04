@@ -1,11 +1,15 @@
 profiles:
-#  dev:
-#    simulator:
-#      whitelist:
-#        whitelistedPlayers:
-#          - b05e4b16-2b9c-11ee-8a22-a620890c036c
-#          - f2953ad1-f197-11eb-acca-1cb72caa35fd
-#          - 0c121da0-38fb-11ee-9a84-a620890c036c
+  dev:
+    simulator:
+      whitelist:
+        whitelistedPlayers:
+          - b05e4b16-2b9c-11ee-8a22-a620890c036c
+          - f2953ad1-f197-11eb-acca-1cb72caa35fd
+          - 0c121da0-38fb-11ee-9a84-a620890c036c
+        whitelistedPermissions:
+          - core.role.m_dev
+          - core.role.game_designer
+          - core.role.designer
   test:
     simulator:
       whitelist:

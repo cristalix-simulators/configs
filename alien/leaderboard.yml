@@ -103,165 +103,82 @@ wada:
 simulator:
   leaderboard:
     leaderboards:
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: rebirth
+      - &lb-rebirth0
+        hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKey: lb-rebirth0
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: rebirth
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+        columns:
+          - provider: player
+          - provider: player_document
+            path: rebirthStore.rebirth
+            rank: true
+      - <<: *lb-rebirth0
         boardKey: lb-rebirth1
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: rebirth
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-rebirth0
         boardKey: lb-rebirth2
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: rebirth
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-rebirth0
         boardKey: lb-rebirth3
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: rebirth
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-rebirth0
         boardKey: lb-rebirth4
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: rebirth
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-rebirth0
         boardKey: lb-rebirth5
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: rebirth
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-rebirth0
         boardKey: lb-rebirth6
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: rebirth
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-rebirth0
         boardKey: lb-rebirth7
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: rebirth
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-rebirth0
         boardKey: lb-rebirth8
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: money
+      - &lb-money0
+        hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKey: lb-money0
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: money
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+        columns:
+          - provider: player
+          - provider: player_resource
+            resource: money
+            rank: true
+      - <<: *lb-money0
         boardKey: lb-money1
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: money
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-money0
         boardKey: lb-money2
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: money
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-money0
         boardKey: lb-money3
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: money
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-money0
         boardKey: lb-money4
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: money
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-money0
         boardKey: lb-money5
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: money
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-money0
         boardKey: lb-money6
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: money
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-money0
         boardKey: lb-money7
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: money
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-money0
         boardKey: lb-money8
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: income
+      - &lb-income0
+        hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKey: lb-income0
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: income
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+        columns:
+          - provider: player
+          - provider: player_statistics
+            criterion: income
+            period: ALL
+            rank: true
+      - <<: *lb-income0
         boardKey: lb-income1
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: income
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-income0
         boardKey: lb-income2
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: income
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-income0
         boardKey: lb-income3
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: income
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-income0
         boardKey: lb-income4
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: income
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-income0
         boardKey: lb-income5
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: income
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-income0
         boardKey: lb-income6
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: income
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-income0
         boardKey: lb-income7
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        statisticPeriod: ALL
-        criterion: income
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
+      - <<: *lb-income0
         boardKey: lb-income8
