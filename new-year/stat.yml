@@ -38,4 +38,13 @@ simulator:
         minValue: 0
         maxValue: 1
 
+      - type: percent
+        name: production-bonus
+        displayName: Бонус к добыче
+        description: Увеличивает количество добываемой древесины и цветов
+        textureDisplay:
+          path: ${simulator.donate.displays.local-production-booster.path}
+        defaultValue: 0
+        minValue: 0
+
     defaultStats: []
