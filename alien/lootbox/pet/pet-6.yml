@@ -19,28 +19,40 @@ simulator:
         rewards:
           - gameObjectId: spore-grub
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: hive-worker
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: burrow-grub
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: drone-cocoon
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: ember-mantis
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: nectar-mimic
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: hive-raptor
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: azure-beetle
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: royal-cell
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: chitin-oracle
             probability: 0.03
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: brood-sovereign
             probability: 0.02
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: amber-broodmother
             probability: 0.01
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}

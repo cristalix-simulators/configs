@@ -19,28 +19,40 @@ simulator:
         rewards:
           - gameObjectId: street-bot
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: cyan-drone
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: pixel-duck
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: orange-byte
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: neon-visor
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: split-circuit
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: red-glitch
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: shadow-pixel
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: neon-totem
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: scarlet-mask
             probability: 0.06
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: synth-skull
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: hollow-mask
             probability: 0.03
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}

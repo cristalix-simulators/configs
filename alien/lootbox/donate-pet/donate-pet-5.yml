@@ -19,28 +19,40 @@ simulator:
         rewards:
           - gameObjectId: maintenance-blob
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: bronze-bot
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: service-terminal
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: cargo-drone
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: monitor-drone
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: tv-unit
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: reactor-monitor
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: magenta-drone
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: security-automaton
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: armored-automaton
             probability: 0.06
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: golden-cyclops
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: berserker-chassis
             probability: 0.03
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}

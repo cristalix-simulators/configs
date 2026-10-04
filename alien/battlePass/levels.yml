@@ -108,13 +108,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-04-01
-              name: local-profit-booster
-              quantity: 1
+              name: rezonit
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -183,11 +183,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-07-02
-              name: local-luck-booster
-              quantity: 1
+              name: awakening-protection-catalyst
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -239,11 +239,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-09-01
-              name: local-luck-booster
+              name: local-profit-booster
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -307,13 +307,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-12-01
-              name: rezonit
+              name: local-mineral-booster
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -366,13 +366,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-14-02
-              name: local-ore-respawn-booster
+              name: evolution-cleanser
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-selection.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards: []
@@ -396,13 +396,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-16-01
-              name: rezonit
-              quantity: 1
+              name: evolution-selector
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-purifier.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -421,11 +421,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-17-01
-              name: awakening-protection-catalyst
+              name: local-luck-booster
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -477,13 +477,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-19-01
-              name: local-mineral-booster
+              name: evolution-selector
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-purifier.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -502,13 +502,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-20-01
-              name: local-mineral-booster
-              quantity: 1
+              name: rezonit
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -543,13 +543,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-22-01
-              name: rezonit
+              name: awakening-protection-catalyst
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -614,6 +614,21 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-24-01
+              name: awakening-protection-catalyst
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
+              scale: 1.0
+            quality: *epic-quality
+      - requiredXp: 1500
+        rewardType: DIRECT
+        rewards: []
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-25-01
               name: local-ore-respawn-booster
               quantity: 1
             icon:
@@ -628,29 +643,14 @@ simulator:
         premiumRewards:
           - reward:
               type: game-object
-              id: bp-premium-25-01
-              name: awakening-protection-catalyst
-              quantity: 1
-            icon:
-              type: textured
-              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
-              scale: 1.0
-            quality: *epic-quality
-      - requiredXp: 1500
-        rewardType: DIRECT
-        rewards: []
-        premiumRewardType: DIRECT
-        premiumRewards:
-          - reward:
-              type: game-object
               id: bp-premium-26-01
-              name: rezonit
-              quantity: 1
+              name: evolution-cleanser
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-selection.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -781,13 +781,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-32-01
-              name: rezonit
+              name: evolution-selector
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-purifier.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *incredible-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -852,13 +852,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-34-01
-              name: local-profit-booster
-              quantity: 1
+              name: rezonit
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -892,13 +892,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-36-01
-              name: rezonit
+              name: evolution-cleanser
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-selection.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -973,13 +973,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-39-01
-              name: local-luck-booster
+              name: evolution-selector
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-purifier.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards: []
@@ -988,11 +988,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-40-01
-              name: local-luck-booster
+              name: local-ore-respawn-booster
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1029,13 +1029,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-42-01
-              name: rezonit
+              name: evolution-cleanser
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-selection.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *incredible-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1097,11 +1097,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-44-01
-              name: local-mineral-booster
-              quantity: 1
+              name: awakening-protection-catalyst
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1153,25 +1153,25 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-47-01
-              name: rezonit
+              name: awakening-protection-catalyst
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-47-01
-              name: local-profit-booster
-              quantity: 1
+              name: rezonit
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1261,13 +1261,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-51-01
-              name: rezonit
-              quantity: 1
+              name: evolution-cleanser
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-selection.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1345,11 +1345,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-54-01
-              name: local-ore-respawn-booster
+              name: local-luck-booster
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1469,13 +1469,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-59-01
-              name: local-profit-booster
+              name: evolution-selector
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-purifier.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards: []
@@ -1484,13 +1484,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-60-01
-              name: local-mineral-booster
-              quantity: 1
+              name: rezonit
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1522,25 +1522,25 @@ simulator:
           - reward:
               type: game-object
               id: bp-free-62-01
-              name: rezonit
+              name: evolution-cleanser
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-selection.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *incredible-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
               id: bp-premium-62-01
-              name: rezonit
+              name: local-mineral-booster
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1593,11 +1593,11 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-64-01
-              name: local-ore-respawn-booster
-              quantity: 1
+              name: awakening-protection-catalyst
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+              texture: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
               scale: 1.0
             quality: *epic-quality
       - requiredXp: 1500
@@ -1643,13 +1643,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-66-01
-              name: rezonit
+              name: local-ore-respawn-booster
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
+              texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
               scale: 1.0
-            quality: *rare-quality
+            quality: *epic-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1714,13 +1714,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-69-01
-              name: local-luck-booster
-              quantity: 1
+              name: rezonit
+              quantity: 2
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              texture: ${simulator.storage}/alien/donate/currency/rezonit.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *rare-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards: []
@@ -1729,13 +1729,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-70-02
-              name: local-luck-booster
+              name: evolution-cleanser
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-selection.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:
@@ -1828,13 +1828,13 @@ simulator:
           - reward:
               type: game-object
               id: bp-premium-74-01
-              name: local-mineral-booster
+              name: evolution-selector
               quantity: 1
             icon:
               type: textured
-              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+              texture: ${simulator.storage}/alien/donate/evolution/evolution-purifier.png
               scale: 1.0
-            quality: *epic-quality
+            quality: *incredible-quality
       - requiredXp: 1500
         rewardType: DIRECT
         rewards:

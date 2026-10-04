@@ -19,28 +19,40 @@ simulator:
         rewards:
           - gameObjectId: prismarine-slime
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: twin-shard
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: citrine-chick
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: aquamarine-sprite
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: amethyst-specter
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: quartz-hound
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: spectrum-shard
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: diamond-sentinel
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: prism-crown
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: cosmic-quartz
             probability: 0.06
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: geode-core
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: golden-geode
             probability: 0.03
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}

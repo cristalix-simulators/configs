@@ -1,5 +1,28 @@
 simulator:
   lootBox:
+    dropSounds:
+      common: &loot-box-drop-sound
+        url: minecraft:sounds/opencase_common.ogg
+        volume: 0.5
+        pitch: 1.0
+        category: MASTER
+        attenuation: NONE
+        skipIfAlreadyPlaying: true
+      rare:
+        <<: *loot-box-drop-sound
+        url: minecraft:sounds/opencase_rare.ogg
+      epic:
+        <<: *loot-box-drop-sound
+        url: minecraft:sounds/opencase_epic.ogg
+      legendary:
+        <<: *loot-box-drop-sound
+        url: minecraft:sounds/opencase_legendary.ogg
+      mythic:
+        <<: *loot-box-drop-sound
+        url: minecraft:sounds/opencase_mythic.ogg
+      secret:
+        <<: *loot-box-drop-sound
+        url: minecraft:sounds/opencase_secret.ogg
     settings:
       enableBan: true
       options:

@@ -19,28 +19,40 @@ simulator:
         rewards:
           - gameObjectId: lunar-fennec
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: moon-sprite
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: orbit-imp
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: starless-wisp
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: eclipse-cub
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: dark-comet
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: moonshade
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: nebula-slime
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: aurora-specter
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: void-rover
             probability: 0.03
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: lunar-invader
             probability: 0.02
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: red-eye-singularity
             probability: 0.01
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}

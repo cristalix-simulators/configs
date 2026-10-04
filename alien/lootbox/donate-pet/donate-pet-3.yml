@@ -19,28 +19,40 @@ simulator:
         rewards:
           - gameObjectId: frost-penguin
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: frost-sprite
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: snowcap-pebble
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: polar-owl
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: snow-specter
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: frost-panda
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: black-ice-shade
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: ice-ogre
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: frosthorn
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: glacier-elemental
             probability: 0.06
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: cryo-core
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: aurora-star
             probability: 0.03
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}

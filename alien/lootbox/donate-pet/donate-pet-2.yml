@@ -19,28 +19,40 @@ simulator:
         rewards:
           - gameObjectId: acid-slime
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: bog-ooze
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: rust-ooze
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: swamp-maw
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: hazmat-slime
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: berry-mutant
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: bog-hopper
             probability: 0.1
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: sulfur-cube
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: frog-alchemist
             probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: mutant-gel
             probability: 0.06
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: toxic-abomination
             probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: croak-king
             probability: 0.03
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}
