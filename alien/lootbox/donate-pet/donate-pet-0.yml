@@ -13,9 +13,9 @@ simulator:
         textKey: loot-box-donate-pet0
         currency: donate
         price:
-          '1': 69
-          '3': 207
-          '5': 345
+          '1': ${simulator.donate.prices.donate-pet-loot-box-0.1}
+          '3': ${simulator.donate.prices.donate-pet-loot-box-0.3}
+          '5': ${simulator.donate.prices.donate-pet-loot-box-0.5}
         rewards:
           - gameObjectId: lunar-fennec
             probability: 0.1
