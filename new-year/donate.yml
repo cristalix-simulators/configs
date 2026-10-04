@@ -39,7 +39,7 @@ simulator:
         '1': 299
       gift-storage-donate-slots:
         '1': 249
-      toy-inventory-donate-slots:
+      inventory-donate-slots:
         '1': 249
       gift-inventory-donate-slots:
         '1': 299
@@ -157,7 +157,7 @@ simulator:
       gift-storage-donate-slots:
         type: texture
         path: simulator:textures/donate/upgrades/gift-storage-plus100.png
-      toy-inventory-donate-slots:
+      inventory-donate-slots:
         type: texture
         path: simulator:textures/donate/upgrades/toy-inventory-plus100.png
       gift-inventory-donate-slots:
@@ -351,12 +351,12 @@ simulator:
       category: GAME_ITEM
       humanDescription: Дополнительные 100 слотов в хранилище подарков
       limit: 1
-    - id: toy-inventory-donate-slots
-      display: ${simulator.donate.displays.toy-inventory-donate-slots}
+    - id: inventory-donate-slots
+      display: ${simulator.donate.displays.inventory-donate-slots}
       price:
-        '1': ${simulator.donate.prices.toy-inventory-donate-slots.1}
+        '1': ${simulator.donate.prices.inventory-donate-slots.1}
       category: GAME_ITEM
-      humanDescription: Дополнительные 100 слотов в инвентаре игрушек
+      humanDescription: Дополнительные 100 слотов для игрушек, питомцев и аур
       limit: 1
     - id: gift-inventory-donate-slots
       display: ${simulator.donate.displays.gift-inventory-donate-slots}

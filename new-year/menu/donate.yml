@@ -826,16 +826,16 @@ wada:
                 type: dropDown
                 amounts: [ 1 ]
               rarityColor: [ 210, 154, 55, 255 ]
-            - key: toy-inventory-donate-slots
+            - key: inventory-donate-slots
               limit: 1
               name: Расширение инвентаря игрушек
-              description: Постоянно добавляет 100 слотов в инвентарь игрушек
-              display: ${simulator.donate.displays.toy-inventory-donate-slots}
+              description: Постоянно добавляет по 100 слотов для игрушек, питомцев и аур
+              display: ${simulator.donate.displays.inventory-donate-slots}
               price:
                 type: dynamic
                 price:
                   donate:
-                    '1': ${simulator.donate.prices.toy-inventory-donate-slots.1}
+                    '1': ${simulator.donate.prices.inventory-donate-slots.1}
               amount:
                 type: dropDown
                 amounts: [ 1 ]
