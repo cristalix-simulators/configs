@@ -4,6 +4,9 @@ simulator:
       common: &new-year-lootbox-drop-sound
         url: minecraft:opencase_common
         volume: 100.0
+        pitch: 1.0
+        attenuation: NONE
+        skipIfAlreadyPlaying: true
       rare:
         <<: *new-year-lootbox-drop-sound
         url: minecraft:opencase_rare
