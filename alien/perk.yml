@@ -345,7 +345,9 @@ simulator:
       - name: ${simulator.perk.additional-slots.name}
         displayName: ${simulator.perk.additional-slots.displayName}
         description: ${simulator.perk.additional-slots.description}
-        modelDisplay: ${simulator.perk.additional-slots.display}
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/pets/pet_slot.png
+          type: texture
       - name: ${simulator.perk.cargo-module.name}
         displayName: ${simulator.perk.cargo-module.displayName}
         description: ${simulator.perk.cargo-module.description}
