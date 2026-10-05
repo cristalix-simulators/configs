@@ -366,7 +366,9 @@ simulator:
             requirements:
               - id: quest-location-1-pet-case-requirement-1
                 type: open-loot-box
-                lootBoxId: pet1
+                lootBoxIds:
+                  - pet1
+                  - donate-pet1
                 count: 5
             rewards:
               - id: quest-location-1-pet-case-reward-1
@@ -389,7 +391,9 @@ simulator:
             requirements:
               - id: quest-location-1-pet-case-stage-2-requirement-1
                 type: open-loot-box
-                lootBoxId: pet1
+                lootBoxIds:
+                  - pet1
+                  - donate-pet1
                 count: 50
             rewards:
               - id: quest-location-1-pet-case-stage-2-reward-1
@@ -675,7 +679,9 @@ simulator:
 #            requirements:
 #              - id: quest-location-1-pet-collection-requirement-1
 #                type: open-loot-box
-#                lootBoxId: pet1
+#                lootBoxIds:
+#                  - pet1
+#                  - donate-pet1
 #                count: 3
 #            rewards:
 #              - id: quest-location-1-pet-collection-reward-1
