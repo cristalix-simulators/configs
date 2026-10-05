@@ -46,9 +46,8 @@ simulator:
         showSelfContent: true
         columns:
           - provider: player
-          - provider: player_statistics
-            criterion: money
-            period: ALL
+          - provider: player_resource
+            resource: money
             format: SHORT_NUMBER
             rank: true
 
@@ -58,9 +57,8 @@ simulator:
         showSelfContent: true
         columns:
           - provider: player
-          - provider: player_statistics
-            criterion: money
-            period: ALL
+          - provider: player_resource
+            resource: money
             format: SHORT_NUMBER
             rank: true
 
@@ -82,8 +80,7 @@ simulator:
         showSelfContent: true
         columns:
           - provider: player
-          - provider: player_statistics
-            criterion: rebirth
-            period: ALL
+          - provider: player_document
+            path: rebirthStore.rebirth
             format: RAW_NUMBER
             rank: true
