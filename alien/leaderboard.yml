@@ -113,6 +113,7 @@ simulator:
           - provider: player_document
             path: rebirthStore.rebirth
             rank: true
+            format: NUMBER_WITH_DOT
       - <<: *lb-rebirth0
         boardKey: lb-rebirth1
       - <<: *lb-rebirth0
@@ -138,6 +139,7 @@ simulator:
           - provider: player
           - provider: player_resource
             resource: money
+            format: SHORT_NUMBER
             rank: true
       - <<: *lb-money0
         boardKey: lb-money1
