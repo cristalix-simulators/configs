@@ -97,12 +97,6 @@ simulator:
         '1': 399
       auto-event-gift-collection:
         '1': 499
-      money-bag-small:
-        '1': 59
-      money-bag-medium:
-        '1': 129
-      money-bag-large:
-        '1': 249
       global-profit-booster:
         '1': 199
         '5': 995
@@ -155,8 +149,6 @@ simulator:
         '1': 399
       fast-order-refresh:
         '1': 249
-      courier-compass:
-        '1': 199
       offline-processing:
         '1': 499
       recycler-speed-x2:
@@ -172,13 +164,13 @@ simulator:
     displays:
       gift-storage-donate-slots:
         type: texture
-        path: simulator:textures/donate/upgrades/gift-storage-plus100.png
+        path: ${simulator.storage}/new-year/donate/upgrades/gift-storage-plus100.png
       inventory-donate-slots:
         type: texture
-        path: simulator:textures/donate/upgrades/toy-inventory-plus100.png
+        path: ${simulator.storage}/new-year/donate/upgrades/toy-inventory-plus100.png
       gift-inventory-donate-slots:
         type: texture
-        path: simulator:textures/donate/upgrades/gift-inventory-x2.png
+        path: ${simulator.storage}/new-year/donate/upgrades/gift-inventory-x2.png
       legendary-shears:
         type: model
         path: bedrock/tools/peppermint_shears.model
@@ -253,15 +245,6 @@ simulator:
       auto-event-gift-collection:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/auto-event-gift-collection.png
-      money-bag-small:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/currency/money-bag-small.png
-      money-bag-medium:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/currency/money-bag-medium.png
-      money-bag-large:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/currency/money-bag-large.png
       global-profit-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png?t=1
@@ -300,13 +283,13 @@ simulator:
         path: ${simulator.storage}/new-year/donate/workshop/tireless-elves.png
       extra-energy:
         type: texture
-        path: simulator:textures/donate/upgrades/elf-energy-x2.png
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-x2.png
       fast-energy-recovery:
         type: texture
-        path: simulator:textures/donate/upgrades/elf-energy-recovery.png
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-recovery.png
       extra-elf-slot:
         type: texture
-        path: simulator:textures/donate/upgrades/elf-slot.png
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-slot.png
       elf-skin:
         type: model
         path: bedrock/npcs/elf6.model
@@ -329,16 +312,13 @@ simulator:
         path: ${simulator.storage}/new-year/donate/workshop/material-storage-expansion.png
       fast-order-refresh:
         type: texture
-        path: ${simulator.storage}/new-year/donate/travel/fast-order-refresh.png
-      courier-compass:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/travel/courier-compass.png
+        path: ${simulator.storage}/new-year/donate/travel/fast-order-refresh.png?t=3
       offline-processing:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/offline-processing.png
       recycler-speed-x2:
         type: texture
-        path: simulator:textures/resource/money.png
+        path: ${simulator.storage}/new-year/donate/workshop/offline-processing.png
     products:
     - id: pet-slot-1
       display: ${simulator.donate.displays.pet-slot-1}
@@ -548,24 +528,6 @@ simulator:
         '1': ${simulator.donate.prices.auto-event-gift-collection.1}
       category: GAME_ITEM
       humanDescription: Автоматический сбор подарков новогодних событий
-    - id: money-bag-small
-      display: ${simulator.donate.displays.money-bag-small}
-      price:
-        '1': ${simulator.donate.prices.money-bag-small.1}
-      category: GAME_CURRENCY
-      humanDescription: Маленький мешочек с деньгами
-    - id: money-bag-medium
-      display: ${simulator.donate.displays.money-bag-medium}
-      price:
-        '1': ${simulator.donate.prices.money-bag-medium.1}
-      category: GAME_CURRENCY
-      humanDescription: Средний мешок с деньгами
-    - id: money-bag-large
-      display: ${simulator.donate.displays.money-bag-large}
-      price:
-        '1': ${simulator.donate.prices.money-bag-large.1}
-      category: GAME_CURRENCY
-      humanDescription: Большой мешок с деньгами
     - id: global-profit-booster
       display: ${simulator.donate.displays.global-profit-booster}
       price:
@@ -703,12 +665,6 @@ simulator:
         '1': ${simulator.donate.prices.fast-order-refresh.1}
       category: GAME_ITEM
       humanDescription: Ускоренное появление новых предложений заказов
-    - id: courier-compass
-      display: ${simulator.donate.displays.courier-compass}
-      price:
-        '1': ${simulator.donate.prices.courier-compass.1}
-      category: GAME_ITEM
-      humanDescription: Направление и расстояние до дымохода выбранного заказа
     - id: offline-processing
       display: ${simulator.donate.displays.offline-processing}
       price:

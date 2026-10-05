@@ -670,7 +670,7 @@ wada:
             amount: *id010
             rarityColor: *id011
           - key: fast-order-refresh
-            name: Быстрый заказ
+            name: Постоянный заказчик
             description: '§b• §fСокращает ожидание нового предложения
 
 
@@ -683,72 +683,6 @@ wada:
               price:
                 donate:
                   '1': ${simulator.donate.prices.fast-order-refresh.1}
-            amount: *id010
-            rarityColor: *id011
-          - key: courier-compass
-            name: Компас курьера
-            description: '§b• §fПоказывает направление к нужному дымоходу
-
-
-              §b• §fОтображает расстояние до выбранного заказа'
-            tags:
-            - ${simulator.donate.tags.value}
-            display: ${simulator.donate.displays.courier-compass}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.courier-compass.1}
-            amount: *id010
-            rarityColor: *id011
-        - name: Деньги
-          items:
-          - key: money-bag-small
-            name: Маленький мешочек
-            description: '§b• §fСодержит небольшую сумму денег
-
-
-              §b• §fСумма зависит от текущего игрового прогресса'
-            tags:
-            - ${simulator.donate.tags.new}
-            display: ${simulator.donate.displays.money-bag-small}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.money-bag-small.1}
-            amount: *id010
-            rarityColor: *id011
-          - key: money-bag-medium
-            name: Средний мешок
-            description: '§b• §fСодержит среднюю сумму денег
-
-
-              §b• §fСумма зависит от текущего игрового прогресса'
-            tags:
-            - ${simulator.donate.tags.value}
-            display: ${simulator.donate.displays.money-bag-medium}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.money-bag-medium.1}
-            amount: *id010
-            rarityColor: *id011
-          - key: money-bag-large
-            name: Большой мешок
-            description: '§b• §fСодержит большую сумму денег
-
-
-              §b• §fСумма зависит от текущего игрового прогресса'
-            tags:
-            - ${simulator.donate.tags.exclusive}
-            display: ${simulator.donate.displays.money-bag-large}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.money-bag-large.1}
             amount: *id010
             rarityColor: *id011
         - name: Перки
