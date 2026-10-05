@@ -5,8 +5,8 @@ simulator:
         name: income-bonus
         displayName: Бонус к деньгам
         description: Увеличивает заработок за доставку подарков
-        textureDisplay:
-          path: simulator:textures/stat/income-bonus.png
+        textDisplay:
+          text: "-"
         defaultValue: 1
         minValue: 1
 
@@ -14,8 +14,8 @@ simulator:
         name: snowflake-bonus
         displayName: Бонус к снежинкам
         description: Увеличивает количество снежинок за добычу
-        textureDisplay:
-          path: simulator:textures/stat/snowflake-bonus.png
+        textDisplay:
+          text: "-"
         defaultValue: 1
         minValue: 1
 
@@ -23,8 +23,8 @@ simulator:
         name: harvest-speed
         displayName: Скорость добычи
         description: Ускоряет сбор цветов и удары по деревьям
-        textureDisplay:
-          path: simulator:textures/stat/harvest-speed.png
+        textDisplay:
+          text: "-"
         defaultValue: 1
         minValue: 1
 
@@ -32,8 +32,8 @@ simulator:
         name: speed
         displayName: Скорость передвижения
         description: Увеличивает скорость передвижения игрока
-        textureDisplay:
-          path: simulator:textures/stat/speed.png
+        textDisplay:
+          text: "-"
         defaultValue: 0
         minValue: 0
         maxValue: 1
@@ -42,8 +42,8 @@ simulator:
         name: production-bonus
         displayName: Бонус к добыче
         description: Увеличивает количество добываемой древесины и цветов
-        textureDisplay:
-          path: ${simulator.donate.displays.local-production-booster.path}
+        textDisplay:
+          text: "-"
         defaultValue: 1
         minValue: 1
 
