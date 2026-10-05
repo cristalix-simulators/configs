@@ -126,6 +126,19 @@ simulator:
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
+    additional-slots:
+      name: additional-slots
+      displayName: Дополнительные слоты
+      description: >-
+        §d• §fДобавляет слоты инкубатора
+
+        §d• §fДобавляет слоты лаборатории
+
+        §d• §fРаботает на всех локациях
+
+
+        §c• Действует только до конца текущего сезона
+      display: ${simulator.donate.displays.additional-slots}
     cargo-module:
       name: cargo-module
       displayName: Грузовой модуль
@@ -329,6 +342,10 @@ simulator:
         textureDisplay:
           path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
           type: texture
+      - name: ${simulator.perk.additional-slots.name}
+        displayName: ${simulator.perk.additional-slots.displayName}
+        description: ${simulator.perk.additional-slots.description}
+        modelDisplay: ${simulator.perk.additional-slots.display}
       - name: ${simulator.perk.cargo-module.name}
         displayName: ${simulator.perk.cargo-module.displayName}
         description: ${simulator.perk.cargo-module.description}
