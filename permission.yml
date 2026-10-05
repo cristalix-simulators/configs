@@ -8,6 +8,15 @@ simulator:
       0c121da0-38fb-11ee-9a84-a620890c036c:
         - "*"
 profiles:
+  dev:
+    simulator:
+      permission:
+        globalPermissions:
+          - simulator.start-event
+          - simulator.fake
+          - simulator.add-resource
+          - simulator.clear-data
+          - simulator.donate.free-donate
   test:
     simulator:
       permission:
