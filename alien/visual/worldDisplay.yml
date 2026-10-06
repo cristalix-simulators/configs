@@ -381,6 +381,14 @@ simulator:
           location: autom-dis7
         - <<: *display-7
           location: autom-dis8
+        - location: ufo-dis0
+          display:
+            type: model
+            path: bedrock/ufo/ufo.model
+          size:
+            - 32
+            - 32
+            - 32
         - &display-qr-discord
           location: qr-ds1-dis0
           display:
