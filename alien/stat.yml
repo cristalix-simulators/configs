@@ -4,19 +4,19 @@ simulator:
       - type: percent
         name: speed
         displayName: Скорость
-        description: Определяет, как быстро вы передвигаетесь
+        description: Ускоряет рост яиц и передвижение
         textDisplay:
           text: 
       - type: percent
         name: production-amount
         displayName: Доход в тик
-        description: Количество ресурсов, которое пришелец производит за один цикл
+        description: Бонус к производству эфира
         textDisplay:
           text: 
       - type: percent
         name: money
         displayName: Деньги
-        description: Увеличивает количество получаемых денег
+        description: Увеличивает новый доход; обмен эфира остаётся 1:1
         textDisplay:
           text: 
       - type: percent
@@ -28,7 +28,7 @@ simulator:
       - type: percent
         name: luck
         displayName: Удача
-        description: Повышает шанс получить редкую или более сильную эволюцию
+        description: Повышает качество характеристик новых питомцев
         textDisplay:
           text: 
       - type: percent
@@ -43,7 +43,4 @@ simulator:
         description: Определяет, как быстро минералы появляются снова после добычи
         textDisplay:
           text: 
-    defaultStats:
-      - type: percent
-        name: production-amount
-        value: 1
+    defaultStats: []

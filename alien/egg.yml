@@ -16,13 +16,13 @@ simulator:
             - 6.5
             - 0
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT60S
         alienId: common-alien-0
         placementAllowedWorlds: &egg-placementAllowedWorlds-1
           - '1'
-        skipGrowPrice: &egg-skipGrowPrice-10-100
-          min: 10
-          max: 100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: &egg-evolutions
           - fragile
           - greed
@@ -41,10 +41,12 @@ simulator:
           baseSize: 11
           pos: *egg-pos
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT90S
         alienId: rare-alien-0
         placementAllowedWorlds: *egg-placementAllowedWorlds-1
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: &egg-evolutions-2
           - extraction
           - accumulation
@@ -63,10 +65,12 @@ simulator:
           baseSize: 11
           pos: *egg-pos
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT120S
         alienId: epic-alien-0
         placementAllowedWorlds: *egg-placementAllowedWorlds-1
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: &egg-evolutions-3
           - aurora
           - plasmoid
@@ -85,10 +89,12 @@ simulator:
           baseSize: 11
           pos: *egg-pos
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT150S
         alienId: legendary-alien-0
         placementAllowedWorlds: *egg-placementAllowedWorlds-1
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: &egg-evolutions-4
           - eclipse
           - singularity
@@ -107,10 +113,12 @@ simulator:
           baseSize: 11
           pos: *egg-pos
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT180S
         alienId: mythic-alien-0
         placementAllowedWorlds: *egg-placementAllowedWorlds-1
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: &egg-evolutions-5
           - genesis
           - absolute-zero
@@ -129,11 +137,13 @@ simulator:
           baseSize: 11
           pos: *egg-pos
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT60S
         alienId: common-alien-1
         placementAllowedWorlds: &egg-placementAllowedWorlds-2
           - '2'
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions
       - name: rare-egg-1
         displayName: Редкое яйцо II
@@ -142,10 +152,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT90S
         alienId: rare-alien-1
         placementAllowedWorlds: *egg-placementAllowedWorlds-2
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-1
         displayName: Эпическое яйцо II
@@ -154,10 +166,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT120S
         alienId: epic-alien-1
         placementAllowedWorlds: *egg-placementAllowedWorlds-2
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-3
       - name: legendary-egg-1
         displayName: Легендарное яйцо II
@@ -166,10 +180,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT150S
         alienId: legendary-alien-1
         placementAllowedWorlds: *egg-placementAllowedWorlds-2
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-4
       - name: mythic-egg-1
         displayName: Мифическое яйцо II
@@ -178,10 +194,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT180S
         alienId: mythic-alien-1
         placementAllowedWorlds: *egg-placementAllowedWorlds-2
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-5
       - name: base-egg-2
         displayName: Обычное яйцо III
@@ -190,11 +208,13 @@ simulator:
           выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT60S
         alienId: common-alien-2
         placementAllowedWorlds: &egg-placementAllowedWorlds-3
           - '3'
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions
       - name: rare-egg-2
         displayName: Редкое яйцо III
@@ -203,10 +223,12 @@ simulator:
           выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT90S
         alienId: rare-alien-2
         placementAllowedWorlds: *egg-placementAllowedWorlds-3
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-2
         displayName: Эпическое яйцо III
@@ -215,10 +237,12 @@ simulator:
           выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT120S
         alienId: epic-alien-2
         placementAllowedWorlds: *egg-placementAllowedWorlds-3
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-3
       - name: legendary-egg-2
         displayName: Легендарное яйцо III
@@ -227,10 +251,12 @@ simulator:
           выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT150S
         alienId: legendary-alien-2
         placementAllowedWorlds: *egg-placementAllowedWorlds-3
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-4
       - name: mythic-egg-2
         displayName: Мифическое яйцо III
@@ -239,10 +265,12 @@ simulator:
           выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT180S
         alienId: mythic-alien-2
         placementAllowedWorlds: *egg-placementAllowedWorlds-3
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-5
       - name: base-egg-3
         displayName: Обычное яйцо IV
@@ -251,11 +279,13 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT60S
         alienId: common-alien-3
         placementAllowedWorlds: &egg-placementAllowedWorlds-4
           - '4'
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions
       - name: rare-egg-3
         displayName: Редкое яйцо IV
@@ -264,10 +294,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT90S
         alienId: rare-alien-3
         placementAllowedWorlds: *egg-placementAllowedWorlds-4
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-3
         displayName: Эпическое яйцо IV
@@ -276,10 +308,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT120S
         alienId: epic-alien-3
         placementAllowedWorlds: *egg-placementAllowedWorlds-4
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-3
       - name: legendary-egg-3
         displayName: Легендарное яйцо IV
@@ -288,10 +322,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT150S
         alienId: legendary-alien-3
         placementAllowedWorlds: *egg-placementAllowedWorlds-4
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-4
       - name: mythic-egg-3
         displayName: Мифическое яйцо IV
@@ -300,10 +336,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT180S
         alienId: mythic-alien-3
         placementAllowedWorlds: *egg-placementAllowedWorlds-4
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-5
       - name: base-egg-4
         displayName: Обычное яйцо V
@@ -312,11 +350,13 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT60S
         alienId: common-alien-4
         placementAllowedWorlds: &egg-placementAllowedWorlds-5
           - '5'
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions
       - name: rare-egg-4
         displayName: Редкое яйцо V
@@ -325,10 +365,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT90S
         alienId: rare-alien-4
         placementAllowedWorlds: *egg-placementAllowedWorlds-5
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-4
         displayName: Эпическое яйцо V
@@ -337,10 +379,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT120S
         alienId: epic-alien-4
         placementAllowedWorlds: *egg-placementAllowedWorlds-5
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-3
       - name: legendary-egg-4
         displayName: Легендарное яйцо V
@@ -349,10 +393,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT150S
         alienId: legendary-alien-4
         placementAllowedWorlds: *egg-placementAllowedWorlds-5
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-4
       - name: mythic-egg-4
         displayName: Мифическое яйцо V
@@ -361,10 +407,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT180S
         alienId: mythic-alien-4
         placementAllowedWorlds: *egg-placementAllowedWorlds-5
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-5
       - name: base-egg-5
         displayName: Обычное яйцо VI
@@ -373,11 +421,13 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT60S
         alienId: common-alien-5
         placementAllowedWorlds: &egg-placementAllowedWorlds-6
           - '6'
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions
       - name: rare-egg-5
         displayName: Редкое яйцо VI
@@ -386,10 +436,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT90S
         alienId: rare-alien-5
         placementAllowedWorlds: *egg-placementAllowedWorlds-6
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-5
         displayName: Эпическое яйцо VI
@@ -398,10 +450,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT120S
         alienId: epic-alien-5
         placementAllowedWorlds: *egg-placementAllowedWorlds-6
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-3
       - name: legendary-egg-5
         displayName: Легендарное яйцо VI
@@ -410,10 +464,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT150S
         alienId: legendary-alien-5
         placementAllowedWorlds: *egg-placementAllowedWorlds-6
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-4
       - name: mythic-egg-5
         displayName: Мифическое яйцо VI
@@ -422,10 +478,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT180S
         alienId: mythic-alien-5
         placementAllowedWorlds: *egg-placementAllowedWorlds-6
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-5
       - name: base-egg-6
         displayName: Обычное яйцо VII
@@ -434,11 +492,13 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT60S
         alienId: common-alien-6
         placementAllowedWorlds: &egg-placementAllowedWorlds-7
           - '7'
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions
       - name: rare-egg-6
         displayName: Редкое яйцо VII
@@ -447,10 +507,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT90S
         alienId: rare-alien-6
         placementAllowedWorlds: *egg-placementAllowedWorlds-7
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-6
         displayName: Эпическое яйцо VII
@@ -459,10 +521,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT120S
         alienId: epic-alien-6
         placementAllowedWorlds: *egg-placementAllowedWorlds-7
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-3
       - name: legendary-egg-6
         displayName: Легендарное яйцо VII
@@ -471,10 +535,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT150S
         alienId: legendary-alien-6
         placementAllowedWorlds: *egg-placementAllowedWorlds-7
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-4
       - name: mythic-egg-6
         displayName: Мифическое яйцо VII
@@ -483,10 +549,12 @@ simulator:
           для выращивания пришельца
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT180S
         alienId: mythic-alien-6
         placementAllowedWorlds: *egg-placementAllowedWorlds-7
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-5
       - name: base-egg-7
         displayName: Обычное яйцо VIII
@@ -495,11 +563,13 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT60S
         alienId: common-alien-7
         placementAllowedWorlds: &egg-placementAllowedWorlds-8
           - '8'
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions
       - name: rare-egg-7
         displayName: Редкое яйцо VIII
@@ -508,10 +578,12 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT90S
         alienId: rare-alien-7
         placementAllowedWorlds: *egg-placementAllowedWorlds-8
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-7
         displayName: Эпическое яйцо VIII
@@ -520,10 +592,12 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT120S
         alienId: epic-alien-7
         placementAllowedWorlds: *egg-placementAllowedWorlds-8
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-3
       - name: legendary-egg-7
         displayName: Легендарное яйцо VIII
@@ -532,10 +606,12 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT150S
         alienId: legendary-alien-7
         placementAllowedWorlds: *egg-placementAllowedWorlds-8
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-4
       - name: mythic-egg-7
         displayName: Мифическое яйцо VIII
@@ -544,10 +620,12 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT180S
         alienId: mythic-alien-7
         placementAllowedWorlds: *egg-placementAllowedWorlds-8
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-5
       - name: base-egg-8
         displayName: Обычное яйцо IX
@@ -556,11 +634,13 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT60S
         alienId: common-alien-8
         placementAllowedWorlds: &egg-placementAllowedWorlds-9
           - '9'
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions
       - name: rare-egg-8
         displayName: Редкое яйцо IX
@@ -569,10 +649,12 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT90S
         alienId: rare-alien-8
         placementAllowedWorlds: *egg-placementAllowedWorlds-9
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-8
         displayName: Эпическое яйцо IX
@@ -581,10 +663,12 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT120S
         alienId: epic-alien-8
         placementAllowedWorlds: *egg-placementAllowedWorlds-9
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-3
       - name: legendary-egg-8
         displayName: Легендарное яйцо IX
@@ -593,10 +677,12 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT150S
         alienId: legendary-alien-8
         placementAllowedWorlds: *egg-placementAllowedWorlds-9
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-4
       - name: mythic-egg-8
         displayName: Мифическое яйцо IX
@@ -605,8 +691,10 @@ simulator:
           пришельца
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT180S
         alienId: mythic-alien-8
         placementAllowedWorlds: *egg-placementAllowedWorlds-9
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-5

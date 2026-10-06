@@ -12,41 +12,41 @@ simulator:
           fps: 16
           hash: f10f0eae122fe30e3811736fb0483427d645a416
         rarity: COMMON
-        stats: &aura-stats-1-1
+        stats:
           count:
             min: 6
             max: 6
           stats:
             - type: percent
-              name: luck
+              name: production-amount
               value:
-                min: 0.005
-                max: 0.01
+                min: 0.015
+                max: 0.015
             - type: percent
               name: speed
               value:
-                min: 0.005
-                max: 0.01
+                min: 0.00225
+                max: 0.00225
             - type: percent
-              name: production-amount
+              name: luck
               value:
-                min: 0.005
-                max: 0.01
+                min: 0.00015
+                max: 0.00015
             - type: percent
               name: double-chance
               value:
-                min: 0.005
-                max: 0.01
+                min: 3e-05
+                max: 3e-05
             - type: percent
               name: mineral-amount
               value:
-                min: 0.005
-                max: 0.01
+                min: 0.00045
+                max: 0.00045
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.005
-                max: 0.01
+                min: 0.000225
+                max: 0.000225
       - name: xenoplasma-pattern
         displayName: Узор ксеноплазмы
         description: Живой орнамент, рождённый пульсацией нестабильной ксеноплазмы
@@ -56,7 +56,41 @@ simulator:
           fps: 16
           hash: 61fbb89446df8894e8305bfcc119f03f23409fa1
         rarity: COMMON
-        stats: *aura-stats-1-1
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.015
+                max: 0.015
+            - type: percent
+              name: speed
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: luck
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: double-chance
+              value:
+                min: 3e-05
+                max: 3e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00045
+                max: 0.00045
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000225
+                max: 0.000225
       - name: eye-of-the-void
         displayName: Око Пустоты
         description: Древнее око наблюдает за путниками сквозь космический разлом
@@ -66,7 +100,41 @@ simulator:
           fps: 16
           hash: ef5f77e9930354d909b1441673c03126fe2b10eb
         rarity: COMMON
-        stats: *aura-stats-1-1
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.015
+                max: 0.015
+            - type: percent
+              name: speed
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: luck
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: double-chance
+              value:
+                min: 3e-05
+                max: 3e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00045
+                max: 0.00045
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000225
+                max: 0.000225
       - name: quantum-orbit
         displayName: Квантовая орбита
         description: Орбитальные потоки эфира заключены в замкнутый квантовый контур
@@ -76,7 +144,41 @@ simulator:
           fps: 16
           hash: af2fcab2e1b2260bcd701653aafc80b456cca03d
         rarity: COMMON
-        stats: *aura-stats-1-1
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.015
+                max: 0.015
+            - type: percent
+              name: speed
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: luck
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: double-chance
+              value:
+                min: 3e-05
+                max: 3e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00045
+                max: 0.00045
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000225
+                max: 0.000225
       - name: stellar-seer
         displayName: Звёздный провидец
         description: Многоглазая звезда пробудилась под воздействием неизвестной цивилизации
@@ -86,7 +188,41 @@ simulator:
           fps: 16
           hash: 54e8e216bb1bfe482d383e54c48fb04b7d16fc31
         rarity: COMMON
-        stats: *aura-stats-1-1
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.015
+                max: 0.015
+            - type: percent
+              name: speed
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: luck
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: double-chance
+              value:
+                min: 3e-05
+                max: 3e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00045
+                max: 0.00045
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000225
+                max: 0.000225
       - name: plasma-reactor
         displayName: Плазменный реактор
         description: Замкнутые кольца раскалённой плазмы питают инопланетный реактор
@@ -96,41 +232,41 @@ simulator:
           fps: 16
           hash: ac39cc65e6cf40dde4e2070d00456cc11f2ed9e3
         rarity: RARE
-        stats: &aura-stats-1-2
+        stats:
           count:
             min: 6
             max: 6
           stats:
             - type: percent
-              name: luck
+              name: production-amount
               value:
-                min: 0.01
-                max: 0.02
+                min: 0.035
+                max: 0.035
             - type: percent
               name: speed
               value:
-                min: 0.01
-                max: 0.02
+                min: 0.00525
+                max: 0.00525
             - type: percent
-              name: production-amount
+              name: luck
               value:
-                min: 0.01
-                max: 0.02
+                min: 0.00035
+                max: 0.00035
             - type: percent
               name: double-chance
               value:
-                min: 0.01
-                max: 0.02
+                min: 7e-05
+                max: 7e-05
             - type: percent
               name: mineral-amount
               value:
-                min: 0.01
-                max: 0.02
+                min: 0.00105
+                max: 0.00105
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.01
-                max: 0.02
+                min: 0.000525
+                max: 0.000525
       - name: signal-of-the-ancients
         displayName: Сигнал Древних
         description: Золотой сигнал оставлен создателями древних планет
@@ -140,7 +276,41 @@ simulator:
           fps: 16
           hash: 75f787d555be08a5fc0e13a38db5ca4b8c8c1f54
         rarity: RARE
-        stats: *aura-stats-1-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.035
+                max: 0.035
+            - type: percent
+              name: speed
+              value:
+                min: 0.00525
+                max: 0.00525
+            - type: percent
+              name: luck
+              value:
+                min: 0.00035
+                max: 0.00035
+            - type: percent
+              name: double-chance
+              value:
+                min: 7e-05
+                max: 7e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00105
+                max: 0.00105
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000525
+                max: 0.000525
       - name: stellar-core
         displayName: Звёздное ядро
         description: >-
@@ -152,7 +322,41 @@ simulator:
           fps: 16
           hash: 0a2ca8966cb975cb9ec2edf193a1ab301b267bc2
         rarity: RARE
-        stats: *aura-stats-1-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.035
+                max: 0.035
+            - type: percent
+              name: speed
+              value:
+                min: 0.00525
+                max: 0.00525
+            - type: percent
+              name: luck
+              value:
+                min: 0.00035
+                max: 0.00035
+            - type: percent
+              name: double-chance
+              value:
+                min: 7e-05
+                max: 7e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00105
+                max: 0.00105
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000525
+                max: 0.000525
       - name: crystal-matrix
         displayName: Кристальная матрица
         description: Переливающаяся решётка собрана из редчайших космических минералов
@@ -162,7 +366,41 @@ simulator:
           fps: 16
           hash: bf9780401e4f30c2765a448ceeb751c5d51d3bbf
         rarity: RARE
-        stats: *aura-stats-1-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.035
+                max: 0.035
+            - type: percent
+              name: speed
+              value:
+                min: 0.00525
+                max: 0.00525
+            - type: percent
+              name: luck
+              value:
+                min: 0.00035
+                max: 0.00035
+            - type: percent
+              name: double-chance
+              value:
+                min: 7e-05
+                max: 7e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00105
+                max: 0.00105
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000525
+                max: 0.000525
       - name: supernova-burst
         displayName: Вспышка сверхновой
         description: Неугасающий след взрыва далёкой сверхновой озаряет пространство
@@ -172,7 +410,41 @@ simulator:
           fps: 16
           hash: 03234b05010d60ef61facaef04d31e12879f840d
         rarity: RARE
-        stats: *aura-stats-1-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.035
+                max: 0.035
+            - type: percent
+              name: speed
+              value:
+                min: 0.00525
+                max: 0.00525
+            - type: percent
+              name: luck
+              value:
+                min: 0.00035
+                max: 0.00035
+            - type: percent
+              name: double-chance
+              value:
+                min: 7e-05
+                max: 7e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00105
+                max: 0.00105
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000525
+                max: 0.000525
       - name: hive-overmind
         displayName: Разум улья
         description: >-
@@ -184,41 +456,41 @@ simulator:
           fps: 16
           hash: e27d36722e141b9ac9980ae474aea4042eb9eef6
         rarity: EPIC
-        stats: &aura-stats-1-2-2
+        stats:
           count:
             min: 6
             max: 6
           stats:
             - type: percent
-              name: luck
+              name: production-amount
               value:
-                min: 0.02
-                max: 0.035
+                min: 0.075
+                max: 0.075
             - type: percent
               name: speed
               value:
-                min: 0.02
-                max: 0.035
+                min: 0.01125
+                max: 0.01125
             - type: percent
-              name: production-amount
+              name: luck
               value:
-                min: 0.02
-                max: 0.035
+                min: 0.00075
+                max: 0.00075
             - type: percent
               name: double-chance
               value:
-                min: 0.02
-                max: 0.035
+                min: 0.00015
+                max: 0.00015
             - type: percent
               name: mineral-amount
               value:
-                min: 0.02
-                max: 0.035
+                min: 0.00225
+                max: 0.00225
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.02
-                max: 0.035
+                min: 0.001125
+                max: 0.001125
       - name: dark-matter-bloom
         displayName: Цветение тёмной материи
         description: Живой узор тёмной материи расцветает в беззвёздной пустоте
@@ -228,7 +500,41 @@ simulator:
           fps: 16
           hash: 52a8313f06352c8f88572070cd899976a9e02f4d
         rarity: EPIC
-        stats: *aura-stats-1-2-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.075
+                max: 0.075
+            - type: percent
+              name: speed
+              value:
+                min: 0.01125
+                max: 0.01125
+            - type: percent
+              name: luck
+              value:
+                min: 0.00075
+                max: 0.00075
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001125
+                max: 0.001125
       - name: hive-fury
         displayName: Ярость улья
         description: Боевой знак пробуждает первобытную ярость планетарного улья
@@ -238,7 +544,41 @@ simulator:
           fps: 16
           hash: 6e2b3390e944fe9b4b1d07b5c053ec15f77fefe5
         rarity: EPIC
-        stats: *aura-stats-1-2-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.075
+                max: 0.075
+            - type: percent
+              name: speed
+              value:
+                min: 0.01125
+                max: 0.01125
+            - type: percent
+              name: luck
+              value:
+                min: 0.00075
+                max: 0.00075
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001125
+                max: 0.001125
       - name: rift-protocol
         displayName: Протокол разлома
         description: Инопланетный навигационный протокол прокладывает путь между разломами
@@ -248,7 +588,41 @@ simulator:
           fps: 16
           hash: 486156f4d8fa8c41ad3ea74648caf54e8ce6d8f8
         rarity: EPIC
-        stats: *aura-stats-1-2-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.075
+                max: 0.075
+            - type: percent
+              name: speed
+              value:
+                min: 0.01125
+                max: 0.01125
+            - type: percent
+              name: luck
+              value:
+                min: 0.00075
+                max: 0.00075
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001125
+                max: 0.001125
       - name: cryo-singularity
         displayName: Криосингулярность
         description: Замороженная сингулярность извлечена из глубин ледяной станции
@@ -258,7 +632,41 @@ simulator:
           fps: 16
           hash: 05c0b76590e493a817243be9534ebc35bee208d0
         rarity: EPIC
-        stats: *aura-stats-1-2-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.075
+                max: 0.075
+            - type: percent
+              name: speed
+              value:
+                min: 0.01125
+                max: 0.01125
+            - type: percent
+              name: luck
+              value:
+                min: 0.00075
+                max: 0.00075
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001125
+                max: 0.001125
       - name: void-portal
         displayName: Портал Пустоты
         description: Открытое око портала ведёт за пределы изученной Вселенной
@@ -268,41 +676,41 @@ simulator:
           fps: 16
           hash: 9967ed7811f2600da4859b9315e6b58fe16649c8
         rarity: LEGENDARY
-        stats: &aura-stats-2-3
+        stats:
           count:
             min: 6
             max: 6
           stats:
             - type: percent
-              name: luck
+              name: production-amount
               value:
-                min: 0.035
-                max: 0.055
+                min: 0.16
+                max: 0.16
             - type: percent
               name: speed
               value:
-                min: 0.035
-                max: 0.055
+                min: 0.024
+                max: 0.024
             - type: percent
-              name: production-amount
+              name: luck
               value:
-                min: 0.035
-                max: 0.055
+                min: 0.0016
+                max: 0.0016
             - type: percent
               name: double-chance
               value:
-                min: 0.035
-                max: 0.055
+                min: 0.00032
+                max: 0.00032
             - type: percent
               name: mineral-amount
               value:
-                min: 0.035
-                max: 0.055
+                min: 0.0048
+                max: 0.0048
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.035
-                max: 0.055
+                min: 0.0024
+                max: 0.0024
       - name: spiral-nebula
         displayName: Спиральная туманность
         description: >-
@@ -314,7 +722,41 @@ simulator:
           fps: 16
           hash: 68190c4188710cee4f7fe565200b4c8cdcbc7287
         rarity: LEGENDARY
-        stats: *aura-stats-2-3
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.16
+                max: 0.16
+            - type: percent
+              name: speed
+              value:
+                min: 0.024
+                max: 0.024
+            - type: percent
+              name: luck
+              value:
+                min: 0.0016
+                max: 0.0016
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00032
+                max: 0.00032
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0048
+                max: 0.0048
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0024
+                max: 0.0024
       - name: psionic-gateway
         displayName: Псионические врата
         description: >-
@@ -326,7 +768,41 @@ simulator:
           fps: 16
           hash: b2a1a8ccc5a418e554cd86270581232017347aed
         rarity: LEGENDARY
-        stats: *aura-stats-2-3
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.16
+                max: 0.16
+            - type: percent
+              name: speed
+              value:
+                min: 0.024
+                max: 0.024
+            - type: percent
+              name: luck
+              value:
+                min: 0.0016
+                max: 0.0016
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00032
+                max: 0.00032
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0048
+                max: 0.0048
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0024
+                max: 0.0024
       - name: event-horizon
         displayName: Горизонт событий
         description: >-
@@ -338,7 +814,41 @@ simulator:
           fps: 16
           hash: 56567d916ef2daff569104e37be946a17ece6a56
         rarity: LEGENDARY
-        stats: *aura-stats-2-3
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.16
+                max: 0.16
+            - type: percent
+              name: speed
+              value:
+                min: 0.024
+                max: 0.024
+            - type: percent
+              name: luck
+              value:
+                min: 0.0016
+                max: 0.0016
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00032
+                max: 0.00032
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0048
+                max: 0.0048
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0024
+                max: 0.0024
       - name: bio-circuit
         displayName: Биоконтур
         description: >-
@@ -350,7 +860,41 @@ simulator:
           fps: 16
           hash: e43c8b727dd976fceda049ebc91e477bdf894fa7
         rarity: LEGENDARY
-        stats: *aura-stats-2-3
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.16
+                max: 0.16
+            - type: percent
+              name: speed
+              value:
+                min: 0.024
+                max: 0.024
+            - type: percent
+              name: luck
+              value:
+                min: 0.0016
+                max: 0.0016
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00032
+                max: 0.00032
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0048
+                max: 0.0048
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0024
+                max: 0.0024
       - name: psionic-core
         displayName: Псионическое ядро
         description: Сгусток сознания хранит силу древнего инопланетного разума
@@ -360,7 +904,41 @@ simulator:
           fps: 16
           hash: 79d600b0855da027c5f563ee224d3c8c10b18aa5
         rarity: COMMON
-        stats: *aura-stats-1-1
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.015
+                max: 0.015
+            - type: percent
+              name: speed
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: luck
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: double-chance
+              value:
+                min: 3e-05
+                max: 3e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00045
+                max: 0.00045
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000225
+                max: 0.000225
       - name: hive-empress
         displayName: Императрица улья
         description: Королевская печать принадлежит владычице космического улья
@@ -370,7 +948,41 @@ simulator:
           fps: 16
           hash: a7ac7ae5ade71e96d771136dcf16add4c5ff6180
         rarity: COMMON
-        stats: *aura-stats-1-1
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.015
+                max: 0.015
+            - type: percent
+              name: speed
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: luck
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: double-chance
+              value:
+                min: 3e-05
+                max: 3e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00045
+                max: 0.00045
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000225
+                max: 0.000225
       - name: cosmic-bloom
         displayName: Космическое цветение
         description: Редкое растение распустилось под светом чужих звёзд
@@ -380,7 +992,41 @@ simulator:
           fps: 16
           hash: ab0fe78b081d45ac19c0d93138fd642fe440c878
         rarity: COMMON
-        stats: *aura-stats-1-1
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.015
+                max: 0.015
+            - type: percent
+              name: speed
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: luck
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: double-chance
+              value:
+                min: 3e-05
+                max: 3e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00045
+                max: 0.00045
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000225
+                max: 0.000225
       - name: apex-mutation
         displayName: Высшая мутация
         description: Символ отмечает существо, пережившее предельную ступень эволюции
@@ -390,7 +1036,41 @@ simulator:
           fps: 16
           hash: 647f746d165bc234d05ea598b2788e3a528df5b4
         rarity: COMMON
-        stats: *aura-stats-1-1
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.015
+                max: 0.015
+            - type: percent
+              name: speed
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: luck
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: double-chance
+              value:
+                min: 3e-05
+                max: 3e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00045
+                max: 0.00045
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000225
+                max: 0.000225
       - name: alien-overseer
         displayName: Инопланетный смотритель
         description: Знак древнего наблюдателя следит за экспериментами над пришельцами
@@ -400,7 +1080,41 @@ simulator:
           fps: 16
           hash: d5ad80b2d12b52e43a0f42e48c9ed9667dcd8d30
         rarity: COMMON
-        stats: *aura-stats-1-1
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.015
+                max: 0.015
+            - type: percent
+              name: speed
+              value:
+                min: 0.00225
+                max: 0.00225
+            - type: percent
+              name: luck
+              value:
+                min: 0.00015
+                max: 0.00015
+            - type: percent
+              name: double-chance
+              value:
+                min: 3e-05
+                max: 3e-05
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00045
+                max: 0.00045
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000225
+                max: 0.000225
       - name: xenon-flame
         displayName: Пламя Ксенона
         description: >-
@@ -412,41 +1126,41 @@ simulator:
           fps: 16
           hash: 68c8a5456d5e24653a339e555ff711bf095fd272
         rarity: MYTHIC
-        stats: &aura-stats-2-3-2
+        stats:
           count:
             min: 6
             max: 6
           stats:
             - type: percent
-              name: luck
+              name: production-amount
               value:
-                min: 0.055
-                max: 0.08
+                min: 0.34
+                max: 0.34
             - type: percent
               name: speed
               value:
-                min: 0.055
-                max: 0.08
+                min: 0.051
+                max: 0.051
             - type: percent
-              name: production-amount
+              name: luck
               value:
-                min: 0.055
-                max: 0.08
+                min: 0.0034
+                max: 0.0034
             - type: percent
               name: double-chance
               value:
-                min: 0.055
-                max: 0.08
+                min: 0.00068
+                max: 0.00068
             - type: percent
               name: mineral-amount
               value:
-                min: 0.055
-                max: 0.08
+                min: 0.0102
+                max: 0.0102
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.055
-                max: 0.08
+                min: 0.0051
+                max: 0.0051
       - name: phantom-swarm
         displayName: Рой фантомов
         description: Псионические фантомы кружат вокруг носителя и искажают пространство
@@ -456,7 +1170,41 @@ simulator:
           fps: 16
           hash: 8fae5247e740082b15dd17efaa823b24ef33e0ba
         rarity: MYTHIC
-        stats: *aura-stats-2-3-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.34
+                max: 0.34
+            - type: percent
+              name: speed
+              value:
+                min: 0.051
+                max: 0.051
+            - type: percent
+              name: luck
+              value:
+                min: 0.0034
+                max: 0.0034
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00068
+                max: 0.00068
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0102
+                max: 0.0102
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0051
+                max: 0.0051
       - name: ancient-labyrinth
         displayName: Лабиринт Древних
         description: Золотая схема хранит путь к забытым технологиям древней цивилизации
@@ -466,7 +1214,41 @@ simulator:
           fps: 16
           hash: 7c1817486f194cf8ea637aab04bffaaa6ae2a0aa
         rarity: MYTHIC
-        stats: *aura-stats-2-3-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.34
+                max: 0.34
+            - type: percent
+              name: speed
+              value:
+                min: 0.051
+                max: 0.051
+            - type: percent
+              name: luck
+              value:
+                min: 0.0034
+                max: 0.0034
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00068
+                max: 0.00068
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0102
+                max: 0.0102
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0051
+                max: 0.0051
       - name: toxic-symbiosis
         displayName: Токсичный симбиоз
         description: Живая кислотная энергия сплетается в единый инопланетный организм
@@ -476,7 +1258,41 @@ simulator:
           fps: 16
           hash: ea3dc51c379f21b6875e1fb020ce072368a45d0d
         rarity: MYTHIC
-        stats: *aura-stats-2-3-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.34
+                max: 0.34
+            - type: percent
+              name: speed
+              value:
+                min: 0.051
+                max: 0.051
+            - type: percent
+              name: luck
+              value:
+                min: 0.0034
+                max: 0.0034
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00068
+                max: 0.00068
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0102
+                max: 0.0102
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0051
+                max: 0.0051
       - name: hyperspace-core
         displayName: Ядро гиперпространства
         description: Сжатая энергия дальних галактик открывает путь сквозь гиперпространство
@@ -486,4 +1302,38 @@ simulator:
           fps: 16
           hash: 56c6e328c4b8116ce0bed7cca0d8bcde708c93db
         rarity: MYTHIC
-        stats: *aura-stats-2-3-2
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.34
+                max: 0.34
+            - type: percent
+              name: speed
+              value:
+                min: 0.051
+                max: 0.051
+            - type: percent
+              name: luck
+              value:
+                min: 0.0034
+                max: 0.0034
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00068
+                max: 0.00068
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0102
+                max: 0.0102
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0051
+                max: 0.0051

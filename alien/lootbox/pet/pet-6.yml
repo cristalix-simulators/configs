@@ -13,9 +13,9 @@ simulator:
         textKey: loot-box-pet6
         currency: money
         price:
-          '1': 1000
-          '3': 3000
-          '5': 5000
+          '1': 3645000000
+          '3': 10935000000
+          '5': 18225000000
         rewards:
           - gameObjectId: spore-grub
             probability: 0.15
@@ -30,28 +30,28 @@ simulator:
             probability: 0.15
             onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: ember-mantis
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: nectar-mimic
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: hive-raptor
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: azure-beetle
-            probability: 0.05
+            probability: 0.055
             onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: royal-cell
-            probability: 0.05
+            probability: 0.055
             onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: chitin-oracle
-            probability: 0.03
+            probability: 0.032
             onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: brood-sovereign
-            probability: 0.02
+            probability: 0.007
             onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: amber-broodmother
-            probability: 0.01
+            probability: 0.001
             onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}

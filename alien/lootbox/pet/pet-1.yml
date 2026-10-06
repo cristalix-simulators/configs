@@ -13,9 +13,9 @@ simulator:
         textKey: loot-box-pet1
         currency: money
         price:
-          '1': 1000
-          '3': 3000
-          '5': 5000
+          '1': 15000000
+          '3': 45000000
+          '5': 75000000
         rewards:
           - gameObjectId: dust-blob
             probability: 0.15
@@ -30,28 +30,28 @@ simulator:
             probability: 0.15
             onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: survey-drone
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: rose-martian
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: ruin-shapeshifter
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: sporeling
-            probability: 0.05
+            probability: 0.055
             onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: crimson-seer
-            probability: 0.05
+            probability: 0.055
             onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: rift-martian
-            probability: 0.03
+            probability: 0.032
             onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: ancient-sentinel
-            probability: 0.02
+            probability: 0.007
             onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: psionic-larva
-            probability: 0.01
+            probability: 0.001
             onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}

@@ -1,0 +1,267 @@
+simulator:
+  economy:
+    version: '1.1'
+    worldScale: 1.35
+    tierProductionFactor: 2.2
+    maxTier: 15
+    playerStatRules:
+      productionSoftCap: 16
+      productionScale: 16
+      moneySoftCap: 0.5
+      moneyScale: 0.5
+      doubleChanceCap: 0.35
+      luckSoftCap: 2
+      luckScale: 2
+      mineralBonusSoftCap: 1
+      mineralBonusScale: 1
+      respawnSpeedSoftCap: 0.5
+      respawnSpeedScale: 0.5
+      speedSoftCap: 1
+      speedScale: 1
+    offline:
+      incomeEfficiency: 0.5
+      incubatorEfficiency: 0.5
+      recyclerEfficiency: 0.6
+      capHours:
+      boosters: Integrate only their remaining real time; expire while offline
+      snapshot: Use logout factory, gear and rebirth state; apply once before any login action
+    awakening:
+      successBase: 0.5
+      decreasePerSuccess: 0.1
+      minSuccess: 0.01
+      statBonusPerSuccess: 1.0
+      formula: rawBaseStat * (1 + successfulAwakenings)
+      rezonitPerAttempt: 1
+      destructionWithoutCatalyst: true
+    evolution:
+      localProductionPerRarity:
+        - 0.02
+        - 0.04
+        - 0.07
+        - 0.11
+        - 0.16
+      rarityLimits:
+        - 1
+        - 3
+        - 4
+        - 5
+        - 6
+      mergeUpgradeFactorRemoved: true
+      duplicatePolicy: Keep stronger immutable base roll; keep highest rarity first, then value, then stable id; enforce
+        offspring rarity limit
+      localProductionCap: 0.8
+    tree:
+      normalCost: 1
+      notableCost: 3
+      keystoneCost: 5
+      startCost: 1
+      extraCostNode: '118'
+      extraCost: 1
+      productionPerSpentPoint: 0.004
+    moneyBags:
+      smallMinutes: 10
+      mediumMinutes: 30
+      largeMinutes: 90
+      benchmark: Expected permanent income from all placed aliens, including gear, rebirth, tree, double chance and
+        permanent money bonus; exclude temporary boosters. One snapshot per purchase batch; no repeated money
+        multiplier. Reject purchase at zero income; show amount before purchase.
+      compoundPurchases: false
+    mining:
+      respawnSeconds: 300
+      baseYield: 1
+      doublerChance: 0.5
+      baseProcessingSeconds: 3
+      afkMultiplier: 2
+      blockCounts:
+        - 124
+        - 81
+        - 81
+        - 99
+        - 159
+        - 71
+        - 130
+        - 143
+        - 60
+      acceptedSampleWorlds:
+        - 1
+        - 2
+        - 5
+      sampleRaw:
+        - 122
+        - 77
+        - 150
+    requiresEconomyImplementationVersion: 2
+    talentPointCosts:
+      '1': 1
+      '101': 3
+      '102': 1
+      '103': 1
+      '104': 1
+      '105': 1
+      '106': 1
+      '107': 1
+      '108': 1
+      '109': 1
+      '110': 1
+      '111': 1
+      '112': 1
+      '113': 1
+      '114': 3
+      '118': 6
+      '201': 3
+      '202': 1
+      '203': 1
+      '204': 1
+      '205': 1
+      '206': 1
+      '207': 1
+      '208': 1
+      '209': 1
+      '210': 1
+      '211': 1
+      '213': 1
+      '214': 3
+      '218': 5
+      '301': 3
+      '302': 1
+      '303': 1
+      '304': 1
+      '305': 1
+      '306': 1
+      '307': 1
+      '308': 1
+      '309': 1
+      '310': 1
+      '311': 1
+      '312': 1
+      '313': 1
+      '314': 3
+      '318': 5
+    eventRewards:
+      participationPoints: 10
+      rankBonus:
+        '1': 60
+        '2': 40
+        '3': 25
+        4-8: 10
+        9+: 0
+      eligible: Positive valid objective contribution and present at event settlement. Award once per player and event
+        instance. Preserve existing event scoring for rank only; remove raw score conversion into event currency.
+      dailyCap:
+    auxiliary:
+      pickaxe:
+        default-pickaxe:
+          moneyPrice: 10000
+          radius: 0
+        donate-pickaxe:
+          radius: 1
+          intrinsicExtraYield: 0
+      eggSkip:
+        formula: ceil(15 * clamp(remainingSeconds / fullRequiredSeconds, 0, 1))
+        minimumIfUnfinished: 1
+        maximumPerEgg: 15
+        currency: donate
+        readyEggPrice: 0
+      mineralBox:
+        inputValue: 300 base processing seconds
+        rawOreTotal: 100
+        allocation: 20 of each of the five raw ores; add to inventory, not already processed output
+        affectedByMiningBonuses: false
+      mineRefresher:
+        effect: Restore currently mined personal ore blocks in every unlocked world once. Do not add ore directly and do
+          not reset an already available block.
+      ufo:
+        bagCapacity: 6
+        mineSeconds: 3
+        movementSpeed: 2
+        yield: Same per-block yield as player; no second bonus multiplier; movement and return travel remain real costs.
+      boosters:
+        durationSeconds: 1800
+        money:
+          local: 1.0
+          global: 0.25
+        luck:
+          local: 0.5
+          global: 0.15
+        mineral-amount:
+          local: 0.5
+          global: 0.15
+        ore-respawn-speed:
+          local: 0.25
+          global: 0.1
+        stacking: Preserve the existing extension and queue rules without simultaneous same-stat stacking. Local and
+          global money bonuses add outside permanent soft caps once. Other booster stats add to raw points before their
+          respective soft caps.
+      reset:
+        rebirth:
+          moneyAfterReset: Price of one common egg in the highest unlocked world after this rebirth; exactly once,
+            instead of the static initial money grant.
+          clear:
+            - money before reset
+            - ethereum
+            - unclaimed factory income
+            - all aliens
+            - all eggs
+            - raw ore
+            - evolites
+            - all incubator slots and timers
+            - auto-grower input and output
+            - factory placements
+            - recycler input/output/timers
+            - UFO cargo
+          keep:
+            - pets and their immutable base stats and awakenings
+            - auras
+            - permanent entitlements
+            - remaining paid consumables
+            - rezonit
+            - catalysts
+            - event points
+            - quest progress
+            - battle pass progress
+            - talent nodes
+            - unspent talent points
+        season: Full gameplay wipe, including earned currency, rebirths, worlds, pets, awakenings, quests, BP, talent
+          nodes and season entitlements. Follow the confirmed zero-carryover season policy; preserve payment transaction
+          history for accounting and do not regrant consumed transactions.
+      leaderboard:
+        metric: Existing money balance
+        endgame: After R70 continue earning money for the top; no further rebirth reset. Max alien tiers, collection
+          completion and unlimited awakenings are not required for mode completion.
+    formulas:
+      softCap: S(x,c)=c*(1-exp(-max(0,x)/c))
+      production:
+        definition.productionAmount*2.2^(tier-1)*(1+min(.8,max(0,localEvolutionProduction)))*(1+S(equippedProduction,16))*1.1^rebirths*(1+sum(purchasedTreeProduction))
+      doubleChance: clamp(globalDouble+localDouble,0,.35)
+      moneyMint: production*(1+S(permanentMoney,.5)+localMoneyBooster+globalMoneyBooster)
+      growthSeconds: baseGrowSeconds/(1+S(globalSpeed,1))
+      movementMultiplier: 1+min(.35,S(globalSpeed,1))
+      oreRespawnSeconds: 300/(1+S(globalOreRespawnSpeed,.5))
+      oreYieldExpectation: (1+S(globalMineralAmount,1))*(hasDoubler?1.5:1)
+      petRoll: U=uniform(0,1); quality=.9+.2*U^(1/(1+S(luck,2))); baseStat=rarityWorldBase*quality; same quality for all
+        stats
+      awakening: immutableBaseStat*(1+successfulAwakenings)
+      rebirthInitialMoney: commonEggPrice(highestUnlockedWorldAfterRebirth)
+      productionBase: definition.productionAmount already contains world and rarity scaling; never multiply worldScale
+        again.
+      oreYield: bonus=S(globalMineralAmount,1); count=1+Bernoulli(bonus); if hasDoubler then count*=1+Bernoulli(.5);
+        independent rolls per block.
+      growthWork: Accumulate elapsedSeconds*(1+S(globalSpeed,1)) against baseGrowSeconds; preserve completed base work
+        on gear changes.
+    rebirthProductionFactor: 1.1
+    rebirthPriceCurve:
+      basePrice: 26500000
+      linearGrowth: 0.1257
+      startupGrowth: 12.05
+      decayWidth: 6.8
+      formula: round(basePrice*exp(linearGrowth*(nextRebirth-1)+startupGrowth*(1-exp(-(nextRebirth-1)/decayWidth))))
+      sourceOfTruth: Precalculated simulator.rebirth.levels; curve parameters are for config generation, not a second
+        runtime price.
+    calibration:
+      onlineHoursPerDay: 8
+      activeShare: 0.5
+      referencePlacementsPerActiveMinute: 10
+      referencePetIncomeShare: 0.06
+      referenceOtherIncomeReserve: 0.04
+      status: Scenario model, not a server playtest. Handling rates, evolution coverage and quest timing need runtime
+        validation after implementation.
