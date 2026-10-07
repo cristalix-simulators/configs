@@ -177,6 +177,23 @@ simulator:
           location: autom-text7
         - <<: *text-8
           location: autom-text8
-        - location: ufo-text0
+        - &text-ufo
+          location: ufo-text0
           text: НЛО
           scale: 5.0
+        - <<: *text-ufo
+          location: ufo-text1
+        - <<: *text-ufo
+          location: ufo-text2
+        - <<: *text-ufo
+          location: ufo-text3
+        - <<: *text-ufo
+          location: ufo-text4
+        - <<: *text-ufo
+          location: ufo-text5
+        - <<: *text-ufo
+          location: ufo-text6
+        - <<: *text-ufo
+          location: ufo-text7
+        - <<: *text-ufo
+          location: ufo-text8
