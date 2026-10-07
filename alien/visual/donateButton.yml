@@ -333,7 +333,22 @@ simulator:
           location: autom-don-btn7
         - <<: *donate-btn-auto-merge
           location: autom-don-btn8
-        - location: ufo-don-btn0
+        - &donate-btn-ufo
+          location: ufo-don-btn0
           price: ${simulator.donate.prices.ufo.1}
           size: *donate-btn-size-2
           donateItemKey: ufo
+        - <<: *donate-btn-ufo
+          location: ufo-don-btn1
+        - <<: *donate-btn-ufo
+          location: ufo-don-btn2
+        - <<: *donate-btn-ufo
+          location: ufo-don-btn3
+        - <<: *donate-btn-ufo
+          location: ufo-don-btn4
+        - <<: *donate-btn-ufo
+          location: ufo-don-btn5
+        - <<: *donate-btn-ufo
+          location: ufo-don-btn6
+        - <<: *donate-btn-ufo
+          location: ufo-don-btn7
