@@ -91,52 +91,6 @@ simulator:
         - 77
         - 150
     requiresEconomyImplementationVersion: 2
-    talentPointCosts:
-      '1': 1
-      '101': 3
-      '102': 1
-      '103': 1
-      '104': 1
-      '105': 1
-      '106': 1
-      '107': 1
-      '108': 1
-      '109': 1
-      '110': 1
-      '111': 1
-      '112': 1
-      '113': 1
-      '114': 3
-      '118': 6
-      '201': 3
-      '202': 1
-      '203': 1
-      '204': 1
-      '205': 1
-      '206': 1
-      '207': 1
-      '208': 1
-      '209': 1
-      '210': 1
-      '211': 1
-      '213': 1
-      '214': 3
-      '218': 5
-      '301': 3
-      '302': 1
-      '303': 1
-      '304': 1
-      '305': 1
-      '306': 1
-      '307': 1
-      '308': 1
-      '309': 1
-      '310': 1
-      '311': 1
-      '312': 1
-      '313': 1
-      '314': 3
-      '318': 5
     eventRewards:
       participationPoints: 10
       rankBonus:
@@ -194,8 +148,8 @@ simulator:
           respective soft caps.
       reset:
         rebirth:
-          moneyAfterReset: Price of one common egg in the highest unlocked world after this rebirth; exactly once,
-            instead of the static initial money grant.
+          moneyAfterReset: Keep the existing initialResources.money grant of 1000, enough for one common egg in the
+            first world. Do not scale it with unlocked worlds or rebirth count.
           clear:
             - money before reset
             - ethereum
@@ -241,7 +195,7 @@ simulator:
       petRoll: U=uniform(0,1); quality=.9+.2*U^(1/(1+S(luck,2))); baseStat=rarityWorldBase*quality; same quality for all
         stats
       awakening: immutableBaseStat*(1+successfulAwakenings)
-      rebirthInitialMoney: commonEggPrice(highestUnlockedWorldAfterRebirth)
+      rebirthInitialMoney: simulator.resource.initialResources.money
       productionBase: definition.productionAmount already contains world and rarity scaling; never multiply worldScale
         again.
       oreYield: bonus=S(globalMineralAmount,1); count=1+Bernoulli(bonus); if hasDoubler then count*=1+Bernoulli(.5);
