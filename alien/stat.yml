@@ -7,40 +7,61 @@ simulator:
         description: Ускоряет рост яиц и передвижение
         textDisplay:
           text: 
+        defaultValue: 0
+        minValue: 1
+        maxValue: 2
       - type: percent
         name: production-amount
         displayName: Доход в тик
         description: Бонус к производству эфира
         textDisplay:
           text: 
+        defaultValue: 0
+        minValue: 1
+        maxValue: 17
       - type: percent
         name: money
         displayName: Деньги
         description: Увеличивает новый доход; обмен эфира остаётся 1:1
         textDisplay:
           text: 
+        defaultValue: 0
+        minValue: 1
+        maxValue: 1.5
       - type: percent
         name: double-chance
         displayName: Шанс x2
         description: Вероятность получить двойной доход за один цикл производства
         textDisplay:
           text: 
+        defaultValue: 0
+        minValue: 0
+        maxValue: 0.35
       - type: percent
         name: luck
         displayName: Удача
         description: Повышает качество характеристик новых питомцев
         textDisplay:
           text: 
+        defaultValue: 0
+        minValue: 0
+        maxValue: 2
       - type: percent
         name: mineral-amount
         displayName: Количество минералов
         description: Влияет на количество минералов, получаемых при добыче
         textDisplay:
           text: 
+        defaultValue: 0
+        minValue: 1
+        maxValue: 2
       - type: percent
         name: ore-respawn-speed
         displayName: Появление минералов
         description: Определяет, как быстро минералы появляются снова после добычи
         textDisplay:
           text: 
+        defaultValue: 0
+        minValue: 1
+        maxValue: 1.5
     defaultStats: []
