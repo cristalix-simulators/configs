@@ -13,9 +13,9 @@ simulator:
         textKey: loot-box-pet5
         currency: money
         price:
-          '1': 1000
-          '3': 3000
-          '5': 5000
+          '1': 1215000000
+          '3': 3645000000
+          '5': 6075000000
         rewards:
           - gameObjectId: maintenance-blob
             probability: 0.15
@@ -30,28 +30,28 @@ simulator:
             probability: 0.15
             onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: monitor-drone
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: tv-unit
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: reactor-monitor
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: magenta-drone
-            probability: 0.05
+            probability: 0.055
             onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: security-automaton
-            probability: 0.05
+            probability: 0.055
             onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: armored-automaton
-            probability: 0.03
+            probability: 0.032
             onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: golden-cyclops
-            probability: 0.02
+            probability: 0.007
             onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: berserker-chassis
-            probability: 0.01
+            probability: 0.001
             onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}

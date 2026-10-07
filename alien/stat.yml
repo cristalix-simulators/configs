@@ -4,46 +4,36 @@ simulator:
       - type: percent
         name: speed
         displayName: Скорость
-        description: Определяет, как быстро вы передвигаетесь
         textDisplay:
           text: 
       - type: percent
         name: production-amount
         displayName: Доход в тик
-        description: Количество ресурсов, которое пришелец производит за один цикл
         textDisplay:
           text: 
       - type: percent
         name: money
         displayName: Деньги
-        description: Увеличивает количество получаемых денег
         textDisplay:
           text: 
       - type: percent
         name: double-chance
         displayName: Шанс x2
-        description: Вероятность получить двойной доход за один цикл производства
         textDisplay:
           text: 
       - type: percent
         name: luck
         displayName: Удача
-        description: Повышает шанс получить редкую или более сильную эволюцию
         textDisplay:
           text: 
       - type: percent
         name: mineral-amount
-        displayName: Количество минерала
-        description: Влияет на количество минералов, получаемых при добыче
+        displayName: Количество минералов
         textDisplay:
           text: 
       - type: percent
         name: ore-respawn-speed
-        displayName: Скорость появления минералов
-        description: Определяет, как быстро минералы появляются снова после добычи
+        displayName: Появление минералов
         textDisplay:
           text: 
-    defaultStats:
-      - type: percent
-        name: production-amount
-        value: 1
+    defaultStats: []

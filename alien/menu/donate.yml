@@ -124,9 +124,11 @@ wada:
                 display: ${simulator.donate.displays.mineral-box}
                 amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fСодержит §520§f минералов
+                  §d• §fСодержит §5100§f единиц необработанной руды
 
-                  §d• §fВиды получаемых минералов выбираются случайно
+                  §d• §fПо §520§f каждого из пяти видов
+
+                  §d• §fБонусы добычи не увеличивают содержимое ящика
                 name: Ящик минералов
                 key: mineral-box
                 rarityColor:
@@ -300,11 +302,13 @@ wada:
                 display: ${simulator.donate.displays.global-profit-booster}
                 amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fМножитель прибыли: §5х1,5§f
+                  §d• §fБонус к новому доходу: §5+25%§f
 
                   §d• §fДействует на всех игроков сервера
 
                   §d• §fПродолжительность: §530 минут§f
+
+                  §d• §fПовторное использование продлевает время действия
                 name: Глобальный бустер прибыли
                 key: global-profit-booster
                 rarityColor: *donate-rarityColor-2
@@ -318,11 +322,13 @@ wada:
                 display: ${simulator.donate.displays.global-luck-booster}
                 amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fМножитель удачи: §5х1,5§f
+                  §d• §fБонус к характеристике удачи: §5+15%§f
 
                   §d• §fДействует на всех игроков сервера
 
                   §d• §fПродолжительность: §530 минут§f
+
+                  §d• §fПовторное использование продлевает время действия
                 name: Глобальный бустер удачи
                 key: global-luck-booster
                 rarityColor: *donate-rarityColor-2
@@ -336,11 +342,13 @@ wada:
                 display: ${simulator.donate.displays.global-mineral-booster}
                 amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fМножитель получаемых минералов: §5х1,5§f
+                  §d• §fБонус к характеристике добычи: §5+15%§f
 
                   §d• §fДействует на всех игроков сервера
 
                   §d• §fПродолжительность: §530 минут§f
+
+                  §d• §fПовторное использование продлевает время действия
                 name: Глобальный бустер минералов
                 key: global-mineral-booster
                 rarityColor: *donate-rarityColor-2
@@ -354,11 +362,13 @@ wada:
                 display: ${simulator.donate.displays.global-ore-respawn-booster}
                 amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fМинералы появляются в §51,5§f раза быстрее
+                  §d• §fБонус к скорости восстановления руды: §5+10%§f
 
                   §d• §fДействует на всех игроков сервера
 
                   §d• §fПродолжительность: §530 минут§f
+
+                  §d• §fПовторное использование продлевает время действия
                 name: Глобальный бустер появления минералов
                 key: global-ore-respawn-booster
                 rarityColor: *donate-rarityColor-2
@@ -372,11 +382,13 @@ wada:
                 display: ${simulator.donate.displays.local-profit-booster}
                 amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fМножитель прибыли: §5х1,5§f
+                  §d• §fБонус к новому доходу: §5+100%§f
 
-                  §d• §fДействует только на вас
+                  §d• §fДействует на вас
 
                   §d• §fПродолжительность: §530 минут§f
+
+                  §d• §fПовторное использование продлевает время действия
                 name: Локальный бустер прибыли
                 key: local-profit-booster
                 rarityColor: *donate-rarityColor-2
@@ -390,11 +402,13 @@ wada:
                 display: ${simulator.donate.displays.local-luck-booster}
                 amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fМножитель удачи: §5х1,5§f
+                  §d• §fБонус к характеристике удачи: §5+50%§f
 
-                  §d• §fДействует только на вас
+                  §d• §fДействует на вас
 
                   §d• §fПродолжительность: §530 минут§f
+
+                  §d• §fПовторное использование продлевает время действия
                 name: Локальный бустер удачи
                 key: local-luck-booster
                 rarityColor: *donate-rarityColor-2
@@ -408,11 +422,13 @@ wada:
                 display: ${simulator.donate.displays.local-mineral-booster}
                 amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fМножитель получаемых минералов: §5х1,5§f
+                  §d• §fБонус к характеристике добычи: §5+50%§f
 
-                  §d• §fДействует только на вас
+                  §d• §fДействует на вас
 
                   §d• §fПродолжительность: §530 минут§f
+
+                  §d• §fПовторное использование продлевает время действия
                 name: Локальный бустер минералов
                 key: local-mineral-booster
                 rarityColor: *donate-rarityColor-2
@@ -426,11 +442,13 @@ wada:
                 display: ${simulator.donate.displays.local-ore-respawn-booster}
                 amount: *donate-amount-dropDown
                 description: >-
-                  §d• §fМинералы появляются в §51,5§f раза быстрее
+                  §d• §fБонус к скорости восстановления руды: §5+25%§f
 
-                  §d• §fДействует только на вас
+                  §d• §fДействует на вас
 
                   §d• §fПродолжительность: §530 минут§f
+
+                  §d• §fПовторное использование продлевает время действия
                 name: Локальный бустер появления минералов
                 key: local-ore-respawn-booster
                 rarityColor: *donate-rarityColor-2

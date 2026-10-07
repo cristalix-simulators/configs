@@ -3,8 +3,8 @@ simulator:
     aliensInventoryLimit: 100
     autoGrowerAliensLimit: 200
     maxTier: 15
-    alienTierUpgradeStatPercent: 0.5
-    evolutionTierUpgradeStatPercent: 0.25
+    alienTierUpgradeStatPercent: 1
+    evolutionTierUpgradeStatPercent: 1
     offlineProductionPercent: 0.5
     maxEvolutionsByRarity:
       COMMON:
@@ -43,42 +43,12 @@ simulator:
             - 1.97
           baseSize: 40
         rarity: COMMON
-        productionAmount: 111
-        stats: &alien-stats-3-3
-          count: &alien-count-3-3
-            min: 6
-            max: 6
-          stats:
-            - type: flat
-              name: production-amount
-              value:
-                min: 1
-                max: 2
-            - type: percent
-              name: double-chance
-              value:
-                min: 0
-                max: 0.03
-            - type: percent
-              name: luck
-              value:
-                min: 0
-                max: 0.02
-            - type: percent
-              name: speed
-              value:
-                min: 0
-                max: 0.02
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0
-                max: 0.02
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0
-                max: 0.02
+        productionAmount: 100.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-0
         displayName: Кратерный добытчик
         description: Крепкий пришелец, исследующий глубокие кратеры
@@ -96,40 +66,12 @@ simulator:
             - 1.97
           baseSize: 40
         rarity: RARE
-        productionAmount: 111
-        stats: &alien-stats-3-3-2
-          count: *alien-count-3-3
-          stats:
-            - type: flat
-              name: production-amount
-              value:
-                min: 2
-                max: 3
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.03
-                max: 0.08
-            - type: percent
-              name: luck
-              value:
-                min: 0.02
-                max: 0.05
-            - type: percent
-              name: speed
-              value:
-                min: 0.02
-                max: 0.05
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.02
-                max: 0.05
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.02
-                max: 0.05
+        productionAmount: 190.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-0
         displayName: Марсианский инженер
         description: Изобретательный пришелец с набором марсианских инструментов
@@ -147,40 +89,12 @@ simulator:
             - 1.97
           baseSize: 40
         rarity: EPIC
-        productionAmount: 111
-        stats: &alien-stats-3-3-3
-          count: *alien-count-3-3
-          stats:
-            - type: flat
-              name: production-amount
-              value:
-                min: 4
-                max: 6
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.08
-                max: 0.15
-            - type: percent
-              name: luck
-              value:
-                min: 0.05
-                max: 0.09
-            - type: percent
-              name: speed
-              value:
-                min: 0.05
-                max: 0.09
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.05
-                max: 0.09
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.05
-                max: 0.09
+        productionAmount: 380.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-0
         displayName: Орбитальный архонт
         description: Древний пришелец, наблюдающий за орбитальными потоками
@@ -195,40 +109,12 @@ simulator:
             - 1.97
           baseSize: 40
         rarity: LEGENDARY
-        productionAmount: 111
-        stats: &alien-stats-3-3-4
-          count: *alien-count-3-3
-          stats:
-            - type: flat
-              name: production-amount
-              value:
-                min: 8
-                max: 12
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.15
-                max: 0.25
-            - type: percent
-              name: luck
-              value:
-                min: 0.09
-                max: 0.15
-            - type: percent
-              name: speed
-              value:
-                min: 0.09
-                max: 0.15
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.09
-                max: 0.15
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.09
-                max: 0.15
+        productionAmount: 750.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-0
         displayName: Ксено-квант
         description: Пришелец, управляющий нестабильной квантовой энергией
@@ -243,40 +129,12 @@ simulator:
             - 1.97
           baseSize: 40
         rarity: MYTHIC
-        productionAmount: 111
-        stats: &alien-stats-3-3-5
-          count: *alien-count-3-3
-          stats:
-            - type: flat
-              name: production-amount
-              value:
-                min: 14
-                max: 20
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.25
-                max: 0.38
-            - type: percent
-              name: luck
-              value:
-                min: 0.15
-                max: 0.24
-            - type: percent
-              name: speed
-              value:
-                min: 0.15
-                max: 0.24
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.15
-                max: 0.24
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.15
-                max: 0.24
+        productionAmount: 1500.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-1
         displayName: Бомбардиро Крокодило
         description: Летающий брейнрот-крокодил с корпусом бомбардировщика
@@ -294,8 +152,12 @@ simulator:
             - 2.19
           baseSize: 40
         rarity: COMMON
-        productionAmount: 111
-        stats: *alien-stats-3-3
+        productionAmount: 135.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-1
         displayName: Тралалеро Тралала
         description: Брейнрот-акула в ярких кроссовках
@@ -310,8 +172,12 @@ simulator:
             - 1.57
           baseSize: 48
         rarity: RARE
-        productionAmount: 111
-        stats: *alien-stats-3-3-2
+        productionAmount: 256.5
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-1
         displayName: Балерина Капучина
         description: Брейнрот-балерина с планеты странных существ
@@ -326,8 +192,12 @@ simulator:
             - 1.55
           baseSize: 48
         rarity: EPIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-3
+        productionAmount: 513.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-1
         displayName: Брр Брр Патапим
         description: Лесной брейнрот с необычным характером
@@ -342,8 +212,12 @@ simulator:
             - 1.55
           baseSize: 48
         rarity: LEGENDARY
-        productionAmount: 111
-        stats: *alien-stats-3-3-4
+        productionAmount: 1012.5
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-1
         displayName: Тунг Тунг Тунг Сахур
         description: Брейнрот с деревянной дубиной и грозным характером
@@ -358,8 +232,12 @@ simulator:
             - 1.77
           baseSize: 48
         rarity: MYTHIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-5
+        productionAmount: 2025.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-2
         displayName: SCP-096
         description: Застенчивое существо, впадающее в ярость при виде собственного лица
@@ -377,8 +255,12 @@ simulator:
             - 0.84
           baseSize: 50
         rarity: COMMON
-        productionAmount: 111
-        stats: *alien-stats-3-3
+        productionAmount: 182.25
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-2
         displayName: SCP-939
         description: Хищное существо, подражающее человеческим голосам для заманивания добычи
@@ -393,8 +275,12 @@ simulator:
             - 0.87
           baseSize: 48
         rarity: RARE
-        productionAmount: 111
-        stats: *alien-stats-3-3-2
+        productionAmount: 346.275
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-2
         displayName: SCP-049
         description: Чумной доктор, стремящийся исцелить окружающих от неизвестной болезни
@@ -409,8 +295,12 @@ simulator:
             - 1.16
           baseSize: 48
         rarity: EPIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-3
+        productionAmount: 692.55
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-2
         displayName: SCP-173
         description: Каменная скульптура, двигающаяся, когда на неё никто не смотрит
@@ -425,8 +315,12 @@ simulator:
             - 0.8
           baseSize: 48
         rarity: LEGENDARY
-        productionAmount: 111
-        stats: *alien-stats-3-3-4
+        productionAmount: 1366.875
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-2
         displayName: SCP-106
         description: Древний старик, проходящий сквозь стены и оставляющий следы разложения
@@ -441,8 +335,12 @@ simulator:
             - 0.82
           baseSize: 48
         rarity: MYTHIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-5
+        productionAmount: 2733.75
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-3
         displayName: Болотный собиратель
         description: Пришелец, собирающий осадок на берегах кислотных болот
@@ -457,8 +355,12 @@ simulator:
             - 1.6
           baseSize: 40
         rarity: COMMON
-        productionAmount: 111
-        stats: *alien-stats-3-3
+        productionAmount: 246.0375
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-3
         displayName: Топяной ловец
         description: Обитатель топей, выслеживающий добычу среди едких испарений
@@ -473,8 +375,12 @@ simulator:
             - 1.6
           baseSize: 48
         rarity: RARE
-        productionAmount: 111
-        stats: *alien-stats-3-3-2
+        productionAmount: 467.47125
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-3
         displayName: Кислотный алхимик
         description: Пришелец, изучающий вещества из болотных глубин
@@ -489,8 +395,12 @@ simulator:
             - 1.6
           baseSize: 48
         rarity: EPIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-3
+        productionAmount: 934.9425
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-3
         displayName: Страж трясины
         description: Древний обитатель, охраняющий непроходимые участки болот
@@ -505,8 +415,12 @@ simulator:
             - 1.6
           baseSize: 48
         rarity: LEGENDARY
-        productionAmount: 111
-        stats: *alien-stats-3-3-4
+        productionAmount: 1845.28125
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-3
         displayName: Сердце топи
         description: Загадочный пришелец из самых глубоких кислотных омутов
@@ -521,8 +435,12 @@ simulator:
             - 1.6
           baseSize: 48
         rarity: MYTHIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-5
+        productionAmount: 3690.5625
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-4
         displayName: Трюмный старатель
         description: Пришелец, собирающий уцелевшие детали в трюмах корабля
@@ -537,8 +455,12 @@ simulator:
             - 4.07
           baseSize: 48
         rarity: COMMON
-        productionAmount: 111
-        stats: *alien-stats-3-3
+        productionAmount: 332.150625
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-4
         displayName: Кабельный лазутчик
         description: Обитатель корабля, пробирающийся по техническим шахтам
@@ -553,8 +475,12 @@ simulator:
             - 4.07
           baseSize: 48
         rarity: RARE
-        productionAmount: 111
-        stats: *alien-stats-3-3-2
+        productionAmount: 631.086188
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-4
         displayName: Реакторный механик
         description: Пришелец, изучающий повреждённый реактор корабля
@@ -569,8 +495,12 @@ simulator:
             - 4.07
           baseSize: 48
         rarity: EPIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-3
+        productionAmount: 1262.172375
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-4
         displayName: Капитан безмолвия
         description: Хранитель опустевшего мостика заброшенного корабля
@@ -585,8 +515,12 @@ simulator:
             - 4.07
           baseSize: 48
         rarity: LEGENDARY
-        productionAmount: 111
-        stats: *alien-stats-3-3-4
+        productionAmount: 2491.129688
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-4
         displayName: Призрак корабля
         description: Таинственный обитатель отсеков, давно отрезанных от света
@@ -601,8 +535,12 @@ simulator:
             - 4.07
           baseSize: 48
         rarity: MYTHIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-5
+        productionAmount: 4982.259375
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-5
         displayName: Снежный разведчик
         description: Пришелец, исследующий снежные равнины вокруг станции
@@ -617,8 +555,12 @@ simulator:
             - 2.07
           baseSize: 50
         rarity: COMMON
-        productionAmount: 111
-        stats: *alien-stats-3-3
+        productionAmount: 448.403344
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-5
         displayName: Инейный бурильщик
         description: Обитатель станции, прокладывающий проходы сквозь лёд
@@ -633,8 +575,12 @@ simulator:
             - 2.07
           baseSize: 50
         rarity: RARE
-        productionAmount: 111
-        stats: *alien-stats-3-3-2
+        productionAmount: 851.966353
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-5
         displayName: Криогенный исследователь
         description: Пришелец, изучающий образцы из замёрзших лабораторий
@@ -649,8 +595,12 @@ simulator:
             - 2.07
           baseSize: 50
         rarity: EPIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-3
+        productionAmount: 1703.932706
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-5
         displayName: Полярный хранитель
         description: Страж ледяной станции, переживший долгую полярную ночь
@@ -665,8 +615,12 @@ simulator:
             - 2.07
           baseSize: 50
         rarity: LEGENDARY
-        productionAmount: 111
-        stats: *alien-stats-3-3-4
+        productionAmount: 3363.025078
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-5
         displayName: Владыка вечной мерзлоты
         description: Древний пришелец из глубин льда под станцией
@@ -681,8 +635,12 @@ simulator:
             - 2.07
           baseSize: 50
         rarity: MYTHIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-5
+        productionAmount: 6726.050156
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-6
         displayName: Пыльный скиталец
         description: Пришелец, странствующий среди занесённых песком руин
@@ -697,8 +655,12 @@ simulator:
             - 2.37
           baseSize: 50
         rarity: COMMON
-        productionAmount: 111
-        stats: *alien-stats-3-3
+        productionAmount: 605.344514
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-6
         displayName: Искатель реликвий
         description: Исследователь, собирающий обломки марсианских артефактов
@@ -713,8 +675,12 @@ simulator:
             - 2.37
           baseSize: 50
         rarity: RARE
-        productionAmount: 111
-        stats: *alien-stats-3-3-2
+        productionAmount: 1150.154577
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-6
         displayName: Рунный зодчий
         description: Пришелец, изучающий устройство древних марсианских сооружений
@@ -729,8 +695,12 @@ simulator:
             - 2.37
           baseSize: 50
         rarity: EPIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-3
+        productionAmount: 2300.309153
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-6
         displayName: Страж обелиска
         description: Хранитель уцелевшего святилища марсианской цивилизации
@@ -745,8 +715,12 @@ simulator:
             - 2.37
           baseSize: 50
         rarity: LEGENDARY
-        productionAmount: 111
-        stats: *alien-stats-3-3-4
+        productionAmount: 4540.083855
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-6
         displayName: Последний марсианин
         description: Носитель памяти о цивилизации, оставившей марсианские руины
@@ -761,8 +735,12 @@ simulator:
             - 2.37
           baseSize: 50
         rarity: MYTHIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-5
+        productionAmount: 9080.167711
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-7
         displayName: Искровой странник
         description: Пришелец, обитающий среди остывающих звёздных осколков
@@ -777,8 +755,12 @@ simulator:
             - 1.54
           baseSize: 50
         rarity: COMMON
-        productionAmount: 111
-        stats: *alien-stats-3-3
+        productionAmount: 817.215094
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-7
         displayName: Собиратель плазмы
         description: Пришелец, исследующий потоки раскалённой плазмы
@@ -793,8 +775,12 @@ simulator:
             - 1.54
           baseSize: 50
         rarity: RARE
-        productionAmount: 111
-        stats: *alien-stats-3-3-2
+        productionAmount: 1552.708679
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-7
         displayName: Звёздный кузнец
         description: Обитатель Суперновы, придающий форму звёздному веществу
@@ -809,8 +795,12 @@ simulator:
             - 1.54
           baseSize: 50
         rarity: EPIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-3
+        productionAmount: 3105.417357
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-7
         displayName: Вестник вспышки
         description: Пришелец, появляющийся в сиянии звёздных выбросов
@@ -825,8 +815,12 @@ simulator:
             - 1.54
           baseSize: 50
         rarity: LEGENDARY
-        productionAmount: 111
-        stats: *alien-stats-3-3-4
+        productionAmount: 6129.113205
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-7
         displayName: Осколок сверхновой
         description: Загадочное существо, рождённое в остатках взорвавшейся звезды
@@ -841,8 +835,12 @@ simulator:
             - 1.54
           baseSize: 50
         rarity: MYTHIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-5
+        productionAmount: 12258.22641
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-8
         displayName: Рабочий улья
         description: Обитатель улья, обустраивающий проходы между камерами
@@ -858,8 +856,12 @@ simulator:
             - 1.91
           baseSize: 80
         rarity: COMMON
-        productionAmount: 111
-        stats: *alien-stats-3-3
+        productionAmount: 1103.240377
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-8
         displayName: Страж сот
         description: Защитник внутренних переходов инопланетного улья
@@ -875,8 +877,12 @@ simulator:
             - 1.91
           baseSize: 80
         rarity: RARE
-        productionAmount: 111
-        stats: *alien-stats-3-3-2
+        productionAmount: 2096.156716
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-8
         displayName: Хитиновый строитель
         description: Пришелец, возводящий новые камеры из органического материала
@@ -892,8 +898,12 @@ simulator:
             - 1.91
           baseSize: 80
         rarity: EPIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-3
+        productionAmount: 4192.313432
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-8
         displayName: Владыка роя
         description: Пришелец, направляющий обитателей огромной колонии
@@ -909,8 +919,12 @@ simulator:
             - 1.91
           baseSize: 80
         rarity: LEGENDARY
-        productionAmount: 111
-        stats: *alien-stats-3-3-4
+        productionAmount: 8274.302827
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-8
         displayName: Прародитель улья
         description: Древнее существо, от которого произошли обитатели улья
@@ -926,8 +940,12 @@ simulator:
             - 1.91
           baseSize: 80
         rarity: MYTHIC
-        productionAmount: 111
-        stats: *alien-stats-3-3-5
+        productionAmount: 16548.605653
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
     evolution-cleanser:
       name: evolution-cleanser
       displayName: Очиститель эволюции
