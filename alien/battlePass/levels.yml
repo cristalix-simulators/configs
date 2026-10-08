@@ -1719,6 +1719,16 @@ simulator:
               texture: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
               scale: 1.0
             quality: *epic-quality
+          - reward:
+              type: game-object
+              id: bp-free-75-03
+              name: local-luck-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+              scale: 1.0
+            quality: *epic-quality
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
@@ -1729,5 +1739,15 @@ simulator:
             icon:
               type: textured
               texture: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *epic-quality
+          - reward:
+              type: game-object
+              id: bp-premium-75-02
+              name: local-mineral-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
               scale: 1.0
             quality: *epic-quality
