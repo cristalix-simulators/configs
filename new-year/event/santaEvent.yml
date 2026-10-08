@@ -1,0 +1,126 @@
+newYear:
+  santaEvent:
+    enabled: true
+
+    bag:
+      modelDisplay:
+        path: bedrock/events/santa_bag.model
+        animation: idle
+        scale: 1
+        baseSize: 16
+        pos: [0, 0, 0]
+        rotation: [0, 0, 0]
+        size: [1.5, 2, 1.5]
+
+      minScale: 1
+      maxScale: 2
+      progressOffsetY: 2.5
+      interactionDistance: 4
+      launchDuration: PT3S
+
+    flight:
+      modelDisplay:
+        path: bedrock/events/santa_sleigh.model
+        animation: fly
+        scale: 1
+        baseSize: 16
+        pos: [0, 0, 0]
+        rotation: [0, 0, 0]
+        size: [3, 2, 6]
+
+      duration: PT40S
+
+      # Blocks per second.
+      minSpeed: 6
+      maxSpeed: 10
+
+      minTargetDistance: 8
+      targetSelectionAttempts: 30
+
+    drops:
+      modelDisplay:
+        path: bedrock/events/event_gift.model
+        animation: idle
+        scale: 1
+        baseSize: 16
+        pos: [0, 0, 0]
+        rotation: [0, 0, 0]
+        size: [0.7, 0.7, 0.7]
+
+      minInterval: PT1S
+      maxInterval: PT2.5S
+
+      fallDuration: PT2S
+
+      # Starts after landing.
+      lifetime: PT60S
+
+      horizontalScatter: 3
+      interactionDistance: 3
+      landingSelectionAttempts: 20
+      maxPerPlayerPerCycle: 20
+
+      pickupMode: RIGHT_CLICK
+
+    roll:
+      title: Подарок Санты
+      duration: PT4S
+
+    locations:
+      - worldId: '1'
+        bagPoint: santa-bag-1
+        target: 10
+
+        flightArea:
+          firstCornerPoint: san-ar-a-1
+          secondCornerPoint: san-ar-b-1
+
+          minGroundY: 0
+          maxGroundY: 150
+
+          minHeightAboveGround: 12
+          maxHeightAboveGround: 18
+
+        rewardPool: location-1
+
+      - worldId: '2'
+        bagPoint: santa-bag-2
+        target: 250
+
+        flightArea:
+          firstCornerPoint: san-ar-a-2
+          secondCornerPoint: san-ar-b-2
+
+          minGroundY: 0
+          maxGroundY: 150
+
+          minHeightAboveGround: 14
+          maxHeightAboveGround: 22
+
+        rewardPool: location-2
+
+    rewardPools:
+      location-1:
+        entries:
+          - id: money-small
+            weight: 80
+            rewards:
+              - type: game-object
+                name: money
+                quantity: 100
+
+          - id: festive-duck
+            weight: 20
+            rewards:
+              - type: game-object
+                name: festive-duck
+                quantity: 1
+
+      location-2:
+        entries:
+          - id: money-large
+            weight: 100
+            rewards:
+              - type: game-object
+                name: money
+                quantity: 500
