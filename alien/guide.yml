@@ -60,29 +60,13 @@ wada:
 simulator:
   guide:
     hiddenObjectIds:
-      - awakening-npc0
-      - bestiary-npc0
-      - donate-npc0
-      - egg-seller-npc0
-      - event-shop-npc0
       - guide-0
-      - location-npc0
-      - pickaxe-shop0
-      - quest-npc0
-      - rebirth-npc0
-      - scanner1-npc0
-      - scanner2-npc0
-      - tutorial-npc0
     stages:
       - id: introduction
         displayName: Знакомство
         requirements:
           - type: talk-with-npc
             id: talk-introduction
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-1
             vanillaDialog: &guide-dialog
               speakerName: Вердан
@@ -103,10 +87,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-1
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-2
             vanillaDialog:
               <<: *guide-dialog
@@ -121,10 +101,6 @@ simulator:
             showMarker: false
           - type: buy-shop-product
             id: buy-egg
-            description:
-              text:
-                title: Купи 1 яйцо
-                title2: У продавца яиц на стартовой локации
             shopName: egg-shop-0
             productId: base-egg-0
             quantity: 1
@@ -134,10 +110,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-2
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-2
             vanillaDialog:
               <<: *guide-dialog
@@ -153,17 +125,9 @@ simulator:
             showMarker: false
           - type: place-egg
             id: place-egg
-            description:
-              text:
-                title: Размести 1 яйцо
-                title2: На платформе в инкубаторе
             quantity: 1
           - type: grow-alien
             id: grow-alien
-            description:
-              text:
-                title: Вырасти 1 пришельца
-                title2: В инкубаторе
             quantity: 1
 
       - id: merge-alien
@@ -171,10 +135,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-3
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-3
             vanillaDialog:
               <<: *guide-dialog
@@ -189,10 +149,6 @@ simulator:
             showMarker: false
           - type: merge-alien
             id: merge-alien
-            description:
-              text:
-                title: Выполни 2 объединения пришельцев
-                title2: В меню объединения пришельцев
             quantity: 2
 
       - id: buy-pickaxe
@@ -200,10 +156,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-4
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-4
             vanillaDialog:
               <<: *guide-dialog
@@ -218,10 +170,6 @@ simulator:
             showMarker: false
           - type: buy-shop-product
             id: buy-pickaxe
-            description:
-              text:
-                title: Купи 1 кирку
-                title2: У торговца возле шахты
             shopName: pickaxe-shop
             productId: default-pickaxe
             quantity: 1
@@ -231,10 +179,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-5
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-5
             vanillaDialog:
               <<: *guide-dialog
@@ -249,10 +193,6 @@ simulator:
             showMarker: false
           - type: mine-ore
             id: mine-ore
-            description:
-              text:
-                title: Добудь 10 блоков минералов
-                title2: В шахте
             quantity: 10
 
       - id: recycle-ore
@@ -260,10 +200,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-6
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-6
             vanillaDialog:
               <<: *guide-dialog
@@ -278,10 +214,6 @@ simulator:
             showMarker: false
           - type: recycle-ore
             id: recycle-ore
-            description:
-              text:
-                title: Переработай 15 единиц руды
-                title2: У переработчика рядом с шахтой
             quantity: 15
 
       - id: alien-evolution
@@ -289,10 +221,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-guide-7
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-7
             vanillaDialog:
               <<: *guide-dialog
@@ -307,10 +235,6 @@ simulator:
             showMarker: false
           - type: apply-evolite
             id: apply-evolite
-            description:
-              text:
-                title: Примени 1 эволит
-                title2: В меню пришельца
             quantity: 1
 
       - id: rebirth
@@ -318,10 +242,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-rebirth
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-8
             vanillaDialog:
               <<: *guide-dialog
@@ -335,10 +255,6 @@ simulator:
             showMarker: false
           - type: reborn
             id: reborn
-            description:
-              text:
-                title: Выполни 1 перерождение
-                title2: В меню перерождения
             times: 1
 
       - id: world-teleport
@@ -346,10 +262,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-world
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-8
             vanillaDialog:
               <<: *guide-dialog
@@ -363,10 +275,6 @@ simulator:
             showMarker: false
           - type: teleport-to-world
             id: teleport-to-world
-            description:
-              text:
-                title: Перейди в следующий мир
-                title2: В меню локаций
             worldName: '2'
 
       - id: quests
@@ -374,10 +282,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-quest
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-9
             vanillaDialog:
               <<: *guide-dialog
@@ -390,10 +294,6 @@ simulator:
             showMarker: false
           - type: complete-quest
             id: complete-quest
-            description:
-              text:
-                title: Выполни 1 задание стартовой локации
-                title2: У Гривуса
             branchId: location-0
             quantity: 1
 
@@ -402,10 +302,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-pet
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-10
             vanillaDialog:
               <<: *guide-dialog
@@ -420,15 +316,9 @@ simulator:
             showMarker: false
           - type: open-loot-box
             id: open-pet
-            description:
-              text:
-                title: Открой 1 лутбокс с питомцем
-                title2: На стартовой локации
             lootBoxIds:
               - pet0
               - donate-pet0
-            # Current server validation still requires lootBoxId.
-            lootBoxId: pet0
             count: 1
         rewards:
           - type: game-object
@@ -440,10 +330,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-awakening
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-11
             vanillaDialog:
               <<: *guide-dialog
@@ -458,10 +344,6 @@ simulator:
             showMarker: false
           - type: awake-object
             id: awake-pet
-            description:
-              text:
-                title: Пробуди 1 питомца
-                title2: У Сэйрана
             objectType: pet
             count: 1
 
@@ -470,10 +352,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-event
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: Следуй к гиду по указателю
             npcKey: guide-12
             vanillaDialog:
               <<: *guide-dialog
@@ -488,10 +366,6 @@ simulator:
             showMarker: false
           - type: join-event
             id: join-event
-            description:
-              text:
-                title: Прими участие в 1 ивенте
-                title2: На ближайшем глобальном ивенте
             times: 1
 
       - id: finale
@@ -499,10 +373,6 @@ simulator:
         requirements:
           - type: talk-with-npc
             id: talk-finale
-            description:
-              text:
-                title: Поговори с Верданом
-                title2: У гида Вердана
             npcKey: guide-13
             vanillaDialog:
               <<: *guide-dialog
@@ -514,7 +384,7 @@ simulator:
                 - text: Готово
             showPathArrow: true
             markerColor: YELLOW
-            showMarker: true
+            showMarker: false
         rewards:
           - type: game-object
             name: money

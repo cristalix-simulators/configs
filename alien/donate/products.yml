@@ -6,7 +6,7 @@ simulator:
         price:
           '1': ${simulator.donate.prices.additional-slots.1}
         category: GAME_ITEM
-        humanDescription: Дополнительные слоты базы
+        humanDescription: Дополнительные слоты в инкубаторе и лаборатории
       - id: auto-grower
         display: ${simulator.donate.displays.auto-grower}
         price:
@@ -30,13 +30,13 @@ simulator:
         price:
           '1': ${simulator.donate.prices.offline-income.1}
         category: GAME_ITEM
-        humanDescription: Офлайн-доход — 50% обычного
+        humanDescription: Офлайн-доход пришельцев
       - id: offline-egg-grow
         display: ${simulator.donate.displays.offline-egg-grow}
         price:
           '1': ${simulator.donate.prices.offline-egg-grow.1}
         category: GAME_ITEM
-        humanDescription: Офлайн-рост яиц — 50% обычной скорости
+        humanDescription: Офлайн-рост яиц
       - id: pet-slot-1
         display: ${simulator.donate.displays.pet-slot-1}
         price:
@@ -65,7 +65,7 @@ simulator:
           '5': ${simulator.donate.prices.awakening-protection-catalyst.5}
           '10': ${simulator.donate.prices.awakening-protection-catalyst.10}
         category: GAME_ITEM
-        humanDescription: Защита питомца при пробуждении
+        humanDescription: Катализатор защиты
         limit: -1
       - id: evolution-selector
         display: ${simulator.donate.displays.evolution-selector}
@@ -94,7 +94,7 @@ simulator:
         price:
           '1': ${simulator.donate.prices.subscription-1d.1}
         category: SUBSCRIPTION
-        humanDescription: VIP-подписка на 1 сутки
+        humanDescription: VIP-подписка на 1 день
         limit: -1
       - id: subscription-7d
         display: ${simulator.donate.displays.subscription-7d}
@@ -135,7 +135,7 @@ simulator:
           '5': ${simulator.donate.prices.global-profit-booster.5}
           '10': ${simulator.donate.prices.global-profit-booster.10}
         category: BOOSTER
-        humanDescription: '%s глобальных бустеров прибыли'
+        humanDescription: Глобальный бустер денег
         limit: -1
       - id: local-profit-booster
         display: ${simulator.donate.displays.local-profit-booster}
@@ -144,7 +144,7 @@ simulator:
           '5': ${simulator.donate.prices.local-profit-booster.5}
           '10': ${simulator.donate.prices.local-profit-booster.10}
         category: BOOSTER
-        humanDescription: '%s локальных бустеров прибыли'
+        humanDescription: Локальный бустер денег
         limit: -1
       - id: global-luck-booster
         display: ${simulator.donate.displays.global-luck-booster}
@@ -153,7 +153,7 @@ simulator:
           '5': ${simulator.donate.prices.global-luck-booster.5}
           '10': ${simulator.donate.prices.global-luck-booster.10}
         category: BOOSTER
-        humanDescription: '%s глобальных бустеров удачи'
+        humanDescription: Глобальный бустер удачи
         limit: -1
       - id: local-luck-booster
         display: ${simulator.donate.displays.local-luck-booster}
@@ -162,7 +162,7 @@ simulator:
           '5': ${simulator.donate.prices.local-luck-booster.5}
           '10': ${simulator.donate.prices.local-luck-booster.10}
         category: BOOSTER
-        humanDescription: '%s локальных бустеров удачи'
+        humanDescription: Локальный бустер удачи
         limit: -1
       - id: global-mineral-booster
         display: ${simulator.donate.displays.global-mineral-booster}
@@ -171,7 +171,7 @@ simulator:
           '5': ${simulator.donate.prices.global-mineral-booster.5}
           '10': ${simulator.donate.prices.global-mineral-booster.10}
         category: BOOSTER
-        humanDescription: '%s глобальных бустеров минералов'
+        humanDescription: Глобальный бустер минералов
         limit: -1
       - id: local-mineral-booster
         display: ${simulator.donate.displays.local-mineral-booster}
@@ -180,7 +180,7 @@ simulator:
           '5': ${simulator.donate.prices.local-mineral-booster.5}
           '10': ${simulator.donate.prices.local-mineral-booster.10}
         category: BOOSTER
-        humanDescription: '%s локальных бустеров минералов'
+        humanDescription: Локальный бустер минералов
         limit: -1
       - id: global-ore-respawn-booster
         display: ${simulator.donate.displays.global-ore-respawn-booster}
@@ -189,7 +189,7 @@ simulator:
           '5': ${simulator.donate.prices.global-ore-respawn-booster.5}
           '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
         category: BOOSTER
-        humanDescription: '%s глобальных бустеров появления минералов'
+        humanDescription: Глобальный бустер появления минералов
         limit: -1
       - id: local-ore-respawn-booster
         display: ${simulator.donate.displays.local-ore-respawn-booster}
@@ -198,7 +198,7 @@ simulator:
           '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
           '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
         category: BOOSTER
-        humanDescription: '%s локальных бустеров появления минералов'
+        humanDescription: Локальный бустер появления минералов
         limit: -1
       - id: ufo
         display: ${simulator.donate.displays.ufo}
@@ -211,19 +211,19 @@ simulator:
         price:
           '1': ${simulator.donate.prices.donate-pickaxe.1}
         category: GAME_ITEM
-        humanDescription: Квантовая кирка 3x3x3
+        humanDescription: Квантовая кирка
       - id: offline-recycler
         display: ${simulator.donate.displays.offline-recycler}
         price:
           '1': ${simulator.donate.prices.offline-recycler.1}
         category: GAME_ITEM
-        humanDescription: Офлайн-переработка — 60% обычной скорости
+        humanDescription: Офлайн-переработка
       - id: mineral-doubler
         display: ${simulator.donate.displays.mineral-doubler}
         price:
           '1': ${simulator.donate.prices.mineral-doubler.1}
         category: GAME_ITEM
-        humanDescription: Удвоитель минералов — 50% шанс на х2
+        humanDescription: Удвоитель минералов
       - id: mine-refresher
         display: ${simulator.donate.displays.mine-refresher}
         price:
@@ -231,7 +231,7 @@ simulator:
           '5': ${simulator.donate.prices.mine-refresher.5}
           '10': ${simulator.donate.prices.mine-refresher.10}
         category: GAME_ITEM
-        humanDescription: Восстановление руды в любой шахте
+        humanDescription: Восстановитель шахт
         limit: -1
       - id: mineral-box
         display: ${simulator.donate.displays.mineral-box}
@@ -240,28 +240,20 @@ simulator:
           '5': ${simulator.donate.prices.mineral-box.5}
           '10': ${simulator.donate.prices.mineral-box.10}
         category: GAME_ITEM
-        humanDescription: Ящик с 5 случайными минералами
-        limit: -1
-      - id: aura-key
-        display: ${simulator.donate.displays.aura-key}
-        price:
-          '1': ${simulator.donate.prices.aura-key.1}
-          '5': ${simulator.donate.prices.aura-key.5}
-        category: GAME_ITEM
-        humanDescription: '%s ключей от аур'
+        humanDescription: Ящик со случайными минералами
         limit: -1
       - id: premium-battle-pass
         display: ${simulator.donate.displays.premium-battle-pass}
         price:
           '1': ${simulator.donate.prices.premium-battle-pass.1}
         category: BATTLE_PASS
-        humanDescription: Премиум батлпасс
+        humanDescription: Премиальный Боевой пропуск
       - id: special-battle-pass
         display: ${simulator.donate.displays.premium-battle-pass}
         price:
           '1': ${simulator.donate.prices.special-battle-pass.1}
         category: BATTLE_PASS
-        humanDescription: Премиальный боевой пропуск и 20 уровней
+        humanDescription: Премиальный Боевой пропуск и 20 уровней
       - id: gift-battle-pass
         display: ${simulator.donate.displays.premium-battle-pass}
         price:
@@ -402,7 +394,7 @@ simulator:
         price:
           '1': ${simulator.donate.prices.miner-pack.1}
         category: GAME_ITEM
-        humanDescription: Набор шахтёра
+        humanDescription: Набор шахтера
       - id: meteor-shower
         display: ${simulator.donate.displays.meteor-shower}
         price:
@@ -429,7 +421,7 @@ simulator:
         price:
           '1': ${simulator.donate.prices.star-expedition.1}
         category: GAME_ITEM
-        humanDescription: Запуск события «Звёздная экспедиция»
+        humanDescription: Запуск события «Звездная экспедиция»
         limit: -1
       - id: rezonit
         display: ${simulator.donate.displays.rezonit}
@@ -438,7 +430,7 @@ simulator:
           '5': ${simulator.donate.prices.rezonit.5}
           '10': ${simulator.donate.prices.rezonit.10}
         category: GAME_CURRENCY
-        humanDescription: '%s резонитов'
+        humanDescription: Резонит
         limit: -1
       - id: money-bag-small
         display: ${simulator.donate.displays.money-bag-small}
@@ -447,7 +439,7 @@ simulator:
           '5': ${simulator.donate.prices.money-bag-small.5}
           '10': ${simulator.donate.prices.money-bag-small.10}
         category: GAME_CURRENCY
-        humanDescription: '%s маленьких мешков с деньгами'
+        humanDescription: Маленький мешок с деньгами
         limit: -1
       - id: money-bag-medium
         display: ${simulator.donate.displays.money-bag-medium}
@@ -456,7 +448,7 @@ simulator:
           '5': ${simulator.donate.prices.money-bag-medium.5}
           '10': ${simulator.donate.prices.money-bag-medium.10}
         category: GAME_CURRENCY
-        humanDescription: '%s средних мешков с деньгами'
+        humanDescription: Средний мешок с деньгами
         limit: -1
       - id: money-bag-large
         display: ${simulator.donate.displays.money-bag-large}
@@ -465,5 +457,5 @@ simulator:
           '5': ${simulator.donate.prices.money-bag-large.5}
           '10': ${simulator.donate.prices.money-bag-large.10}
         category: GAME_CURRENCY
-        humanDescription: '%s больших мешков с деньгами'
+        humanDescription: Большой мешок с деньгами
         limit: -1
