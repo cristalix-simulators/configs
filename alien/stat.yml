@@ -8,6 +8,8 @@ simulator:
         textDisplay:
           text: 
         softCap: 2
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: speed
         displayName: Скорость
@@ -15,34 +17,44 @@ simulator:
         textDisplay:
           text: 
         softCap: 1
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: production-amount
-        displayName: Доход в тик
+        displayName: Доход в секунду
         description: Бонус к производству эфира
         textDisplay:
           text: 
         softCap: 16
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: money
         displayName: Деньги
-        description: Увеличивает новый доход; обмен эфира остаётся 1:1
+        description: Увеличивает количество денег при продаже эфира
         textDisplay:
           text: 
         softCap: 0.5
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: double-chance
         displayName: Шанс x2
         description: Вероятность получить двойной доход за один цикл производства
         textDisplay:
           text: 
-        hardCap: 0.35
+        defaultValue: 0
+        minValue: 0
+        maxValue: 0.35
       - type: percent
         name: mineral-amount
         displayName: Количество минералов
-        description: Влияет на количество минералов, получаемых при добыче
+        description: Увеличивает суммарное количество добываемой руды
         textDisplay:
           text: 
         softCap: 1
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: ore-respawn-speed
         displayName: Появление минералов
@@ -50,4 +62,6 @@ simulator:
         textDisplay:
           text: 
         softCap: 0.5
+        defaultValue: 0
+        minValue: 0
     defaultStats: []
