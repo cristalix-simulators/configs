@@ -156,8 +156,8 @@ simulator:
          - lb-playtime8
         columns:
           - provider: player
-          - provider: player_document
-            path: statistics.playtime
+          - provider: player_statistics
+            path: playtime
             format: TIME
             period: ALL
             rank: true
