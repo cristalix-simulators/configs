@@ -12,7 +12,7 @@ profiles:
   dev:
     simulator:
       whitelist:
-        <<: *blacklisted-players
+        blacklistedPlayers: *blacklisted-players
         whitelistedPlayers:
           - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
           - f2953ad1-f197-11eb-acca-1cb72caa35fd # NeverGodz
@@ -30,7 +30,7 @@ profiles:
   test:
     simulator:
       whitelist:
-        <<: *blacklisted-players
+        blacklistedPlayers: *blacklisted-players
         whitelistedPlayers:
           - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
           - f2953ad1-f197-11eb-acca-1cb72caa35fd # NeverGodz
