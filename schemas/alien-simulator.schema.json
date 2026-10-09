@@ -1,5 +1,4 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
     "wada": {
@@ -2045,22 +2044,99 @@
           }
         },
         "donate": {
-          "type": "object",
-          "properties": {
-            "vip": {
+          "allOf": [
+            {
               "type": "object",
               "properties": {
-                "battlePassXpBonusMultiplier": {
+                "bundles": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "products": {
+                        "$ref": "#/$defs/Map(String,Integer)",
+                        "minProperties": 1
+                      }
+                    }
+                  }
+                },
+                "globalDiscount": {
                   "type": "number",
                   "minimum": 0,
                   "maximum": 1
                 },
-                "periods": {
-                  "type": "object"
+                "products": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "allowBonuses": {
+                        "type": "boolean"
+                      },
+                      "category": {
+                        "type": "string",
+                        "enum": [
+                          "LOOT_BOX",
+                          "PET",
+                          "BATTLE_PASS",
+                          "BOOSTER",
+                          "P13N",
+                          "SKIN",
+                          "SUBSCRIPTION",
+                          "GAME_CURRENCY",
+                          "GAME_ITEM",
+                          "DONATE_STATUS",
+                          "GAME_CLASS",
+                          "OTHER"
+                        ]
+                      },
+                      "display": {
+                        "$ref": "#/$defs/Display-2"
+                      },
+                      "humanDescription": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "limit": {
+                        "type": "integer"
+                      },
+                      "price": {
+                        "type": "object",
+                        "minProperties": 1
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "vip": {
+                  "type": "object",
+                  "properties": {
+                    "battlePassXpBonusMultiplier": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "periods": {
+                      "type": "object"
+                    }
+                  }
                 }
               }
             }
-          }
+          ]
         },
         "leaderboard": {
           "type": "object",
@@ -3755,48 +3831,230 @@
           }
         },
         "alien": {
-          "type": "object",
-          "properties": {
-            "productionStats": {
+          "allOf": [
+            {
               "type": "object",
               "properties": {
-                "cacheTtlSeconds": {
-                  "type": "integer",
-                  "exclusiveMinimum": 0
+                "alienTierUpgradeStatPercent": {
+                  "type": "number",
+                  "minimum": 0
                 },
-                "mongoCollection": {
-                  "type": "string",
-                  "minLength": 1
-                },
-                "periods": {
+                "aliens": {
                   "minItems": 1,
                   "type": "array",
                   "items": {
-                    "type": "string",
-                    "format": "duration"
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "modelDisplay": {
+                        "$ref": "#/$defs/ModelDisplay"
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "productionAmount": {
+                        "$ref": "#/$defs/BigNumber"
+                      },
+                      "rarity": {
+                        "$ref": "#/$defs/Rarity"
+                      },
+                      "stats": {
+                        "$ref": "#/$defs/StatRangeSet"
+                      }
+                    }
                   }
                 },
-                "persistIntervalSeconds": {
+                "evolutionCleansers": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "textureDisplay": {
+                        "$ref": "#/$defs/TextureDisplay"
+                      }
+                    }
+                  }
+                },
+                "evolutionSelectors": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "textureDisplay": {
+                        "$ref": "#/$defs/TextureDisplay"
+                      }
+                    }
+                  }
+                },
+                "evolutionTierUpgradeStatPercent": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "evolutions": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "probability": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "rarity": {
+                        "$ref": "#/$defs/Rarity"
+                      },
+                      "stats": {
+                        "$ref": "#/$defs/StatRangeSet"
+                      }
+                    }
+                  }
+                },
+                "maxEvolutionsByRarity": {
+                  "type": "object",
+                  "minProperties": 1
+                },
+                "maxTier": {
                   "type": "integer",
+                  "minimum": 1
+                },
+                "offlineProductionPercent": {
+                  "type": "number",
                   "exclusiveMinimum": 0
                 }
               }
-            }
-          }
-        },
-        "incubator": {
-          "type": "object",
-          "properties": {
-            "autoGrower": {
+            },
+            {
               "type": "object",
               "properties": {
-                "inputEggsLimit": {
-                  "type": "integer",
-                  "minimum": 1
+                "productionStats": {
+                  "type": "object",
+                  "properties": {
+                    "cacheTtlSeconds": {
+                      "type": "integer",
+                      "exclusiveMinimum": 0
+                    },
+                    "mongoCollection": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "periods": {
+                      "minItems": 1,
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "format": "duration"
+                      }
+                    },
+                    "persistIntervalSeconds": {
+                      "type": "integer",
+                      "exclusiveMinimum": 0
+                    }
+                  }
                 }
               }
             }
-          }
+          ]
+        },
+        "incubator": {
+          "allOf": [
+            {
+              "type": "object",
+              "properties": {
+                "factorySlots": {
+                  "$ref": "#/$defs/Map(String,Map(String,Integer))",
+                  "minProperties": 1
+                },
+                "initialSlots": {
+                  "$ref": "#/$defs/Map(String,Map(String,Integer))",
+                  "minProperties": 1
+                },
+                "slots": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "allowedPlaceTypes": {
+                        "minItems": 1,
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "free": {
+                        "type": "boolean"
+                      },
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "modelDisplay": {
+                        "$ref": "#/$defs/ModelDisplay"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "autoGrower": {
+                  "type": "object",
+                  "properties": {
+                    "inputEggsLimit": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  }
+                }
+              }
+            }
+          ]
         },
         "ore": {
           "type": "object",
@@ -4089,6 +4347,7 @@
       }
     }
   },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$defs": {
     "AwakeObjectRequirement": {
       "type": "object",
