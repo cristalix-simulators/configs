@@ -40,7 +40,9 @@ wada:
 simulator:
   leaderboard:
     leaderboards:
-      - boardKey: lb-money1
+      - boardKeys:
+          - lb-money1
+          - lb-money2
         entriesLimit: 100
         updateInterval: PT1M
         showSelfContent: true
@@ -51,18 +53,8 @@ simulator:
             format: SHORT_NUMBER
             rank: true
 
-      - boardKey: lb-money2
-        entriesLimit: 100
-        updateInterval: PT1M
-        showSelfContent: true
-        columns:
-          - provider: player
-          - provider: player_resource
-            resource: money
-            format: SHORT_NUMBER
-            rank: true
-
-      - boardKey: lb-gift1
+      - boardKeys:
+          - lb-gift1
         entriesLimit: 100
         updateInterval: PT1M
         showSelfContent: true
@@ -74,7 +66,8 @@ simulator:
             format: SHORT_NUMBER
             rank: true
 
-      - boardKey: lb-rebirth1
+      - boardKeys:
+          - lb-rebirth1
         entriesLimit: 100
         updateInterval: PT1M
         showSelfContent: true
