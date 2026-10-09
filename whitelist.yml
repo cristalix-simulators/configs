@@ -1,9 +1,18 @@
+blacklistedPlayers: &blacklisted-players
+  - 1253787d-3de6-11ea-aa6e-1cb72caa35fd # _Mr_Block
+
+  # test YAST-201  Jr.Dev ┃ Insable » это же сотый клон бисварма
+  # test YAST-201  Dev ┃ ashonmyskin » оцени 3д модели
+  # test YAST-201  Jr.Dev ┃ Insable » угарные
+  # test YAST-201  Jr.Dev ┃ Insable » ии делал?
+  - 497fda28-f5da-11ea-acca-1cb72caa35fd # Insable
+  - 320e5864-f3d1-11f0-8d03-1cb72cb014ae # ashonmyskin
+
 profiles:
   dev:
     simulator:
       whitelist:
-        blacklistedPlayers:
-          - 1253787d-3de6-11ea-aa6e-1cb72caa35fd # _Mr_Block
+        <<: *blacklisted-players
         whitelistedPlayers:
           - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
           - f2953ad1-f197-11eb-acca-1cb72caa35fd # NeverGodz
@@ -21,11 +30,8 @@ profiles:
   test:
     simulator:
       whitelist:
-        blacklistedPlayers:
-          - 1253787d-3de6-11ea-aa6e-1cb72caa35fd # _Mr_Block                    test YAST-201  Jr.Dev ┃ Insable » это же сотый клон бисварма
-          - 497fda28-f5da-11ea-acca-1cb72caa35fd # Insable                      test YAST-201  Dev ┃ ashonmyskin » оцени 3д модели
-          - 320e5864-f3d1-11f0-8d03-1cb72cb014ae # ashonmyskin                  test YAST-201  Jr.Dev ┃ Insable » угарные
-        whitelistedPlayers:                                                   # test YAST-201  Jr.Dev ┃ Insable » ии делал?
+        <<: *blacklisted-players
+        whitelistedPlayers:
           - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
           - f2953ad1-f197-11eb-acca-1cb72caa35fd # NeverGodz
           - 0c121da0-38fb-11ee-9a84-a620890c036c # JhonNik
