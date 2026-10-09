@@ -19,24 +19,24 @@ wada:
             size: 35
           - name: Баланс
             size: 35
-      - &lb-income
-        key: lb-income0
-        location: lb-income0
-        title: Топ по доходу
+      - &lb-playtime
+        key: lb-playtime0
+        location: lb-playtime0
+        title: Топ по времени в игре
         columns:
           - name: Игрок
             size: 35
-          - name: Доход
+          - name: Время в игре
             size: 35
-      - <<: *lb-income
-        key: lb-income1
-        location: lb-income1
-      - <<: *lb-income
-        key: lb-income2
-        location: lb-income2
-      - <<: *lb-income
-        key: lb-income3
-        location: lb-income3
+      - <<: *lb-playtime
+        key: lb-playtime1
+        location: lb-playtime1
+      - <<: *lb-playtime
+        key: lb-playtime2
+        location: lb-playtime2
+      - <<: *lb-playtime
+        key: lb-playtime3
+        location: lb-playtime3
       - <<: *lb-money
         key: lb-money1
         location: lb-money1
@@ -55,21 +55,21 @@ wada:
       - <<: *lb-rebirth
         key: lb-rebirth3
         location: lb-rebirth3
-      - <<: *lb-income
-        key: lb-income4
-        location: lb-income4
+      - <<: *lb-playtime
+        key: lb-playtime4
+        location: lb-playtime4
       - <<: *lb-money
         key: lb-money4
         location: lb-money4
       - <<: *lb-rebirth
         key: lb-rebirth4
         location: lb-rebirth4
-      - <<: *lb-income
-        key: lb-income5
-        location: lb-income5
-      - <<: *lb-income
-        key: lb-income6
-        location: lb-income6
+      - <<: *lb-playtime
+        key: lb-playtime5
+        location: lb-playtime5
+      - <<: *lb-playtime
+        key: lb-playtime6
+        location: lb-playtime6
       - <<: *lb-money
         key: lb-money5
         location: lb-money5
@@ -82,12 +82,12 @@ wada:
       - <<: *lb-rebirth
         key: lb-rebirth6
         location: lb-rebirth6
-      - <<: *lb-income
-        key: lb-income7
-        location: lb-income7
-      - <<: *lb-income
-        key: lb-income8
-        location: lb-income8
+      - <<: *lb-playtime
+        key: lb-playtime7
+        location: lb-playtime7
+      - <<: *lb-playtime
+        key: lb-playtime8
+        location: lb-playtime8
       - <<: *lb-money
         key: lb-money7
         location: lb-money7
@@ -145,18 +145,19 @@ simulator:
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKeys:
-         - lb-income0
-         - lb-income1
-         - lb-income2
-         - lb-income3
-         - lb-income4
-         - lb-income5
-         - lb-income6
-         - lb-income7
-         - lb-income8
+         - lb-playtime0
+         - lb-playtime1
+         - lb-playtime2
+         - lb-playtime3
+         - lb-playtime4
+         - lb-playtime5
+         - lb-playtime6
+         - lb-playtime7
+         - lb-playtime8
         columns:
           - provider: player
-          - provider: player_statistics
-            criterion: income
+          - provider: player_document
+            path: statistics.playtime
+            format: TIME
             period: ALL
             rank: true
