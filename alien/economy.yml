@@ -1,30 +1,18 @@
 simulator:
   economy:
-    version: '1.1'
+    version: '1.2'
     worldScale: 1.35
     tierProductionFactor: 2.2
     maxTier: 15
-    playerStatRules:
-      productionSoftCap: 16
-      productionScale: 16
-      moneySoftCap: 0.5
-      moneyScale: 0.5
-      doubleChanceCap: 0.35
-      luckSoftCap: 2
-      luckScale: 2
-      mineralBonusSoftCap: 1
-      mineralBonusScale: 1
-      respawnSpeedSoftCap: 0.5
-      respawnSpeedScale: 0.5
-      speedSoftCap: 1
-      speedScale: 1
     offline:
       incomeEfficiency: 0.5
       incubatorEfficiency: 0.5
       recyclerEfficiency: 0.6
       capHours:
-      boosters: Integrate only their remaining real time; expire while offline
-      snapshot: Use logout factory, gear and rebirth state; apply once before any login action
+      boosters: At logout, the stat layer captures aggregate stat segments at known provider expiry times. Income
+        consumers read only normalized aggregate values for each interval; never inspect provider source types.
+      snapshot: Freeze factory and rebirth state at logout; preserve only provider expiry transitions in stat segments.
+        Settle once before any login state changes.
     awakening:
       successBase: 0.5
       decreasePerSuccess: 0.1
@@ -34,12 +22,6 @@ simulator:
       rezonitPerAttempt: 1
       destructionWithoutCatalyst: true
     evolution:
-      localProductionPerRarity:
-        - 0.02
-        - 0.04
-        - 0.07
-        - 0.11
-        - 0.16
       rarityLimits:
         - 1
         - 3
@@ -47,9 +29,16 @@ simulator:
         - 5
         - 6
       mergeUpgradeFactorRemoved: true
-      duplicatePolicy: Keep stronger immutable base roll; keep highest rarity first, then value, then stable id; enforce
-        offspring rarity limit
-      localProductionCap: 0.8
+      duplicatePolicy: Deduplicate names using the existing merge behavior; enforce offspring rarity limit, retaining
+        highest rarity first, then evolution name and stable id.
+      productionPerRarity:
+        - 0.02
+        - 0.04
+        - 0.07
+        - 0.11
+        - 0.16
+      statScope: Raw stats of evolutions on placed aliens enter the same player-wide stat sum as every other provider.
+        No local production multiplier or evolution-only cap.
     tree:
       normalCost: 1
       notableCost: 3
@@ -62,9 +51,9 @@ simulator:
       smallMinutes: 10
       mediumMinutes: 30
       largeMinutes: 90
-      benchmark: Expected permanent income from all placed aliens, including gear, rebirth, tree, double chance and
-        permanent money bonus; exclude temporary boosters. One snapshot per purchase batch; no repeated money
-        multiplier. Reject purchase at zero income; show amount before purchase.
+      benchmark: Expected current income from all placed aliens using the same normalized player stats as online income,
+        including active boosters. Capture one snapshot per purchase batch; never apply money or double chance again.
+        Reject zero-income purchases; show the payout before purchase.
       compoundPurchases: false
     mining:
       respawnSeconds: 300
@@ -90,53 +79,7 @@ simulator:
         - 122
         - 77
         - 150
-    requiresEconomyImplementationVersion: 2
-    talentPointCosts:
-      '1': 1
-      '101': 3
-      '102': 1
-      '103': 1
-      '104': 1
-      '105': 1
-      '106': 1
-      '107': 1
-      '108': 1
-      '109': 1
-      '110': 1
-      '111': 1
-      '112': 1
-      '113': 1
-      '114': 3
-      '118': 6
-      '201': 3
-      '202': 1
-      '203': 1
-      '204': 1
-      '205': 1
-      '206': 1
-      '207': 1
-      '208': 1
-      '209': 1
-      '210': 1
-      '211': 1
-      '213': 1
-      '214': 3
-      '218': 5
-      '301': 3
-      '302': 1
-      '303': 1
-      '304': 1
-      '305': 1
-      '306': 1
-      '307': 1
-      '308': 1
-      '309': 1
-      '310': 1
-      '311': 1
-      '312': 1
-      '313': 1
-      '314': 3
-      '318': 5
+    requiresEconomyImplementationVersion: 3
     eventRewards:
       participationPoints: 10
       rankBonus:
@@ -157,7 +100,7 @@ simulator:
           radius: 1
           intrinsicExtraYield: 0
       eggSkip:
-        formula: ceil(15 * clamp(remainingSeconds / fullRequiredSeconds, 0, 1))
+        formula: 'ready ? 0 : max(1,ceil(15*clamp((baseGrowSeconds-baseWork)/baseGrowSeconds,0,1)))'
         minimumIfUnfinished: 1
         maximumPerEgg: 15
         currency: donate
@@ -189,13 +132,12 @@ simulator:
         ore-respawn-speed:
           local: 0.25
           global: 0.1
-        stacking: Preserve the existing extension and queue rules without simultaneous same-stat stacking. Local and
-          global money bonuses add outside permanent soft caps once. Other booster stats add to raw points before their
-          respective soft caps.
+        stacking: Preserve existing booster eligibility, extension and queue rules inside the providers. All contributed
+          stat values, including money, enter the same raw sum and the same normalization as every other source.
       reset:
         rebirth:
-          moneyAfterReset: Price of one common egg in the highest unlocked world after this rebirth; exactly once,
-            instead of the static initial money grant.
+          moneyAfterReset: Keep the existing initialResources.money grant of 1000, enough for one common egg in the
+            first world. Do not scale it with unlocked worlds or rebirth count.
           clear:
             - money before reset
             - ethereum
@@ -229,25 +171,26 @@ simulator:
         endgame: After R70 continue earning money for the top; no further rebirth reset. Max alien tiers, collection
           completion and unlimited awakenings are not required for mode completion.
     formulas:
+      rawStat: x(stat) = baseValue(stat) + sum(all compatible provider values for stat)
       softCap: S(x,c)=c*(1-exp(-max(0,x)/c))
-      production:
-        definition.productionAmount*2.2^(tier-1)*(1+min(.8,max(0,localEvolutionProduction)))*(1+S(equippedProduction,16))*1.1^rebirths*(1+sum(purchasedTreeProduction))
-      doubleChance: clamp(globalDouble+localDouble,0,.35)
-      moneyMint: production*(1+S(permanentMoney,.5)+localMoneyBooster+globalMoneyBooster)
-      growthSeconds: baseGrowSeconds/(1+S(globalSpeed,1))
-      movementMultiplier: 1+min(.35,S(globalSpeed,1))
-      oreRespawnSeconds: 300/(1+S(globalOreRespawnSpeed,.5))
-      oreYieldExpectation: (1+S(globalMineralAmount,1))*(hasDoubler?1.5:1)
-      petRoll: U=uniform(0,1); quality=.9+.2*U^(1/(1+S(luck,2))); baseStat=rarityWorldBase*quality; same quality for all
-        stats
-      awakening: immutableBaseStat*(1+successfulAwakenings)
-      rebirthInitialMoney: commonEggPrice(highestUnlockedWorldAfterRebirth)
-      productionBase: definition.productionAmount already contains world and rarity scaling; never multiply worldScale
-        again.
-      oreYield: bonus=S(globalMineralAmount,1); count=1+Bernoulli(bonus); if hasDoubler then count*=1+Bernoulli(.5);
-        independent rolls per block.
-      growthWork: Accumulate elapsedSeconds*(1+S(globalSpeed,1)) against baseGrowSeconds; preserve completed base work
-        on gear changes.
+      normalizedStat: V(stat)=normalize(x(stat),statNormalization[stat]); apply exactly once before consumers
+      productionBase: B_i=definition.productionAmount*2.2^(tier_i-1)*1.1^rebirths; definition already includes world and
+        rarity
+      production: P_i=B_i*V(production-amount)
+      doubleChance: p=V(double-chance)
+      expectedMintPerSecond: sum(P_i)*(1+p)*V(money)
+      moneyMint: mintedEther=P_i*(Bernoulli(p)?2:1)*V(money); sell existing ether 1:1
+      growthWork: baseWork += elapsedSeconds*V(speed); preserve completed work when stats change
+      growthSeconds: baseGrowSeconds/V(speed) only when the stat remains constant
+      movementMultiplier: min(1.35,V(speed))
+      oreRespawnSeconds: 300/V(ore-respawn-speed)
+      oreYield: count=1+Bernoulli(V(mineral-amount)-1); if hasDoubler then count*=1+Bernoulli(.5); independent per block
+      oreYieldExpectation: V(mineral-amount)*(hasDoubler?1.5:1)
+      petRoll: U=uniform(0,1); quality=U^(1/(1+V(luck))); baseStat=min+(max-min)*quality; preserve rarity weights
+      awakening: immutableBaseStat*(1+successfulAwakenings); provider supplies this effective raw stat
+      rebirthInitialMoney: simulator.resource.initialResources.money
+      moneyBag: floor(expectedMintPerSecondAtPurchase*60*configuredMinutes); one batch snapshot, no second stat
+        application
     rebirthProductionFactor: 1.1
     rebirthPriceCurve:
       basePrice: 26500000
@@ -263,5 +206,40 @@ simulator:
       referencePlacementsPerActiveMinute: 10
       referencePetIncomeShare: 0.06
       referenceOtherIncomeReserve: 0.04
-      status: Scenario model, not a server playtest. Handling rates, evolution coverage and quest timing need runtime
-        validation after implementation.
+      status: Stat contract 1.2 is not season-calibrated. Prices are retained. Existing 1.1 scenario timings use
+        source-specific multipliers and are not validation of this revision.
+    statAggregation:
+      scope: Player-wide. Base value plus all compatible provider values; no source classification in consumers.
+      rawDefaultValue: 0
+      normalization: Normalize the complete raw sum exactly once, then clamp the output to stat.yml bounds. Cache
+        normalized values.
+      rebirthScope: The 1.1^R progression factor is part of base production, not a production-amount stat reward.
+    statNormalization:
+      production-amount:
+        curve: soft-cap-multiplier
+        cap: 16
+        output: multiplier
+      money:
+        curve: soft-cap-multiplier
+        cap: 0.5
+        output: multiplier
+      speed:
+        curve: soft-cap-multiplier
+        cap: 1
+        output: multiplier
+      double-chance:
+        curve: hard-cap
+        cap: 0.35
+        output: probability
+      luck:
+        curve: soft-cap
+        cap: 2
+        output: bonus
+      mineral-amount:
+        curve: soft-cap-multiplier
+        cap: 1
+        output: multiplier
+      ore-respawn-speed:
+        curve: soft-cap-multiplier
+        cap: 0.5
+        output: multiplier

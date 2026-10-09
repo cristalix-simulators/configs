@@ -1,107 +1,19 @@
 wada:
-  npc:
-    npcs:
-      - &npc-tutorial
-        location: tutorial-npc0
-        modelResourcePath: bedrock/npc/npc_tutorial.model
-        modelVersion: bedrockModel2
-        customName: >-
-          ¨4ccfb0Фиш
-
-          §9<Механики>
-        metadata:
-          tutorial-menu: true
-          worldEntity: tutorial-npc
-      - <<: *npc-tutorial
-        location: tutorial-npc1
-      - <<: *npc-tutorial
-        location: tutorial-npc2
-      - <<: *npc-tutorial
-        location: tutorial-npc3
-      - <<: *npc-tutorial
-        location: tutorial-npc4
-      - <<: *npc-tutorial
-        location: tutorial-npc5
-      - <<: *npc-tutorial
-        location: tutorial-npc6
-      - <<: *npc-tutorial
-        location: tutorial-npc7
-      - <<: *npc-tutorial
-        location: tutorial-npc8
   addons:
     tutorialMenu:
       settings:
         sections:
-          - sectionName: Основы
-            topics:
-              - id: about
-                title: Об игре
-                pages:
-                  - image: ${simulator.storage}/alien/tutorial/about.png
-                    text: §eСимулятор пришельцев§r — режим о развитии инопланетной
-                      базы. Начните с §bдобычи руды§r, §bперерабатывайте её в Эволит§r, §bвыращивайте§r
-                      пришельцев и размещайте их на базе, чтобы получать доход и открывать
-                      новые возможности
-                  - image: ${simulator.storage}/alien/tutorial/base-overview.png
-                    text: '§eОсновной цикл§r состоит из связанных этапов: шахта даёт
-                      кристаллы, переработчик создаёт из них Эволит, инкубатор выращивает
-                      пришельцев, а пришельцы приносят §aресурсы и доход§r для улучшения
-                      базы'
-          - sectionName: Шахта
-            topics:
-              - id: mine
-                title: Добыча руды
-                pages:
-                  - image: ${simulator.storage}/alien/tutorial/mine.png
-                    text: В §eшахте§r встречаются §bАстралит, Плазмит, Ураний, Аномалит§r
-                      и §bНейтрониум§r. Подойдите к доступному блоку кристалла и разрушьте
-                      его §bкосмической киркой§r, после чего добытая руда попадёт в ваши
-                      ресурсы
-                  - image: ${simulator.storage}/alien/tutorial/mine.png
-                    text: После добычи блок кристалла восстанавливается через §e5
-                      минут§r. Если рядом нет доступной руды, исследуйте остальные
-                      участки шахты или вернитесь позже. §bКвантовая кирка§r добывает
-                      руду в области §e3x3x3§r вокруг выбранного блока
-              - id: recycler
-                title: Переработка
-                pages:
-                  - image: ${simulator.storage}/alien/tutorial/recycler.png
-                    text: Перенесите добытые кристаллы в §eпереработчик§r и загрузите
-                      нужное количество руды. Устройство обрабатывает очередь §bпо одной
-                      единице§r, а переработка каждой единицы занимает §e3 секунды§r
-                  - image: ${simulator.storage}/alien/tutorial/recycler.png
-                    text: 'Результат переработки — §eЭволит§r. Он используется при
-                      эволюции пришельцев: каждая добавленная единица повышает шанс
-                      эволюции на §e5%§r, поэтому заранее подготовьте необходимый
-                      запас'
-              - id: crystal-types
-                title: Виды кристаллов
-                pages:
-                  - image: ${simulator.storage}/alien/tutorial/crystal-types.png
-                    text: 'В шахте добываются пять видов кристаллов: §eАстралит, Плазмит,
-                      Ураний, Аномалит и Нейтрониум§r. Проверяйте доступные залежи
-                      и собирайте нужную руду для §bдальнейшей переработки§r'
-              - id: ore-recovery
-                title: Восстановление руды
-                pages:
-                  - image: ${simulator.storage}/alien/tutorial/ore-recovery.png
-                    text: Добытый блок кристалла восстанавливается через §e5 минут§r.
-                      Пока выбранная залежь недоступна, перейдите к другим блокам
-                      шахты или займитесь §bпереработкой уже собранной руды§r
-              - id: evolite
-                title: Эволит
-                pages:
-                  - image: ${simulator.storage}/alien/tutorial/evolite.png
-                    text: §eЭволит§r создаётся в переработчике из добытых кристаллов
-                      и используется при эволюции пришельцев. Каждая добавленная единица
-                      повышает шанс эволюции на §e5%§r
           - sectionName: Инкубатор
             topics:
               - id: eggs
                 title: Яйца
                 pages:
                   - image: ${simulator.storage}/alien/tutorial/eggs.png
-                    text: Чтобы получить пришельца, выберите яйцо, поместите его в
+                    text: >-
+                      §eЯйца§r используется для выращивания пришельцев. 
+                      Чтобы 
+                      
+                      Чтобы получить пришельца, выберите яйцо, поместите его в
                       свободный §eинкубатор§r и запустите выращивание. До окончания
                       процесса яйцо занимает выбранный слот, после чего из него появляется
                       пришелец соответствующего типа

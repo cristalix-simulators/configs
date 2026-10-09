@@ -1,0 +1,37 @@
+wada:
+  addons:
+    tutorialMenu:
+      settings:
+        sections:
+          - sectionName: Шахта
+            topics:
+              - id: mine
+                title: Добыча руды
+                pages:
+                  - image: ${simulator.storage}/alien/tutorial/mine.png
+                    text: >-
+                      В §eшахте§r встречаются §bАстралит, Плазмит, Ураний, Аномалит§r и §bНейтрониум§r. 
+                      Используйте §bКосмическую кирку§r, чтобы добыть руду. Добытая руда попадает в ваш инвентарь
+                  - image: ${simulator.storage}/alien/tutorial/mine.png
+                    text: >-
+                      После добычи блок кристалла восстанавливается через определенное время. 
+                      Стат §e«Появление минералов»§r ускоряет этот процесс
+              - id: recycler
+                title: Переработка
+                pages:
+                  - image: ${simulator.storage}/alien/tutorial/recycler.png
+                    text: >-
+                      §eРудный переработчик§r - специальный механизм, используемый для переработки добытой руды в §e«Эволит»§r
+                      - особый материал, используемый для эволюционирования пришельцев.
+                  - image: ${simulator.storage}/alien/tutorial/recycler.png
+                    text: >-
+                      Чтобы загрузить руду в переработчик, встаньте на плиту §e«Сдать руду»§r.
+                      Пока вы находитесь в §e«AFK зоне»§r, процесс переработки работает быстрее.
+              - id: evolite
+                title: Эволит
+                pages:
+                  - image: ${simulator.storage}/alien/tutorial/evolite.png
+                    text: >-
+                      §eЭволит§r создаётся в переработчике из добытых кристаллов
+                      и используется при эволюции пришельцев. Каждая добавленная единица
+                      повышает шанс эволюции на §e5%§r
