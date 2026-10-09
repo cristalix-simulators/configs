@@ -103,84 +103,60 @@ wada:
 simulator:
   leaderboard:
     leaderboards:
-      - &lb-rebirth0
-        hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
-        boardKey: lb-rebirth0
+        boardKeys:
+          - lb-rebirth0
+          - lb-rebirth1
+          - lb-rebirth2
+          - lb-rebirth3
+          - lb-rebirth4
+          - lb-rebirth5
+          - lb-rebirth6
+          - lb-rebirth7
+          - lb-rebirth8
         columns:
           - provider: player
           - provider: player_document
             path: rebirthStore.rebirth
             rank: true
             format: RAW_NUMBER
-      - <<: *lb-rebirth0
-        boardKey: lb-rebirth1
-      - <<: *lb-rebirth0
-        boardKey: lb-rebirth2
-      - <<: *lb-rebirth0
-        boardKey: lb-rebirth3
-      - <<: *lb-rebirth0
-        boardKey: lb-rebirth4
-      - <<: *lb-rebirth0
-        boardKey: lb-rebirth5
-      - <<: *lb-rebirth0
-        boardKey: lb-rebirth6
-      - <<: *lb-rebirth0
-        boardKey: lb-rebirth7
-      - <<: *lb-rebirth0
-        boardKey: lb-rebirth8
-      - &lb-money0
-        hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
-        boardKey: lb-money0
+        boardKeys:
+         - lb-money0
+         - lb-money1
+         - lb-money2
+         - lb-money3
+         - lb-money4
+         - lb-money5
+         - lb-money6
+         - lb-money7
+         - lb-money8
         columns:
           - provider: player
           - provider: player_resource
             resource: money
             format: SHORT_NUMBER
             rank: true
-      - <<: *lb-money0
-        boardKey: lb-money1
-      - <<: *lb-money0
-        boardKey: lb-money2
-      - <<: *lb-money0
-        boardKey: lb-money3
-      - <<: *lb-money0
-        boardKey: lb-money4
-      - <<: *lb-money0
-        boardKey: lb-money5
-      - <<: *lb-money0
-        boardKey: lb-money6
-      - <<: *lb-money0
-        boardKey: lb-money7
-      - <<: *lb-money0
-        boardKey: lb-money8
-      - &lb-income0
-        hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
-        boardKey: lb-income0
+        boardKeys:
+         - lb-income0
+         - lb-income1
+         - lb-income2
+         - lb-income3
+         - lb-income4
+         - lb-income5
+         - lb-income6
+         - lb-income7
+         - lb-income8
         columns:
           - provider: player
           - provider: player_statistics
             criterion: income
             period: ALL
             rank: true
-      - <<: *lb-income0
-        boardKey: lb-income1
-      - <<: *lb-income0
-        boardKey: lb-income2
-      - <<: *lb-income0
-        boardKey: lb-income3
-      - <<: *lb-income0
-        boardKey: lb-income4
-      - <<: *lb-income0
-        boardKey: lb-income5
-      - <<: *lb-income0
-        boardKey: lb-income6
-      - <<: *lb-income0
-        boardKey: lb-income7
-      - <<: *lb-income0
-        boardKey: lb-income8
