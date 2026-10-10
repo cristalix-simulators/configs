@@ -18,21 +18,18 @@ simulator:
         quests:
           - id: location-7-egg-supply
             displayName: Поставка яиц I
-            description: Купленные обычные яйца — §e5§r в локации §b«Супернова»§r
+            description: Купить яйца — 140
             requirements:
               - id: quest-location-7-egg-supply-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-7
                 productId: base-egg-7
-                quantity: 5
+                quantity: 140
             rewards:
-              - id: quest-location-7-egg-supply-reward-1
-                type: game-object
-                name: money
-                quantity: 500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-7-egg-supply-reward-1
             nodeSettings:
               <<: *nodeSettings
               pos: [480, 256]
@@ -42,21 +39,18 @@ simulator:
 
           - id: location-7-egg-supply-stage-2
             displayName: Поставка яиц II
-            description: Купленные обычные яйца — §e15§r в локации §b«Супернова»§r
+            description: Купить яйца — 560
             requirements:
               - id: quest-location-7-egg-supply-stage-2-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-7
                 productId: base-egg-7
-                quantity: 15
+                quantity: 560
             rewards:
-              - id: quest-location-7-egg-supply-stage-2-reward-1
-                type: game-object
-                name: money
-                quantity: 500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-7-egg-supply-stage-2-reward-1
             parents:
               - location-7-egg-supply
             nodeSettings:
@@ -68,22 +62,16 @@ simulator:
 
           - id: location-7-incubation
             displayName: Работа инкубатора I
-            description: Выращенные пришельцы — §e5§r
+            description: Вырастить пришельцев — 140
             requirements:
               - id: quest-location-7-incubation-requirement-1
                 type: grow-alien
-                quantity: 5
+                quantity: 140
             rewards:
-              - id: quest-location-7-incubation-reward-1
-                type: game-object
-                name: base-egg-7
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture1
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-7-incubation-reward-1
             parents:
               - location-7-egg-supply
             nodeSettings:
@@ -95,29 +83,16 @@ simulator:
 
           - id: location-7-incubation-stage-2
             displayName: Работа инкубатора II
-            description: Выращенные пришельцы — §e15§r
+            description: Вырастить пришельцев — 560
             requirements:
               - id: quest-location-7-incubation-stage-2-requirement-1
                 type: grow-alien
-                quantity: 15
+                quantity: 560
             rewards:
-              - id: quest-location-7-incubation-stage-2-reward-1
-                type: game-object
-                name: base-egg-7
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture1
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-              - id: quest-location-7-incubation-stage-2-reward-local-booster
-                type: game-object
-                name: local-luck-booster
+              - type: game-object
+                name: rezonit
                 quantity: 1
-                display:
-                  type: texture
-                  path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+                id: quest-location-7-incubation-stage-2-reward-1
             parents:
               - location-7-incubation
             nodeSettings:
@@ -129,22 +104,16 @@ simulator:
 
           - id: location-7-alien-merge
             displayName: Сильнее вместе I
-            description: Объединения пришельцев — §e2§r
+            description: Объединить пришельцев — 47
             requirements:
               - id: quest-location-7-alien-merge-requirement-1
                 type: merge-alien
-                quantity: 2
+                quantity: 47
             rewards:
-              - id: quest-location-7-alien-merge-reward-1
-                type: game-object
-                name: rare-egg-7
-                quantity: 2
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-7-alien-merge-reward-1
             parents:
               - location-7-incubation
             nodeSettings:
@@ -156,22 +125,16 @@ simulator:
 
           - id: location-7-alien-merge-stage-2
             displayName: Сильнее вместе II
-            description: Объединения пришельцев — §e5§r
+            description: Объединить пришельцев — 187
             requirements:
               - id: quest-location-7-alien-merge-stage-2-requirement-1
                 type: merge-alien
-                quantity: 5
+                quantity: 187
             rewards:
-              - id: quest-location-7-alien-merge-stage-2-reward-1
-                type: game-object
-                name: rare-egg-7
-                quantity: 2
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-7-alien-merge-stage-2-reward-1
             parents:
               - location-7-alien-merge
             nodeSettings:
@@ -183,19 +146,16 @@ simulator:
 
           - id: location-7-ore-stock
             displayName: Запасы кристаллов I
-            description: Добытые блоки руды — §e20§r
+            description: Добыть блоки руды — 400
             requirements:
               - id: quest-location-7-ore-stock-requirement-1
                 type: mine-ore
-                quantity: 20
+                quantity: 400
             rewards:
-              - id: quest-location-7-ore-stock-reward-1
-                type: game-object
-                name: money
-                quantity: 1000
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-7-ore-stock-reward-1
             parents:
               - location-7-egg-supply
             nodeSettings:
@@ -207,26 +167,16 @@ simulator:
 
           - id: location-7-ore-stock-stage-2
             displayName: Запасы кристаллов II
-            description: Добытые блоки руды — §e50§r
+            description: Добыть блоки руды — 1600
             requirements:
               - id: quest-location-7-ore-stock-stage-2-requirement-1
                 type: mine-ore
-                quantity: 50
+                quantity: 1600
             rewards:
-              - id: quest-location-7-ore-stock-stage-2-reward-1
-                type: game-object
-                name: money
-                quantity: 1000
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-              - id: quest-location-7-ore-stock-stage-2-reward-local-booster
-                type: game-object
-                name: local-mineral-booster
+              - type: game-object
+                name: rezonit
                 quantity: 1
-                display:
-                  type: texture
-                  path: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+                id: quest-location-7-ore-stock-stage-2-reward-1
             parents:
               - location-7-ore-stock
             nodeSettings:
@@ -238,19 +188,16 @@ simulator:
 
           - id: location-7-recycling
             displayName: Работа переработчика I
-            description: Переработанные единицы руды — §e15§r
+            description: Переработать руду — 300
             requirements:
               - id: quest-location-7-recycling-requirement-1
                 type: recycle-ore
-                quantity: 15
+                quantity: 300
             rewards:
-              - id: quest-location-7-recycling-reward-1
-                type: game-object
-                name: money
-                quantity: 1500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-7-recycling-reward-1
             parents:
               - location-7-ore-stock
             nodeSettings:
@@ -262,26 +209,20 @@ simulator:
 
           - id: location-7-recycling-stage-2
             displayName: Работа переработчика II
-            description: Переработанные единицы руды — §e40§r
+            description: Переработать руду — 1200
             requirements:
               - id: quest-location-7-recycling-stage-2-requirement-1
                 type: recycle-ore
-                quantity: 40
+                quantity: 1200
             rewards:
-              - id: quest-location-7-recycling-stage-2-reward-1
-                type: game-object
-                name: money
-                quantity: 1500
-                display:
-                  type: texture
-                  path: simulator:textures/resource/money.png
-              - id: quest-location-7-recycling-stage-2-reward-local-booster
-                type: game-object
-                name: local-profit-booster
+              - type: game-object
+                name: rezonit
                 quantity: 1
-                display:
-                  type: texture
-                  path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+                id: quest-location-7-recycling-stage-2-reward-1
+              - type: game-object
+                name: evolution-cleanser
+                quantity: 1
+                id: quest-location-7-recycling-stage-2-reward-2
             parents:
               - location-7-recycling
             nodeSettings:
@@ -293,29 +234,16 @@ simulator:
 
           - id: location-7-evolution
             displayName: Новая особенность I
-            description: Применения Эволита — §e1§r
+            description: Применить эволиты — 10
             requirements:
               - id: quest-location-7-evolution-requirement-1
                 type: apply-evolite
-                quantity: 1
+                quantity: 10
             rewards:
-              - id: quest-location-7-evolution-reward-1
-                type: game-object
-                name: rare-egg-7
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-              - id: quest-location-7-evolution-reward-evolution-item
-                type: game-object
-                name: evolution-selector
+              - type: game-object
+                name: rezonit
                 quantity: 1
-                display:
-                  type: texture
-                  path: ${simulator.donate.displays.evolution-selector.path}
+                id: quest-location-7-evolution-reward-1
             parents:
               - location-7-incubation
               - location-7-recycling
@@ -328,29 +256,20 @@ simulator:
 
           - id: location-7-evolution-stage-2
             displayName: Новая особенность II
-            description: Применения Эволита — §e3§r
+            description: Применить эволиты — 30
             requirements:
               - id: quest-location-7-evolution-stage-2-requirement-1
                 type: apply-evolite
-                quantity: 3
+                quantity: 30
             rewards:
-              - id: quest-location-7-evolution-stage-2-reward-1
-                type: game-object
-                name: rare-egg-7
-                quantity: 3
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture2
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-              - id: quest-location-7-evolution-stage-2-reward-evolution-item
-                type: game-object
-                name: evolution-cleanser
+              - type: game-object
+                name: rezonit
                 quantity: 1
-                display:
-                  type: texture
-                  path: ${simulator.donate.displays.evolution-cleanser.path}
+                id: quest-location-7-evolution-stage-2-reward-1
+              - type: game-object
+                name: evolution-selector
+                quantity: 1
+                id: quest-location-7-evolution-stage-2-reward-2
             parents:
               - location-7-evolution
             nodeSettings:
@@ -362,24 +281,20 @@ simulator:
 
           - id: location-7-pet-case
             displayName: Космический спутник I
-            description: Открытые кейсы с питомцами — §e5§r в локации §b«Супернова»§r
+            description: Открыть кейсы с питомцами этой локации — 2
             requirements:
               - id: quest-location-7-pet-case-requirement-1
                 type: open-loot-box
                 lootBoxIds:
                   - pet7
                   - donate-pet7
-                # Current server validation still requires lootBoxId.
                 lootBoxId: pet7
-                count: 5
+                count: 2
             rewards:
-              - id: quest-location-7-pet-case-reward-1
-                type: game-object
+              - type: game-object
                 name: rezonit
                 quantity: 1
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
+                id: quest-location-7-pet-case-reward-1
             nodeSettings:
               <<: *nodeSettings
               pos: [-352, 576]
@@ -389,7 +304,7 @@ simulator:
 
           - id: location-7-pet-case-stage-2
             displayName: Космический спутник II
-            description: Открытые кейсы с питомцами — §e50§r в локации §b«Супернова»§r
+            description: Открыть кейсы с питомцами этой локации — 6
             requirements:
               - id: quest-location-7-pet-case-stage-2-requirement-1
                 type: open-loot-box
@@ -397,15 +312,12 @@ simulator:
                   - pet7
                   - donate-pet7
                 lootBoxId: pet7
-                count: 50
+                count: 6
             rewards:
-              - id: quest-location-7-pet-case-stage-2-reward-1
-                type: game-object
+              - type: game-object
                 name: rezonit
                 quantity: 1
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
+                id: quest-location-7-pet-case-stage-2-reward-1
             parents:
               - location-7-pet-case
             nodeSettings:
@@ -417,36 +329,23 @@ simulator:
 
           - id: location-7-supernova-genesis
             displayName: Генезис Суперновы I
-            description: Купленные эпические яйца — §e1§r; Купленные обычные яйца — §e5§r в локации §b«Супернова»§r
+            description: "Купить яйца — 140\nКупить яйца — 140"
             requirements:
               - id: quest-location-7-supernova-genesis-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-7
                 productId: epic-egg-7
-                quantity: 1
+                quantity: 140
               - id: quest-location-7-supernova-genesis-requirement-2
                 type: buy-shop-product
                 shopName: egg-shop-7
                 productId: legendary-egg-7
-                quantity: 5
+                quantity: 140
             rewards:
-              - id: quest-location-7-supernova-genesis-reward-1
-                type: game-object
-                name: mythic-egg-7
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-              - id: quest-location-7-supernova-genesis-reward-2
-                type: game-object
-                name: evolution-selector
+              - type: game-object
+                name: rezonit
                 quantity: 1
-                display:
-                  type: texture
-                  path: ${simulator.donate.displays.evolution-selector.path}
+                id: quest-location-7-supernova-genesis-reward-1
             parents:
               - location-7-egg-supply
               - location-7-pet-case
@@ -459,36 +358,23 @@ simulator:
 
           - id: location-7-supernova-genesis-stage-2
             displayName: Генезис Суперновы II
-            description: Купленные эпические яйца — §e3§r; Купленные обычные яйца — §e15§r в локации §b«Супернова»§r
+            description: "Купить яйца — 560\nКупить яйца — 560"
             requirements:
               - id: quest-location-7-supernova-genesis-stage-2-requirement-1
                 type: buy-shop-product
                 shopName: egg-shop-7
                 productId: epic-egg-7
-                quantity: 3
+                quantity: 560
               - id: quest-location-7-supernova-genesis-stage-2-requirement-2
                 type: buy-shop-product
                 shopName: egg-shop-7
                 productId: legendary-egg-7
-                quantity: 15
+                quantity: 560
             rewards:
-              - id: quest-location-7-supernova-genesis-stage-2-reward-1
-                type: game-object
-                name: mythic-egg-7
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
-              - id: quest-location-7-supernova-genesis-stage-2-reward-2
-                type: game-object
-                name: evolution-cleanser
+              - type: game-object
+                name: rezonit
                 quantity: 1
-                display:
-                  type: texture
-                  path: ${simulator.donate.displays.evolution-cleanser.path}
+                id: quest-location-7-supernova-genesis-stage-2-reward-1
             parents:
               - location-7-supernova-genesis
             nodeSettings:
@@ -500,23 +386,17 @@ simulator:
 
           - id: location-7-pet-awakening
             displayName: Звёздное пробуждение I
-            description: Пробуждения питомцев — §e1§r
+            description: Успешно пробудить питомцев — 1
             requirements:
               - id: quest-location-7-pet-awakening-requirement-1
                 type: awake-object
                 objectType: pet
                 count: 1
             rewards:
-              - id: quest-location-7-pet-awakening-reward-1
-                type: game-object
-                name: mythic-egg-7
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-7-pet-awakening-reward-1
             parents:
               - location-7-supernova-genesis
             nodeSettings:
@@ -528,23 +408,17 @@ simulator:
 
           - id: location-7-pet-awakening-stage-2
             displayName: Звёздное пробуждение II
-            description: Пробуждения питомцев — §e2§r
+            description: Успешно пробудить питомцев — 2
             requirements:
               - id: quest-location-7-pet-awakening-stage-2-requirement-1
                 type: awake-object
                 objectType: pet
                 count: 2
             rewards:
-              - id: quest-location-7-pet-awakening-stage-2-reward-1
-                type: game-object
-                name: mythic-egg-7
-                quantity: 5
-                display:
-                  type: model
-                  path: bedrock/egg/egg1.model
-                  texturePath: texture5
-                  baseSize: 11
-                  pos: [0, 6.5, 0]
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-7-pet-awakening-stage-2-reward-1
             parents:
               - location-7-pet-awakening
             nodeSettings:
@@ -556,19 +430,16 @@ simulator:
 
           - id: location-7-event-participation
             displayName: На пике Суперновы I
-            description: Участия в глобальных ивентах — §e1§r
+            description: Принять участие в событиях — 1
             requirements:
               - id: quest-location-7-event-participation-requirement-1
                 type: join-event
                 times: 1
             rewards:
-              - id: quest-location-7-event-participation-reward-1
-                type: game-object
+              - type: game-object
                 name: rezonit
-                quantity: 48
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
+                quantity: 1
+                id: quest-location-7-event-participation-reward-1
             parents:
               - location-7-supernova-genesis
             nodeSettings:
@@ -580,26 +451,16 @@ simulator:
 
           - id: location-7-event-participation-stage-2
             displayName: На пике Суперновы II
-            description: Участия в глобальных ивентах — §e3§r
+            description: Принять участие в событиях — 2
             requirements:
               - id: quest-location-7-event-participation-stage-2-requirement-1
                 type: join-event
-                times: 3
+                times: 2
             rewards:
-              - id: quest-location-7-event-participation-stage-2-reward-1
-                type: game-object
+              - type: game-object
                 name: rezonit
-                quantity: 48
-                display:
-                  type: texture
-                  path: simulator:textures/resource/rezonit.png
-              - id: quest-location-7-event-participation-stage-2-reward-local-booster
-                type: game-object
-                name: local-ore-respawn-booster
                 quantity: 1
-                display:
-                  type: texture
-                  path: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+                id: quest-location-7-event-participation-stage-2-reward-1
             parents:
               - location-7-event-participation
             nodeSettings:

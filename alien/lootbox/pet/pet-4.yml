@@ -13,9 +13,9 @@ simulator:
         textKey: loot-box-pet4
         currency: money
         price:
-          '1': 1000
-          '3': 3000
-          '5': 5000
+          '1': 405000000
+          '3': 1215000000
+          '5': 2025000000
         rewards:
           - gameObjectId: prismarine-slime
             probability: 0.15
@@ -30,28 +30,28 @@ simulator:
             probability: 0.15
             onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: amethyst-specter
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: quartz-hound
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: spectrum-shard
-            probability: 0.08
+            probability: 0.08333333333333333
             onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: diamond-sentinel
-            probability: 0.05
+            probability: 0.055
             onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: prism-crown
-            probability: 0.05
+            probability: 0.055
             onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: cosmic-quartz
-            probability: 0.03
+            probability: 0.032
             onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: geode-core
-            probability: 0.02
+            probability: 0.007
             onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: golden-geode
-            probability: 0.01
+            probability: 0.001
             onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}

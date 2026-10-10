@@ -2,48 +2,66 @@ simulator:
   stat:
     stats:
       - type: percent
+        name: luck
+        displayName: Удача
+        description: Повышает качество характеристик новых питомцев
+        textDisplay:
+          text: 
+        softCap: 2
+        defaultValue: 0
+        minValue: 0
+      - type: percent
         name: speed
         displayName: Скорость
-        description: Определяет, как быстро вы передвигаетесь
+        description: Скорость игрока
         textDisplay:
           text: 
+        softCap: 1
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: production-amount
-        displayName: Доход в тик
-        description: Количество ресурсов, которое пришелец производит за один цикл
+        displayName: Доход в секунду
+        description: Бонус к производству эфира
         textDisplay:
           text: 
+        softCap: 16
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: money
         displayName: Деньги
-        description: Увеличивает количество получаемых денег
+        description: Увеличивает количество денег при продаже эфира
         textDisplay:
           text: 
+        softCap: 0.5
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: double-chance
         displayName: Шанс x2
         description: Вероятность получить двойной доход за один цикл производства
         textDisplay:
           text: 
-      - type: percent
-        name: luck
-        displayName: Удача
-        description: Повышает шанс получить редкую или более сильную эволюцию
-        textDisplay:
-          text: 
+        defaultValue: 0
+        minValue: 0
+        maxValue: 0.35
       - type: percent
         name: mineral-amount
-        displayName: Количество минерала
-        description: Влияет на количество минералов, получаемых при добыче
+        displayName: Количество минералов
+        description: Увеличивает суммарное количество добываемой руды
         textDisplay:
           text: 
+        softCap: 1
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: ore-respawn-speed
-        displayName: Скорость появления минералов
+        displayName: Появление минералов
         description: Определяет, как быстро минералы появляются снова после добычи
         textDisplay:
           text: 
-    defaultStats:
-      - type: percent
-        name: production-amount
-        value: 1
+        softCap: 0.5
+        defaultValue: 0
+        minValue: 0
+    defaultStats: []
