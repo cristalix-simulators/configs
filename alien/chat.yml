@@ -31,19 +31,19 @@ simulator:
             value: "https://t.me/cristalix_simulators"
         - text: "\n"
     randomMessages:
-      - type: chat
-        id: feedback
-        text:
-          - text: "\n"
-          - text: "\n    §7Хотите повлиять на развитие режима?"
-          - text: "\n    §6§l[ОСТАВИТЬ ОТЗЫВ]"
-            hoverEvent:
-              action: SHOW_TEXT
-              value: " Открыть"
-            clickEvent:
-              action: RUN_COMMAND
-              value: "/fb-review-open" # TODO: set game name later
-          - text: "\n"
+#      - type: chat
+#        id: feedback
+#        text:
+#          - text: "\n"
+#          - text: "\n    §7Хотите повлиять на развитие режима?"
+#          - text: "\n    §6§l[ОСТАВИТЬ ОТЗЫВ]"
+#            hoverEvent:
+#              action: SHOW_TEXT
+#              value: " Открыть"
+#            clickEvent:
+#              action: RUN_COMMAND
+#              value: "/fb-review-open" # TODO: set game name later
+#          - text: "\n"
       - type: chat
         id: telegram
         text:
