@@ -780,6 +780,60 @@ wada:
                 name: ${simulator.perk.jetpack.displayName}
                 key: ${simulator.perk.jetpack.name}
                 rarityColor: *donate-rarityColor
+          - name: Валюта
+            items:
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.money-bag-small.1}
+                      '5': ${simulator.donate.prices.money-bag-small.5}
+                      '10': ${simulator.donate.prices.money-bag-small.10}
+                display: ${simulator.donate.displays.money-bag-small}
+                amount: *donate-amount-dropDown
+                description: >-
+                  §d• §fПри покупке вы получите %money%
+
+                  §d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу
+                name: Маленький мешок денег
+                key: money-bag-small
+                rarityColor:
+                  - 120
+                  - 150
+                  - 185
+                  - 255
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.money-bag-medium.1}
+                      '5': ${simulator.donate.prices.money-bag-medium.5}
+                      '10': ${simulator.donate.prices.money-bag-medium.10}
+                display: ${simulator.donate.displays.money-bag-medium}
+                amount: *donate-amount-dropDown
+                description: >-
+                  §d• §fПри покупке вы получите %money%
+
+                  §d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу
+                name: Средний мешок денег
+                key: money-bag-medium
+                rarityColor: *donate-rarityColor-2
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.money-bag-large.1}
+                      '5': ${simulator.donate.prices.money-bag-large.5}
+                      '10': ${simulator.donate.prices.money-bag-large.10}
+                display: ${simulator.donate.displays.money-bag-large}
+                amount: *donate-amount-dropDown
+                description: >-
+                  §d• §fПри покупке вы получите %money%
+
+                  §d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу
+                name: Большой мешок денег
+                key: money-bag-large
+                rarityColor: *donate-rarityColor
         banners:
           - image: ${simulator.storage}/alien/donate/banners/alien_banner_big.png
             type: Рекомендуем

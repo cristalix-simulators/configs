@@ -130,6 +130,56 @@ simulator:
             id: grow-alien
             quantity: 1
 
+      - id: sell-ether
+        displayName: Продажа эфира
+        requirements:
+          - type: talk-with-npc
+            id: talk-sell-ether
+            npcKey: guide-3
+            vanillaDialog:
+              <<: *guide-dialog
+              pages:
+                - Первый пришелец производит эфир, который можно обменять на монеты
+                - Встань на плиту «Продать все», чтобы продать накопленный эфир, и собери 1000 монет на второе яйцо
+              answers:
+                - text: Далее
+            showPathArrow: true
+            markerColor: YELLOW
+            showMarker: false
+
+      - id: buy-second-egg
+        displayName: Второе яйцо
+        requirements:
+          - type: talk-with-npc
+            id: talk-buy-second-egg
+            npcKey: guide-2
+            vanillaDialog:
+              <<: *guide-dialog
+              pages:
+                - Теперь вернись к Ксено в магазин яиц и купи ещё одно обычное яйцо I за 1000 монет
+              answers:
+                - text: Далее
+            showPathArrow: true
+            markerColor: YELLOW
+            showMarker: false
+
+      - id: grow-second-alien
+        displayName: Второй пришелец
+        requirements:
+          - type: talk-with-npc
+            id: talk-grow-second-alien
+            npcKey: guide-2
+            vanillaDialog:
+              <<: *guide-dialog
+              pages:
+                - Нажми ПКМ по свободному слоту инкубатора и выбери купленное яйцо
+                - Дождись появления второго пришельца в лаборатории — после этого можно будет объединить пару
+              answers:
+                - text: Далее
+            showPathArrow: true
+            markerColor: YELLOW
+            showMarker: false
+
       - id: merge-alien
         displayName: Объединение
         requirements:
@@ -139,17 +189,14 @@ simulator:
             vanillaDialog:
               <<: *guide-dialog
               pages:
-                - Два одинаковых пришельца одинакового тира можно объединить в следующий тир.
-                - Новый пришелец приносит заметно больше дохода, чем два до объединения.
-                - Вырасти второго такого же и объедини их.
+                - Для объединения нужен второй пришелец того же вида, редкости и тира
+                - В инкубаторе нажми ЛКМ по одному пришельцу, а затем ЛКМ по второму такого же вида, редкости и тира
+                - Они объединятся в одного пришельца следующего тира, который будет приносить больше эфира
               answers:
-                - text: Попробовать
+                - text: Далее
             showPathArrow: true
             markerColor: YELLOW
             showMarker: false
-          - type: merge-alien
-            id: merge-alien
-            quantity: 2
 
       - id: buy-pickaxe
         displayName: Кирка
