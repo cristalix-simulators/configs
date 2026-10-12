@@ -157,7 +157,8 @@ simulator:
         columns:
           - provider: player
           - provider: player_document
-            path: playtime
+            path: statistics.playtime
             format: TIME
             period: ALL
             rank: true
+            bigNumber: true
