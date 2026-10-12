@@ -3,35 +3,42 @@ wada:
     structures:
       - &grower-1
         location: auto-grower0
-        size:
-          - 2
-          - 2
-          - 3
+        size: [2, 2, 3]
         label: Открыть 
         alignYawToPlayer: true
         metadata:
           auto-grower: '1'
       - &grower-2
+        <<: *grower-1
         location: auto-grower1
-        size:
-          - 3
-          - 2
-          - 2
-        label: Открыть 
-        alignYawToPlayer: true
+        size: [3, 2, 2]
         metadata:
-          auto-grower: '1'
+          auto-grower: '2'
       - <<: *grower-1
         location: auto-grower2
+        metadata:
+          auto-grower: '3'
       - <<: *grower-1
         location: auto-grower3
+        metadata:
+          auto-grower: '4'
       - <<: *grower-1
         location: auto-grower4
+        metadata:
+          auto-grower: '5'
       - <<: *grower-2
         location: auto-grower5
+        metadata:
+          auto-grower: '6'
       - <<: *grower-1
         location: auto-grower6
+        metadata:
+          auto-grower: '7'
       - <<: *grower-1
         location: auto-grower7
+        metadata:
+          auto-grower: '8'
       - <<: *grower-1
         location: auto-grower8
+        metadata:
+          auto-grower: '9'
