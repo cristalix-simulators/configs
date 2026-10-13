@@ -23,6 +23,31 @@ wada:
             - ${simulator.storage}/new-year/upgrade/decor/winter-heart.png
           decorCount: 10
           decorFrames: 120
+          frames:
+            START: &winter-start-frames
+              locked: simulator:textures/upgrade/frames/start-locked.png
+              excluded: simulator:textures/upgrade/frames/start-excluded.png
+              available: simulator:textures/upgrade/frames/start-available.png
+              affordable: simulator:textures/upgrade/frames/start-affordable.png
+              unlocked: simulator:textures/upgrade/frames/start-unlocked.png
+            NORMAL: &winter-normal-frames
+              locked: simulator:textures/upgrade/frames/normal-locked.png
+              excluded: simulator:textures/upgrade/frames/normal-excluded.png
+              available: simulator:textures/upgrade/frames/normal-available.png
+              affordable: simulator:textures/upgrade/frames/normal-affordable.png
+              unlocked: simulator:textures/upgrade/frames/normal-unlocked.png
+            NOTABLE: *winter-normal-frames
+            KEYSTONE: *winter-start-frames
+            DECORATION: *winter-normal-frames
+          linkColors:
+            lockedFill: '#182B38'
+            lockedStroke: '#54798C'
+            availableFill: '#326479'
+            availableStroke: '#A7F3FF'
+            unlockedFill: '#82D9EB'
+            unlockedStroke: '#E0FAFF'
+            excludedFill: '#202830'
+            excludedStroke: '#48545E'
           coloredLinks: true
           animatedLinks: true
           dottedBackground: false
@@ -38,6 +63,7 @@ wada:
           cost: 'Стоимость: %a'
         nodes:
           - nodeId: '1'
+            rankCosts: [1]
             kind: START
             pos:
               - 0
@@ -49,6 +75,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/winter-heart.png
             iconScale: 0.7
           - nodeId: '101'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - 0
@@ -62,6 +89,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/gift-income.png
             iconScale: 0.7
           - nodeId: '102'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 0
@@ -75,6 +103,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/gift-income.png
             iconScale: 0.7
           - nodeId: '103'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - 0
@@ -88,6 +117,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/gift-income.png
             iconScale: 0.7
           - nodeId: '104'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -110
@@ -101,6 +131,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/gift-income.png
             iconScale: 0.7
           - nodeId: '105'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 110
@@ -114,6 +145,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/gift-income.png
             iconScale: 0.7
           - nodeId: '106'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -110
@@ -127,6 +159,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/gift-income.png
             iconScale: 0.7
           - nodeId: '107'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 110
@@ -140,6 +173,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/gift-income.png
             iconScale: 0.7
           - nodeId: '201'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - 156
@@ -153,6 +187,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/snowflakes.png
             iconScale: 0.7
           - nodeId: '202'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 312
@@ -166,6 +201,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/snowflakes.png
             iconScale: 0.7
           - nodeId: '203'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - 468
@@ -179,6 +215,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/snowflakes.png
             iconScale: 0.7
           - nodeId: '204'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 205
@@ -192,6 +229,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/snowflakes.png
             iconScale: 0.7
           - nodeId: '205'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 315
@@ -205,6 +243,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/snowflakes.png
             iconScale: 0.7
           - nodeId: '206'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 352
@@ -218,6 +257,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/snowflakes.png
             iconScale: 0.7
           - nodeId: '207'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 462
@@ -231,6 +271,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/snowflakes.png
             iconScale: 0.7
           - nodeId: '301'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - 156
@@ -244,6 +285,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
             iconScale: 0.7
           - nodeId: '302'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 312
@@ -257,6 +299,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
             iconScale: 0.7
           - nodeId: '303'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - 468
@@ -270,6 +313,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
             iconScale: 0.7
           - nodeId: '304'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 315
@@ -283,6 +327,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
             iconScale: 0.7
           - nodeId: '305'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 205
@@ -296,6 +341,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
             iconScale: 0.7
           - nodeId: '306'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 462
@@ -309,6 +355,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
             iconScale: 0.7
           - nodeId: '307'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 352
@@ -322,6 +369,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
             iconScale: 0.7
           - nodeId: '401'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - 0
@@ -335,6 +383,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/materials.png
             iconScale: 0.7
           - nodeId: '402'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 0
@@ -348,6 +397,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/materials.png
             iconScale: 0.7
           - nodeId: '403'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - 0
@@ -361,6 +411,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/materials.png
             iconScale: 0.7
           - nodeId: '404'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 110
@@ -374,6 +425,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/materials.png
             iconScale: 0.7
           - nodeId: '405'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -110
@@ -387,6 +439,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/materials.png
             iconScale: 0.7
           - nodeId: '406'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - 110
@@ -400,6 +453,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/materials.png
             iconScale: 0.7
           - nodeId: '407'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -110
@@ -413,6 +467,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/materials.png
             iconScale: 0.7
           - nodeId: '501'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - -156
@@ -426,6 +481,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/courier-speed.png
             iconScale: 0.7
           - nodeId: '502'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -312
@@ -439,6 +495,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/courier-speed.png
             iconScale: 0.7
           - nodeId: '503'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - -468
@@ -452,6 +509,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/courier-speed.png
             iconScale: 0.7
           - nodeId: '504'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -205
@@ -465,6 +523,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/courier-speed.png
             iconScale: 0.7
           - nodeId: '505'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -315
@@ -478,6 +537,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/courier-speed.png
             iconScale: 0.7
           - nodeId: '506'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -352
@@ -491,6 +551,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/courier-speed.png
             iconScale: 0.7
           - nodeId: '507'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -462
@@ -504,6 +565,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/courier-speed.png
             iconScale: 0.7
           - nodeId: '601'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - -156
@@ -517,6 +579,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/elves.png
             iconScale: 0.7
           - nodeId: '602'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -312
@@ -530,6 +593,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/elves.png
             iconScale: 0.7
           - nodeId: '603'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - -468
@@ -543,6 +607,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/elves.png
             iconScale: 0.7
           - nodeId: '604'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -315
@@ -556,6 +621,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/elves.png
             iconScale: 0.7
           - nodeId: '605'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -205
@@ -569,6 +635,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/elves.png
             iconScale: 0.7
           - nodeId: '606'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -462
@@ -582,6 +649,7 @@ wada:
             iconTexture: simulator:textures/upgrade/icons/elves.png
             iconScale: 0.7
           - nodeId: '607'
+            rankCosts: [1]
             kind: NORMAL
             pos:
               - -352
@@ -597,4 +665,4 @@ wada:
         buttons:
           - buttonId: reset
             label: Сбросить улучшения
-            colorName: RED
+            color: RED
