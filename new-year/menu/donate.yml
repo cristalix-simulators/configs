@@ -444,6 +444,26 @@ wada:
               amounts: [1, 5, 10]
         - name: Мастерская
           items:
+          - key: upgrade-tree-reset
+            limit: -1
+            name: Сброс ветки улучшений
+            description: >-
+              §b• §fСбрасывает выбранные улучшения в дереве
+
+              §b• §fВозвращает §eвсе потраченные очки§f для повторного распределения
+
+              §b• §fОдна покупка — §eодин сброс
+            tags: []
+            display: ${simulator.donate.displays.upgrade-tree-reset}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.upgrade-tree-reset.1}
+            amount:
+              type: dropDown
+              amounts: [1]
+            rarityColor: [72, 156, 194, 255]
           - key: best-pet-sorter
             name: Снежный сортировщик
             description: §b• §fАвтоматически выбирает лучших доступных питомцев

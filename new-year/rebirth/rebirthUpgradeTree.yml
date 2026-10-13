@@ -2,8 +2,8 @@ wada:
   talent:
     talentTrees:
       - key: rebirth_tree
-        title: Дерево улучшений
-        description: Улучшения перерождения
+        title: Снежинка улучшений
+        description: Зимнее дерево перерождения
         rules:
           requireConnectionToStart: true
           resetAllowed: true
@@ -12,20 +12,24 @@ wada:
           usePoints: true
           schemeVersion: 1
         style:
+          backgroundTexture: simulator:textures/upgrade/background/winter-panorama.png
           backgroundParallax: 0.16
           backgroundMode: FILL
-          backgroundWidth: 1920
-          backgroundHeight: 1080
-          decorTextures: []
-          decorCount: 0
-          decorFrames: 1
+          backgroundWidth: 5120
+          backgroundHeight: 1440
+          decorTextures:
+            - simulator:textures/upgrade/decor/snow-crystal.png
+            - simulator:textures/upgrade/decor/bauble.png
+            - simulator:textures/upgrade/decor/winter-heart.png
+          decorCount: 10
+          decorFrames: 120
           coloredLinks: true
           animatedLinks: true
           dottedBackground: false
           minZoom: 0.35
           maxZoom: 1.35
-          linkColor: '#334A5E'
-          activeLinkColor: '#42D9FF'
+          linkColor: '#54798C'
+          activeLinkColor: '#A7F3FF'
         texts:
           points: 'Очки: %a'
           progress: 'Прогресс: %a/%b'
@@ -40,9 +44,10 @@ wada:
               - 0
             size: 104
             maxRank: 1
-            title: Начало
-            description: Начальное улучшение
-            iconScale: 1
+            title: Сердце зимы
+            description: Начало зимнего дерева улучшений
+            iconTexture: simulator:textures/upgrade/icons/winter-heart.png
+            iconScale: 0.7
         buttons:
           - buttonId: reset
             label: Сбросить улучшения
