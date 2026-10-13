@@ -77,38 +77,38 @@ simulator:
           -  Глобальное
           -  Добыча
           -  Соревнование
-      - type: galactic-boss
-        id: galactic-boss
-        displayName: Галактический босс
-        description: >-
-          Совместно атакуйте огромного босса-гидру с помощью лазертагов
-          и набирайте очки за нанесённый урон
-        duration: PT15M
-        minPlayers: 1
-        maxPlayers: 16
-
-        participationPointsReward: 10
-        pointsReward:
-          1: 60
-          2: 40
-          3: 25
-          4: 10
-          9: 0
-
-        previewTexture: ${simulator.storage}/alien/locations/e2.png
-        time:
-          - 02:30
-          - 08:30
-          - '14:30'
-          - '20:30'
-        titleItemStack:
-          material: CLAY_BALL
-          nbt:
-            aliensimulator: event-galactic-boss
-        tags:
-          -  Глобальное
-          -  Кооператив
-          -  Босс
+#      - type: galactic-boss
+#        id: galactic-boss
+#        displayName: Галактический босс
+#        description: >-
+#          Совместно атакуйте огромного босса-гидру с помощью лазертагов
+#          и набирайте очки за нанесённый урон
+#        duration: PT15M
+#        minPlayers: 1
+#        maxPlayers: 16
+#
+#        participationPointsReward: 10
+#        pointsReward:
+#          1: 60
+#          2: 40
+#          3: 25
+#          4: 10
+#          9: 0
+#
+#        previewTexture: ${simulator.storage}/alien/locations/e2.png
+#        time:
+#          - 02:30
+#          - 08:30
+#          - '14:30'
+#          - '20:30'
+#        titleItemStack:
+#          material: CLAY_BALL
+#          nbt:
+#            aliensimulator: event-galactic-boss
+#        tags:
+#          -  Глобальное
+#          -  Кооператив
+#          -  Босс
       - type: egg-rescue
         id: egg-rescue
         displayName: Спасение яиц
@@ -141,35 +141,35 @@ simulator:
           -  Глобальное
           -  Доставка
           -  Соревнование
-      - type: star-expedition
-        id: star-expedition
-        displayName: Звёздная экспедиция
-        description: >-
-          Уничтожайте пришельцев, появляющихся из упавших кораблей на секретной
-          локации, и набирайте очки для общего рейтинга
-        duration: PT15M
-        minPlayers: 1
-        maxPlayers: 16
-
-        participationPointsReward: 10
-        pointsReward:
-          1: 60
-          2: 40
-          3: 25
-          4: 10
-          9: 0
-
-        previewTexture: ${simulator.storage}/alien/locations/e4.png
-        time:
-          - 04:00
-          - '10:00'
-          - '16:00'
-          - '22:00'
-        titleItemStack:
-          material: CLAY_BALL
-          nbt:
-            aliensimulator: event-star-expedition
-        tags:
-          -  Глобальное
-          -  Сражение
-          -  Соревнование
+#      - type: star-expedition
+#        id: star-expedition
+#        displayName: Звёздная экспедиция
+#        description: >-
+#          Уничтожайте пришельцев, появляющихся из упавших кораблей на секретной
+#          локации, и набирайте очки для общего рейтинга
+#        duration: PT15M
+#        minPlayers: 1
+#        maxPlayers: 16
+#
+#        participationPointsReward: 10
+#        pointsReward:
+#          1: 60
+#          2: 40
+#          3: 25
+#          4: 10
+#          9: 0
+#
+#        previewTexture: ${simulator.storage}/alien/locations/e4.png
+#        time:
+#          - 04:00
+#          - '10:00'
+#          - '16:00'
+#          - '22:00'
+#        titleItemStack:
+#          material: CLAY_BALL
+#          nbt:
+#            aliensimulator: event-star-expedition
+#        tags:
+#          -  Глобальное
+#          -  Сражение
+#          -  Соревнование
