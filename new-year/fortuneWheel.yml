@@ -1,0 +1,114 @@
+newYear:
+  fortuneWheel:
+    enabled: true
+
+    wheels:
+      hourly:
+        enabled: true
+        title: Часовое колесо
+        cooldown: PT1H
+        animationDuration: PT5S
+
+        sections:
+          - id: money-small
+            title: 100 монет
+            weight: 30
+            rewards:
+              - type: game-object
+                name: money
+                quantity: 100
+
+          - id: money-large
+            title: 300 монет
+            weight: 10
+            rewards:
+              - type: game-object
+                name: money
+                quantity: 300
+
+          - id: paper
+            title: 32 бумаги
+            weight: 25
+            rewards:
+              - type: game-object
+                name: paper
+                quantity: 32
+
+          - id: paint
+            title: 12 краски
+            weight: 20
+            rewards:
+              - type: game-object
+                name: common-paint
+                quantity: 12
+
+          - id: wrapping-paper
+            title: 24 упаковочной бумаги
+            weight: 12
+            rewards:
+              - type: game-object
+                name: common-wrapping-paper
+                quantity: 24
+
+          - id: crystal
+            title: Кристалл пробуждения
+            weight: 3
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+
+      daily:
+        enabled: true
+        title: Ежедневное колесо
+        cooldown: PT24H
+        animationDuration: PT6S
+
+        sections:
+          - id: money
+            title: 1500 монет
+            weight: 30
+            rewards:
+              - type: game-object
+                name: money
+                quantity: 1500
+
+          - id: paper
+            title: 128 бумаги
+            weight: 25
+            rewards:
+              - type: game-object
+                name: paper
+                quantity: 128
+
+          - id: paint
+            title: 48 краски
+            weight: 20
+            rewards:
+              - type: game-object
+                name: common-paint
+                quantity: 48
+
+          - id: wrapping-paper
+            title: 96 упаковочной бумаги
+            weight: 15
+            rewards:
+              - type: game-object
+                name: common-wrapping-paper
+                quantity: 96
+
+          - id: crystals
+            title: 3 кристалла пробуждения
+            weight: 8
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 3
+
+          - id: protection
+            title: Катализатор защиты
+            weight: 2
+            rewards:
+              - type: game-object
+                name: awakening-protection-catalyst
+                quantity: 1
