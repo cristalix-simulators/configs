@@ -3,9 +3,10 @@ simulator:
     auras:
       - name: quantum-cross
         displayName: Квантовое пересечение
-        description: >-
-          Скрещённые потоки внеземной энергии образуют нестабильный квантовый
-          узор
+        description: |-
+          Скрещённые потоки внеземной энергии образуют нестабильный квантовый узор
+
+          ?????????????: ????????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/quantum-cross.png
           frames: 64
@@ -14,42 +15,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
             - type: percent
               name: production-amount
               value:
-                min: 0.015
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.00225
-                max: 0.00225
-            - type: percent
-              name: luck
-              value:
-                min: 0.00015
-                max: 0.00015
+                min: 0.03
+                max: 0.03
             - type: percent
               name: double-chance
               value:
-                min: 3e-05
-                max: 3e-05
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00045
-                max: 0.00045
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.02
+                max: 0.02
       - name: xenoplasma-pattern
         displayName: Узор ксеноплазмы
-        description: Живой орнамент, рождённый пульсацией нестабильной ксеноплазмы
+        description: |-
+          Живой орнамент, рождённый пульсацией нестабильной ксеноплазмы
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/xenoplasma-pattern.png
           frames: 64
@@ -58,42 +42,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.015
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.00225
-                max: 0.00225
-            - type: percent
-              name: luck
-              value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: double-chance
-              value:
-                min: 3e-05
-                max: 3e-05
             - type: percent
               name: mineral-amount
               value:
-                min: 0.00045
-                max: 0.00045
+                min: 0.03
+                max: 0.03
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.02
+                max: 0.02
       - name: eye-of-the-void
         displayName: Око Пустоты
-        description: Древнее око наблюдает за путниками сквозь космический разлом
+        description: |-
+          Древнее око наблюдает за путниками сквозь космический разлом
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/eye-of-the-void.png
           frames: 64
@@ -102,42 +69,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.015
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.00225
-                max: 0.00225
             - type: percent
               name: luck
               value:
-                min: 0.00015
-                max: 0.00015
+                min: 0.028
+                max: 0.028
             - type: percent
               name: double-chance
               value:
-                min: 3e-05
-                max: 3e-05
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00045
-                max: 0.00045
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.022
+                max: 0.022
       - name: quantum-orbit
         displayName: Квантовая орбита
-        description: Орбитальные потоки эфира заключены в замкнутый квантовый контур
+        description: |-
+          Орбитальные потоки эфира заключены в замкнутый квантовый контур
+
+          ?????????????: ???????? ? ??????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/quantum-orbit.png
           frames: 64
@@ -146,42 +96,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.015
-                max: 0.015
             - type: percent
               name: speed
               value:
-                min: 0.00225
-                max: 0.00225
-            - type: percent
-              name: luck
-              value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: double-chance
-              value:
-                min: 3e-05
-                max: 3e-05
+                min: 0.03
+                max: 0.03
             - type: percent
               name: mineral-amount
               value:
-                min: 0.00045
-                max: 0.00045
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.02
+                max: 0.02
       - name: stellar-seer
         displayName: Звёздный провидец
-        description: Многоглазая звезда пробудилась под воздействием неизвестной цивилизации
+        description: |-
+          Многоглазая звезда пробудилась под воздействием неизвестной цивилизации
+
+          ?????????????: ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/stellar-seer.png
           frames: 64
@@ -190,42 +123,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
+            - type: percent
+              name: money
+              value:
+                min: 0.027
+                max: 0.027
             - type: percent
               name: production-amount
               value:
-                min: 0.015
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.00225
-                max: 0.00225
-            - type: percent
-              name: luck
-              value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: double-chance
-              value:
-                min: 3e-05
-                max: 3e-05
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00045
-                max: 0.00045
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.023
+                max: 0.023
       - name: plasma-reactor
         displayName: Плазменный реактор
-        description: Замкнутые кольца раскалённой плазмы питают инопланетный реактор
+        description: |-
+          Замкнутые кольца раскалённой плазмы питают инопланетный реактор
+
+          ?????????????: ????????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/plasma-reactor.png
           frames: 64
@@ -234,42 +150,30 @@ simulator:
         rarity: RARE
         stats:
           count:
-            min: 6
-            max: 6
+            min: 3
+            max: 3
           stats:
             - type: percent
               name: production-amount
               value:
-                min: 0.035
-                max: 0.035
-            - type: percent
-              name: speed
-              value:
-                min: 0.00525
-                max: 0.00525
-            - type: percent
-              name: luck
-              value:
-                min: 0.00035
-                max: 0.00035
+                min: 0.05
+                max: 0.05
             - type: percent
               name: double-chance
               value:
-                min: 7e-05
-                max: 7e-05
+                min: 0.04
+                max: 0.04
             - type: percent
-              name: mineral-amount
+              name: money
               value:
-                min: 0.00105
-                max: 0.00105
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000525
-                max: 0.000525
+                min: 0.03
+                max: 0.03
       - name: signal-of-the-ancients
         displayName: Сигнал Древних
-        description: Золотой сигнал оставлен создателями древних планет
+        description: |-
+          Золотой сигнал оставлен создателями древних планет
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/signal-of-the-ancients.png
           frames: 64
@@ -278,44 +182,30 @@ simulator:
         rarity: RARE
         stats:
           count:
-            min: 6
-            max: 6
+            min: 3
+            max: 3
           stats:
             - type: percent
-              name: production-amount
+              name: luck
+              value:
+                min: 0.05
+                max: 0.05
+            - type: percent
+              name: double-chance
               value:
                 min: 0.035
                 max: 0.035
             - type: percent
-              name: speed
-              value:
-                min: 0.00525
-                max: 0.00525
-            - type: percent
-              name: luck
-              value:
-                min: 0.00035
-                max: 0.00035
-            - type: percent
-              name: double-chance
-              value:
-                min: 7e-05
-                max: 7e-05
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00105
-                max: 0.00105
-            - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.000525
-                max: 0.000525
+                min: 0.035
+                max: 0.035
       - name: stellar-core
         displayName: Звёздное ядро
-        description: >-
-          Сгусток звёздной энергии окружён вращающимися энергетическими
-          спутниками
+        description: |-
+          Сгусток звёздной энергии окружён вращающимися энергетическими спутниками
+
+          ?????????????: ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/stellar-core.png
           frames: 64
@@ -324,42 +214,30 @@ simulator:
         rarity: RARE
         stats:
           count:
-            min: 6
-            max: 6
+            min: 3
+            max: 3
           stats:
+            - type: percent
+              name: money
+              value:
+                min: 0.05
+                max: 0.05
             - type: percent
               name: production-amount
               value:
                 min: 0.035
                 max: 0.035
             - type: percent
-              name: speed
-              value:
-                min: 0.00525
-                max: 0.00525
-            - type: percent
               name: luck
               value:
-                min: 0.00035
-                max: 0.00035
-            - type: percent
-              name: double-chance
-              value:
-                min: 7e-05
-                max: 7e-05
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00105
-                max: 0.00105
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000525
-                max: 0.000525
+                min: 0.035
+                max: 0.035
       - name: crystal-matrix
         displayName: Кристальная матрица
-        description: Переливающаяся решётка собрана из редчайших космических минералов
+        description: |-
+          Переливающаяся решётка собрана из редчайших космических минералов
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/crystal-matrix.png
           frames: 64
@@ -368,42 +246,30 @@ simulator:
         rarity: RARE
         stats:
           count:
-            min: 6
-            max: 6
+            min: 3
+            max: 3
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.035
-                max: 0.035
-            - type: percent
-              name: speed
-              value:
-                min: 0.00525
-                max: 0.00525
-            - type: percent
-              name: luck
-              value:
-                min: 0.00035
-                max: 0.00035
-            - type: percent
-              name: double-chance
-              value:
-                min: 7e-05
-                max: 7e-05
             - type: percent
               name: mineral-amount
               value:
-                min: 0.00105
-                max: 0.00105
+                min: 0.05
+                max: 0.05
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.000525
-                max: 0.000525
+                min: 0.04
+                max: 0.04
+            - type: percent
+              name: speed
+              value:
+                min: 0.03
+                max: 0.03
       - name: supernova-burst
         displayName: Вспышка сверхновой
-        description: Неугасающий след взрыва далёкой сверхновой озаряет пространство
+        description: |-
+          Неугасающий след взрыва далёкой сверхновой озаряет пространство
+
+          ?????????????: ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/supernova-burst.png
           frames: 64
@@ -412,44 +278,30 @@ simulator:
         rarity: RARE
         stats:
           count:
-            min: 6
-            max: 6
+            min: 3
+            max: 3
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.035
-                max: 0.035
             - type: percent
               name: speed
               value:
-                min: 0.00525
-                max: 0.00525
+                min: 0.045
+                max: 0.045
             - type: percent
               name: luck
               value:
-                min: 0.00035
-                max: 0.00035
-            - type: percent
-              name: double-chance
-              value:
-                min: 7e-05
-                max: 7e-05
+                min: 0.04
+                max: 0.04
             - type: percent
               name: mineral-amount
               value:
-                min: 0.00105
-                max: 0.00105
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000525
-                max: 0.000525
+                min: 0.035
+                max: 0.035
       - name: hive-overmind
         displayName: Разум улья
-        description: >-
-          Печать коллективного разума управляет существами космического
-          улья
+        description: |-
+          Печать коллективного разума управляет существами космического улья
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/hive-overmind.png
           frames: 64
@@ -458,42 +310,35 @@ simulator:
         rarity: EPIC
         stats:
           count:
-            min: 6
-            max: 6
+            min: 4
+            max: 4
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.075
-                max: 0.075
-            - type: percent
-              name: speed
-              value:
-                min: 0.01125
-                max: 0.01125
             - type: percent
               name: luck
               value:
-                min: 0.00075
-                max: 0.00075
+                min: 0.08
+                max: 0.08
             - type: percent
               name: double-chance
               value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00225
-                max: 0.00225
+                min: 0.065
+                max: 0.065
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.001125
-                max: 0.001125
+                min: 0.065
+                max: 0.065
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.05
+                max: 0.05
       - name: dark-matter-bloom
         displayName: Цветение тёмной материи
-        description: Живой узор тёмной материи расцветает в беззвёздной пустоте
+        description: |-
+          Живой узор тёмной материи расцветает в беззвёздной пустоте
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/dark-matter-bloom.png
           frames: 64
@@ -502,42 +347,35 @@ simulator:
         rarity: EPIC
         stats:
           count:
-            min: 6
-            max: 6
+            min: 4
+            max: 4
           stats:
             - type: percent
-              name: production-amount
+              name: mineral-amount
+              value:
+                min: 0.08
+                max: 0.08
+            - type: percent
+              name: ore-respawn-speed
               value:
                 min: 0.075
                 max: 0.075
             - type: percent
               name: speed
               value:
-                min: 0.01125
-                max: 0.01125
+                min: 0.055
+                max: 0.055
             - type: percent
-              name: luck
+              name: money
               value:
-                min: 0.00075
-                max: 0.00075
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00225
-                max: 0.00225
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001125
-                max: 0.001125
+                min: 0.05
+                max: 0.05
       - name: hive-fury
         displayName: Ярость улья
-        description: Боевой знак пробуждает первобытную ярость планетарного улья
+        description: |-
+          Боевой знак пробуждает первобытную ярость планетарного улья
+
+          ?????????????: ????????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/hive-fury.png
           frames: 64
@@ -546,42 +384,35 @@ simulator:
         rarity: EPIC
         stats:
           count:
-            min: 6
-            max: 6
+            min: 4
+            max: 4
           stats:
             - type: percent
               name: production-amount
               value:
-                min: 0.075
-                max: 0.075
-            - type: percent
-              name: speed
-              value:
-                min: 0.01125
-                max: 0.01125
-            - type: percent
-              name: luck
-              value:
-                min: 0.00075
-                max: 0.00075
+                min: 0.08
+                max: 0.08
             - type: percent
               name: double-chance
               value:
-                min: 0.00015
-                max: 0.00015
+                min: 0.08
+                max: 0.08
             - type: percent
-              name: mineral-amount
+              name: money
               value:
-                min: 0.00225
-                max: 0.00225
+                min: 0.05
+                max: 0.05
             - type: percent
-              name: ore-respawn-speed
+              name: speed
               value:
-                min: 0.001125
-                max: 0.001125
+                min: 0.05
+                max: 0.05
       - name: rift-protocol
         displayName: Протокол разлома
-        description: Инопланетный навигационный протокол прокладывает путь между разломами
+        description: |-
+          Инопланетный навигационный протокол прокладывает путь между разломами
+
+          ?????????????: ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/rift-protocol.png
           frames: 64
@@ -590,42 +421,35 @@ simulator:
         rarity: EPIC
         stats:
           count:
-            min: 6
-            max: 6
+            min: 4
+            max: 4
           stats:
             - type: percent
-              name: production-amount
+              name: speed
               value:
                 min: 0.075
                 max: 0.075
             - type: percent
-              name: speed
-              value:
-                min: 0.01125
-                max: 0.01125
-            - type: percent
               name: luck
               value:
-                min: 0.00075
-                max: 0.00075
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00015
-                max: 0.00015
+                min: 0.07
+                max: 0.07
             - type: percent
               name: mineral-amount
               value:
-                min: 0.00225
-                max: 0.00225
+                min: 0.06
+                max: 0.06
             - type: percent
-              name: ore-respawn-speed
+              name: production-amount
               value:
-                min: 0.001125
-                max: 0.001125
+                min: 0.055
+                max: 0.055
       - name: cryo-singularity
         displayName: Криосингулярность
-        description: Замороженная сингулярность извлечена из глубин ледяной станции
+        description: |-
+          Замороженная сингулярность извлечена из глубин ледяной станции
+
+          ?????????????: ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/cryo-singularity.png
           frames: 64
@@ -634,42 +458,35 @@ simulator:
         rarity: EPIC
         stats:
           count:
-            min: 6
-            max: 6
+            min: 4
+            max: 4
           stats:
+            - type: percent
+              name: money
+              value:
+                min: 0.08
+                max: 0.08
             - type: percent
               name: production-amount
               value:
-                min: 0.075
-                max: 0.075
-            - type: percent
-              name: speed
-              value:
-                min: 0.01125
-                max: 0.01125
+                min: 0.07
+                max: 0.07
             - type: percent
               name: luck
               value:
-                min: 0.00075
-                max: 0.00075
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00225
-                max: 0.00225
+                min: 0.06
+                max: 0.06
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.001125
-                max: 0.001125
+                min: 0.05
+                max: 0.05
       - name: void-portal
         displayName: Портал Пустоты
-        description: Открытое око портала ведёт за пределы изученной Вселенной
+        description: |-
+          Открытое око портала ведёт за пределы изученной Вселенной
+
+          ?????????????: ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/void-portal.png
           frames: 64
@@ -678,44 +495,40 @@ simulator:
         rarity: LEGENDARY
         stats:
           count:
-            min: 6
-            max: 6
+            min: 5
+            max: 5
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.16
-                max: 0.16
             - type: percent
               name: speed
               value:
-                min: 0.024
-                max: 0.024
+                min: 0.115
+                max: 0.115
             - type: percent
               name: luck
               value:
-                min: 0.0016
-                max: 0.0016
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00032
-                max: 0.00032
+                min: 0.11
+                max: 0.11
             - type: percent
               name: mineral-amount
               value:
-                min: 0.0048
-                max: 0.0048
+                min: 0.105
+                max: 0.105
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.09
+                max: 0.09
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.0024
-                max: 0.0024
+                min: 0.08
+                max: 0.08
       - name: spiral-nebula
         displayName: Спиральная туманность
-        description: >-
-          Миниатюрная туманность вращается вокруг собственного энергетического
-          центра
+        description: |-
+          Миниатюрная туманность вращается вокруг собственного энергетического центра
+
+          ?????????????: ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/spiral-nebula.png
           frames: 64
@@ -724,44 +537,40 @@ simulator:
         rarity: LEGENDARY
         stats:
           count:
-            min: 6
-            max: 6
+            min: 5
+            max: 5
           stats:
+            - type: percent
+              name: money
+              value:
+                min: 0.12
+                max: 0.12
             - type: percent
               name: production-amount
               value:
-                min: 0.16
-                max: 0.16
-            - type: percent
-              name: speed
-              value:
-                min: 0.024
-                max: 0.024
+                min: 0.11
+                max: 0.11
             - type: percent
               name: luck
               value:
-                min: 0.0016
-                max: 0.0016
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00032
-                max: 0.00032
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.0048
-                max: 0.0048
+                min: 0.1
+                max: 0.1
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.0024
-                max: 0.0024
+                min: 0.09
+                max: 0.09
+            - type: percent
+              name: speed
+              value:
+                min: 0.08
+                max: 0.08
       - name: psionic-gateway
         displayName: Псионические врата
-        description: >-
-          Врата удерживаются импульсами концентрированной псионической
-          энергии
+        description: |-
+          Врата удерживаются импульсами концентрированной псионической энергии
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/psionic-gateway.png
           frames: 64
@@ -770,44 +579,40 @@ simulator:
         rarity: LEGENDARY
         stats:
           count:
-            min: 6
-            max: 6
+            min: 5
+            max: 5
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.16
-                max: 0.16
-            - type: percent
-              name: speed
-              value:
-                min: 0.024
-                max: 0.024
             - type: percent
               name: luck
               value:
-                min: 0.0016
-                max: 0.0016
+                min: 0.12
+                max: 0.12
             - type: percent
               name: double-chance
               value:
-                min: 0.00032
-                max: 0.00032
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.0048
-                max: 0.0048
+                min: 0.11
+                max: 0.11
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.0024
-                max: 0.0024
+                min: 0.09
+                max: 0.09
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.09
+                max: 0.09
+            - type: percent
+              name: money
+              value:
+                min: 0.09
+                max: 0.09
       - name: event-horizon
         displayName: Горизонт событий
-        description: >-
-          Тёмная граница поглощает свет и материю, оставляя лишь слабое
-          сияние
+        description: |-
+          Тёмная граница поглощает свет и материю, оставляя лишь слабое сияние
+
+          ?????????????: ????????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/event-horizon.png
           frames: 64
@@ -816,44 +621,40 @@ simulator:
         rarity: LEGENDARY
         stats:
           count:
-            min: 6
-            max: 6
+            min: 5
+            max: 5
           stats:
             - type: percent
               name: production-amount
               value:
-                min: 0.16
-                max: 0.16
-            - type: percent
-              name: speed
-              value:
-                min: 0.024
-                max: 0.024
-            - type: percent
-              name: luck
-              value:
-                min: 0.0016
-                max: 0.0016
+                min: 0.12
+                max: 0.12
             - type: percent
               name: double-chance
               value:
-                min: 0.00032
-                max: 0.00032
+                min: 0.12
+                max: 0.12
+            - type: percent
+              name: money
+              value:
+                min: 0.1
+                max: 0.1
+            - type: percent
+              name: speed
+              value:
+                min: 0.08
+                max: 0.08
             - type: percent
               name: mineral-amount
               value:
-                min: 0.0048
-                max: 0.0048
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.0024
-                max: 0.0024
+                min: 0.08
+                max: 0.08
       - name: bio-circuit
         displayName: Биоконтур
-        description: >-
-          Живой энергетический контур соединяет инопланетную органику и
-          технологии
+        description: |-
+          Живой энергетический контур соединяет инопланетную органику и технологии
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/bio-circuit.png
           frames: 64
@@ -862,42 +663,40 @@ simulator:
         rarity: LEGENDARY
         stats:
           count:
-            min: 6
-            max: 6
+            min: 5
+            max: 5
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.16
-                max: 0.16
-            - type: percent
-              name: speed
-              value:
-                min: 0.024
-                max: 0.024
-            - type: percent
-              name: luck
-              value:
-                min: 0.0016
-                max: 0.0016
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00032
-                max: 0.00032
             - type: percent
               name: mineral-amount
               value:
-                min: 0.0048
-                max: 0.0048
+                min: 0.12
+                max: 0.12
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.0024
-                max: 0.0024
+                min: 0.115
+                max: 0.115
+            - type: percent
+              name: speed
+              value:
+                min: 0.105
+                max: 0.105
+            - type: percent
+              name: money
+              value:
+                min: 0.08
+                max: 0.08
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.08
+                max: 0.08
       - name: psionic-core
         displayName: Псионическое ядро
-        description: Сгусток сознания хранит силу древнего инопланетного разума
+        description: |-
+          Сгусток сознания хранит силу древнего инопланетного разума
+
+          ?????????????: ??????? ????? ? ?????????????? ????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/psionic-core.png
           frames: 64
@@ -906,42 +705,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.015
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.00225
-                max: 0.00225
-            - type: percent
-              name: luck
-              value:
-                min: 0.00015
-                max: 0.00015
             - type: percent
               name: double-chance
               value:
-                min: 3e-05
-                max: 3e-05
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00045
-                max: 0.00045
+                min: 0.026
+                max: 0.026
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.024
+                max: 0.024
       - name: hive-empress
         displayName: Императрица улья
-        description: Королевская печать принадлежит владычице космического улья
+        description: |-
+          Королевская печать принадлежит владычице космического улья
+
+          ?????????????: ???????????? ? ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/hive-empress.png
           frames: 64
@@ -950,42 +732,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
             - type: percent
               name: production-amount
               value:
-                min: 0.015
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.00225
-                max: 0.00225
+                min: 0.028
+                max: 0.028
             - type: percent
               name: luck
               value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: double-chance
-              value:
-                min: 3e-05
-                max: 3e-05
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00045
-                max: 0.00045
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.022
+                max: 0.022
       - name: cosmic-bloom
         displayName: Космическое цветение
-        description: Редкое растение распустилось под светом чужих звёзд
+        description: |-
+          Редкое растение распустилось под светом чужих звёзд
+
+          ?????????????: ?????????????? ???? ? ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/cosmic-bloom.png
           frames: 64
@@ -994,42 +759,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.015
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.00225
-                max: 0.00225
-            - type: percent
-              name: luck
-              value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: double-chance
-              value:
-                min: 3e-05
-                max: 3e-05
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00045
-                max: 0.00045
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.03
+                max: 0.03
+            - type: percent
+              name: speed
+              value:
+                min: 0.02
+                max: 0.02
       - name: apex-mutation
         displayName: Высшая мутация
-        description: Символ отмечает существо, пережившее предельную ступень эволюции
+        description: |-
+          Символ отмечает существо, пережившее предельную ступень эволюции
+
+          ?????????????: ????? ? ??????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/apex-mutation.png
           frames: 64
@@ -1038,42 +786,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.015
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.00225
-                max: 0.00225
             - type: percent
               name: luck
               value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: double-chance
-              value:
-                min: 3e-05
-                max: 3e-05
+                min: 0.027
+                max: 0.027
             - type: percent
               name: mineral-amount
               value:
-                min: 0.00045
-                max: 0.00045
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.023
+                max: 0.023
       - name: alien-overseer
         displayName: Инопланетный смотритель
-        description: Знак древнего наблюдателя следит за экспериментами над пришельцами
+        description: |-
+          Знак древнего наблюдателя следит за экспериментами над пришельцами
+
+          ?????????????: ???????? ? ??????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/alien-overseer.png
           frames: 64
@@ -1082,44 +813,25 @@ simulator:
         rarity: COMMON
         stats:
           count:
-            min: 6
-            max: 6
+            min: 2
+            max: 2
           stats:
             - type: percent
-              name: production-amount
+              name: money
               value:
-                min: 0.015
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.00225
-                max: 0.00225
-            - type: percent
-              name: luck
-              value:
-                min: 0.00015
-                max: 0.00015
-            - type: percent
-              name: double-chance
-              value:
-                min: 3e-05
-                max: 3e-05
+                min: 0.029
+                max: 0.029
             - type: percent
               name: mineral-amount
               value:
-                min: 0.00045
-                max: 0.00045
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.000225
-                max: 0.000225
+                min: 0.021
+                max: 0.021
       - name: xenon-flame
         displayName: Пламя Ксенона
-        description: >-
-          Неугасимый вихрь ксенопламени вырывается из сердца раскалённой
-          планеты
+        description: |-
+          Неугасимый вихрь ксенопламени вырывается из сердца раскалённой планеты
+
+          ?????????????: ????????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/xenon-flame.png
           frames: 64
@@ -1134,36 +846,39 @@ simulator:
             - type: percent
               name: production-amount
               value:
-                min: 0.34
-                max: 0.34
-            - type: percent
-              name: speed
-              value:
-                min: 0.051
-                max: 0.051
-            - type: percent
-              name: luck
-              value:
-                min: 0.0034
-                max: 0.0034
+                min: 0.2
+                max: 0.2
             - type: percent
               name: double-chance
               value:
-                min: 0.00068
-                max: 0.00068
+                min: 0.2
+                max: 0.2
+            - type: percent
+              name: money
+              value:
+                min: 0.15
+                max: 0.15
+            - type: percent
+              name: speed
+              value:
+                min: 0.15
+                max: 0.15
             - type: percent
               name: mineral-amount
               value:
-                min: 0.0102
-                max: 0.0102
+                min: 0.1
+                max: 0.1
             - type: percent
-              name: ore-respawn-speed
+              name: luck
               value:
-                min: 0.0051
-                max: 0.0051
+                min: 0.1
+                max: 0.1
       - name: phantom-swarm
         displayName: Рой фантомов
-        description: Псионические фантомы кружат вокруг носителя и искажают пространство
+        description: |-
+          Псионические фантомы кружат вокруг носителя и искажают пространство
+
+          ?????????????: ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/phantom-swarm.png
           frames: 64
@@ -1176,38 +891,41 @@ simulator:
             max: 6
           stats:
             - type: percent
-              name: production-amount
-              value:
-                min: 0.34
-                max: 0.34
-            - type: percent
               name: speed
               value:
-                min: 0.051
-                max: 0.051
+                min: 0.2
+                max: 0.2
             - type: percent
               name: luck
               value:
-                min: 0.0034
-                max: 0.0034
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00068
-                max: 0.00068
+                min: 0.19
+                max: 0.19
             - type: percent
               name: mineral-amount
               value:
-                min: 0.0102
-                max: 0.0102
+                min: 0.16
+                max: 0.16
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.14
+                max: 0.14
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.0051
-                max: 0.0051
+                min: 0.11
+                max: 0.11
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.1
+                max: 0.1
       - name: ancient-labyrinth
         displayName: Лабиринт Древних
-        description: Золотая схема хранит путь к забытым технологиям древней цивилизации
+        description: |-
+          Золотая схема хранит путь к забытым технологиям древней цивилизации
+
+          ?????????????: ????????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/ancient-labyrinth.png
           frames: 64
@@ -1220,38 +938,41 @@ simulator:
             max: 6
           stats:
             - type: percent
+              name: money
+              value:
+                min: 0.2
+                max: 0.2
+            - type: percent
               name: production-amount
               value:
-                min: 0.34
-                max: 0.34
-            - type: percent
-              name: speed
-              value:
-                min: 0.051
-                max: 0.051
+                min: 0.18
+                max: 0.18
             - type: percent
               name: luck
               value:
-                min: 0.0034
-                max: 0.0034
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00068
-                max: 0.00068
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.0102
-                max: 0.0102
+                min: 0.17
+                max: 0.17
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.0051
-                max: 0.0051
+                min: 0.14
+                max: 0.14
+            - type: percent
+              name: speed
+              value:
+                min: 0.11
+                max: 0.11
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.1
+                max: 0.1
       - name: toxic-symbiosis
         displayName: Токсичный симбиоз
-        description: Живая кислотная энергия сплетается в единый инопланетный организм
+        description: |-
+          Живая кислотная энергия сплетается в единый инопланетный организм
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/toxic-symbiosis.png
           frames: 64
@@ -1264,38 +985,41 @@ simulator:
             max: 6
           stats:
             - type: percent
-              name: production-amount
-              value:
-                min: 0.34
-                max: 0.34
-            - type: percent
-              name: speed
-              value:
-                min: 0.051
-                max: 0.051
-            - type: percent
-              name: luck
-              value:
-                min: 0.0034
-                max: 0.0034
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00068
-                max: 0.00068
-            - type: percent
               name: mineral-amount
               value:
-                min: 0.0102
-                max: 0.0102
+                min: 0.2
+                max: 0.2
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.0051
-                max: 0.0051
+                min: 0.19
+                max: 0.19
+            - type: percent
+              name: speed
+              value:
+                min: 0.18
+                max: 0.18
+            - type: percent
+              name: money
+              value:
+                min: 0.12
+                max: 0.12
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.11
+                max: 0.11
+            - type: percent
+              name: luck
+              value:
+                min: 0.1
+                max: 0.1
       - name: hyperspace-core
         displayName: Ядро гиперпространства
-        description: Сжатая энергия дальних галактик открывает путь сквозь гиперпространство
+        description: |-
+          Сжатая энергия дальних галактик открывает путь сквозь гиперпространство
+
+          ?????????????: ?????
         textureDisplay:
           path: ${simulator.storage}/alien/aura/animated/hyperspace-core.png
           frames: 64
@@ -1308,32 +1032,32 @@ simulator:
             max: 6
           stats:
             - type: percent
-              name: production-amount
-              value:
-                min: 0.34
-                max: 0.34
-            - type: percent
-              name: speed
-              value:
-                min: 0.051
-                max: 0.051
-            - type: percent
               name: luck
               value:
-                min: 0.0034
-                max: 0.0034
+                min: 0.19
+                max: 0.19
             - type: percent
               name: double-chance
               value:
-                min: 0.00068
-                max: 0.00068
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.0102
-                max: 0.0102
+                min: 0.18
+                max: 0.18
             - type: percent
               name: ore-respawn-speed
               value:
-                min: 0.0051
-                max: 0.0051
+                min: 0.17
+                max: 0.17
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.16
+                max: 0.16
+            - type: percent
+              name: money
+              value:
+                min: 0.1
+                max: 0.1
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1
+                max: 0.1
