@@ -67,35 +67,46 @@ newYear:
         sections:
           - id: money
             title: 1500 монет
-            weight: 30
+            weight: 25
             rewards:
               - type: game-object
                 name: money
                 quantity: 1500
 
-          - id: paper
-            title: 128 бумаги
-            weight: 25
-            rewards:
-              - type: game-object
-                name: paper
-                quantity: 128
-
-          - id: paint
-            title: 48 краски
+          - id: snowflakes
+            title: 30 снежинок
             weight: 20
             rewards:
               - type: game-object
-                name: common-paint
-                quantity: 48
+                name: snowflakes
+                quantity: 30
 
-          - id: wrapping-paper
-            title: 96 упаковочной бумаги
-            weight: 15
+          - id: materials
+            title: 160 бумаги и 32 краски
+            weight: 20
             rewards:
               - type: game-object
-                name: common-wrapping-paper
-                quantity: 96
+                name: paper
+                quantity: 160
+              - type: game-object
+                name: common-paint
+                quantity: 32
+
+          - id: income-booster
+            title: Личный бустер дохода на 30 минут
+            weight: 10
+            rewards:
+              - type: game-object
+                name: local-profit-booster
+                quantity: 1
+
+          - id: production-booster
+            title: Личный бустер добычи на 30 минут
+            weight: 10
+            rewards:
+              - type: game-object
+                name: local-production-booster
+                quantity: 1
 
           - id: crystals
             title: 3 кристалла пробуждения
@@ -112,3 +123,11 @@ newYear:
               - type: game-object
                 name: awakening-protection-catalyst
                 quantity: 1
+
+          - id: money-jackpot
+            title: 5000 монет
+            weight: 5
+            rewards:
+              - type: game-object
+                name: money
+                quantity: 5000
