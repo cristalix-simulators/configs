@@ -66,47 +66,53 @@ simulator:
         relativeTutorials: []
         displayName: Знакомство
         requirements:
-          - type: talk-with-npc
-            id: talk-introduction
-            npcKey: guide-1
-            vanillaDialog: &guide-dialog
-              speakerName: Вердан
-              charsPerSecond: 22
-              playSound: true
-              pages:
-                - Привет. §fТы на стартовой локации — отсюда начинается развитие.
-                - Здесь ты будешь выращивать пришельцев, усиливать их и открывать новые миры.
-                - Иди к инкубатору. §fТам я расскажу, как получить первого пришельца.
-              answers:
-                - text: Далее
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
+          - requirement:
+              type: talk-with-npc
+              id: talk-introduction
+              npcKey: guide-1
+              vanillaDialog: &guide-dialog
+                speakerName: Вердан
+                charsPerSecond: 22
+                playSound: true
+                pages:
+                  - Привет. §fТы на стартовой локации — отсюда начинается развитие.
+                  - Здесь ты будешь выращивать пришельцев, усиливать их и открывать новые миры.
+                  - Иди к инкубатору. §fТам я расскажу, как получить первого пришельца.
+                answers:
+                  - text: Далее
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
 
       - id: buy-egg
         relativeTutorials:
           - eggs
         displayName: Первое яйцо
         requirements:
-          - type: talk-with-npc
-            id: talk-guide-1
-            npcKey: guide-2
-            vanillaDialog:
-              <<: *guide-dialog
-              charsPerSecond: 22
-              pages:
-                - Яйца покупаются у продавца за монеты. §fИз них появляются пришельцы, которые приносят доход.
-                - Купи первое яйцо и переходи к выращиванию.
-              answers:
-                - text: Купить
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: buy-shop-product
-            id: buy-egg
-            shopName: egg-shop-0
-            productId: base-egg-0
-            quantity: 1
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-1
+              npcKey: guide-2
+              vanillaDialog:
+                <<: *guide-dialog
+                charsPerSecond: 22
+                pages:
+                  - Яйца покупаются у продавца за монеты. §fИз них появляются пришельцы, которые приносят доход.
+                  - Купи первое яйцо и переходи к выращиванию.
+                answers:
+                  - text: Купить
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: buy-shop-product
+              id: buy-egg
+              shopName: egg-shop-0
+              productId: base-egg-0
+              quantity: 1
+            explanation: Купи первое яйцо
 
       - id: grow-alien
         relativeTutorials:
@@ -114,64 +120,74 @@ simulator:
           - aliens
         displayName: Выращивание
         requirements:
-          - type: talk-with-npc
-            id: talk-guide-2
-            npcKey: guide-2
-            vanillaDialog:
-              <<: *guide-dialog
-              charsPerSecond: 22
-              pages:
-                - Из яйца появляется пришелец.
-                - После выращивания пришелец автоматически размещается в лаборатории и начинает приносить эфир
-                - Не попутай его с криптой и следи за местом на платформах — их количество ограничено.
-              answers:
-                - text: Далее
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: place-egg
-            id: place-egg
-            quantity: 1
-          - type: grow-alien
-            id: grow-alien
-            quantity: 1
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-2
+              npcKey: guide-2
+              vanillaDialog:
+                <<: *guide-dialog
+                charsPerSecond: 22
+                pages:
+                  - Из яйца появляется пришелец.
+                  - После выращивания пришелец автоматически размещается в лаборатории и начинает приносить эфир
+                  - Не попутай его с криптой и следи за местом на платформах — их количество ограничено.
+                answers:
+                  - text: Далее
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: place-egg
+              id: place-egg
+              quantity: 1
+            explanation: Помести яйцо в инкубатор
+          - requirement:
+              type: grow-alien
+              id: grow-alien
+              quantity: 1
+            explanation: Вырасти первого пришельца
 
       - id: sell-ether
         relativeTutorials:
           - aliens
         displayName: Продажа эфира
         requirements:
-          - type: talk-with-npc
-            id: talk-sell-ether
-            npcKey: guide-3
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Первый пришелец производит эфир, который можно обменять на монеты
-                - Встань на плиту «Продать все», чтобы продать накопленный эфир, и собери 1000 монет на второе яйцо
-              answers:
-                - text: Далее
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
+          - requirement:
+              type: talk-with-npc
+              id: talk-sell-ether
+              npcKey: guide-3
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Первый пришелец производит эфир, который можно обменять на монеты
+                  - Встань на плиту «Продать все», чтобы продать накопленный эфир, и собери 1000 монет на второе яйцо
+                answers:
+                  - text: Далее
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
 
       - id: buy-second-egg
         relativeTutorials:
           - eggs
         displayName: Второе яйцо
         requirements:
-          - type: talk-with-npc
-            id: talk-buy-second-egg
-            npcKey: guide-2
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Теперь вернись к Ксено в магазин яиц и купи ещё одно обычное яйцо I за 1000 монет
-              answers:
-                - text: Далее
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
+          - requirement:
+              type: talk-with-npc
+              id: talk-buy-second-egg
+              npcKey: guide-2
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Теперь вернись к Ксено в магазин яиц и купи ещё одно обычное яйцо I за 1000 монет
+                answers:
+                  - text: Далее
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
 
       - id: grow-second-alien
         relativeTutorials:
@@ -179,223 +195,259 @@ simulator:
           - aliens
         displayName: Второй пришелец
         requirements:
-          - type: talk-with-npc
-            id: talk-grow-second-alien
-            npcKey: guide-2
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Нажми ПКМ по свободному слоту инкубатора и выбери купленное яйцо
-                - Дождись появления второго пришельца в лаборатории — после этого можно будет объединить пару
-              answers:
-                - text: Далее
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
+          - requirement:
+              type: talk-with-npc
+              id: talk-grow-second-alien
+              npcKey: guide-2
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Нажми ПКМ по свободному слоту инкубатора и выбери купленное яйцо
+                  - Дождись появления второго пришельца в лаборатории — после этого можно будет объединить пару
+                answers:
+                  - text: Далее
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
 
       - id: merge-alien
         relativeTutorials:
           - aliens
         displayName: Объединение
         requirements:
-          - type: talk-with-npc
-            id: talk-guide-3
-            npcKey: guide-3
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Для объединения нужен второй пришелец того же вида, редкости и тира
-                - В инкубаторе нажми ЛКМ по одному пришельцу, а затем ЛКМ по второму такого же вида, редкости и тира
-                - Они объединятся в одного пришельца следующего тира, который будет приносить больше эфира
-              answers:
-                - text: Далее
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-3
+              npcKey: guide-3
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Для объединения нужен второй пришелец того же вида, редкости и тира
+                  - В инкубаторе нажми ЛКМ по одному пришельцу, а затем ЛКМ по второму такого же вида, редкости и тира
+                  - Они объединятся в одного пришельца следующего тира, который будет приносить больше эфира
+                answers:
+                  - text: Далее
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
 
       - id: buy-pickaxe
         relativeTutorials:
           - mine
         displayName: Кирка
         requirements:
-          - type: talk-with-npc
-            id: talk-guide-4
-            npcKey: guide-4
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Для усиления пришельцев нужен эволит. §fЕго перерабатывают из минералов.
-                - Минералы добывают в шахте, но без кирки ничего не получится.
-                - Купи первую кирку у торговца возле шахты.
-              answers:
-                - text: Купить
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: buy-shop-product
-            id: buy-pickaxe
-            shopName: pickaxe-shop
-            productId: default-pickaxe
-            quantity: 1
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-4
+              npcKey: guide-4
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Для усиления пришельцев нужен эволит. §fЕго перерабатывают из минералов.
+                  - Минералы добывают в шахте, но без кирки ничего не получится.
+                  - Купи первую кирку у торговца возле шахты.
+                answers:
+                  - text: Купить
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: buy-shop-product
+              id: buy-pickaxe
+              shopName: pickaxe-shop
+              productId: default-pickaxe
+              quantity: 1
+            explanation: Купи первую кирку
 
       - id: mine-ore
         relativeTutorials:
           - mine
         displayName: Шахта
         requirements:
-          - type: talk-with-npc
-            id: talk-guide-5
-            npcKey: guide-5
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Зайди в шахту и ломай киркой блоки минералов.
-                - Каждый минерал даёт кристаллы в инвентарь.
-                - Добудь немного минералов и вылезай из шахты.
-              answers:
-                - text: Копать
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: mine-ore
-            id: mine-ore
-            quantity: 10
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-5
+              npcKey: guide-5
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Зайди в шахту и ломай киркой блоки минералов.
+                  - Каждый минерал даёт кристаллы в инвентарь.
+                  - Добудь немного минералов и вылезай из шахты.
+                answers:
+                  - text: Копать
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: mine-ore
+              id: mine-ore
+              quantity: 10
+            explanation: Добудь 10 минералов в шахте
 
       - id: recycle-ore
         relativeTutorials:
           - recycler
         displayName: Переработка
         requirements:
-          - type: talk-with-npc
-            id: talk-guide-6
-            npcKey: guide-6
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Сырые кристаллы бесполезны, пока не переработаны.
-                - Отнеси их на плиту переработчика рядом с шахтой
-                - Базовый шанс переработки каждого кристалла в эволит — 59%
-                - Переработай несколько штук и посмотри, что получилось.
-              answers:
-                - text: Переработать
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: recycle-ore
-            id: recycle-ore
-            quantity: 15
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-6
+              npcKey: guide-6
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Сырые кристаллы бесполезны, пока не переработаны.
+                  - Отнеси их на плиту переработчика рядом с шахтой
+                  - Базовый шанс переработки каждого кристалла в эволит — 59%
+                  - Переработай несколько штук и посмотри, что получилось.
+                answers:
+                  - text: Переработать
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: recycle-ore
+              id: recycle-ore
+              quantity: 15
+            explanation: Переработай 15 кристаллов
 
       - id: alien-evolution
         relativeTutorials:
           - evolite
         displayName: Эволюция
         requirements:
-          - type: talk-with-npc
-            id: talk-guide-7
-            npcKey: guide-7
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Эволит накладывается на пришельца и даёт случайную эволюцию.
-                - Каждая эволюция меняет характеристики и доход.
-                - Открой меню пришельца и примени эволит.
-              answers:
-                - text: Улучшить
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: apply-evolite
-            id: apply-evolite
-            quantity: 1
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-7
+              npcKey: guide-7
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Эволит накладывается на пришельца и даёт случайную эволюцию.
+                  - Каждая эволюция меняет характеристики и доход.
+                  - Открой меню пришельца и примени эволит.
+                answers:
+                  - text: Улучшить
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: apply-evolite
+              id: apply-evolite
+              quantity: 1
+            explanation: Примени эволит к пришельцу
 
       - id: rebirth
         relativeTutorials: []
         displayName: Перерождение
         requirements:
-          - type: talk-with-npc
-            id: talk-rebirth
-            npcKey: guide-8
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Когда доход перестал расти — пора делать перерождение.
-                - Перерождение сбрасывает пришельцев и монеты, но даёт постоянный бонус к заработку.
-              answers:
-                - text: Далее
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: reborn
-            id: reborn
-            times: 1
+          - requirement:
+              type: talk-with-npc
+              id: talk-rebirth
+              npcKey: guide-8
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Когда доход перестал расти — пора делать перерождение.
+                  - Перерождение сбрасывает пришельцев и монеты, но даёт постоянный бонус к заработку.
+                answers:
+                  - text: Далее
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: reborn
+              id: reborn
+              times: 1
+            explanation: Сделай одно перерождение
 
       - id: world-teleport
         relativeTutorials: []
         displayName: Локации
         requirements:
-          - type: talk-with-npc
-            id: talk-world
-            npcKey: guide-8
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - В игре несколько миров. §fКаждый открывается за монеты и перерождения.
-                - В новых мирах другие яйца, пришельцы и питомцы.
-              answers:
-                - text: Далее
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: teleport-to-world
-            id: teleport-to-world
-            worldName: '2'
+          - requirement:
+              type: talk-with-npc
+              id: talk-world
+              npcKey: guide-8
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - В игре несколько миров. §fКаждый открывается за монеты и перерождения.
+                  - В новых мирах другие яйца, пришельцы и питомцы.
+                answers:
+                  - text: Далее
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: teleport-to-world
+              id: teleport-to-world
+              worldName: '2'
+            explanation: Переместись в локацию 2
 
       - id: quests
         relativeTutorials: []
         displayName: Задания
         requirements:
-          - type: talk-with-npc
-            id: talk-quest
-            npcKey: guide-9
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - У Гривуса можно брать задания, за их выполнение дают награды
-              answers:
-                - text: К заданиям
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: complete-quest
-            id: complete-quest
-            branchId: location-0
-            quantity: 1
+          - requirement:
+              type: talk-with-npc
+              id: talk-quest
+              npcKey: guide-9
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - У Гривуса можно брать задания, за их выполнение дают награды
+                answers:
+                  - text: К заданиям
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: complete-quest
+              id: complete-quest
+              branchId: location-0
+              quantity: 1
+            explanation: Выполни одно задание Гривуса
 
       - id: spin-pet
         relativeTutorials:
           - pets
         displayName: Питомцы
         requirements:
-          - type: talk-with-npc
-            id: talk-pet
-            npcKey: guide-10
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Питомцы дают бонусы к доходу, скорости выращивания и удаче.
-                - Они выпадают из лутбоксов — покрути первый и посмотри, что выпадет.
-                - Редкость питомца влияет на силу бонусов.
-              answers:
-                - text: Покрутить
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: open-loot-box
-            id: open-pet
-            lootBoxIds:
-              - pet0
-              - donate-pet0
-            count: 1
+          - requirement:
+              type: talk-with-npc
+              id: talk-pet
+              npcKey: guide-10
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Питомцы дают бонусы к доходу, скорости выращивания и удаче.
+                  - Они выпадают из лутбоксов — покрути первый и посмотри, что выпадет.
+                  - Редкость питомца влияет на силу бонусов.
+                answers:
+                  - text: Покрутить
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: open-loot-box
+              id: open-pet
+              lootBoxIds:
+                - pet0
+                - donate-pet0
+              count: 1
+            explanation: Открой один лутбокс питомцев
         rewards:
           - type: game-object
             name: rezonit
@@ -406,66 +458,76 @@ simulator:
           - awakening
         displayName: Пробуждение
         requirements:
-          - type: talk-with-npc
-            id: talk-awakening
-            npcKey: guide-11
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Питомца можно усилить пробуждением.
-                - Пробуждение делается у Сэйрана за резонит и повышает все бонусы питомца.
-                - Сходи к нему и попробуй пробудить своего питомца.
-              answers:
-                - text: Пробудить
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: awake-object
-            id: awake-pet
-            objectType: pet
-            count: 1
+          - requirement:
+              type: talk-with-npc
+              id: talk-awakening
+              npcKey: guide-11
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Питомца можно усилить пробуждением.
+                  - Пробуждение делается у Сэйрана за резонит и повышает все бонусы питомца.
+                  - Сходи к нему и попробуй пробудить своего питомца.
+                answers:
+                  - text: Пробудить
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: awake-object
+              id: awake-pet
+              objectType: pet
+              count: 1
+            explanation: Пробуди одного питомца
 
       - id: event-trial
         relativeTutorials:
           - events
         displayName: Ивенты
         requirements:
-          - type: talk-with-npc
-            id: talk-event
-            npcKey: guide-12
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Глобальные ивенты запускаются каждые 1,5 часа и длятся 15 минут.
-                - На ивентах набираются очки — чем больше очков, тем выше место в топе.
-                - За участие дают редкую валюту и награды. §fСходи на ближайший ивент.
-              answers:
-                - text: На ивент
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
-          - type: join-event
-            id: join-event
-            times: 1
+          - requirement:
+              type: talk-with-npc
+              id: talk-event
+              npcKey: guide-12
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Глобальные ивенты запускаются каждые 1,5 часа и длятся 15 минут.
+                  - На ивентах набираются очки — чем больше очков, тем выше место в топе.
+                  - За участие дают редкую валюту и награды. §fСходи на ближайший ивент.
+                answers:
+                  - text: На ивент
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
+          - requirement:
+              type: join-event
+              id: join-event
+              times: 1
+            explanation: Поучаствуй в одном ивенте
 
       - id: finale
         relativeTutorials: []
         displayName: Конец обучения
         requirements:
-          - type: talk-with-npc
-            id: talk-finale
-            npcKey: guide-13
-            vanillaDialog:
-              <<: *guide-dialog
-              pages:
-                - Ты прошёл основы — дальше свободная игра.
-                - Качай пришельцев, делай перерождения, открывай миры и участвуй в ивентах.
-                - Если заблудишься — возвращайся ко мне на старт.
-              answers:
-                - text: Готово
-            showPathArrow: true
-            markerColor: YELLOW
-            showMarker: false
+          - requirement:
+              type: talk-with-npc
+              id: talk-finale
+              npcKey: guide-13
+              vanillaDialog:
+                <<: *guide-dialog
+                pages:
+                  - Ты прошёл основы — дальше свободная игра.
+                  - Качай пришельцев, делай перерождения, открывай миры и участвуй в ивентах.
+                  - Если заблудишься — возвращайся ко мне на старт.
+                answers:
+                  - text: Готово
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: Поговори с Верданом
         rewards:
           - type: game-object
             name: money
