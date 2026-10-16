@@ -63,6 +63,7 @@ simulator:
       - guide-0
     stages:
       - id: introduction
+        relativeTutorials: []
         displayName: Знакомство
         requirements:
           - type: talk-with-npc
@@ -83,6 +84,8 @@ simulator:
             showMarker: false
 
       - id: buy-egg
+        relativeTutorials:
+          - eggs
         displayName: Первое яйцо
         requirements:
           - type: talk-with-npc
@@ -106,6 +109,9 @@ simulator:
             quantity: 1
 
       - id: grow-alien
+        relativeTutorials:
+          - eggs
+          - aliens
         displayName: Выращивание
         requirements:
           - type: talk-with-npc
@@ -131,6 +137,8 @@ simulator:
             quantity: 1
 
       - id: sell-ether
+        relativeTutorials:
+          - aliens
         displayName: Продажа эфира
         requirements:
           - type: talk-with-npc
@@ -148,6 +156,8 @@ simulator:
             showMarker: false
 
       - id: buy-second-egg
+        relativeTutorials:
+          - eggs
         displayName: Второе яйцо
         requirements:
           - type: talk-with-npc
@@ -164,6 +174,9 @@ simulator:
             showMarker: false
 
       - id: grow-second-alien
+        relativeTutorials:
+          - eggs
+          - aliens
         displayName: Второй пришелец
         requirements:
           - type: talk-with-npc
@@ -181,6 +194,8 @@ simulator:
             showMarker: false
 
       - id: merge-alien
+        relativeTutorials:
+          - aliens
         displayName: Объединение
         requirements:
           - type: talk-with-npc
@@ -199,6 +214,8 @@ simulator:
             showMarker: false
 
       - id: buy-pickaxe
+        relativeTutorials:
+          - mine
         displayName: Кирка
         requirements:
           - type: talk-with-npc
@@ -222,6 +239,8 @@ simulator:
             quantity: 1
 
       - id: mine-ore
+        relativeTutorials:
+          - mine
         displayName: Шахта
         requirements:
           - type: talk-with-npc
@@ -243,6 +262,8 @@ simulator:
             quantity: 10
 
       - id: recycle-ore
+        relativeTutorials:
+          - recycler
         displayName: Переработка
         requirements:
           - type: talk-with-npc
@@ -265,6 +286,8 @@ simulator:
             quantity: 15
 
       - id: alien-evolution
+        relativeTutorials:
+          - evolite
         displayName: Эволюция
         requirements:
           - type: talk-with-npc
@@ -286,6 +309,7 @@ simulator:
             quantity: 1
 
       - id: rebirth
+        relativeTutorials: []
         displayName: Перерождение
         requirements:
           - type: talk-with-npc
@@ -306,6 +330,7 @@ simulator:
             times: 1
 
       - id: world-teleport
+        relativeTutorials: []
         displayName: Локации
         requirements:
           - type: talk-with-npc
@@ -326,6 +351,7 @@ simulator:
             worldName: '2'
 
       - id: quests
+        relativeTutorials: []
         displayName: Задания
         requirements:
           - type: talk-with-npc
@@ -346,6 +372,8 @@ simulator:
             quantity: 1
 
       - id: spin-pet
+        relativeTutorials:
+          - pets
         displayName: Питомцы
         requirements:
           - type: talk-with-npc
@@ -374,6 +402,8 @@ simulator:
             quantity: 1
 
       - id: awakening
+        relativeTutorials:
+          - awakening
         displayName: Пробуждение
         requirements:
           - type: talk-with-npc
@@ -396,6 +426,8 @@ simulator:
             count: 1
 
       - id: event-trial
+        relativeTutorials:
+          - events
         displayName: Ивенты
         requirements:
           - type: talk-with-npc
@@ -417,6 +449,7 @@ simulator:
             times: 1
 
       - id: finale
+        relativeTutorials: []
         displayName: Конец обучения
         requirements:
           - type: talk-with-npc
