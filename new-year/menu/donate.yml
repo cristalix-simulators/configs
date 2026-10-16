@@ -159,6 +159,23 @@ wada:
                   '1': ${simulator.donate.prices.loot-box-auto-open.1}
             amount: *id003
             rarityColor: *id004
+          - key: patron-slot
+            limit: 1
+            name: Слот покровителя
+            description: '§b• §fДобавляет §e1 активный слот §fдля покровителя
+
+              §b• §fПозволяет использовать ещё одного покровителя
+
+              §b• §fСам покровитель в покупку не входит'
+            tags: []
+            display: ${simulator.donate.displays.patron-slot}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.patron-slot.1}
+            amount: *id003
+            rarityColor: *id004
           - key: pet-slot-1
             limit: 1
             name: Слот питомца I

@@ -33,6 +33,8 @@ simulator:
         text: Офлайн
         tooltip: Работает, пока вы не на сервере
     prices:
+      patron-slot:
+        '1': 199
       upgrade-tree-reset:
         '1': 149
       pet-slot-1:
@@ -164,6 +166,9 @@ simulator:
       battle-pass-skip-level:
         '1': 1
     displays:
+      patron-slot:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/patron-slot.png
       upgrade-tree-reset:
         type: texture
         path: simulator:textures/donate/progression/upgrade-tree-reset.png
@@ -325,6 +330,13 @@ simulator:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/offline-processing.png
     products:
+    - id: patron-slot
+      display: ${simulator.donate.displays.patron-slot}
+      price:
+        '1': ${simulator.donate.prices.patron-slot.1}
+      category: GAME_ITEM
+      humanDescription: Дополнительный активный слот для покровителя
+      limit: 1
     - id: pet-slot-1
       display: ${simulator.donate.displays.pet-slot-1}
       price:
