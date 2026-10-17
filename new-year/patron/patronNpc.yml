@@ -1,7 +1,8 @@
 wada:
   npc:
     npcs:
-      - location: patron-npc-1
+      - &patron-npc
+        location: patron-npc-1
 
         shouldLookAtPlayer: true
         lookAtPlayerDistanceLimit: 16
@@ -17,3 +18,9 @@ wada:
 
         metadata:
           patron-menu: "true"
+
+      - <<: *patron-npc
+        location: patron-npc-2
+
+      - <<: *patron-npc
+        location: patron-npc-3
