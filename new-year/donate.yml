@@ -33,6 +33,8 @@ simulator:
         text: Офлайн
         tooltip: Работает, пока вы не на сервере
     prices:
+      patron-key:
+        '1': 149
       patron-slot:
         '1': 199
       upgrade-tree-reset:
@@ -166,6 +168,9 @@ simulator:
       battle-pass-skip-level:
         '1': 1
     displays:
+      patron-key:
+        type: text
+        text: ""
       patron-slot:
         type: texture
         path: ${simulator.storage}/new-year/donate/upgrades/patron-slot.png
@@ -330,6 +335,14 @@ simulator:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/offline-processing.png
     products:
+    - id: patron-key
+      display: ${simulator.donate.displays.patron-key}
+      price:
+        '1': ${simulator.donate.prices.patron-key.1}
+      category: LOOT_BOX
+      allowBonuses: false
+      humanDescription: Ключ призыва покровителя
+      limit: -1
     - id: patron-slot
       display: ${simulator.donate.displays.patron-slot}
       price:
