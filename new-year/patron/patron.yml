@@ -176,10 +176,13 @@ newYear:
         weight: 1.5
 
         display:
-          <<: *patron-display
           path: bedrock/patrons/krampus.model
-          baseSize: 40
-          pos: [0, 11, 0]
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 32
+          pos: [2, 23, 0]
+          rotation: [0, 200, 0]
 
         stats:
           - type: percent
@@ -200,10 +203,13 @@ newYear:
         weight: 0.5
 
         display:
-          <<: *patron-display
           path: bedrock/patrons/ice_dragon.model
-          baseSize: 36
-          pos: [0, 4, 0]
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 32
+          pos: [0, 22, 0]
+          rotation: [0, 20, 0]
 
         stats:
           - type: percent
