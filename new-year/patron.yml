@@ -1,0 +1,63 @@
+newYear:
+  patron:
+    fragmentsPerKey: 10
+    rollMillis: 3500
+
+    secondSlotRequiresQuest: false
+    donateSlotProduct: patron-slot
+
+    patrons:
+      winter-helper:
+        displayName: Зимний помощник
+        rarity: COMMON
+        weight: 80
+
+        display:
+          path: bedrock/npcs/elf6.model
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 30
+          pos: [0, 15, 0]
+          rotation: [0, 200, 0]
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.10
+
+      gift-keeper:
+        displayName: Хранитель подарков
+        rarity: RARE
+        weight: 20
+
+        display:
+          path: bedrock/npcs/elf6.model
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 30
+          pos: [0, 15, 0]
+          rotation: [0, 200, 0]
+
+        stats:
+          - type: percent
+            name: income-bonus
+            value: 0.20
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.10
+
+    podiums:
+      - worldId: 1
+        slot: 0
+        point: patron-pod-1
+
+      - worldId: 1
+        slot: 1
+        point: patron-pod-2
+
+      - worldId: 1
+        slot: 2
+        point: patron-pod-3
