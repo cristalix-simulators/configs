@@ -1,0 +1,27 @@
+stages:
+  - format
+
+format-configs:
+  stage: format
+  image: python:3.12
+  resource_group: format-configs
+  rules:
+    # Never re-run on the formatter's own commit (GitLab also skips "[skip ci]").
+    - if: '$CI_COMMIT_MESSAGE =~ /\[skip ci\]/'
+      when: never
+    # Run on every branch pipeline.
+    - if: $CI_COMMIT_BRANCH
+      when: always
+    - when: never
+  script:
+    - git config user.name "configs formatter"
+    - git config user.email "configs-formatter@${CI_SERVER_HOST}"
+    - python format.py
+    - git add -A
+    - |
+      if git diff --cached --quiet; then
+        echo "No formatting changes."
+        exit 0
+      fi
+      git commit -m "chore: auto-format yml configs [skip ci]"
+      git push "https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git" "HEAD:${CI_COMMIT_BRANCH}"
