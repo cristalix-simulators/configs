@@ -3028,6 +3028,61 @@
                     "type": "string",
                     "minLength": 1
                   },
+                  "next": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "requirements": {
+                          "type": "array",
+                          "items": {
+                            "anyOf": [
+                              {
+                                "$ref": "#/$defs/ResourceRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/RebirthRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/RebornRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/TeleportToWorldRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/CompleteQuestRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/JoinEventRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/GoToPointRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/BuyShopProductRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/TalkWithNpcRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/OpenLootBoxRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/AwakeObjectRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/WorldRequirement"
+                              }
+                            ]
+                          }
+                        },
+                        "stage": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  },
                   "relativeTutorials": {
                     "type": "array",
                     "items": {
@@ -3096,6 +3151,10 @@
                   }
                 }
               }
+            },
+            "startStage": {
+              "type": "string",
+              "minLength": 1
             }
           }
         },
@@ -4965,6 +5024,26 @@
         }
       }
     },
+    "DialogLineProperties": {
+      "type": "object",
+      "properties": {
+        "dialogIcon": {
+          "type": "string",
+          "enum": [
+            "TEXT",
+            "IMAGE",
+            "URL_IMAGE",
+            "PLAYER_HEAD"
+          ]
+        },
+        "iconValue": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
     "Display-1": {
       "type": "object"
     },
@@ -5567,11 +5646,57 @@
     "TalkWithNpcRequirement": {
       "type": "object",
       "properties": {
-        "conditions": {
-          "type": "object"
-        },
-        "dialogs": {
-          "type": "object"
+        "dialog": {
+          "type": "object",
+          "properties": {
+            "answerDelay": {
+              "type": "number"
+            },
+            "answerOptions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "color": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "closeOnEscape": {
+              "type": "boolean"
+            },
+            "dialogLines": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/DialogLineProperties"
+              }
+            },
+            "focused": {
+              "type": "boolean"
+            },
+            "interactionDisabledOnChatScreen": {
+              "type": "boolean"
+            },
+            "postClickDialogLines": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/DialogLineProperties"
+              }
+            },
+            "postOverlay": {
+              "type": "boolean"
+            },
+            "timeOut": {
+              "type": "number"
+            },
+            "title": {
+              "type": "string"
+            }
+          }
         },
         "id": {
           "type": "string"
@@ -5589,8 +5714,39 @@
         "showWaypointArrow": {
           "type": "boolean"
         },
-        "vanillaDialogs": {
-          "type": "object"
+        "vanillaDialog": {
+          "type": "object",
+          "properties": {
+            "answers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "charsPerSecond": {
+              "type": "number"
+            },
+            "pages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "playSound": {
+              "type": "boolean"
+            },
+            "speakerColor": {
+              "$ref": "#/$defs/Color"
+            },
+            "speakerName": {
+              "type": "string"
+            }
+          }
         },
         "type": {
           "const": "talk-with-npc"
