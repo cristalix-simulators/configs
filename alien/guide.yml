@@ -74,8 +74,14 @@ simulator:
                 title: Вердан
                 dialogLines:
                   - text: Привет. §fТы на стартовой локации - отсюда начинается развитие
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Здесь ты будешь выращивать пришельцев, усиливать их и открывать новые миры
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Иди к инкубатору. §fТам я расскажу, как получить первого пришельца
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -105,8 +111,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Яйца покупаются у продавца за монеты. §fИз них появляются пришельцы, которые приносят доход
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Первое яйцо стоит 1000 монет - тебе пока не хватает
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Накопи нужную сумму и возвращайся к продавцу
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Понятно
               showPathArrow: true
@@ -137,7 +149,11 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Яйца покупаются у продавца за монеты. §fИз них появляются пришельцы, которые приносят доход
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Купи первое яйцо и переходи к выращиванию
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Купить
               showPathArrow: true
@@ -170,8 +186,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Из яйца появляется пришелец
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: После выращивания пришелец автоматически размещается в лаборатории и начинает приносить эфир
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Не попутай его с криптой и следи за местом на платформах - их количество ограничено
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -202,12 +224,16 @@ simulator:
           - requirement:
               type: talk-with-npc
               id: talk-sell-ether
-              npcKey: guide-3
+              npcKey: guide-2
               dialog:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Первый пришелец производит эфир, который можно обменять на монеты
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Встань на плиту «Продать все», чтобы продать накопленный эфир, и собери 1000 монет на второе яйцо
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -237,7 +263,11 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Второе обычное яйцо I стоит 1000 монет - тебе пока не хватает
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Продавай эфир на плите «Продать все», пока не накопишь нужную сумму, и возвращайся к Ксено
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Понятно
               showPathArrow: true
@@ -268,6 +298,8 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Теперь вернись к Ксено в магазин яиц и купи ещё одно обычное яйцо I за 1000 монет
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -292,7 +324,11 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Нажми ПКМ по свободному слоту инкубатора и выбери купленное яйцо
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Дождись появления второго пришельца в лаборатории - после этого можно будет объединить пару
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -311,13 +347,19 @@ simulator:
           - requirement:
               type: talk-with-npc
               id: talk-guide-3
-              npcKey: guide-3
+              npcKey: guide-2
               dialog:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Для объединения нужен второй пришелец того же вида, редкости и тира
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: В инкубаторе нажми ЛКМ по одному пришельцу, а затем ЛКМ по второму такого же вида, редкости и тира
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Они объединятся в одного пришельца следующего тира, который будет приносить больше эфира
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -347,8 +389,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Для усиления пришельцев нужен эволит. §fЕго перерабатывают из минералов
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Минералы добывают в шахте, но без кирки ничего не получится
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Кирка стоит 10000 монет - тебе пока не хватает. §fПродавай эфир и возвращайся, когда накопишь
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Понятно
               showPathArrow: true
@@ -379,8 +427,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Для усиления пришельцев нужен эволит. §fЕго перерабатывают из минералов
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Минералы добывают в шахте, но без кирки ничего не получится
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Купи первую кирку у торговца возле шахты
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Купить
               showPathArrow: true
@@ -412,8 +466,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Зайди в шахту и ломай киркой блоки минералов
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Каждый минерал даёт кристаллы в инвентарь
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Добудь немного минералов и вылезай из шахты
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Копать
               showPathArrow: true
@@ -443,9 +503,17 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Сырые кристаллы бесполезны, пока не переработаны
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Отнеси их на плиту переработчика рядом с шахтой
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Базовый шанс переработки каждого кристалла в эволит - 59%
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Переработай несколько штук и посмотри, что получилось
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Переработать
               showPathArrow: true
@@ -475,8 +543,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Эволит накладывается на пришельца и даёт случайную эволюцию
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Каждая эволюция меняет характеристики и доход
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Открой меню пришельца и примени эволит
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Улучшить
               showPathArrow: true
@@ -504,7 +578,11 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Когда доход перестал расти - пора делать перерождение
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Перерождение сбрасывает пришельцев и монеты, но даёт постоянный бонус к заработку
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -532,7 +610,11 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: В игре несколько миров. §fКаждый открывается за монеты и перерождения
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: В новых мирах другие яйца, пришельцы и питомцы
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -560,6 +642,8 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: У Гривуса можно брать задания, за их выполнение дают награды
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: К заданиям
               showPathArrow: true
@@ -590,8 +674,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Питомцы дают бонусы к доходу, скорости выращивания и удаче
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Они выпадают из лутбоксов - покрути первый и посмотри, что выпадет
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Редкость питомца влияет на силу бонусов
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Покрутить
               showPathArrow: true
@@ -628,8 +718,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Питомца можно усилить пробуждением
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Пробуждение делается у Сэйрана за резонит и повышает все бонусы питомца
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Сходи к нему и попробуй пробудить своего питомца
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Пробудить
               showPathArrow: true
@@ -660,8 +756,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Глобальные ивенты запускаются каждые 1,5 часа и длятся 15 минут
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: На ивентах набираются очки - чем больше очков, тем выше место в топе
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: За участие дают редкую валюту и награды. §fСходи на ближайший ивент
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: На ивент
               showPathArrow: true
@@ -689,8 +791,14 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - text: Ты прошёл основы - дальше свободная игра
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Качай пришельцев, делай перерождения, открывай миры и участвуй в ивентах
+                    dialogIcon: TEXT
+                    iconValue: ''
                   - text: Если заблудишься - возвращайся ко мне на старт
+                    dialogIcon: TEXT
+                    iconValue: ''
                 answerOptions:
                   - text: Готово
               showPathArrow: true
