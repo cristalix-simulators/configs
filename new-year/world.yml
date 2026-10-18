@@ -4,15 +4,6 @@ simulator:
 
     worlds:
       - id: '1'
-        displayName: Тестовый уголок
-        description: Стартовая новогодняя локация
-        previewTexture:
-          path: simulator:textures/resource/money.png
-        constantTime: -1
-        map:
-          group: NewYearEve
-          name: test
-      - id: '2'
         displayName: Снежная
         description: Стартовая новогодняя локация
         previewTexture:
@@ -20,13 +11,22 @@ simulator:
         constantTime: -1
         map:
           group: NewYearEve
-          name: '1'
-      - id: '3'
-        displayName: Невероятная новогодняя локация
-        description: Продвинутая локация
+          name: "1"
+      - id: '2'
+        displayName: Зачарованный лес
+        description: Стартовая новогодняя локация
         previewTexture:
           path: simulator:textures/resource/money.png
         constantTime: -1
         map:
           group: NewYearEve
           name: '2'
+      - id: '3'
+        displayName: Сердце стужи
+        description: Продвинутая локация
+        previewTexture:
+          path: simulator:textures/resource/money.png
+        constantTime: -1
+        map:
+          group: NewYearEve
+          name: '3'
