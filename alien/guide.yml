@@ -122,26 +122,17 @@ simulator:
               type: talk-with-npc
               id: talk-guide-1
               npcKey: guide-2
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: Купи у Ксено обычное яйцо I за 1000 монет и помести его в свободный слот инкубатора через ПКМ
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Дождись пришельца - он появится в лаборатории и начнёт производить эфир
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Продавай эфир на плите «Продать все», накопи 1000 монет и купи второе такое же яйцо
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Вырасти второго пришельца, затем нажми ЛКМ по первому и по второму того же вида, редкости и тира - они объединятся
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Дальше выполняй задания гида - возвращаться ко мне после каждого шага не нужно
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                answerOptions:
-                  - text: Купить
+              vanillaDialog:
+                speakerName: Вердан
+                charsPerSecond: 22
+                playSound: true
+                pages:
+                  - Купи у Ксено обычное яйцо I за 1000 монет и помести его в свободный слот инкубатора через ПКМ
+                  - Дождись пришельца - он появится в лаборатории и начнёт производить эфир
+                  - Продавай эфир на плите «Продать все», накопи 1000 монет и купи второе такое же яйцо
+                  - Вырасти второго пришельца, затем нажми ЛКМ по первому и по второму того же вида, редкости и тира - они объединятся
+                answers:
+                  - text: Далее
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
@@ -351,9 +342,9 @@ simulator:
           - requirement:
               type: mine-ore
               id: mine-ore
-              quantity: 10
+              quantity: 15
             explanation: >-
-              Добудь 10 минералов в шахте с помощью кирки - из них позже получишь эволит, который нужен для усиления пришельцев
+              Добудь 15 минералов в шахте с помощью кирки - из них позже получишь эволит, который нужен для усиления пришельцев
         next:
           - stage: recycle-ore
 
@@ -432,6 +423,36 @@ simulator:
             explanation: >-
               Открой меню пришельца и примени эволит, чтобы дать ему случайную эволюцию и усилить его характеристики и доход
         next:
+          - stage: quests
+
+      - id: quests
+        displayName: Задания
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-quest
+              npcKey: guide-9
+              dialog:
+                <<: *guide-dialog
+                dialogLines:
+                  - text: У Гривуса можно брать задания, за их выполнение дают награды
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: К заданиям
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: >-
+              Поговорив с Верданом, ты узнаешь, как брать задания: у Гривуса можно взять задания, а за их выполнение дают награды, которые помогут в развитии
+          - requirement:
+              type: complete-quest
+              id: complete-quest
+              branchId: location-0
+              quantity: 1
+            explanation: >-
+              Возьми и выполни одно задание Гривуса - за него ты получишь награду, которая поможет в развитии
+        next:
           - stage: rebirth
 
       - id: rebirth
@@ -495,36 +516,6 @@ simulator:
               worldName: '2'
             explanation: >-
               Переместись в локацию 2 - новый мир, где тебя ждут другие яйца, пришельцы и питомцы, а значит и новые способы зарабатывать
-        next:
-          - stage: quests
-
-      - id: quests
-        displayName: Задания
-        requirements:
-          - requirement:
-              type: talk-with-npc
-              id: talk-quest
-              npcKey: guide-9
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: У Гривуса можно брать задания, за их выполнение дают награды
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                answerOptions:
-                  - text: К заданиям
-              showPathArrow: true
-              markerColor: YELLOW
-              showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, как брать задания: у Гривуса можно взять задания, а за их выполнение дают награды, которые помогут в развитии
-          - requirement:
-              type: complete-quest
-              id: complete-quest
-              branchId: location-0
-              quantity: 1
-            explanation: >-
-              Возьми и выполни одно задание Гривуса - за него ты получишь награду, которая поможет в развитии
         next:
           - stage: spin-pet
 
