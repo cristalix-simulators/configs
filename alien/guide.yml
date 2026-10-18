@@ -75,13 +75,13 @@ simulator:
                 dialogLines:
                   - text: Привет. §fТы на стартовой локации - отсюда начинается развитие
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Здесь ты будешь выращивать пришельцев, усиливать их и открывать новые миры
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Иди к инкубатору. §fТам я расскажу, как получить первого пришельца
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -104,29 +104,6 @@ simulator:
         displayName: Монеты на яйцо
         requirements:
           - requirement:
-              type: talk-with-npc
-              id: talk-guide-1-no-money
-              npcKey: guide-2
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: Яйца покупаются у продавца за монеты. §fИз них появляются пришельцы, которые приносят доход
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Первое яйцо стоит 1000 монет - тебе пока не хватает
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Накопи нужную сумму и возвращайся к продавцу
-                    dialogIcon: TEXT
-                    iconValue: ''
-                answerOptions:
-                  - text: Понятно
-              showPathArrow: true
-              markerColor: YELLOW
-              showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, сколько стоит первое яйцо: оно продаётся за 1000 монет, и пока их не хватает, купить его не получится
-          - requirement:
               type: resource
               id: earn-egg-money
               resourceName: money
@@ -148,12 +125,21 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Яйца покупаются у продавца за монеты. §fИз них появляются пришельцы, которые приносят доход
+                  - text: Купи у Ксено обычное яйцо I за 1000 монет и помести его в свободный слот инкубатора через ПКМ
                     dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Купи первое яйцо и переходи к выращиванию
+                    iconValue: ' '
+                  - text: Дождись пришельца — он появится в лаборатории и начнёт производить эфир
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
+                  - text: Продавай эфир на плите «Продать все», накопи 1000 монет и купи второе такое же яйцо
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: Вырасти второго пришельца, затем нажми ЛКМ по первому и по второму того же вида, редкости и тира — они объединятся
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: Дальше выполняй задания гида — возвращаться ко мне после каждого шага не нужно
+                    dialogIcon: TEXT
+                    iconValue: ' '
                 answerOptions:
                   - text: Купить
               showPathArrow: true
@@ -179,29 +165,6 @@ simulator:
         displayName: Выращивание
         requirements:
           - requirement:
-              type: talk-with-npc
-              id: talk-guide-2
-              npcKey: guide-2
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: Из яйца появляется пришелец
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: После выращивания пришелец автоматически размещается в лаборатории и начинает приносить эфир
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Не попутай его с криптой и следи за местом на платформах - их количество ограничено
-                    dialogIcon: TEXT
-                    iconValue: ''
-                answerOptions:
-                  - text: Далее
-              showPathArrow: true
-              markerColor: YELLOW
-              showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, как из яйца появляется пришелец: после выращивания он автоматически встаёт в лабораторию и начинает приносить Эфириум. Следи за местом на платформах - если свободного места нет, пришелец не будет производить доход
-          - requirement:
               type: place-egg
               id: place-egg
               quantity: 1
@@ -222,25 +185,12 @@ simulator:
         displayName: Продажа эфира
         requirements:
           - requirement:
-              type: talk-with-npc
-              id: talk-sell-ether
-              npcKey: guide-2
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: Первый пришелец производит эфир, который можно обменять на монеты
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Встань на плиту «Продать все», чтобы продать накопленный эфир, и собери 1000 монет на второе яйцо
-                    dialogIcon: TEXT
-                    iconValue: ''
-                answerOptions:
-                  - text: Далее
-              showPathArrow: true
-              markerColor: YELLOW
-              showMarker: false
+              type: resource
+              id: sell-ether-money
+              resourceName: money
+              value: 1000
             explanation: >-
-              Поговорив с Верданом, ты узнаешь, как продавать Эфириум: первый пришелец производит его постоянно, пока находится в лаборатории. Встань на плиту «Продать все», чтобы обменять накопленное на монеты и собрать их на второе яйцо
+              Встань на плиту «Продать все» и накопи 1000 монет на второе яйцо
         next:
           - stage: buy-second-egg
             requirements:
@@ -255,26 +205,6 @@ simulator:
           - eggs
         displayName: Монеты на второе яйцо
         requirements:
-          - requirement:
-              type: talk-with-npc
-              id: talk-buy-second-egg-no-money
-              npcKey: guide-2
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: Второе обычное яйцо I стоит 1000 монет - тебе пока не хватает
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Продавай эфир на плите «Продать все», пока не накопишь нужную сумму, и возвращайся к Ксено
-                    dialogIcon: TEXT
-                    iconValue: ''
-                answerOptions:
-                  - text: Понятно
-              showPathArrow: true
-              markerColor: YELLOW
-              showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, сколько стоит второе яйцо: обычное яйцо I стоит 1000 монет, и пока их не хватает, нужно продавать эфир
           - requirement:
               type: resource
               id: earn-second-egg-money
@@ -291,22 +221,13 @@ simulator:
         displayName: Второе яйцо
         requirements:
           - requirement:
-              type: talk-with-npc
-              id: talk-buy-second-egg
-              npcKey: guide-2
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: Теперь вернись к Ксено в магазин яиц и купи ещё одно обычное яйцо I за 1000 монет
-                    dialogIcon: TEXT
-                    iconValue: ''
-                answerOptions:
-                  - text: Далее
-              showPathArrow: true
-              markerColor: YELLOW
-              showMarker: false
+              type: buy-shop-product
+              id: buy-second-egg
+              shopName: egg-shop-0
+              productId: base-egg-0
+              quantity: 1
             explanation: >-
-              Поговорив с Верданом, ты узнаешь, зачем нужно второе яйцо: из него вырастет второй пришелец того же вида и редкости, которого можно будет объединить с первым. Вернись к Ксено в магазин яиц и купи ещё одно
+              Купи у Ксено второе обычное яйцо I за 1000 монет
         next:
           - stage: grow-second-alien
 
@@ -317,25 +238,17 @@ simulator:
         displayName: Второй пришелец
         requirements:
           - requirement:
-              type: talk-with-npc
-              id: talk-grow-second-alien
-              npcKey: guide-2
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: Нажми ПКМ по свободному слоту инкубатора и выбери купленное яйцо
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Дождись появления второго пришельца в лаборатории - после этого можно будет объединить пару
-                    dialogIcon: TEXT
-                    iconValue: ''
-                answerOptions:
-                  - text: Далее
-              showPathArrow: true
-              markerColor: YELLOW
-              showMarker: false
+              type: place-egg
+              id: place-second-egg
+              quantity: 1
             explanation: >-
-              Поговорив с Верданом, ты узнаешь, как получить второго пришельца: нажми ПКМ по свободному слоту инкубатора и выбери купленное яйцо. Дождись, пока второй пришелец появится в лаборатории, - после этого пару можно будет объединить
+              Нажми ПКМ по свободному слоту инкубатора и помести в него второе яйцо
+          - requirement:
+              type: grow-alien
+              id: grow-second-alien
+              quantity: 1
+            explanation: >-
+              Вырасти второго пришельца из купленного яйца
         next:
           - stage: merge-alien
 
@@ -345,35 +258,12 @@ simulator:
         displayName: Объединение
         requirements:
           - requirement:
-              type: talk-with-npc
-              id: talk-guide-3
-              npcKey: guide-2
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: Для объединения нужен второй пришелец того же вида, редкости и тира
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: В инкубаторе нажми ЛКМ по одному пришельцу, а затем ЛКМ по второму такого же вида, редкости и тира
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Они объединятся в одного пришельца следующего тира, который будет приносить больше эфира
-                    dialogIcon: TEXT
-                    iconValue: ''
-                answerOptions:
-                  - text: Далее
-              showPathArrow: true
-              markerColor: YELLOW
-              showMarker: false
+              type: merge-alien
+              id: merge-guide-aliens
+              quantity: 1
             explanation: >-
-              Поговорив с Верданом, ты узнаешь, как объединять пришельцев: для слияния нужен второй пришелец того же вида, редкости и тира. Нажми ЛКМ по одному, а затем по второму - они объединятся в пришельца следующего тира, который будет приносить больше Эфириума
+              Нажми ЛКМ по одному пришельцу, затем по второму того же вида, редкости и тира, чтобы объединить их
         next:
-          - stage: buy-pickaxe
-            requirements:
-              - type: resource
-                id: buy-pickaxe-money
-                resourceName: money
-                value: 10000
           - stage: earn-pickaxe-money
 
       - id: earn-pickaxe-money
@@ -381,29 +271,6 @@ simulator:
           - mine
         displayName: Монеты на кирку
         requirements:
-          - requirement:
-              type: talk-with-npc
-              id: talk-guide-4-no-money
-              npcKey: guide-4
-              dialog:
-                <<: *guide-dialog
-                dialogLines:
-                  - text: Для усиления пришельцев нужен эволит. §fЕго перерабатывают из минералов
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Минералы добывают в шахте, но без кирки ничего не получится
-                    dialogIcon: TEXT
-                    iconValue: ''
-                  - text: Кирка стоит 10000 монет - тебе пока не хватает. §fПродавай эфир и возвращайся, когда накопишь
-                    dialogIcon: TEXT
-                    iconValue: ''
-                answerOptions:
-                  - text: Понятно
-              showPathArrow: true
-              markerColor: YELLOW
-              showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, зачем нужна кирка и сколько она стоит: без неё не добыть минералы для эволита, а стоит она 10000 монет
           - requirement:
               type: resource
               id: earn-pickaxe-money
@@ -428,13 +295,13 @@ simulator:
                 dialogLines:
                   - text: Для усиления пришельцев нужен эволит. §fЕго перерабатывают из минералов
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Минералы добывают в шахте, но без кирки ничего не получится
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Купи первую кирку у торговца возле шахты
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Купить
               showPathArrow: true
@@ -467,13 +334,13 @@ simulator:
                 dialogLines:
                   - text: Зайди в шахту и ломай киркой блоки минералов
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Каждый минерал даёт кристаллы в инвентарь
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Добудь немного минералов и вылезай из шахты
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Копать
               showPathArrow: true
@@ -504,16 +371,16 @@ simulator:
                 dialogLines:
                   - text: Сырые кристаллы бесполезны, пока не переработаны
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Отнеси их на плиту переработчика рядом с шахтой
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Базовый шанс переработки каждого кристалла в эволит - 59%
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Переработай несколько штук и посмотри, что получилось
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Переработать
               showPathArrow: true
@@ -544,13 +411,13 @@ simulator:
                 dialogLines:
                   - text: Эволит накладывается на пришельца и даёт случайную эволюцию
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Каждая эволюция меняет характеристики и доход
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Открой меню пришельца и примени эволит
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Улучшить
               showPathArrow: true
@@ -579,10 +446,10 @@ simulator:
                 dialogLines:
                   - text: Когда доход перестал расти - пора делать перерождение
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Перерождение сбрасывает пришельцев и монеты, но даёт постоянный бонус к заработку
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -611,10 +478,10 @@ simulator:
                 dialogLines:
                   - text: В игре несколько миров. §fКаждый открывается за монеты и перерождения
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: В новых мирах другие яйца, пришельцы и питомцы
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -643,7 +510,7 @@ simulator:
                 dialogLines:
                   - text: У Гривуса можно брать задания, за их выполнение дают награды
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: К заданиям
               showPathArrow: true
@@ -675,13 +542,13 @@ simulator:
                 dialogLines:
                   - text: Питомцы дают бонусы к доходу, скорости выращивания и удаче
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Они выпадают из лутбоксов - покрути первый и посмотри, что выпадет
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Редкость питомца влияет на силу бонусов
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Покрутить
               showPathArrow: true
@@ -719,13 +586,13 @@ simulator:
                 dialogLines:
                   - text: Питомца можно усилить пробуждением
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Пробуждение делается у Сэйрана за резонит и повышает все бонусы питомца
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Сходи к нему и попробуй пробудить своего питомца
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Пробудить
               showPathArrow: true
@@ -757,13 +624,13 @@ simulator:
                 dialogLines:
                   - text: Глобальные ивенты запускаются каждые 1,5 часа и длятся 15 минут
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: На ивентах набираются очки - чем больше очков, тем выше место в топе
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: За участие дают редкую валюту и награды. §fСходи на ближайший ивент
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: На ивент
               showPathArrow: true
@@ -792,13 +659,13 @@ simulator:
                 dialogLines:
                   - text: Ты прошёл основы - дальше свободная игра
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Качай пришельцев, делай перерождения, открывай миры и участвуй в ивентах
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                   - text: Если заблудишься - возвращайся ко мне на старт
                     dialogIcon: TEXT
-                    iconValue: ''
+                    iconValue: ' '
                 answerOptions:
                   - text: Готово
               showPathArrow: true
