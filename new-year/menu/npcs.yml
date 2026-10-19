@@ -1,27 +1,47 @@
 wada:
   npc:
     npcs:
-      - location: location-npc1
+      - location: location-npc-1
+        modelResourcePath: bedrock/npcs/nutcracker.model
+        modelVersion: bedrockModel
+        currentModelAnimationId: idle
         customName: §9<Локации>
         metadata:
           teleport-world-menu: true
           worldEntity: location-npc
-      - location: tutorial-npc1
+      - location: tutorial-npc-1
+        modelResourcePath: bedrock/npcs/gnome.model
+        modelVersion: bedrockModel
+        currentModelAnimationId: idle
         customName: §9<Механики>
         metadata:
           tutorial-menu: true
           worldEntity: tutorial-npc
-      - location: donate-npc1
+      - location: donate-npc-1
+        modelResourcePath: bedrock/npcs/npc_donate.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
         customName: §9<Донат>
         metadata:
           donate-menu: true
           worldEntity: donate-npc
-      - location: quest-npc1
+      - location: quest-npc-1
+        modelResourcePath: bedrock/npcs/npc_quests.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
         customName: §9<Квесты>
         metadata:
           worldEntity: quest-npc
-      - location: bestiary-npc1
+      - location: bestiary-npc-1
+        modelResourcePath: bedrock/npcs/milize.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
         customName: §9<Глоссарий>
         metadata:
           glossary-menu: true
           worldEntity: bestiary-npc
+      - location: gingerbread-npc1
+        modelResourcePath: bedrock/npcs/gingerbread_bitten.model
+        modelVersion: bedrockModel
+        currentModelAnimationId: idle
+        customName: §9<Имбирчики>
