@@ -335,6 +335,15 @@ simulator:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/offline-processing.png
     products:
+    - id: cat-dragon
+      display:
+        type: texture
+        path: simulator:textures/menu/menu_pet.png
+      price:
+        '1': 199
+      category: GAME_ITEM
+      humanDescription: Косметический котик Дракон над хотбаром
+      limit: 1
     - id: patron-key
       display: ${simulator.donate.displays.patron-key}
       price:
