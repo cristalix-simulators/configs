@@ -18,7 +18,7 @@ simulator:
         quests:
           - id: location-1-egg-supply
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.0.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.0.description'
+            description: 'i18n.simulator.alien.quest.objective.buy_eggs|!|15'
             requirements:
               - id: quest-location-1-egg-supply-requirement-1
                 type: buy-shop-product
@@ -39,7 +39,7 @@ simulator:
 
           - id: location-1-egg-supply-stage-2
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.1.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.1.description'
+            description: 'i18n.simulator.alien.quest.objective.buy_eggs|!|60'
             requirements:
               - id: quest-location-1-egg-supply-stage-2-requirement-1
                 type: buy-shop-product
@@ -62,7 +62,7 @@ simulator:
 
           - id: location-1-incubation
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.2.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.2.description'
+            description: 'i18n.simulator.alien.quest.objective.grow_aliens|!|15'
             requirements:
               - id: quest-location-1-incubation-requirement-1
                 type: grow-alien
@@ -83,7 +83,7 @@ simulator:
 
           - id: location-1-incubation-stage-2
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.3.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.3.description'
+            description: 'i18n.simulator.alien.quest.objective.grow_aliens|!|60'
             requirements:
               - id: quest-location-1-incubation-stage-2-requirement-1
                 type: grow-alien
@@ -104,7 +104,7 @@ simulator:
 
           - id: location-1-alien-merge
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.4.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.4.description'
+            description: 'i18n.simulator.alien.quest.objective.merge_aliens|!|5'
             requirements:
               - id: quest-location-1-alien-merge-requirement-1
                 type: merge-alien
@@ -125,7 +125,7 @@ simulator:
 
           - id: location-1-alien-merge-stage-2
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.5.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.5.description'
+            description: 'i18n.simulator.alien.quest.objective.merge_aliens|!|20'
             requirements:
               - id: quest-location-1-alien-merge-stage-2-requirement-1
                 type: merge-alien
@@ -146,7 +146,7 @@ simulator:
 
           - id: location-1-ore-stock
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.6.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.6.description'
+            description: 'i18n.simulator.alien.quest.objective.mine_ore|!|60'
             requirements:
               - id: quest-location-1-ore-stock-requirement-1
                 type: mine-ore
@@ -167,7 +167,7 @@ simulator:
 
           - id: location-1-ore-stock-stage-2
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.7.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.7.description'
+            description: 'i18n.simulator.alien.quest.objective.mine_ore|!|240'
             requirements:
               - id: quest-location-1-ore-stock-stage-2-requirement-1
                 type: mine-ore
@@ -188,7 +188,7 @@ simulator:
 
           - id: location-1-recycling
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.8.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.8.description'
+            description: 'i18n.simulator.alien.quest.objective.recycle_ore|!|45'
             requirements:
               - id: quest-location-1-recycling-requirement-1
                 type: recycle-ore
@@ -209,7 +209,7 @@ simulator:
 
           - id: location-1-recycling-stage-2
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.9.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.9.description'
+            description: 'i18n.simulator.alien.quest.objective.recycle_ore|!|180'
             requirements:
               - id: quest-location-1-recycling-stage-2-requirement-1
                 type: recycle-ore
@@ -234,7 +234,7 @@ simulator:
 
           - id: location-1-evolution
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.10.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.10.description'
+            description: 'i18n.simulator.alien.quest.objective.apply_evolites|!|2'
             requirements:
               - id: quest-location-1-evolution-requirement-1
                 type: apply-evolite
@@ -256,7 +256,7 @@ simulator:
 
           - id: location-1-evolution-stage-2
             displayName: 'i18n.simulator.alien.quest.1.quest.branches.0.quests.11.display_name'
-            description: 'i18n.simulator.alien.quest.2.quest.branches.0.quests.11.description'
+            description: 'i18n.simulator.alien.quest.objective.apply_evolites|!|6'
             requirements:
               - id: quest-location-1-evolution-stage-2-requirement-1
                 type: apply-evolite
