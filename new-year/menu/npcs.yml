@@ -2,16 +2,16 @@ wada:
   npc:
     npcs:
       - location: location-npc-1
-        modelResourcePath: bedrock/npcs/nutcracker.model
-        modelVersion: bedrockModel
+        modelResourcePath: bedrock/npcs/npc_locations.model
+        modelVersion: bedrockModel2
         currentModelAnimationId: idle
         customName: §9<Локации>
         metadata:
           teleport-world-menu: true
           worldEntity: location-npc
       - location: tutorial-npc-1
-        modelResourcePath: bedrock/npcs/gnome.model
-        modelVersion: bedrockModel
+        modelResourcePath: bedrock/npcs/npc_mechanics.model
+        modelVersion: bedrockModel2
         currentModelAnimationId: idle
         customName: §9<Механики>
         metadata:
@@ -33,15 +33,10 @@ wada:
         metadata:
           worldEntity: quest-npc
       - location: bestiary-npc-1
-        modelResourcePath: bedrock/npcs/milize.model
+        modelResourcePath: bedrock/npcs/npc_glossary.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
         customName: §9<Глоссарий>
         metadata:
           glossary-menu: true
           worldEntity: bestiary-npc
-      - location: gingerbread-npc1
-        modelResourcePath: bedrock/npcs/gingerbread_bitten.model
-        modelVersion: bedrockModel
-        currentModelAnimationId: idle
-        customName: §9<Имбирчики>
