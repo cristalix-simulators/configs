@@ -1,244 +1,121 @@
 simulator:
   perk:
     vip:
-      description: >-
-        §d• §fВыделенный тег возле ника
-        
-        §d• §fВозможность сменить игровой реалм
-        
-        §d• §fУдаленный доступ к игровым меню §7(/remote menu)
-        
-        §d• §fНа ${method:dev.matswuuu.simulator.util.NumberUtils.formatPercent(${simulator.donate.vip.battlePassXpBonusMultiplier}):-1} больше опыта за выполнение заданий Боевого пропуска
-        
-        §d• §fГарантированные §53§f ивентовые монеты за посещение события
+      description: 'i18n.simulator.alien.perk.perk.vip.description|!|${method:dev.matswuuu.simulator.util.NumberUtils.formatPercent(${simulator.donate.vip.battlePassXpBonusMultiplier}):-1}'
     offline-recycler:
       name: offline-recycler
-      displayName: Офлайн переработка
-      description: >-
-        §d• §fПерерабатывает загруженную руду в эволит
-
-        §d• §fПока вы не на сервере, работает на §560%§f обычной скорости
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.offline_recycler.display_name'
+      description: 'i18n.simulator.alien.perk.perk.offline_recycler.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/automation/offline-recycler.png
     mineral-doubler:
       name: mineral-doubler
-      displayName: Удвоитель минералов
-      description: >-
-        §d• §fДает §550%§f шанс получить §5х2§f минералов
-
-        §d• §fСрабатывает при добыче минералов
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.mineral_doubler.display_name'
+      description: 'i18n.simulator.alien.perk.perk.mineral_doubler.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/boosters/mineral-doubler.png
     remote-location-access:
       name: remote-location-access
-      displayName: Удаленный доступ
-      description: >-
-        §fПозволяет дистанционно открывать меню:
-
-        §d• §fМеню магазина
-
-        §d• §fМеню шахты
-
-        §d• §fМеню событий
-
-        §d• §fМеню автовыращивателя
-
-        §d• §fПанель управления
-
-        §d• §fМеню перерождения
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.remote_location_access.display_name'
+      description: 'i18n.simulator.alien.perk.perk.remote_location_access.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/travel/remote-location-access.png
     control-panel-menu:
       name: control-panel-menu
-      displayName: Панель управления
-      description: >-
-        §d• §fОткрывается через NPC §dАркан
-
-        §d• §fПоказывает пришельцев в инкубаторе и на производстве
-
-        §d• §fПозволяет просматривать подробные данные о каждом пришельце
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.control_panel_menu.display_name'
+      description: 'i18n.simulator.alien.perk.perk.control_panel_menu.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/utility/incubator-scanner.png
     awakening-protection-catalyst:
       name: awakening-protection-catalyst
-      displayName: Катализатор защиты
-      description: Защищает питомца при неудачной попытке пробуждения
+      displayName: 'i18n.simulator.alien.perk.perk.awakening_protection_catalyst.display_name'
+      description: 'i18n.simulator.alien.perk.perk.awakening_protection_catalyst.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
     best-pet-sorter:
       name: best-pet-sorter
-      displayName: Сортировщик лучших питомцев
-      description: >-
-        §d• §fСравнивает питомцев по их характеристикам
-
-        §d• §fПомогает выбрать лучших питомцев
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.best_pet_sorter.display_name'
+      description: 'i18n.simulator.alien.perk.perk.best_pet_sorter.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/pets/pet-sorter.png
     auto-grower:
       name: auto-grower
-      displayName: Авто-выращиватель
-      description: >-
-        §d• §fАвтоматически выращивает загруженные в него яйца
-
-        §d• §fНе требует вручную запускать выращивание каждого яйца
-
-        §d• §fРаботает с яйцами на вашей базе
-
-        §d• §fЕсли куплено авто-скрещивание, авто-выращиватель будет использовать
-        его
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.auto_grower.display_name'
+      description: 'i18n.simulator.alien.perk.perk.auto_grower.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/automation/auto-grower-v2.png
     auto-merge:
       name: auto-merge
-      displayName: Авто-скрещивание
-      description: >-
-        §d• §fАвтоматически находит подходящих пришельцев
-
-        §d• §fСамостоятельно выполняет их скрещивание
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.auto_merge.display_name'
+      description: 'i18n.simulator.alien.perk.perk.auto_merge.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/evolution/auto-breeding.png
     additional-slots:
       name: additional-slots
-      displayName: Дополнительные слоты
-      description: >-
-        §d• §fДобавляет слоты инкубатора
-
-        §d• §fДобавляет слоты лаборатории
-
-        §d• §fРаботает на всех локациях
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.additional_slots.display_name'
+      description: 'i18n.simulator.alien.perk.perk.additional_slots.description'
       display: ${simulator.donate.displays.additional-slots}
     cargo-module:
       name: cargo-module
-      displayName: Грузовой модуль
-      description: >-
-        §d• §fДобавляет §5100§f слотов для хранения яиц
-
-        §d• §fДобавляет §5100§f слотов для хранения питомцев
-
-        §d• §fДобавляет §5100§f слотов для хранения пришельцев
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.cargo_module.display_name'
+      description: 'i18n.simulator.alien.perk.perk.cargo_module.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/mine/cargo-module.png
     offline-income:
       name: offline-income
-      displayName: Офлайн-доход
-      description: >-
-        §d• §fПришельцы продолжают приносить доход, пока вы не на сервере
-
-        §d• §fВ офлайне сохраняется §550%§f обычного дохода
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.offline_income.display_name'
+      description: 'i18n.simulator.alien.perk.perk.offline_income.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/automation/offline-earnings.png
     offline-egg-grow:
       name: offline-egg-grow
-      displayName: Офлайн-рост яиц
-      description: >-
-        §d• §fЯйца продолжают расти, пока вы не на сервере
-
-        §d• §fВ офлайне яйца растут со скоростью §5${method:dev.matswuuu.simulator.util.NumberUtils.formatPercent(${simulator.egg.offlineGrowPercent}):-1}§f от обычной
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.offline_egg_grow.display_name'
+      description: 'i18n.simulator.alien.perk.perk.offline_egg_grow.description|!|${method:dev.matswuuu.simulator.util.NumberUtils.formatPercent(${simulator.egg.offlineGrowPercent}):-1}'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/automation/offline-egg-grow.png
     jetpack:
       name: jetpack
-      displayName: Джетпак
-      description: >-
-        §d• §fДает возможность летать на всех обычных локациях
-
-        §d• §fНе работает во время событий
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.jetpack.display_name'
+      description: 'i18n.simulator.alien.perk.perk.jetpack.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/travel/jetpack.png
     auto-sell:
       name: auto-sell
-      displayName: Автопродажа ресурсов
-      description: >-
-        §d• §fАвтоматически продает эфир, произведенный пришельцами
-
-        §d• §fДеньги за продажу сразу зачисляются на баланс
-
-        §d• §fНе требует идти к точке продажи и продавать ресурсы вручную
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.auto_sell.display_name'
+      description: 'i18n.simulator.alien.perk.perk.auto_sell.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/mine/autosell.png
     loot-box-fast-open:
       name: loot-box-fast-open
-      displayName: Быстрое открытие кейсов
-      description: >-
-        §d• §fУскоряет процесс открытия кейсов
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.loot_box_fast_open.display_name'
+      description: 'i18n.simulator.alien.perk.perk.loot_box_fast_open.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/automation/fast-open.png
     loot-box-auto-open:
       name: loot-box-auto-open
-      displayName: Автооткрытие кейсов
-      description: >-
-        §d• §fАвтоматически открывает выбранные кейсы
-
-        §d• §fНе требует повторного ручного запуска
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.loot_box_auto_open.display_name'
+      description: 'i18n.simulator.alien.perk.perk.loot_box_auto_open.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/automation/auto-open.png
     loot-box-x3-open:
       name: loot-box-x3-open
-      displayName: Открытие кейсов x3
-      description: >-
-        §d• §fПозволяет открывать по §53§f кейса за один раз
-
-        §d• §fНаграда за квест §5«Космический спутник II»§f в локации §5«Планета SCP»§f за §550§f открытых кейсов с питомцами
+      displayName: 'i18n.simulator.alien.perk.perk.loot_box_x3_open.display_name'
+      description: 'i18n.simulator.alien.perk.perk.loot_box_x3_open.description'
       display:
         type: bukkit-item
         itemStack:
@@ -247,43 +124,29 @@ simulator:
             aliensimulator: chest_pet
     loot-box-x5-open:
       name: loot-box-x5-open
-      displayName: Открытие кейсов x5
-      description: >-
-        §d• §fПозволяет открывать по §55§f кейсов за один раз
-
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.loot_box_x5_open.display_name'
+      description: 'i18n.simulator.alien.perk.perk.loot_box_x5_open.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/packs/lootbox-x5.png
     pet-slot-1:
       name: pet-slot-1
-      displayName: Слот питомца I
-      description: >-
-        §d• §fОткрывает первый дополнительный активный слот
-
-        §d• §fПозволяет одновременно использовать еще одного питомца
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.pet_slot_1.display_name'
+      description: 'i18n.simulator.alien.perk.perk.pet_slot_1.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/pets/pet_slot.png
     pet-slot-2:
       name: pet-slot-2
-      displayName: Слот питомца II
-      description: >-
-        §d• §fОткрывает второй дополнительный активный слот
-
-        §d• §fПозволяет одновременно использовать еще одного питомца
-
-        §c• Действует только до конца текущего сезона
+      displayName: 'i18n.simulator.alien.perk.perk.pet_slot_2.display_name'
+      description: 'i18n.simulator.alien.perk.perk.pet_slot_2.description'
       display:
         type: texture
         path: ${simulator.storage}/alien/donate/pets/pet_slot.png
     perks:
       - name: vip-perk
         type: vip-perk
-        displayName: VIP-подписка
+        displayName: 'i18n.simulator.alien.perk.perk.perks.0.display_name'
         description: ${simulator.perk.vip.description}
         textureDisplay:
           type: texture

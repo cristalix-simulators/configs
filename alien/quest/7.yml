@@ -10,15 +10,15 @@ simulator:
 
     branches:
       - id: location-6
-        displayName: Марсианские руины
+        displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.display_name'
         requirements:
           - id: quest-location-6-branch-requirement-1
             type: world
             worldId: '7'
         quests:
           - id: location-6-egg-supply
-            displayName: Поставка яиц I
-            description: Купить яйца - 100
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.0.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.0.description'
             requirements:
               - id: quest-location-6-egg-supply-requirement-1
                 type: buy-shop-product
@@ -38,8 +38,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/egg-price.png
 
           - id: location-6-egg-supply-stage-2
-            displayName: Поставка яиц II
-            description: Купить яйца - 400
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.1.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.1.description'
             requirements:
               - id: quest-location-6-egg-supply-stage-2-requirement-1
                 type: buy-shop-product
@@ -61,8 +61,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/egg-price.png
 
           - id: location-6-incubation
-            displayName: Работа инкубатора I
-            description: Вырастить пришельцев - 100
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.2.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.2.description'
             requirements:
               - id: quest-location-6-incubation-requirement-1
                 type: grow-alien
@@ -82,8 +82,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/alien-base-stats.png
 
           - id: location-6-incubation-stage-2
-            displayName: Работа инкубатора II
-            description: Вырастить пришельцев - 400
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.3.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.3.description'
             requirements:
               - id: quest-location-6-incubation-stage-2-requirement-1
                 type: grow-alien
@@ -103,8 +103,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/alien-base-stats.png
 
           - id: location-6-alien-merge
-            displayName: Сильнее вместе I
-            description: Объединить пришельцев - 34
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.4.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.4.description'
             requirements:
               - id: quest-location-6-alien-merge-requirement-1
                 type: merge-alien
@@ -124,8 +124,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/merge-bonus.png
 
           - id: location-6-alien-merge-stage-2
-            displayName: Сильнее вместе II
-            description: Объединить пришельцев - 134
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.5.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.5.description'
             requirements:
               - id: quest-location-6-alien-merge-stage-2-requirement-1
                 type: merge-alien
@@ -145,8 +145,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/merge-bonus.png
 
           - id: location-6-ore-stock
-            displayName: Запасы кристаллов I
-            description: Добыть блоки руды - 300
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.6.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.6.description'
             requirements:
               - id: quest-location-6-ore-stock-requirement-1
                 type: mine-ore
@@ -166,8 +166,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/mineral-amount.png
 
           - id: location-6-ore-stock-stage-2
-            displayName: Запасы кристаллов II
-            description: Добыть блоки руды - 1200
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.7.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.7.description'
             requirements:
               - id: quest-location-6-ore-stock-stage-2-requirement-1
                 type: mine-ore
@@ -187,8 +187,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/mineral-amount.png
 
           - id: location-6-recycling
-            displayName: Работа переработчика I
-            description: Переработать руду - 225
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.8.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.8.description'
             requirements:
               - id: quest-location-6-recycling-requirement-1
                 type: recycle-ore
@@ -208,8 +208,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/recycler-speed.png
 
           - id: location-6-recycling-stage-2
-            displayName: Работа переработчика II
-            description: Переработать руду - 900
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.9.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.9.description'
             requirements:
               - id: quest-location-6-recycling-stage-2-requirement-1
                 type: recycle-ore
@@ -233,8 +233,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/recycler-speed.png
 
           - id: location-6-evolution
-            displayName: Новая особенность I
-            description: Применить эволиты - 8
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.10.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.10.description'
             requirements:
               - id: quest-location-6-evolution-requirement-1
                 type: apply-evolite
@@ -255,8 +255,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/evolution-chance.png
 
           - id: location-6-evolution-stage-2
-            displayName: Новая особенность II
-            description: Применить эволиты - 24
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.11.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.11.description'
             requirements:
               - id: quest-location-6-evolution-stage-2-requirement-1
                 type: apply-evolite
@@ -280,8 +280,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/evolution-chance.png
 
           - id: location-6-pet-case
-            displayName: Космический спутник I
-            description: Открыть кейсы с питомцами этой локации - 2
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.12.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.12.description'
             requirements:
               - id: quest-location-6-pet-case-requirement-1
                 type: open-loot-box
@@ -303,8 +303,8 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-6-pet-case-stage-2
-            displayName: Космический спутник II
-            description: Открыть кейсы с питомцами этой локации - 6
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.13.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.13.description'
             requirements:
               - id: quest-location-6-pet-case-stage-2-requirement-1
                 type: open-loot-box
@@ -328,8 +328,8 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-6-martian-legion
-            displayName: Марсианский легион I
-            description: "Купить яйца - 100\nОткрыть кейсы с питомцами этой локации - 2"
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.14.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.14.description'
             requirements:
               - id: quest-location-6-martian-legion-requirement-1
                 type: buy-shop-product
@@ -359,8 +359,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/egg-price.png
 
           - id: location-6-martian-legion-stage-2
-            displayName: Марсианский легион II
-            description: "Купить яйца - 400\nОткрыть кейсы с питомцами этой локации - 6"
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.15.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.15.description'
             requirements:
               - id: quest-location-6-martian-legion-stage-2-requirement-1
                 type: buy-shop-product
@@ -389,8 +389,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/egg-price.png
 
           - id: location-6-pet-awakening
-            displayName: Наследие древних I
-            description: Успешно пробудить питомцев - 1
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.16.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.16.description'
             requirements:
               - id: quest-location-6-pet-awakening-requirement-1
                 type: awake-object
@@ -411,8 +411,8 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-6-pet-awakening-stage-2
-            displayName: Наследие древних II
-            description: Успешно пробудить питомцев - 2
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.17.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.17.description'
             requirements:
               - id: quest-location-6-pet-awakening-stage-2-requirement-1
                 type: awake-object
@@ -433,8 +433,8 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-6-event-participation
-            displayName: Марсианский поход I
-            description: Принять участие в событиях - 1
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.18.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.18.description'
             requirements:
               - id: quest-location-6-event-participation-requirement-1
                 type: join-event
@@ -454,8 +454,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/event-chance.png
 
           - id: location-6-event-participation-stage-2
-            displayName: Марсианский поход II
-            description: Принять участие в событиях - 2
+            displayName: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.19.display_name'
+            description: 'i18n.simulator.alien.quest.7.quest.branches.0.quests.19.description'
             requirements:
               - id: quest-location-6-event-participation-stage-2-requirement-1
                 type: join-event
