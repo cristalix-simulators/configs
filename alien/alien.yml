@@ -3,7 +3,7 @@ simulator:
     aliensInventoryLimit: 100
     autoGrowerAliensLimit: 200
     maxTier: 15
-    alienTierUpgradeStatPercent: 0.06
+    alienTierUpgradeStatPercent: 0
     evolutionTierUpgradeStatPercent: 0
     offlineProductionPercent: 0.5
     maxEvolutionsByRarity:
@@ -48,39 +48,9 @@ simulator:
         productionAmount: 100.0
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.01
-                max: 0.02
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.0003
-                max: 0.0006
-            - type: percent
-              name: luck
-              value:
-                min: 0.003
-                max: 0.006
-            - type: percent
-              name: speed
-              value:
-                min: 0.005
-                max: 0.01
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.003
-                max: 0.006
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001
-                max: 0.002
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-0
         skin:
           url: ${simulator.storage}/alien/incubator/skins/02_grey_researcher.png
@@ -103,39 +73,9 @@ simulator:
         productionAmount: 190.0
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.014
-                max: 0.028
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00042
-                max: 0.00084
-            - type: percent
-              name: luck
-              value:
-                min: 0.0042
-                max: 0.0084
-            - type: percent
-              name: speed
-              value:
-                min: 0.007
-                max: 0.014
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.0042
-                max: 0.0084
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.0014
-                max: 0.0028
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-0
         skin:
           url: ${simulator.storage}/alien/incubator/skins/03_prismatic_technician.png
@@ -158,39 +98,9 @@ simulator:
         productionAmount: 380.0
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.019
-                max: 0.038
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00057
-                max: 0.00114
-            - type: percent
-              name: luck
-              value:
-                min: 0.0057
-                max: 0.0114
-            - type: percent
-              name: speed
-              value:
-                min: 0.0095
-                max: 0.019
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.0057
-                max: 0.0114
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.0019
-                max: 0.0038
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-0
         skin:
           url: ${simulator.storage}/alien/incubator/skins/04_mint_traveler.png
@@ -210,39 +120,9 @@ simulator:
         productionAmount: 750.0
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.025
-                max: 0.05
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00075
-                max: 0.0015
-            - type: percent
-              name: luck
-              value:
-                min: 0.0075
-                max: 0.015
-            - type: percent
-              name: speed
-              value:
-                min: 0.0125
-                max: 0.025
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.0075
-                max: 0.015
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.0025
-                max: 0.005
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-0
         skin:
           url: ${simulator.storage}/alien/incubator/skins/05_turquoise_guardian.png
@@ -262,39 +142,9 @@ simulator:
         productionAmount: 1500.0
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.032
-                max: 0.064
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00096
-                max: 0.00192
-            - type: percent
-              name: luck
-              value:
-                min: 0.0096
-                max: 0.0192
-            - type: percent
-              name: speed
-              value:
-                min: 0.016
-                max: 0.032
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.0096
-                max: 0.0192
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.0032
-                max: 0.0064
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-1
         skin:
           url: ${simulator.storage}/alien/incubator/skins/06_violet_creature.png
@@ -317,39 +167,9 @@ simulator:
         productionAmount: 135.0
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.0104
-                max: 0.0208
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000312
-                max: 0.000624
-            - type: percent
-              name: luck
-              value:
-                min: 0.00312
-                max: 0.00624
-            - type: percent
-              name: speed
-              value:
-                min: 0.0052
-                max: 0.0104
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00312
-                max: 0.00624
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.00104
-                max: 0.00208
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-1
         skin:
           url: ${simulator.storage}/alien/incubator/skins/07_blue_explorer.png
@@ -369,39 +189,9 @@ simulator:
         productionAmount: 256.5
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.01456
-                max: 0.02912
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000437
-                max: 0.000874
-            - type: percent
-              name: luck
-              value:
-                min: 0.004368
-                max: 0.008736
-            - type: percent
-              name: speed
-              value:
-                min: 0.00728
-                max: 0.01456
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.004368
-                max: 0.008736
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001456
-                max: 0.002912
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-1
         skin:
           url: ${simulator.storage}/alien/incubator/skins/08_pink_astronaut.png
@@ -421,39 +211,9 @@ simulator:
         productionAmount: 513.0
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.01976
-                max: 0.03952
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000593
-                max: 0.001186
-            - type: percent
-              name: luck
-              value:
-                min: 0.005928
-                max: 0.011856
-            - type: percent
-              name: speed
-              value:
-                min: 0.00988
-                max: 0.01976
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.005928
-                max: 0.011856
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001976
-                max: 0.003952
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-1
         skin:
           url: ${simulator.storage}/alien/incubator/skins/09_heterochromic_alien.png
@@ -473,39 +233,9 @@ simulator:
         productionAmount: 1012.5
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.026
-                max: 0.052
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00078
-                max: 0.00156
-            - type: percent
-              name: luck
-              value:
-                min: 0.0078
-                max: 0.0156
-            - type: percent
-              name: speed
-              value:
-                min: 0.013
-                max: 0.026
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.0078
-                max: 0.0156
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.0026
-                max: 0.0052
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-1
         skin:
           url: ${simulator.storage}/alien/incubator/skins/10_hooded_traveler.png
@@ -525,39 +255,9 @@ simulator:
         productionAmount: 2025.0
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.03328
-                max: 0.06656
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000998
-                max: 0.001997
-            - type: percent
-              name: luck
-              value:
-                min: 0.009984
-                max: 0.019968
-            - type: percent
-              name: speed
-              value:
-                min: 0.01664
-                max: 0.03328
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.009984
-                max: 0.019968
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.003328
-                max: 0.006656
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-2
         skin:
           url: ${simulator.storage}/alien/incubator/skins/11_lime_alien.png
@@ -580,39 +280,9 @@ simulator:
         productionAmount: 182.25
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.010816
-                max: 0.021632
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000324
-                max: 0.000649
-            - type: percent
-              name: luck
-              value:
-                min: 0.003245
-                max: 0.00649
-            - type: percent
-              name: speed
-              value:
-                min: 0.005408
-                max: 0.010816
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.003245
-                max: 0.00649
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001082
-                max: 0.002163
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-2
         skin:
           url: ${simulator.storage}/alien/incubator/skins/12_emerald_scientist.png
@@ -632,39 +302,9 @@ simulator:
         productionAmount: 346.275
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.015142
-                max: 0.030285
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000454
-                max: 0.000909
-            - type: percent
-              name: luck
-              value:
-                min: 0.004543
-                max: 0.009085
-            - type: percent
-              name: speed
-              value:
-                min: 0.007571
-                max: 0.015142
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.004543
-                max: 0.009085
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001514
-                max: 0.003028
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-2
         skin:
           url: ${simulator.storage}/alien/incubator/skins/13_cyber_guardian.png
@@ -684,39 +324,9 @@ simulator:
         productionAmount: 692.55
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.02055
-                max: 0.041101
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000617
-                max: 0.001233
-            - type: percent
-              name: luck
-              value:
-                min: 0.006165
-                max: 0.01233
-            - type: percent
-              name: speed
-              value:
-                min: 0.010275
-                max: 0.02055
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.006165
-                max: 0.01233
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.002055
-                max: 0.00411
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-2
         skin:
           url: ${simulator.storage}/alien/incubator/skins/14_turquoise_cowboy.png
@@ -736,39 +346,9 @@ simulator:
         productionAmount: 1366.875
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.02704
-                max: 0.05408
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000811
-                max: 0.001622
-            - type: percent
-              name: luck
-              value:
-                min: 0.008112
-                max: 0.016224
-            - type: percent
-              name: speed
-              value:
-                min: 0.01352
-                max: 0.02704
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.008112
-                max: 0.016224
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.002704
-                max: 0.005408
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-2
         skin:
           url: ${simulator.storage}/alien/incubator/skins/15_grey_diplomat.png
@@ -788,39 +368,9 @@ simulator:
         productionAmount: 2733.75
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.034611
-                max: 0.069222
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.001038
-                max: 0.002077
-            - type: percent
-              name: luck
-              value:
-                min: 0.010383
-                max: 0.020767
-            - type: percent
-              name: speed
-              value:
-                min: 0.017306
-                max: 0.034611
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.010383
-                max: 0.020767
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.003461
-                max: 0.006922
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-3
         skin:
           url: ${simulator.storage}/alien/incubator/skins/16_green_diplomat.png
@@ -840,39 +390,9 @@ simulator:
         productionAmount: 246.0375
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.011249
-                max: 0.022497
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000337
-                max: 0.000675
-            - type: percent
-              name: luck
-              value:
-                min: 0.003375
-                max: 0.006749
-            - type: percent
-              name: speed
-              value:
-                min: 0.005624
-                max: 0.011249
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.003375
-                max: 0.006749
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001125
-                max: 0.00225
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-3
         skin:
           url: ${simulator.storage}/alien/incubator/skins/17_blue_agent.png
@@ -892,39 +412,9 @@ simulator:
         productionAmount: 467.47125
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.015748
-                max: 0.031496
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000472
-                max: 0.000945
-            - type: percent
-              name: luck
-              value:
-                min: 0.004724
-                max: 0.009449
-            - type: percent
-              name: speed
-              value:
-                min: 0.007874
-                max: 0.015748
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.004724
-                max: 0.009449
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001575
-                max: 0.00315
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-3
         skin:
           url: ${simulator.storage}/alien/incubator/skins/18_magenta_agent.png
@@ -944,39 +434,9 @@ simulator:
         productionAmount: 934.9425
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.021372
-                max: 0.042745
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000641
-                max: 0.001282
-            - type: percent
-              name: luck
-              value:
-                min: 0.006412
-                max: 0.012823
-            - type: percent
-              name: speed
-              value:
-                min: 0.010686
-                max: 0.021372
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.006412
-                max: 0.012823
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.002137
-                max: 0.004274
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-3
         skin:
           url: ${simulator.storage}/alien/incubator/skins/19_crimson_envoy.png
@@ -996,39 +456,9 @@ simulator:
         productionAmount: 1845.28125
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.028122
-                max: 0.056243
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000844
-                max: 0.001687
-            - type: percent
-              name: luck
-              value:
-                min: 0.008436
-                max: 0.016873
-            - type: percent
-              name: speed
-              value:
-                min: 0.014061
-                max: 0.028122
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.008436
-                max: 0.016873
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.002812
-                max: 0.005624
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-3
         skin:
           url: ${simulator.storage}/alien/incubator/skins/20_ivory_alien.png
@@ -1048,39 +478,9 @@ simulator:
         productionAmount: 3690.5625
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.035996
-                max: 0.071991
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00108
-                max: 0.00216
-            - type: percent
-              name: luck
-              value:
-                min: 0.010799
-                max: 0.021597
-            - type: percent
-              name: speed
-              value:
-                min: 0.017998
-                max: 0.035996
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.010799
-                max: 0.021597
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.0036
-                max: 0.007199
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-4
         skin:
           url: ${simulator.storage}/alien/incubator/skins/21_cyan_diplomat.png
@@ -1100,39 +500,9 @@ simulator:
         productionAmount: 332.150625
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.011699
-                max: 0.023397
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000351
-                max: 0.000702
-            - type: percent
-              name: luck
-              value:
-                min: 0.00351
-                max: 0.007019
-            - type: percent
-              name: speed
-              value:
-                min: 0.005849
-                max: 0.011699
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00351
-                max: 0.007019
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.00117
-                max: 0.00234
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-4
         skin:
           url: ${simulator.storage}/alien/incubator/skins/22_olive_astronaut.png
@@ -1152,39 +522,9 @@ simulator:
         productionAmount: 631.086188
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.016378
-                max: 0.032756
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000491
-                max: 0.000983
-            - type: percent
-              name: luck
-              value:
-                min: 0.004913
-                max: 0.009827
-            - type: percent
-              name: speed
-              value:
-                min: 0.008189
-                max: 0.016378
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.004913
-                max: 0.009827
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001638
-                max: 0.003276
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-4
         skin:
           url: ${simulator.storage}/alien/incubator/skins/23_blue_uniform.png
@@ -1204,39 +544,9 @@ simulator:
         productionAmount: 1262.172375
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.022227
-                max: 0.044455
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000667
-                max: 0.001334
-            - type: percent
-              name: luck
-              value:
-                min: 0.006668
-                max: 0.013336
-            - type: percent
-              name: speed
-              value:
-                min: 0.011114
-                max: 0.022227
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.006668
-                max: 0.013336
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.002223
-                max: 0.004445
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-4
         skin:
           url: ${simulator.storage}/alien/incubator/skins/24_green_uniform.png
@@ -1256,39 +566,9 @@ simulator:
         productionAmount: 2491.129688
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.029246
-                max: 0.058493
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000877
-                max: 0.001755
-            - type: percent
-              name: luck
-              value:
-                min: 0.008774
-                max: 0.017548
-            - type: percent
-              name: speed
-              value:
-                min: 0.014623
-                max: 0.029246
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.008774
-                max: 0.017548
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.002925
-                max: 0.005849
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-4
         skin:
           url: ${simulator.storage}/alien/incubator/skins/25_purple_uniform.png
@@ -1308,39 +588,9 @@ simulator:
         productionAmount: 4982.259375
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.037435
-                max: 0.074871
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.001123
-                max: 0.002246
-            - type: percent
-              name: luck
-              value:
-                min: 0.011231
-                max: 0.022461
-            - type: percent
-              name: speed
-              value:
-                min: 0.018718
-                max: 0.037435
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.011231
-                max: 0.022461
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.003744
-                max: 0.007487
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-5
         skin:
           url: ${simulator.storage}/alien/incubator/skins/26_red_uniform.png
@@ -1360,39 +610,9 @@ simulator:
         productionAmount: 448.403344
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.012167
-                max: 0.024333
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000365
-                max: 0.00073
-            - type: percent
-              name: luck
-              value:
-                min: 0.00365
-                max: 0.0073
-            - type: percent
-              name: speed
-              value:
-                min: 0.006083
-                max: 0.012167
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00365
-                max: 0.0073
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001217
-                max: 0.002433
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-5
         skin:
           url: ${simulator.storage}/alien/incubator/skins/27_lunar_astronaut.png
@@ -1412,39 +632,9 @@ simulator:
         productionAmount: 851.966353
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.017033
-                max: 0.034066
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000511
-                max: 0.001022
-            - type: percent
-              name: luck
-              value:
-                min: 0.00511
-                max: 0.01022
-            - type: percent
-              name: speed
-              value:
-                min: 0.008517
-                max: 0.017033
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00511
-                max: 0.01022
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001703
-                max: 0.003407
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-5
         skin:
           url: ${simulator.storage}/alien/incubator/skins/28_violet_specimen.png
@@ -1464,39 +654,9 @@ simulator:
         productionAmount: 1703.932706
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.023116
-                max: 0.046233
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000693
-                max: 0.001387
-            - type: percent
-              name: luck
-              value:
-                min: 0.006935
-                max: 0.01387
-            - type: percent
-              name: speed
-              value:
-                min: 0.011558
-                max: 0.023116
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.006935
-                max: 0.01387
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.002312
-                max: 0.004623
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-5
         skin:
           url: ${simulator.storage}/alien/incubator/skins/29_mint_hoodie.png
@@ -1516,39 +676,9 @@ simulator:
         productionAmount: 3363.025078
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.030416
-                max: 0.060833
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000912
-                max: 0.001825
-            - type: percent
-              name: luck
-              value:
-                min: 0.009125
-                max: 0.01825
-            - type: percent
-              name: speed
-              value:
-                min: 0.015208
-                max: 0.030416
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.009125
-                max: 0.01825
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.003042
-                max: 0.006083
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-5
         skin:
           url: ${simulator.storage}/alien/incubator/skins/30_cobalt_alien.png
@@ -1568,39 +698,9 @@ simulator:
         productionAmount: 6726.050156
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.038933
-                max: 0.077866
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.001168
-                max: 0.002336
-            - type: percent
-              name: luck
-              value:
-                min: 0.01168
-                max: 0.02336
-            - type: percent
-              name: speed
-              value:
-                min: 0.019466
-                max: 0.038933
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.01168
-                max: 0.02336
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.003893
-                max: 0.007787
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-6
         skin:
           url: ${simulator.storage}/alien/incubator/skins/31_golden_entity.png
@@ -1620,39 +720,9 @@ simulator:
         productionAmount: 605.344514
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.012653
-                max: 0.025306
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00038
-                max: 0.000759
-            - type: percent
-              name: luck
-              value:
-                min: 0.003796
-                max: 0.007592
-            - type: percent
-              name: speed
-              value:
-                min: 0.006327
-                max: 0.012653
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.003796
-                max: 0.007592
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001265
-                max: 0.002531
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-6
         skin:
           url: ${simulator.storage}/alien/incubator/skins/32_green_voyager.png
@@ -1672,39 +742,9 @@ simulator:
         productionAmount: 1150.154577
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.017714
-                max: 0.035429
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000531
-                max: 0.001063
-            - type: percent
-              name: luck
-              value:
-                min: 0.005314
-                max: 0.010629
-            - type: percent
-              name: speed
-              value:
-                min: 0.008857
-                max: 0.017714
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.005314
-                max: 0.010629
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001771
-                max: 0.003543
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-6
         skin:
           url: ${simulator.storage}/alien/incubator/skins/33_cosmic_punk.png
@@ -1724,39 +764,9 @@ simulator:
         productionAmount: 2300.309153
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.024041
-                max: 0.048082
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000721
-                max: 0.001442
-            - type: percent
-              name: luck
-              value:
-                min: 0.007212
-                max: 0.014425
-            - type: percent
-              name: speed
-              value:
-                min: 0.012021
-                max: 0.024041
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.007212
-                max: 0.014425
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.002404
-                max: 0.004808
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-6
         skin:
           url: ${simulator.storage}/alien/incubator/skins/34_grey_anomaly.png
@@ -1776,39 +786,9 @@ simulator:
         productionAmount: 4540.083855
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.031633
-                max: 0.063266
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000949
-                max: 0.001898
-            - type: percent
-              name: luck
-              value:
-                min: 0.00949
-                max: 0.01898
-            - type: percent
-              name: speed
-              value:
-                min: 0.015816
-                max: 0.031633
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.00949
-                max: 0.01898
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.003163
-                max: 0.006327
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-6
         skin:
           url: ${simulator.storage}/alien/incubator/skins/35_augmented_alien.png
@@ -1828,39 +808,9 @@ simulator:
         productionAmount: 9080.167711
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.04049
-                max: 0.08098
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.001215
-                max: 0.002429
-            - type: percent
-              name: luck
-              value:
-                min: 0.012147
-                max: 0.024294
-            - type: percent
-              name: speed
-              value:
-                min: 0.020245
-                max: 0.04049
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.012147
-                max: 0.024294
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.004049
-                max: 0.008098
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-7
         skin:
           url: ${simulator.storage}/alien/incubator/skins/36_abyssal_alien.png
@@ -1880,39 +830,9 @@ simulator:
         productionAmount: 817.215094
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.013159
-                max: 0.026319
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000395
-                max: 0.00079
-            - type: percent
-              name: luck
-              value:
-                min: 0.003948
-                max: 0.007896
-            - type: percent
-              name: speed
-              value:
-                min: 0.00658
-                max: 0.013159
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.003948
-                max: 0.007896
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001316
-                max: 0.002632
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-7
         skin:
           url: ${simulator.storage}/alien/incubator/skins/37_silver_alien.png
@@ -1932,39 +852,9 @@ simulator:
         productionAmount: 1552.708679
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.018423
-                max: 0.036846
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000553
-                max: 0.001105
-            - type: percent
-              name: luck
-              value:
-                min: 0.005527
-                max: 0.011054
-            - type: percent
-              name: speed
-              value:
-                min: 0.009212
-                max: 0.018423
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.005527
-                max: 0.011054
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001842
-                max: 0.003685
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-7
         skin:
           url: ${simulator.storage}/alien/incubator/skins/38_three_eyed_alien.png
@@ -1984,39 +874,9 @@ simulator:
         productionAmount: 3105.417357
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.025003
-                max: 0.050005
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00075
-                max: 0.0015
-            - type: percent
-              name: luck
-              value:
-                min: 0.007501
-                max: 0.015002
-            - type: percent
-              name: speed
-              value:
-                min: 0.012501
-                max: 0.025003
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.007501
-                max: 0.015002
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.0025
-                max: 0.005001
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-7
         skin:
           url: ${simulator.storage}/alien/incubator/skins/39_electric_entity.png
@@ -2036,39 +896,9 @@ simulator:
         productionAmount: 6129.113205
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.032898
-                max: 0.065797
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000987
-                max: 0.001974
-            - type: percent
-              name: luck
-              value:
-                min: 0.009869
-                max: 0.019739
-            - type: percent
-              name: speed
-              value:
-                min: 0.016449
-                max: 0.032898
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.009869
-                max: 0.019739
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.00329
-                max: 0.00658
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-7
         skin:
           url: ${simulator.storage}/alien/incubator/skins/40_pink_hoodie.png
@@ -2088,39 +918,9 @@ simulator:
         productionAmount: 12258.22641
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.04211
-                max: 0.08422
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.001263
-                max: 0.002527
-            - type: percent
-              name: luck
-              value:
-                min: 0.012633
-                max: 0.025266
-            - type: percent
-              name: speed
-              value:
-                min: 0.021055
-                max: 0.04211
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.012633
-                max: 0.025266
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.004211
-                max: 0.008422
+            min: 0
+            max: 0
+          stats: []
       - name: common-alien-8
         skin:
           url: ${simulator.storage}/alien/incubator/skins/41_neon_soldier.png
@@ -2141,39 +941,9 @@ simulator:
         productionAmount: 1103.240377
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.013686
-                max: 0.027371
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000411
-                max: 0.000821
-            - type: percent
-              name: luck
-              value:
-                min: 0.004106
-                max: 0.008211
-            - type: percent
-              name: speed
-              value:
-                min: 0.006843
-                max: 0.013686
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.004106
-                max: 0.008211
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001369
-                max: 0.002737
+            min: 0
+            max: 0
+          stats: []
       - name: rare-alien-8
         skin:
           url: ${simulator.storage}/alien/incubator/skins/42_orange_cyclops.png
@@ -2194,39 +964,9 @@ simulator:
         productionAmount: 2096.156716
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.01916
-                max: 0.03832
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.000575
-                max: 0.00115
-            - type: percent
-              name: luck
-              value:
-                min: 0.005748
-                max: 0.011496
-            - type: percent
-              name: speed
-              value:
-                min: 0.00958
-                max: 0.01916
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.005748
-                max: 0.011496
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.001916
-                max: 0.003832
+            min: 0
+            max: 0
+          stats: []
       - name: epic-alien-8
         skin:
           url: ${simulator.storage}/alien/incubator/skins/43_cosmic_eye.png
@@ -2247,39 +987,9 @@ simulator:
         productionAmount: 4192.313432
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.026003
-                max: 0.052006
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.00078
-                max: 0.00156
-            - type: percent
-              name: luck
-              value:
-                min: 0.007801
-                max: 0.015602
-            - type: percent
-              name: speed
-              value:
-                min: 0.013001
-                max: 0.026003
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.007801
-                max: 0.015602
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.0026
-                max: 0.005201
+            min: 0
+            max: 0
+          stats: []
       - name: legendary-alien-8
         skin:
           url: ${simulator.storage}/alien/incubator/skins/44_emerald_robot.png
@@ -2300,39 +1010,9 @@ simulator:
         productionAmount: 8274.302827
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.034214
-                max: 0.068428
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.001026
-                max: 0.002053
-            - type: percent
-              name: luck
-              value:
-                min: 0.010264
-                max: 0.020529
-            - type: percent
-              name: speed
-              value:
-                min: 0.017107
-                max: 0.034214
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.010264
-                max: 0.020529
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.003421
-                max: 0.006843
+            min: 0
+            max: 0
+          stats: []
       - name: mythic-alien-8
         skin:
           url: ${simulator.storage}/alien/incubator/skins/45_radio_knight.png
@@ -2353,39 +1033,9 @@ simulator:
         productionAmount: 16548.605653
         stats:
           count:
-            min: 6
-            max: 6
-          stats:
-            - type: percent
-              name: production-amount
-              value:
-                min: 0.043794
-                max: 0.087588
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.001314
-                max: 0.002628
-            - type: percent
-              name: luck
-              value:
-                min: 0.013138
-                max: 0.026277
-            - type: percent
-              name: speed
-              value:
-                min: 0.021897
-                max: 0.043794
-            - type: percent
-              name: mineral-amount
-              value:
-                min: 0.013138
-                max: 0.026277
-            - type: percent
-              name: ore-respawn-speed
-              value:
-                min: 0.004379
-                max: 0.008759
+            min: 0
+            max: 0
+          stats: []
     evolution-cleanser:
       name: evolution-cleanser
       displayName: Очиститель эволюции
