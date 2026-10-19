@@ -18,7 +18,7 @@ simulator:
         quests:
           - id: location-3-egg-supply
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_0|!|I'
-            description: 'i18n.simulator.alien.quest.objective.buy_eggs|!|40'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_1|!|40'
             requirements:
               - id: quest-location-3-egg-supply-requirement-1
                 type: buy-shop-product
@@ -39,7 +39,7 @@ simulator:
 
           - id: location-3-egg-supply-stage-2
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_0|!|II'
-            description: 'i18n.simulator.alien.quest.objective.buy_eggs|!|160'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_1|!|160'
             requirements:
               - id: quest-location-3-egg-supply-stage-2-requirement-1
                 type: buy-shop-product
@@ -62,7 +62,7 @@ simulator:
 
           - id: location-3-incubation
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_1|!|I'
-            description: 'i18n.simulator.alien.quest.objective.grow_aliens|!|40'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.grow_aliens|!|40'
             requirements:
               - id: quest-location-3-incubation-requirement-1
                 type: grow-alien
@@ -83,7 +83,7 @@ simulator:
 
           - id: location-3-incubation-stage-2
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_1|!|II'
-            description: 'i18n.simulator.alien.quest.objective.grow_aliens|!|160'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.grow_aliens|!|160'
             requirements:
               - id: quest-location-3-incubation-stage-2-requirement-1
                 type: grow-alien
@@ -104,7 +104,7 @@ simulator:
 
           - id: location-3-alien-merge
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_2|!|I'
-            description: 'i18n.simulator.alien.quest.objective.merge_aliens|!|14'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.merge_aliens|!|14'
             requirements:
               - id: quest-location-3-alien-merge-requirement-1
                 type: merge-alien
@@ -125,7 +125,7 @@ simulator:
 
           - id: location-3-alien-merge-stage-2
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_2|!|II'
-            description: 'i18n.simulator.alien.quest.objective.merge_aliens|!|54'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.merge_aliens|!|54'
             requirements:
               - id: quest-location-3-alien-merge-stage-2-requirement-1
                 type: merge-alien
@@ -146,7 +146,7 @@ simulator:
 
           - id: location-3-ore-stock
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_3|!|I'
-            description: 'i18n.simulator.alien.quest.objective.mine_ore|!|120'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.mine_ore|!|120'
             requirements:
               - id: quest-location-3-ore-stock-requirement-1
                 type: mine-ore
@@ -167,7 +167,7 @@ simulator:
 
           - id: location-3-ore-stock-stage-2
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_3|!|II'
-            description: 'i18n.simulator.alien.quest.objective.mine_ore|!|480'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.mine_ore|!|480'
             requirements:
               - id: quest-location-3-ore-stock-stage-2-requirement-1
                 type: mine-ore
@@ -188,7 +188,7 @@ simulator:
 
           - id: location-3-recycling
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_4|!|I'
-            description: 'i18n.simulator.alien.quest.objective.recycle_ore|!|90'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.recycle_ore|!|90'
             requirements:
               - id: quest-location-3-recycling-requirement-1
                 type: recycle-ore
@@ -209,7 +209,7 @@ simulator:
 
           - id: location-3-recycling-stage-2
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_4|!|II'
-            description: 'i18n.simulator.alien.quest.objective.recycle_ore|!|360'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.recycle_ore|!|360'
             requirements:
               - id: quest-location-3-recycling-stage-2-requirement-1
                 type: recycle-ore
@@ -234,7 +234,7 @@ simulator:
 
           - id: location-3-evolution
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_5|!|I'
-            description: 'i18n.simulator.alien.quest.objective.apply_evolites|!|4'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.apply_evolites|!|4'
             requirements:
               - id: quest-location-3-evolution-requirement-1
                 type: apply-evolite
@@ -256,7 +256,7 @@ simulator:
 
           - id: location-3-evolution-stage-2
             displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_5|!|II'
-            description: 'i18n.simulator.alien.quest.objective.apply_evolites|!|12'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.apply_evolites|!|12'
             requirements:
               - id: quest-location-3-evolution-stage-2-requirement-1
                 type: apply-evolite
