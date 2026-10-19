@@ -73,15 +73,15 @@ simulator:
               dialog: &guide-dialog
                 title: Вердан
                 dialogLines:
-                  - text: Привет. §fТы на стартовой локации - отсюда начинается развитие
+                  - &guide-dialog-line
+                    text: Привет. §fТы на §aстартовой локации§r - отсюда начинается развитие
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: Здесь ты будешь выращивать пришельцев, усиливать их и открывать новые миры
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Иди к инкубатору. §fТам я расскажу, как получить первого пришельца
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: Здесь ты будешь выращивать §aпришельцев§r, усиливать их и открывать новые §aмиры§r
+                  - <<: *guide-dialog-line
+                    text: Иди к §aинкубатору§r. §fТам я расскажу, как получить первого §aпришельца§r
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -125,19 +125,15 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Купи у Ксено обычное яйцо I за 1000 монет и помести его в свободный слот инкубатора через ПКМ
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: Купи у §aКсено§r обычное §aяйцо§r I за §a1000§r §aмонет§r и помести его в свободный слот §aинкубатора§r через ПКМ
                 postClickDialogLines:
-                  - text: Дождись пришельца - он появится в лаборатории и начнёт производить эфир
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Продавай эфир на плите «Продать все», накопи 1000 монет и купи второе такое же яйцо
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Вырасти второго пришельца, затем нажми ЛКМ по первому и по второму того же вида, редкости и тира - они объединятся
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: Дождись §aпришельца§r - он появится в §aлаборатории§r и начнёт производить §aэфир§r
+                  - <<: *guide-dialog-line
+                    text: Продавай §aэфир§r на плите §a«Продать все»§r, накопи §a1000§r §aмонет§r и купи второе такое же §aяйцо§r
+                  - <<: *guide-dialog-line
+                    text: Вырасти второго §aпришельца§r, затем нажми ЛКМ по первому и по второму того же вида, редкости и тира - они объединятся
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -291,15 +287,13 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Для усиления пришельцев нужен эволит. §fЕго перерабатывают из минералов
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Минералы добывают в шахте, но без кирки ничего не получится
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Купи первую кирку у торговца возле шахты
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: Для усиления §aпришельцев§r нужен §aэволит§r. §fЕго перерабатывают из §aминералов§r
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: §aМинералы§r добывают в §aшахте§r, но без §aкирки§r ничего не получится
+                  - <<: *guide-dialog-line
+                    text: Купи первую §aкирку§r у торговца возле §aшахты§r
                 answerOptions:
                   - text: Купить
               showPathArrow: true
@@ -330,15 +324,13 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Зайди в шахту и ломай киркой блоки минералов
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Каждый минерал даёт кристаллы в инвентарь
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Добудь немного минералов и вылезай из шахты
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: Зайди в §aшахту§r и ломай §aкиркой§r блоки §aминералов§r
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: Каждый §aминерал§r даёт §aкристаллы§r в инвентарь
+                  - <<: *guide-dialog-line
+                    text: Добудь немного §aминералов§r и вылезай из §aшахты§r
                 answerOptions:
                   - text: Копать
               showPathArrow: true
@@ -367,18 +359,15 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Сырые кристаллы бесполезны, пока не переработаны
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Отнеси их на плиту переработчика рядом с шахтой
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Базовый шанс переработки каждого кристалла в эволит - 59%
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Переработай несколько штук и посмотри, что получилось
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: Сырые §aкристаллы§r бесполезны, пока не переработаны
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: Отнеси их на плиту переработчика рядом с §aшахтой§r
+                  - <<: *guide-dialog-line
+                    text: Базовый шанс переработки каждого §aкристалла§r в §aэволит§r - §a59%§r
+                  - <<: *guide-dialog-line
+                    text: Переработай несколько штук и посмотри, что получилось
                 answerOptions:
                   - text: Переработать
               showPathArrow: true
@@ -407,15 +396,13 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Эволит накладывается на пришельца и даёт случайную эволюцию
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Каждая эволюция меняет характеристики и доход
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Открой меню пришельца и примени эволит
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: §aЭволит§r накладывается на §aпришельца§r и даёт случайную эволюцию
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: Каждая эволюция меняет характеристики и доход
+                  - <<: *guide-dialog-line
+                    text: Открой меню §aпришельца§r и примени §aэволит§r
                 answerOptions:
                   - text: Улучшить
               showPathArrow: true
@@ -442,9 +429,9 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: У Гривуса можно брать задания, за их выполнение дают награды
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: У §aГривуса§r можно брать задания, за их выполнение дают награды
+                postClickDialogLines: []
                 answerOptions:
                   - text: К заданиям
               showPathArrow: true
@@ -472,12 +459,11 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Когда доход перестал расти - пора делать перерождение
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Перерождение сбрасывает пришельцев и монеты, но даёт постоянный бонус к заработку
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: Когда доход перестал расти - пора делать перерождение
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: Перерождение сбрасывает §aпришельцев§r и §aмонеты§r, но даёт постоянный бонус к заработку
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -504,12 +490,11 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: В игре несколько миров. §fКаждый открывается за монеты и перерождения
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: В новых мирах другие яйца, пришельцы и питомцы
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: В игре несколько §aмиров§r. §fКаждый открывается за §aмонеты§r и перерождения
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: В новых §aмирах§r другие §aяйца§r, §aпришельцы§r и §aпитомцы§r
                 answerOptions:
                   - text: Далее
               showPathArrow: true
@@ -538,15 +523,13 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Питомцы дают бонусы к доходу, скорости выращивания и удаче
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Они выпадают из лутбоксов - покрути первый и посмотри, что выпадет
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Редкость питомца влияет на силу бонусов
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: §aПитомцы§r дают бонусы к доходу, скорости выращивания и удаче
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: Они выпадают из §aлутбоксов§r - покрути первый и посмотри, что выпадет
+                  - <<: *guide-dialog-line
+                    text: Редкость §aпитомца§r влияет на силу бонусов
                 answerOptions:
                   - text: Покрутить
               showPathArrow: true
@@ -582,15 +565,13 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Питомца можно усилить пробуждением
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Пробуждение делается у Сэйрана за резонит и повышает все бонусы питомца
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Сходи к нему и попробуй пробудить своего питомца
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: §aПитомца§r можно усилить пробуждением
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: Пробуждение делается у §aСэйрана§r за §aрезонит§r и повышает все бонусы §aпитомца§r
+                  - <<: *guide-dialog-line
+                    text: Сходи к нему и попробуй пробудить своего §aпитомца§r
                 answerOptions:
                   - text: Пробудить
               showPathArrow: true
@@ -620,15 +601,13 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Глобальные ивенты запускаются каждые 1,5 часа и длятся 15 минут
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: На ивентах набираются очки - чем больше очков, тем выше место в топе
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: За участие дают редкую валюту и награды. §fСходи на ближайший ивент
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: Глобальные ивенты запускаются каждые §a1,5§r часа и длятся §a15§r минут
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: На ивентах набираются очки - чем больше очков, тем выше место в топе
+                  - <<: *guide-dialog-line
+                    text: За участие дают редкую валюту и награды. §fСходи на ближайший ивент
                 answerOptions:
                   - text: На ивент
               showPathArrow: true
@@ -655,15 +634,13 @@ simulator:
               dialog:
                 <<: *guide-dialog
                 dialogLines:
-                  - text: Ты прошёл основы - дальше свободная игра
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Качай пришельцев, делай перерождения, открывай миры и участвуй в ивентах
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: Если заблудишься - возвращайся ко мне на старт
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                  - <<: *guide-dialog-line
+                    text: Ты прошёл основы - дальше свободная игра
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: Качай §aпришельцев§r, делай перерождения, открывай §aмиры§r и участвуй в ивентах
+                  - <<: *guide-dialog-line
+                    text: Если заблудишься - возвращайся ко мне на старт
                 answerOptions:
                   - text: Готово
               showPathArrow: true

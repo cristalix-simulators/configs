@@ -4,6 +4,7 @@
 Rules:
   1. Use "-" instead of the em dash.
   2. Do not leave a trailing "." at the end of a string scalar value.
+  3. Replace the letter "ё" with "е".
 
 The transform is line-based on purpose: YAML anchors/aliases, merge keys,
 comments and block-scalar styles must be preserved exactly, which a YAML
@@ -19,6 +20,10 @@ from typing import Iterator
 
 EM_DASH = "\u2014"
 DASH = "-"
+YO = "\u0451"
+E = "\u0435"
+YO_UPPER = "\u0401"
+E_UPPER = "\u0415"
 
 EXCLUDE_DIRS = frozenset(
     {
@@ -68,7 +73,10 @@ def _strip_value(raw: str) -> str:
 
 
 def format_text(text: str) -> str:
-    lines = [line.replace(EM_DASH, DASH) for line in text.split("\n")]
+    lines = [
+        line.replace(EM_DASH, DASH).replace(YO, E).replace(YO_UPPER, E_UPPER)
+        for line in text.split("\n")
+    ]
 
     i = 0
     n = len(lines)

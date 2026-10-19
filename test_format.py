@@ -17,6 +17,31 @@ class TestEmDashRule(unittest.TestCase):
         self.assertEqual(fmt.format_text("a: x—y—z\n"), "a: x-y-z\n")
 
 
+class TestYoRule(unittest.TestCase):
+    def test_replaces_yo_inline_value(self):
+        self.assertEqual(fmt.format_text("text: ёлка\n"), "text: елка\n")
+
+    def test_replaces_all_yo_on_a_line(self):
+        self.assertEqual(fmt.format_text("text: начнёт ёжик\n"), "text: начнет ежик\n")
+
+    def test_replaces_uppercase_yo(self):
+        self.assertEqual(fmt.format_text("text: Ёлка\n"), "text: Елка\n")
+
+    def test_replaces_yo_in_block_scalar(self):
+        src = "explanation: >-\n  начнёт и всё.\n"
+        self.assertEqual(fmt.format_text(src), "explanation: >-\n  начнет и все\n")
+
+    def test_replaces_yo_in_quoted_value(self):
+        self.assertEqual(fmt.format_text("title: 'Ёлка'\n"), "title: 'Елка'\n")
+
+    def test_replaces_yo_in_comment(self):
+        self.assertEqual(fmt.format_text("# Комментарий про ёж.\n"), "# Комментарий про еж.\n")
+
+    def test_keeps_value_without_yo(self):
+        src = "id: introduction\nkey: guide-0\n"
+        self.assertEqual(fmt.format_text(src), src)
+
+
 class TestTrailingPeriodRule(unittest.TestCase):
     def test_strips_trailing_period_inline(self):
         self.assertEqual(fmt.format_text("description: Текст.\n"), "description: Текст\n")
