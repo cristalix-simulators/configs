@@ -30,6 +30,24 @@ newYear:
             name: snowflake-bonus
             value: 0.05
 
+      gingerbread:
+        displayName: Пряничный человечек
+        rarity: COMMON
+        weight: 25
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/gingerbread.model
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.10
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.05
+
       gift-keeper:
         displayName: Зимний волшебник
         rarity: RARE
@@ -46,45 +64,6 @@ newYear:
 
           - type: percent
             name: paper-production-speed
-            value: 0.10
-
-      yeti:
-        displayName: Йети
-        rarity: EPIC
-        weight: 10
-
-        display:
-          <<: *patron-display
-          path: bedrock/patrons/yeti.model
-          baseSize: 36
-
-        stats:
-          - type: percent
-            name: production-bonus
-            value: 0.20
-
-          - type: percent
-            name: harvest-speed
-            value: 0.10
-
-      ice-spirit:
-        displayName: Ледяной дух
-        rarity: LEGENDARY
-        weight: 5
-
-        display:
-          <<: *patron-display
-          path: bedrock/patrons/ice_spirit.model
-          baseSize: 36
-          pos: [3, 20, 0]
-
-        stats:
-          - type: percent
-            name: snowflake-bonus
-            value: 0.25
-
-          - type: percent
-            name: harvest-speed
             value: 0.10
 
       elf-king:
@@ -171,6 +150,81 @@ newYear:
             name: processing-speed
             value: 0.25
 
+      nutcracker:
+        displayName: Щелкунчик
+        rarity: RARE
+        weight: 16
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/nutcracker.model
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+          - type: percent
+            name: harvest-speed
+            value: 0.10
+
+      jack-frost:
+        displayName: Джек Фрост
+        rarity: RARE
+        weight: 16
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/jack_frost.model
+
+        stats:
+          - type: percent
+            name: snowflake-bonus
+            value: 0.35
+
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+      yeti:
+        displayName: Йети
+        rarity: EPIC
+        weight: 10
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/yeti.model
+          baseSize: 36
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+          - type: percent
+            name: harvest-speed
+            value: 0.10
+
+      ice-spirit:
+        displayName: Ледяной дух
+        rarity: LEGENDARY
+        weight: 5
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/ice_spirit.model
+          baseSize: 36
+          pos: [3, 20, 0]
+
+        stats:
+          - type: percent
+            name: snowflake-bonus
+            value: 0.25
+
+          - type: percent
+            name: harvest-speed
+            value: 0.10
+
       krampus:
         displayName: Крампус
         rarity: MYTHIC
@@ -224,60 +278,6 @@ newYear:
           - type: percent
             name: snowflake-bonus
             value: 0.50
-
-      gingerbread:
-        displayName: Пряничный человечек
-        rarity: COMMON
-        weight: 25
-
-        display:
-          <<: *patron-display
-          path: bedrock/patrons/gingerbread.model
-
-        stats:
-          - type: percent
-            name: production-bonus
-            value: 0.10
-
-          - type: percent
-            name: snowflake-bonus
-            value: 0.05
-
-      nutcracker:
-        displayName: Щелкунчик
-        rarity: RARE
-        weight: 16
-
-        display:
-          <<: *patron-display
-          path: bedrock/patrons/nutcracker.model
-
-        stats:
-          - type: percent
-            name: production-bonus
-            value: 0.20
-
-          - type: percent
-            name: harvest-speed
-            value: 0.10
-
-      jack-frost:
-        displayName: Джек Фрост
-        rarity: RARE
-        weight: 16
-
-        display:
-          <<: *patron-display
-          path: bedrock/patrons/jack_frost.model
-
-        stats:
-          - type: percent
-            name: snowflake-bonus
-            value: 0.35
-
-          - type: percent
-            name: production-bonus
-            value: 0.20
 
     podiums:
       - &patron-podium-1
