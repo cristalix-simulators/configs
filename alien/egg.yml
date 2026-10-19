@@ -3,7 +3,7 @@ simulator:
     offlineGrowPercent: 0.5
     eggs:
       - name: base-egg-0
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.0.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|I'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.1.quest.branches.0.display_name'
         modelDisplay:
           path: bedrock/egg/egg1.model
@@ -29,7 +29,7 @@ simulator:
           - impulse
           - recovery
       - name: rare-egg-0
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.1.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|I'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.1.quest.branches.0.display_name'
         modelDisplay: &egg-modelDisplay-texture2-11
           path: bedrock/egg/egg1.model
@@ -51,7 +51,7 @@ simulator:
           - enrichment
           - reactivation
       - name: epic-egg-0
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.2.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|I'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.1.quest.branches.0.display_name'
         modelDisplay: &egg-modelDisplay-texture3-11
           path: bedrock/egg/egg1.model
@@ -73,7 +73,7 @@ simulator:
           - crystallization
           - resurgence
       - name: legendary-egg-0
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.3.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|I'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.1.quest.branches.0.display_name'
         modelDisplay: &egg-modelDisplay-texture1-11
           path: bedrock/egg/egg2.model
@@ -95,7 +95,7 @@ simulator:
           - prism
           - pulsar
       - name: mythic-egg-0
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.4.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|I'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.1.quest.branches.0.display_name'
         modelDisplay: &egg-modelDisplay-texture2-11-2
           path: bedrock/egg/egg2.model
@@ -117,7 +117,7 @@ simulator:
           - hyperspace
           - transmutation
       - name: base-egg-1
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.5.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|II'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.2.quest.branches.0.display_name'
         modelDisplay: &egg-modelDisplay-texture1-11-2
           path: bedrock/egg/egg1.model
@@ -134,7 +134,7 @@ simulator:
           max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-1
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.6.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|II'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.2.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
@@ -146,7 +146,7 @@ simulator:
           max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-1
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.7.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|II'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.2.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
@@ -158,7 +158,7 @@ simulator:
           max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-1
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.8.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|II'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.2.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
@@ -170,7 +170,7 @@ simulator:
           max: 25
         evolutions: *egg-evolutions-4
       - name: mythic-egg-1
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.9.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|II'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.2.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
@@ -182,7 +182,7 @@ simulator:
           max: 29
         evolutions: *egg-evolutions-5
       - name: base-egg-2
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.10.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|III'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.3.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
@@ -195,7 +195,7 @@ simulator:
           max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-2
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.11.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|III'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.3.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
@@ -207,7 +207,7 @@ simulator:
           max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-2
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.12.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|III'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.3.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
@@ -219,7 +219,7 @@ simulator:
           max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-2
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.13.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|III'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.3.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
@@ -231,7 +231,7 @@ simulator:
           max: 25
         evolutions: *egg-evolutions-4
       - name: mythic-egg-2
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.14.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|III'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.3.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
@@ -243,7 +243,7 @@ simulator:
           max: 29
         evolutions: *egg-evolutions-5
       - name: base-egg-3
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.15.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|IV'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.4.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
@@ -256,7 +256,7 @@ simulator:
           max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-3
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.16.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|IV'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.4.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
@@ -268,7 +268,7 @@ simulator:
           max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-3
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.17.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|IV'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.4.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
@@ -280,7 +280,7 @@ simulator:
           max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-3
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.18.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|IV'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.4.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
@@ -292,7 +292,7 @@ simulator:
           max: 25
         evolutions: *egg-evolutions-4
       - name: mythic-egg-3
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.19.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|IV'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.4.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
@@ -304,7 +304,7 @@ simulator:
           max: 29
         evolutions: *egg-evolutions-5
       - name: base-egg-4
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.20.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|V'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.5.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
@@ -317,7 +317,7 @@ simulator:
           max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-4
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.21.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|V'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.5.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
@@ -329,7 +329,7 @@ simulator:
           max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-4
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.22.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|V'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.5.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
@@ -341,7 +341,7 @@ simulator:
           max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-4
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.23.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|V'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.5.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
@@ -353,7 +353,7 @@ simulator:
           max: 25
         evolutions: *egg-evolutions-4
       - name: mythic-egg-4
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.24.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|V'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.5.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
@@ -365,7 +365,7 @@ simulator:
           max: 29
         evolutions: *egg-evolutions-5
       - name: base-egg-5
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.25.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|VI'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.6.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
@@ -378,7 +378,7 @@ simulator:
           max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-5
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.26.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|VI'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.6.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
@@ -390,7 +390,7 @@ simulator:
           max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-5
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.27.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|VI'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.6.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
@@ -402,7 +402,7 @@ simulator:
           max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-5
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.28.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|VI'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.6.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
@@ -414,7 +414,7 @@ simulator:
           max: 25
         evolutions: *egg-evolutions-4
       - name: mythic-egg-5
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.29.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|VI'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.6.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
@@ -426,7 +426,7 @@ simulator:
           max: 29
         evolutions: *egg-evolutions-5
       - name: base-egg-6
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.30.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|VII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.7.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
@@ -439,7 +439,7 @@ simulator:
           max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-6
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.31.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|VII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.7.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
@@ -451,7 +451,7 @@ simulator:
           max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-6
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.32.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|VII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.7.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
@@ -463,7 +463,7 @@ simulator:
           max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-6
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.33.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|VII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.7.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
@@ -475,7 +475,7 @@ simulator:
           max: 25
         evolutions: *egg-evolutions-4
       - name: mythic-egg-6
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.34.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|VII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.7.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
@@ -487,7 +487,7 @@ simulator:
           max: 29
         evolutions: *egg-evolutions-5
       - name: base-egg-7
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.35.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|VIII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.8.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
@@ -500,7 +500,7 @@ simulator:
           max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-7
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.36.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|VIII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.8.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
@@ -512,7 +512,7 @@ simulator:
           max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-7
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.37.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|VIII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.8.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
@@ -524,7 +524,7 @@ simulator:
           max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-7
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.38.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|VIII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.8.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
@@ -536,7 +536,7 @@ simulator:
           max: 25
         evolutions: *egg-evolutions-4
       - name: mythic-egg-7
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.39.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|VIII'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.8.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
@@ -548,7 +548,7 @@ simulator:
           max: 29
         evolutions: *egg-evolutions-5
       - name: base-egg-8
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.40.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|IX'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.9.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
@@ -561,7 +561,7 @@ simulator:
           max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-8
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.41.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|IX'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.9.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
@@ -573,7 +573,7 @@ simulator:
           max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-8
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.42.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|IX'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.9.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
@@ -585,7 +585,7 @@ simulator:
           max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-8
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.43.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|IX'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.9.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
@@ -597,7 +597,7 @@ simulator:
           max: 25
         evolutions: *egg-evolutions-4
       - name: mythic-egg-8
-        displayName: 'i18n.simulator.alien.egg.egg.eggs.44.display_name'
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|IX'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.quest.9.quest.branches.0.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
