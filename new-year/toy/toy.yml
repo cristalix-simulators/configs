@@ -23,6 +23,48 @@ newYear:
         description: Фигурка эльфа для новогоднего подарка
         worldId: '1'
 
+        stats: &toy-glossary-stats
+          count:
+            min: 4
+            max: 4
+
+          stats:
+            - type: flat
+              name: toy-weight
+              displayName: Вес, кг
+              textDisplay:
+                text: "•"
+              value:
+                min: 0.2
+                max: 1.5
+
+            - type: percent
+              name: toy-condition-price-bonus
+              displayName: Бонус от состояния
+              textDisplay:
+                text: "•"
+              value:
+                min: 0.0
+                max: 0.4
+
+            - type: percent
+              name: toy-weight-price-bonus
+              displayName: Бонус от веса
+              textDisplay:
+                text: "•"
+              value:
+                min: 0.024
+                max: 0.18
+
+            - type: percent
+              name: toy-total-price-bonus
+              displayName: Бонус к цене подарка
+              textDisplay:
+                text: "•"
+              value:
+                min: 0.024
+                max: 0.58
+
         modelDisplay:
           path: bedrock/toys/nogs_nm_mini_elf_hat_you.model
           animation: idle
@@ -36,6 +78,7 @@ newYear:
         displayName: Маленький Санта
         description: Фигурка Санты для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_mini_santa_you.model
@@ -50,6 +93,7 @@ newYear:
         displayName: Красный плюшевый эльф
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_elf_red.model
@@ -63,6 +107,7 @@ newYear:
         displayName: Алый плюшевый эльф
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_elf_red_d2ec25.model
@@ -76,6 +121,7 @@ newYear:
         displayName: Плюшевый эльф
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_elf_you.model
@@ -89,6 +135,7 @@ newYear:
         displayName: Плюшевый снеговик
         description: Мягкий снеговик для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_frosty_77a130.model
@@ -102,6 +149,7 @@ newYear:
         displayName: Плюшевый пряничный человечек
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_gingerbread_man.model
@@ -115,6 +163,7 @@ newYear:
         displayName: Плюшевая бабушка Клаус
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_mrs_claus_7a5939.model
@@ -128,6 +177,7 @@ newYear:
         displayName: Полярный плюшевый пингвин
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_penguin_81f2aa.model
@@ -141,6 +191,7 @@ newYear:
         displayName: Плюшевый северный олень
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_reindeer.model
@@ -154,6 +205,7 @@ newYear:
         displayName: Плюшевая зимняя малиновка
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_robin_073b5f.model
@@ -167,6 +219,7 @@ newYear:
         displayName: Плюшевый красноносый олень
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_rudolph_2a6d38.model
@@ -180,6 +233,7 @@ newYear:
         displayName: Плюшевый Санта
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_santa.model
@@ -193,6 +247,7 @@ newYear:
         displayName: Плюшевая фигурка Санты
         description: Мягкая игрушка для новогоднего подарка
         worldId: '1'
+        stats: *toy-glossary-stats
 
         modelDisplay:
           path: bedrock/toys/nogs_nm_plushie_santa_you.model
