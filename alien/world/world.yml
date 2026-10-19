@@ -6,10 +6,7 @@ wada:
         modelResourcePath: bedrock/npc/npc_location.model
         modelVersion: bedrockModel2
         currentModelAnimationId: animation.ac.bob
-        customName: >-
-          ¨4ccfb0Космо
-
-          §9<Локации>
+        customName: 'i18n.simulator.alien.world.world.npc.npcs.0.custom_name'
         metadata:
           teleport-world-menu: true
           worldEntity: location-npc
@@ -35,10 +32,8 @@ simulator:
     worlds:
       - id: '1'
         teleportY: 0
-        displayName: Лунный аванпост
-        description: >-
-          Первая исследованная территория с лунной базой и залежами космических
-          минералов
+        displayName: 'i18n.simulator.alien.world.world.world.worlds.0.display_name'
+        description: 'i18n.simulator.alien.world.world.world.worlds.0.description'
         previewTexture:
           path: ${simulator.storage}/alien/locations/1.png
         constantTime: 1000
@@ -59,8 +54,8 @@ simulator:
           - ${simulator.world.entityMetadata.npc.tutorial}
       - id: '2'
         teleportY: 75
-        displayName: Планета брейнротов
-        description: Безумная планета, населённая странными существами из брейнрот-вселенной
+        displayName: 'i18n.simulator.alien.world.world.world.worlds.1.display_name'
+        description: 'i18n.simulator.alien.world.world.world.worlds.1.description'
         previewTexture:
           path: ${simulator.storage}/alien/locations/2.png
         constantTime: 2000
@@ -85,8 +80,8 @@ simulator:
           - ${simulator.world.entityMetadata.npc.tutorial}
       - id: '3'
         teleportY: 43
-        displayName: Планета SCP
-        description: Закрытая планета содержания аномальных объектов фонда SCP
+        displayName: 'i18n.simulator.alien.world.world.world.worlds.2.display_name'
+        description: 'i18n.simulator.alien.world.world.world.worlds.2.description'
         previewTexture:
           path: ${simulator.storage}/alien/locations/3.png
         constantTime: 3000
@@ -111,8 +106,8 @@ simulator:
           - ${simulator.world.entityMetadata.npc.tutorial}
       - id: '4'
         teleportY: 60
-        displayName: Кислотные болота
-        description: Ядовитая планета с кислотными водоёмами и агрессивной флорой
+        displayName: 'i18n.simulator.alien.world.world.world.worlds.3.display_name'
+        description: 'i18n.simulator.alien.world.world.world.worlds.3.description'
         previewTexture:
           path: ${simulator.storage}/alien/locations/4.png
         constantTime: 4000
@@ -137,8 +132,8 @@ simulator:
           - ${simulator.world.entityMetadata.npc.tutorial}
       - id: '5'
         teleportY: 60
-        displayName: Заброшенный корабль
-        description: Потерянный корабль, полный неисправных систем и забытых технологий
+        displayName: 'i18n.simulator.alien.world.world.world.worlds.4.display_name'
+        description: 'i18n.simulator.alien.world.world.world.worlds.4.description'
         previewTexture:
           path: ${simulator.storage}/alien/locations/5.png
         constantTime: 5000
@@ -163,8 +158,8 @@ simulator:
           - ${simulator.world.entityMetadata.npc.tutorial}
       - id: '6'
         teleportY: 70
-        displayName: Ледяная станция
-        description: Заброшенная исследовательская станция среди вечных льдов
+        displayName: 'i18n.simulator.alien.world.world.world.worlds.5.display_name'
+        description: 'i18n.simulator.alien.world.world.world.worlds.5.description'
         previewTexture:
           path: ${simulator.storage}/alien/locations/6.png
         constantTime: 6000
@@ -189,8 +184,8 @@ simulator:
           - ${simulator.world.entityMetadata.npc.tutorial}
       - id: '7'
         teleportY: 55
-        displayName: Марсианские руины
-        description: Красная пустыня с руинами древней марсианской цивилизации
+        displayName: 'i18n.simulator.alien.world.world.world.worlds.6.display_name'
+        description: 'i18n.simulator.alien.world.world.world.worlds.6.description'
         previewTexture:
           path: ${simulator.storage}/alien/locations/7.png
         constantTime: 7000
@@ -215,10 +210,8 @@ simulator:
           - ${simulator.world.entityMetadata.npc.tutorial}
       - id: '8'
         teleportY: 60
-        displayName: Супернова
-        description: >-
-          Остатки взорвавшейся звезды, наполненные реликтовым излучением
-          и нестабильной материей
+        displayName: 'i18n.simulator.alien.world.world.world.worlds.7.display_name'
+        description: 'i18n.simulator.alien.world.world.world.worlds.7.description'
         previewTexture:
           path: ${simulator.storage}/alien/locations/8.png
         constantTime: 8000
@@ -243,8 +236,8 @@ simulator:
           - ${simulator.world.entityMetadata.npc.tutorial}
       - id: '9'
         teleportY: 80
-        displayName: Планета улья
-        description: Живая планета, захваченная огромным инопланетным ульем
+        displayName: 'i18n.simulator.alien.world.world.world.worlds.8.display_name'
+        description: 'i18n.simulator.alien.world.world.world.worlds.8.description'
         previewTexture:
           path: ${simulator.storage}/alien/locations/9.png
         constantTime: 9000
@@ -268,5 +261,5 @@ simulator:
           - ${simulator.world.entityMetadata.npc.scanner}
           - ${simulator.world.entityMetadata.npc.tutorial}
     entityGroups:
-      npc: Нпс
-      lootbox: Кейсы
+      npc: 'i18n.simulator.alien.world.world.world.entity_groups.npc'
+      lootbox: 'i18n.simulator.alien.world.world.world.entity_groups.lootbox'

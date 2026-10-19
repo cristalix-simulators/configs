@@ -7,10 +7,7 @@ wada:
         modelResourcePath: bedrock/npc/npc_guide.model
         modelVersion: bedrockModel2
         currentModelAnimationId: animation.orbitalguide.idle
-        customName: >-
-          ¨4ccfb0Вердан
-
-          §9<Гид>
+        customName: 'i18n.simulator.alien.guide.npc.npcs.0.custom_name'
         metadata:
           worldEntity: guide-npc
           guideMenu: true
@@ -64,31 +61,30 @@ simulator:
       - guide-0
     stages:
       - id: introduction
-        displayName: Знакомство
+        displayName: 'i18n.simulator.alien.guide.guide.stages.0.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
               id: talk-introduction
               npcKey: guide-1
               dialog: &guide-dialog
-                title: Вердан
+                title: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.title'
                 dialogLines:
                   - &guide-dialog-line
-                    text: Привет. §fТы на §aстартовой локации§r - отсюда начинается развитие
+                    text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: Здесь ты будешь выращивать §aпришельцев§r, усиливать их и открывать новые §aмиры§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: Иди к §aинкубатору§r. §fТам я расскажу, как получить первого §aпришельца§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: Далее
+                  - text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, с чего начать на стартовой локации. Здесь ты будешь выращивать пришельцев, усиливать их и постепенно открывать новые миры - Вердан объяснит, как устроено развитие и с чего двигаться дальше
+            explanation: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.explanation'
         next:
           - stage: buy-egg
             requirements:
@@ -101,22 +97,21 @@ simulator:
       - id: earn-egg-money
         relativeTutorials:
           - eggs
-        displayName: Монеты на яйцо
+        displayName: 'i18n.simulator.alien.guide.guide.stages.1.display_name'
         requirements:
           - requirement:
               type: resource
               id: earn-egg-money
               resourceName: money
               value: 1000
-            explanation: >-
-              Накопи 1000 монет на первое яйцо и возвращайся к продавцу
+            explanation: 'i18n.simulator.alien.guide.guide.stages.1.requirements.0.explanation'
         next:
           - stage: buy-egg
 
       - id: buy-egg
         relativeTutorials:
           - eggs
-        displayName: Первое яйцо
+        displayName: 'i18n.simulator.alien.guide.guide.stages.2.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -126,29 +121,27 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: Купи у §aКсено§r обычное §aяйцо§r I за §a1000§r §aмонет§r и помести его в свободный слот §aинкубатора§r через ПКМ
+                    text: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: Дождись §aпришельца§r - он появится в §aлаборатории§r и начнёт производить §aэфир§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: Продавай §aэфир§r на плите §a«Продать все»§r, накопи §a1000§r §aмонет§r и купи второе такое же §aяйцо§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                   - <<: *guide-dialog-line
-                    text: Вырасти второго §aпришельца§r, затем нажми ЛКМ по первому и по второму того же вида, редкости и тира - они объединятся
+                    text: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.requirement.dialog.post_click_dialog_lines.2.text'
                 answerOptions:
-                  - text: Далее
+                  - text: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, зачем нужны яйца: именно из них появляются пришельцы, которые приносят доход. Яйца покупаются у продавца за монеты, и от их редкости зависит, какой пришелец вырастет
+            explanation: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.explanation'
           - requirement:
               type: buy-shop-product
               id: buy-egg
               shopName: egg-shop-0
               productId: base-egg-0
               quantity: 1
-            explanation: >-
-              Купи у продавца своё первое яйцо за монеты - из него вырастет пришелец, а чем выше редкость яйца, тем сильнее он будет и тем больше принесёт дохода
+            explanation: 'i18n.simulator.alien.guide.guide.stages.2.requirements.1.explanation'
         next:
           - stage: grow-alien
 
@@ -156,35 +149,32 @@ simulator:
         relativeTutorials:
           - eggs
           - aliens
-        displayName: Выращивание
+        displayName: 'i18n.simulator.alien.guide.guide.stages.3.display_name'
         requirements:
           - requirement:
               type: place-egg
               id: place-egg
               quantity: 1
-            explanation: >-
-              Помести яйцо в свободный слот инкубатора: нажми по нему ПКМ и выбери нужное яйцо, чтобы запустить выращивание пришельца
+            explanation: 'i18n.simulator.alien.guide.guide.stages.3.requirements.0.explanation'
           - requirement:
               type: grow-alien
               id: grow-alien
               quantity: 1
-            explanation: >-
-              Вырасти первого пришельца: дождись, пока он вылупится и встанет в лабораторию - только там он начнёт производить Эфириум, который затем можно продать за монеты
+            explanation: 'i18n.simulator.alien.guide.guide.stages.3.requirements.1.explanation'
         next:
           - stage: sell-ether
 
       - id: sell-ether
         relativeTutorials:
           - aliens
-        displayName: Продажа эфира
+        displayName: 'i18n.simulator.alien.guide.guide.stages.4.display_name'
         requirements:
           - requirement:
               type: resource
               id: sell-ether-money
               resourceName: money
               value: 1000
-            explanation: >-
-              Встань на плиту «Продать все» и накопи 1000 монет на второе яйцо
+            explanation: 'i18n.simulator.alien.guide.guide.stages.4.requirements.0.explanation'
         next:
           - stage: buy-second-egg
             requirements:
@@ -197,22 +187,21 @@ simulator:
       - id: earn-second-egg-money
         relativeTutorials:
           - eggs
-        displayName: Монеты на второе яйцо
+        displayName: 'i18n.simulator.alien.guide.guide.stages.5.display_name'
         requirements:
           - requirement:
               type: resource
               id: earn-second-egg-money
               resourceName: money
               value: 1000
-            explanation: >-
-              Накопи 1000 монет, продавая эфир на плите «Продать все», и возвращайся к Ксено за вторым яйцом
+            explanation: 'i18n.simulator.alien.guide.guide.stages.5.requirements.0.explanation'
         next:
           - stage: buy-second-egg
 
       - id: buy-second-egg
         relativeTutorials:
           - eggs
-        displayName: Второе яйцо
+        displayName: 'i18n.simulator.alien.guide.guide.stages.6.display_name'
         requirements:
           - requirement:
               type: buy-shop-product
@@ -220,8 +209,7 @@ simulator:
               shopName: egg-shop-0
               productId: base-egg-0
               quantity: 1
-            explanation: >-
-              Купи у Ксено второе обычное яйцо I за 1000 монет
+            explanation: 'i18n.simulator.alien.guide.guide.stages.6.requirements.0.explanation'
         next:
           - stage: grow-second-alien
 
@@ -229,56 +217,52 @@ simulator:
         relativeTutorials:
           - eggs
           - aliens
-        displayName: Второй пришелец
+        displayName: 'i18n.simulator.alien.guide.guide.stages.7.display_name'
         requirements:
           - requirement:
               type: place-egg
               id: place-second-egg
               quantity: 1
-            explanation: >-
-              Нажми ПКМ по свободному слоту инкубатора и помести в него второе яйцо
+            explanation: 'i18n.simulator.alien.guide.guide.stages.7.requirements.0.explanation'
           - requirement:
               type: grow-alien
               id: grow-second-alien
               quantity: 1
-            explanation: >-
-              Вырасти второго пришельца из купленного яйца
+            explanation: 'i18n.simulator.alien.guide.guide.stages.7.requirements.1.explanation'
         next:
           - stage: merge-alien
 
       - id: merge-alien
         relativeTutorials:
           - aliens
-        displayName: Объединение
+        displayName: 'i18n.simulator.alien.guide.guide.stages.8.display_name'
         requirements:
           - requirement:
               type: merge-alien
               id: merge-guide-aliens
               quantity: 1
-            explanation: >-
-              Нажми ЛКМ по одному пришельцу, затем по второму того же вида, редкости и тира, чтобы объединить их
+            explanation: 'i18n.simulator.alien.guide.guide.stages.8.requirements.0.explanation'
         next:
           - stage: earn-pickaxe-money
 
       - id: earn-pickaxe-money
         relativeTutorials:
           - mine
-        displayName: Монеты на кирку
+        displayName: 'i18n.simulator.alien.guide.guide.stages.9.display_name'
         requirements:
           - requirement:
               type: resource
               id: earn-pickaxe-money
               resourceName: money
               value: 10000
-            explanation: >-
-              Накопи 10000 монет, продавая эфир, и возвращайся к торговцу возле шахты за первой киркой
+            explanation: 'i18n.simulator.alien.guide.guide.stages.9.requirements.0.explanation'
         next:
           - stage: buy-pickaxe
 
       - id: buy-pickaxe
         relativeTutorials:
           - mine
-        displayName: Кирка
+        displayName: 'i18n.simulator.alien.guide.guide.stages.10.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -288,34 +272,32 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: Для усиления §aпришельцев§r нужен §aэволит§r. §fЕго перерабатывают из §aминералов§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: §aМинералы§r добывают в §aшахте§r, но без §aкирки§r ничего не получится
+                    text: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: Купи первую §aкирку§r у торговца возле §aшахты§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: Купить
+                  - text: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, зачем нужны эволит и руда: чтобы усиливать пришельцев, нужен эволит, который перерабатывают из минералов, а минералы добывают в шахте. Без кирки руду не добыть, поэтому сначала придётся её купить
+            explanation: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.explanation'
           - requirement:
               type: buy-shop-product
               id: buy-pickaxe
               shopName: pickaxe-shop
               productId: default-pickaxe
               quantity: 1
-            explanation: >-
-              Купи первую кирку у торговца возле шахты - без неё нельзя добывать руду, а значит и получать эволит для усиления пришельцев
+            explanation: 'i18n.simulator.alien.guide.guide.stages.10.requirements.1.explanation'
         next:
           - stage: mine-ore
 
       - id: mine-ore
         relativeTutorials:
           - mine
-        displayName: Шахта
+        displayName: 'i18n.simulator.alien.guide.guide.stages.11.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -325,32 +307,30 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: Зайди в §aшахту§r и ломай §aкиркой§r блоки §aминералов§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: Каждый §aминерал§r даёт §aкристаллы§r в инвентарь
+                    text: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: Добудь немного §aминералов§r и вылезай из §aшахты§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: Копать
+                  - text: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, как добывать руду: зайди в шахту и ломай киркой блоки минералов - Астралит, Плазмит, Ураний, Аномалит и Нейтрониум. Каждый минерал попадает в инвентарь, а блок со временем восстанавливается, так что руду можно добывать снова
+            explanation: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.explanation'
           - requirement:
               type: mine-ore
               id: mine-ore
               quantity: 15
-            explanation: >-
-              Добудь 15 минералов в шахте с помощью кирки - из них позже получишь эволит, который нужен для усиления пришельцев
+            explanation: 'i18n.simulator.alien.guide.guide.stages.11.requirements.1.explanation'
         next:
           - stage: recycle-ore
 
       - id: recycle-ore
         relativeTutorials:
           - recycler
-        displayName: Переработка
+        displayName: 'i18n.simulator.alien.guide.guide.stages.12.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -360,34 +340,32 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: Сырые §aкристаллы§r бесполезны, пока не переработаны
+                    text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: Отнеси их на плиту переработчика рядом с §aшахтой§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: Базовый шанс переработки каждого §aкристалла§r в §aэволит§r - §a59%§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                   - <<: *guide-dialog-line
-                    text: Переработай несколько штук и посмотри, что получилось
+                    text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.post_click_dialog_lines.2.text'
                 answerOptions:
-                  - text: Переработать
+                  - text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, как из руды получают эволит: сырые кристаллы бесполезны, пока не переработаны. Отнеси их на плиту «Сдать руду» у Рудного переработчика рядом с шахтой - там кристаллы превратятся в эволит для эволюций
+            explanation: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.explanation'
           - requirement:
               type: recycle-ore
               id: recycle-ore
               quantity: 15
-            explanation: >-
-              Переработай кристаллы в Рудном переработчике через плиту «Сдать руду» - так ты получишь эволит, с помощью которого усиливают пришельцев
+            explanation: 'i18n.simulator.alien.guide.guide.stages.12.requirements.1.explanation'
         next:
           - stage: alien-evolution
 
       - id: alien-evolution
         relativeTutorials:
           - evolite
-        displayName: Эволюция
+        displayName: 'i18n.simulator.alien.guide.guide.stages.13.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -397,30 +375,28 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: §aЭволит§r накладывается на §aпришельца§r и даёт случайную эволюцию
+                    text: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: Каждая эволюция меняет характеристики и доход
+                    text: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: Открой меню §aпришельца§r и примени §aэволит§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: Улучшить
+                  - text: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, как работают эволюции: эволит накладывается на пришельца и даёт случайную эволюцию, которая меняет его характеристики и доход. Чем выше редкость эволита, тем сильнее может быть эволюция
+            explanation: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.explanation'
           - requirement:
               type: apply-evolite
               id: apply-evolite
               quantity: 1
-            explanation: >-
-              Открой меню пришельца и примени эволит, чтобы дать ему случайную эволюцию и усилить его характеристики и доход
+            explanation: 'i18n.simulator.alien.guide.guide.stages.13.requirements.1.explanation'
         next:
           - stage: quests
 
       - id: quests
-        displayName: Задания
+        displayName: 'i18n.simulator.alien.guide.guide.stages.14.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -430,27 +406,25 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: У §aГривуса§r можно брать задания, за их выполнение дают награды
+                    text: 'i18n.simulator.alien.guide.guide.stages.14.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines: []
                 answerOptions:
-                  - text: К заданиям
+                  - text: 'i18n.simulator.alien.guide.guide.stages.14.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, как брать задания: у Гривуса можно взять задания, а за их выполнение дают награды, которые помогут в развитии
+            explanation: 'i18n.simulator.alien.guide.guide.stages.14.requirements.0.explanation'
           - requirement:
               type: complete-quest
               id: complete-quest
               branchId: location-0
               quantity: 1
-            explanation: >-
-              Возьми и выполни одно задание Гривуса - за него ты получишь награду, которая поможет в развитии
+            explanation: 'i18n.simulator.alien.guide.guide.stages.14.requirements.1.explanation'
         next:
           - stage: rebirth
 
       - id: rebirth
-        displayName: Перерождение
+        displayName: 'i18n.simulator.alien.guide.guide.stages.15.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -460,28 +434,26 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: Когда доход перестал расти - пора делать перерождение
+                    text: 'i18n.simulator.alien.guide.guide.stages.15.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: Перерождение сбрасывает §aпришельцев§r и §aмонеты§r, но даёт постоянный бонус к заработку
+                    text: 'i18n.simulator.alien.guide.guide.stages.15.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                 answerOptions:
-                  - text: Далее
+                  - text: 'i18n.simulator.alien.guide.guide.stages.15.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, зачем нужно перерождение: когда доход перестанет расти, перерождение сбросит пришельцев и монеты, но даст постоянный бонус к заработку на будущее
+            explanation: 'i18n.simulator.alien.guide.guide.stages.15.requirements.0.explanation'
           - requirement:
               type: reborn
               id: reborn
               times: 1
-            explanation: >-
-              Сделай одно перерождение - ты потеряешь пришельцев и монеты, но получишь постоянный бонус к доходу, который ускорит дальнейшее развитие
+            explanation: 'i18n.simulator.alien.guide.guide.stages.15.requirements.1.explanation'
         next:
           - stage: world-teleport
 
       - id: world-teleport
-        displayName: Локации
+        displayName: 'i18n.simulator.alien.guide.guide.stages.16.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -491,30 +463,28 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: В игре несколько §aмиров§r. §fКаждый открывается за §aмонеты§r и перерождения
+                    text: 'i18n.simulator.alien.guide.guide.stages.16.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: В новых §aмирах§r другие §aяйца§r, §aпришельцы§r и §aпитомцы§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.16.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                 answerOptions:
-                  - text: Далее
+                  - text: 'i18n.simulator.alien.guide.guide.stages.16.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, как открывать новые миры: каждая локация открывается за монеты и перерождения, а внутри тебя ждут другие яйца, пришельцы и питомцы
+            explanation: 'i18n.simulator.alien.guide.guide.stages.16.requirements.0.explanation'
           - requirement:
               type: teleport-to-world
               id: teleport-to-world
               worldName: '2'
-            explanation: >-
-              Переместись в локацию 2 - новый мир, где тебя ждут другие яйца, пришельцы и питомцы, а значит и новые способы зарабатывать
+            explanation: 'i18n.simulator.alien.guide.guide.stages.16.requirements.1.explanation'
         next:
           - stage: spin-pet
 
       - id: spin-pet
         relativeTutorials:
           - pets
-        displayName: Питомцы
+        displayName: 'i18n.simulator.alien.guide.guide.stages.17.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -524,19 +494,18 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: §aПитомцы§r дают бонусы к доходу, скорости выращивания и удаче
+                    text: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: Они выпадают из §aлутбоксов§r - покрути первый и посмотри, что выпадет
+                    text: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: Редкость §aпитомца§r влияет на силу бонусов
+                    text: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: Покрутить
+                  - text: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, зачем нужны питомцы: пока они находятся в активных слотах, они дают бонусы к доходу, скорости выращивания и удаче. Питомцы выпадают из лутбоксов, а их редкость влияет на силу бонусов
+            explanation: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.explanation'
           - requirement:
               type: open-loot-box
               id: open-pet
@@ -544,8 +513,7 @@ simulator:
                 - pet0
                 - donate-pet0
               count: 1
-            explanation: >-
-              Открой один лутбокс питомцев - из него выпадет питомец, который начнёт давать тебе бонусы к доходу, выращиванию и удаче
+            explanation: 'i18n.simulator.alien.guide.guide.stages.17.requirements.1.explanation'
         rewards:
           - type: game-object
             name: rezonit
@@ -556,7 +524,7 @@ simulator:
       - id: awakening
         relativeTutorials:
           - awakening
-        displayName: Пробуждение
+        displayName: 'i18n.simulator.alien.guide.guide.stages.18.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -566,33 +534,31 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: §aПитомца§r можно усилить пробуждением
+                    text: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: Пробуждение делается у §aСэйрана§r за §aрезонит§r и повышает все бонусы §aпитомца§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: Сходи к нему и попробуй пробудить своего §aпитомца§r
+                    text: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: Пробудить
+                  - text: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, зачем пробуждать питомца: за резонит у Сэйрана можно усилить все его бонусы. При успехе питомец улучшится, но при неудаче он исчезнет - защитить его поможет Катализатор защиты
+            explanation: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.explanation'
           - requirement:
               type: awake-object
               id: awake-pet
               objectType: pet
               count: 1
-            explanation: >-
-              Пробуди питомца у Сэйрана за резонит - при удаче все его бонусы усилятся и он станет заметно полезнее
+            explanation: 'i18n.simulator.alien.guide.guide.stages.18.requirements.1.explanation'
         next:
           - stage: event-trial
 
       - id: event-trial
         relativeTutorials:
           - events
-        displayName: Ивенты
+        displayName: 'i18n.simulator.alien.guide.guide.stages.19.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -602,30 +568,28 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: Глобальные ивенты запускаются каждые §a1,5§r часа и длятся §a15§r минут
+                    text: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: На ивентах набираются очки - чем больше очков, тем выше место в топе
+                    text: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: За участие дают редкую валюту и награды. §fСходи на ближайший ивент
+                    text: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: На ивент
+                  - text: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, зачем участвовать в ивентах: глобальные события запускаются по расписанию, а за участие в них начисляются очки рейтинга и ивентовые монеты. Чем выше твоё место в топе, тем больше наград
+            explanation: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.explanation'
           - requirement:
               type: join-event
               id: join-event
               times: 1
-            explanation: >-
-              Поучаствуй в одном глобальном ивенте и набери очки рейтинга - за место в топе дают ивентовые монеты и награды
+            explanation: 'i18n.simulator.alien.guide.guide.stages.19.requirements.1.explanation'
         next:
           - stage: finale
 
       - id: finale
-        displayName: Конец обучения
+        displayName: 'i18n.simulator.alien.guide.guide.stages.20.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -635,19 +599,18 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: Ты прошёл основы - дальше свободная игра
+                    text: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.requirement.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: Качай §aпришельцев§r, делай перерождения, открывай §aмиры§r и участвуй в ивентах
+                    text: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: Если заблудишься - возвращайся ко мне на старт
+                    text: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: Готово
+                  - text: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.requirement.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: >-
-              Поговорив с Верданом, ты узнаешь, что делать после обучения: дальше - свободная игра. Качай пришельцев, делай перерождения, открывай новые миры и участвуй в ивентах, а если заблудишься - возвращайся к Вердану
+            explanation: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.explanation'
         rewards:
           - type: game-object
             name: money

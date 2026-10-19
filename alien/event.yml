@@ -47,10 +47,8 @@ simulator:
     events:
       - type: meteor-shower
         id: meteor-shower
-        displayName: Метеоритный дождь
-        description: >-
-          Добывайте особые кристаллы на метеоритной локации и набирайте
-          очки, чтобы занять место в общем рейтинге
+        displayName: 'i18n.simulator.alien.event.event.events.0.display_name'
+        description: 'i18n.simulator.alien.event.event.events.0.description'
         duration: PT15M
         minPlayers: 1
         maxPlayers: 16
@@ -74,9 +72,9 @@ simulator:
           nbt:
             aliensimulator: event-meteor-shower
         tags:
-          -  Глобальное
-          -  Добыча
-          -  Соревнование
+          - 'i18n.simulator.alien.event.event.events.0.tags.0'
+          - 'i18n.simulator.alien.event.event.events.0.tags.1'
+          - 'i18n.simulator.alien.event.event.events.0.tags.2'
 #      - type: galactic-boss
 #        id: galactic-boss
 #        displayName: Галактический босс
@@ -111,10 +109,8 @@ simulator:
 #          -  Босс
       - type: egg-rescue
         id: egg-rescue
-        displayName: Спасение яиц
-        description: >-
-          Собирайте яйца пришельцев у разбившихся кораблей и по одному
-          доставляйте их в аварийные инкубаторы
+        displayName: 'i18n.simulator.alien.event.event.events.1.display_name'
+        description: 'i18n.simulator.alien.event.event.events.1.description'
         duration: PT15M
         minPlayers: 1
         maxPlayers: 16
@@ -138,9 +134,9 @@ simulator:
           nbt:
             aliensimulator: event-egg-rescue
         tags:
-          -  Глобальное
-          -  Доставка
-          -  Соревнование
+          - 'i18n.simulator.alien.event.event.events.1.tags.0'
+          - 'i18n.simulator.alien.event.event.events.1.tags.1'
+          - 'i18n.simulator.alien.event.event.events.1.tags.2'
 #      - type: star-expedition
 #        id: star-expedition
 #        displayName: Звёздная экспедиция

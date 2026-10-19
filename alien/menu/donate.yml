@@ -11,9 +11,9 @@ wada:
         currencies:
           - key: donate
             emoji: 
-            tooltip: Донат-валюта
+            tooltip: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.currencies.0.tooltip'
         categories:
-          - name: Шахта
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.name'
             items:
               - price:
                   type: dynamic
@@ -25,21 +25,8 @@ wada:
                   amounts:
                     - 1
                   type: dropDown
-                description: >-
-                  §d• §fСобирает руду в шахте
-
-                  §d• §fВмещает до §56§f единиц руды
-
-                  §d• §fИспользует эффекты купленной кирки, включая добычу в области
-                  §53x3x3§f
-
-                  §d• §fОтвозит её в переработчик
-
-                  §d• §fРаботает автоматически
-
-
-                  §c• Действует только до конца текущего сезона
-                name: НЛО
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.0.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.0.name'
                 key: ufo
                 rarityColor: &donate-rarityColor-3
                   - 255
@@ -53,14 +40,8 @@ wada:
                       '1': ${simulator.donate.prices.donate-pickaxe.1}
                 display: ${simulator.donate.displays.donate-pickaxe}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §d• §fКопает быстрее обычной кирки
-
-                  §d• §fЛомает руду областью §53x3x3§f
-
-
-                  §c• Действует только до конца текущего сезона
-                name: Квантовая кирка
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.1.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.1.name'
                 key: donate-pickaxe
                 rarityColor: &donate-rarityColor
                   - 158
@@ -103,14 +84,8 @@ wada:
                     - 5
                     - 10
                   type: dropDown
-                description: >-
-                  §d• §fМгновенно восстанавливает всю добытую руду в шахте
-
-                  §d• §fРаботает на всех шахтах
-
-
-                  §c• Применяется в инвентаре
-                name: Восстановление шахты
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.4.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.4.name'
                 key: mine-refresher
                 rarityColor:
                   - 120
@@ -126,16 +101,8 @@ wada:
                       '10': ${simulator.donate.prices.mineral-box.10}
                 display: ${simulator.donate.displays.mineral-box}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fСодержит §5100§f единиц необработанной руды
-
-                  §d• §fПо §520§f каждого из пяти видов
-
-                  §d• §fБонусы добычи не увеличивают содержимое ящика
-
-
-                  §c• Применяется в инвентаре
-                name: Ящик минералов
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.5.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.5.name'
                 key: mineral-box
                 rarityColor:
                   - 120
@@ -160,22 +127,11 @@ wada:
                       '1': ${simulator.donate.prices.miner-pack.1}
                 display: ${simulator.donate.displays.miner-pack}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §fВключает в себя:
-
-
-                  §d• §fКвантовая кирка с добычей в области §53x3x3§f §7- §f ${simulator.donate.prices.donate-pickaxe.1}
-
-                  §d• §fНЛО для автоматического сбора руды §7- §f ${simulator.donate.prices.ufo.1}
-
-                  §d• §fЛокальный бустер минералов §7- §f ${simulator.donate.prices.local-mineral-booster.1}
-
-                  §d• §fУдвоитель минералов - §550%§f шанс получить §5х2§f минералов
-                  §7- §f ${simulator.donate.prices.mineral-doubler.1}
-                name: Набор шахтёра
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.7.description|!|${simulator.donate.prices.donate-pickaxe.1}|!|${simulator.donate.prices.ufo.1}|!|${simulator.donate.prices.local-mineral-booster.1}|!|${simulator.donate.prices.mineral-doubler.1}'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.7.name'
                 key: miner-pack
                 rarityColor: *donate-rarityColor-3
-          - name: События
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.1.name'
             items:
               - price:
                   type: dynamic
@@ -184,15 +140,8 @@ wada:
                       '1': ${simulator.donate.prices.meteor-shower.1}
                 display: ${simulator.donate.displays.meteor-shower}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §d• §fЗапускает глобальное событие для всех игроков
-
-                  §d• Задача: §fотправляйтесь на метеоритную локацию, добывайте особые
-                  кристаллы и получайте очки за добычу
-
-                  §d• Цель: §fнаберите как можно больше очков за §515 минут§f и займите
-                  место в общем рейтинге
-                name: Метеоритный дождь
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.1.items.0.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.1.items.0.name'
                 key: meteor-shower
                 rarityColor: &donate-rarityColor-4
                   - 255
@@ -224,15 +173,8 @@ wada:
                       '1': ${simulator.donate.prices.egg-rescue.1}
                 display: ${simulator.donate.displays.egg-rescue}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §d• §fЗапускает глобальное событие для всех игроков
-
-                  §d• Задача: §fразыскивайте яйца пришельцев у разбившихся кораблей
-                  и переносите их по одному
-
-                  §d• Цель: §fдоставьте как можно больше найденных яиц в аварийные
-                  инкубаторы за §515 минут§f
-                name: Спасение яиц
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.1.items.1.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.1.items.1.name'
                 key: egg-rescue
                 rarityColor: *donate-rarityColor-4
 #              - price:
@@ -253,7 +195,7 @@ wada:
 #                name: Звёздная экспедиция
 #                key: star-expedition
 #                rarityColor: *donate-rarityColor-4
-          - name: Подписка
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.2.name'
             items:
               - price:
                   type: dynamic
@@ -263,7 +205,7 @@ wada:
                 display: ${simulator.donate.displays.subscription-1d}
                 amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.vip.description}
-                name: VIP-подписка на 1 день
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.2.items.0.name'
                 key: subscription-1d
                 rarityColor: &donate-rarityColor-2
                   - 76
@@ -278,7 +220,7 @@ wada:
                 display: ${simulator.donate.displays.subscription-7d}
                 amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.vip.description}
-                name: VIP-подписка на 7 дней
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.2.items.1.name'
                 key: subscription-7d
                 rarityColor: *donate-rarityColor
               - price:
@@ -289,14 +231,14 @@ wada:
                 display: ${simulator.donate.displays.subscription-30d}
                 amount: *donate-amount-dropDown-2
                 description: ${simulator.perk.vip.description}
-                name: VIP-подписка на 30 дней
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.2.items.2.name'
                 key: subscription-30d
                 rarityColor:
                   - 190
                   - 86
                   - 170
                   - 255
-          - name: Бустеры
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.name'
             items:
               - price:
                   type: dynamic
@@ -307,18 +249,8 @@ wada:
                       '10': ${simulator.donate.prices.global-profit-booster.10}
                 display: ${simulator.donate.displays.global-profit-booster}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fБонус к новому доходу: §5+25%§f
-
-                  §d• §fДействует на всех игроков сервера
-
-                  §d• §fПродолжительность: §530 минут§f
-
-                  §d• §fПовторное использование продлевает время действия
-
-
-                  §c• Применяется в инвентаре
-                name: Глобальный бустер прибыли
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.0.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.0.name'
                 key: global-profit-booster
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -330,18 +262,8 @@ wada:
                       '10': ${simulator.donate.prices.global-luck-booster.10}
                 display: ${simulator.donate.displays.global-luck-booster}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fБонус к характеристике удачи: §5+15%§f
-
-                  §d• §fДействует на всех игроков сервера
-
-                  §d• §fПродолжительность: §530 минут§f
-
-                  §d• §fПовторное использование продлевает время действия
-
-
-                  §c• Применяется в инвентаре
-                name: Глобальный бустер удачи
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.1.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.1.name'
                 key: global-luck-booster
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -353,18 +275,8 @@ wada:
                       '10': ${simulator.donate.prices.global-mineral-booster.10}
                 display: ${simulator.donate.displays.global-mineral-booster}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fБонус к характеристике добычи: §5+15%§f
-
-                  §d• §fДействует на всех игроков сервера
-
-                  §d• §fПродолжительность: §530 минут§f
-
-                  §d• §fПовторное использование продлевает время действия
-
-
-                  §c• Применяется в инвентаре
-                name: Глобальный бустер минералов
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.2.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.2.name'
                 key: global-mineral-booster
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -376,18 +288,8 @@ wada:
                       '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
                 display: ${simulator.donate.displays.global-ore-respawn-booster}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fБонус к скорости восстановления руды: §5+10%§f
-
-                  §d• §fДействует на всех игроков сервера
-
-                  §d• §fПродолжительность: §530 минут§f
-
-                  §d• §fПовторное использование продлевает время действия
-
-
-                  §c• Применяется в инвентаре
-                name: Глобальный бустер появления минералов
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.3.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.3.name'
                 key: global-ore-respawn-booster
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -399,18 +301,8 @@ wada:
                       '10': ${simulator.donate.prices.local-profit-booster.10}
                 display: ${simulator.donate.displays.local-profit-booster}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fБонус к новому доходу: §5+100%§f
-
-                  §d• §fДействует на вас
-
-                  §d• §fПродолжительность: §530 минут§f
-
-                  §d• §fПовторное использование продлевает время действия
-
-
-                  §c• Применяется в инвентаре
-                name: Локальный бустер прибыли
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.4.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.4.name'
                 key: local-profit-booster
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -422,18 +314,8 @@ wada:
                       '10': ${simulator.donate.prices.local-luck-booster.10}
                 display: ${simulator.donate.displays.local-luck-booster}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fБонус к характеристике удачи: §5+50%§f
-
-                  §d• §fДействует на вас
-
-                  §d• §fПродолжительность: §530 минут§f
-
-                  §d• §fПовторное использование продлевает время действия
-
-
-                  §c• Применяется в инвентаре
-                name: Локальный бустер удачи
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.5.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.5.name'
                 key: local-luck-booster
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -445,18 +327,8 @@ wada:
                       '10': ${simulator.donate.prices.local-mineral-booster.10}
                 display: ${simulator.donate.displays.local-mineral-booster}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fБонус к характеристике добычи: §5+50%§f
-
-                  §d• §fДействует на вас
-
-                  §d• §fПродолжительность: §530 минут§f
-
-                  §d• §fПовторное использование продлевает время действия
-
-
-                  §c• Применяется в инвентаре
-                name: Локальный бустер минералов
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.6.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.6.name'
                 key: local-mineral-booster
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -468,18 +340,8 @@ wada:
                       '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
                 display: ${simulator.donate.displays.local-ore-respawn-booster}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fБонус к скорости восстановления руды: §5+25%§f
-
-                  §d• §fДействует на вас
-
-                  §d• §fПродолжительность: §530 минут§f
-
-                  §d• §fПовторное использование продлевает время действия
-
-
-                  §c• Применяется в инвентаре
-                name: Локальный бустер появления минералов
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.7.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.7.name'
                 key: local-ore-respawn-booster
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -491,25 +353,8 @@ wada:
                       '10': ${simulator.donate.prices.global-booster-pack.10}
                 display: ${simulator.donate.displays.global-booster-pack}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §fВключает в себя:
-
-
-                  §d• §fБустер прибыли §7- §f ${simulator.donate.prices.global-profit-booster.1}
-
-                  §d• §fБустер удачи §7- §f ${simulator.donate.prices.global-luck-booster.1}
-
-                  §d• §fБустер минералов §7- §f ${simulator.donate.prices.global-mineral-booster.1}
-
-                  §d• §fБустер появления минералов §7- §f ${simulator.donate.prices.global-ore-respawn-booster.1}
-
-
-                  §d• §fКаждый бустер даёт множитель §5х1,5§f к своему показателю
-
-                  §d• §fКаждый эффект действует §530 минут§f
-
-                  §d• §fБонусы распространяются на всех игроков сервера
-                name: Набор глобальных бустеров
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.8.description|!|${simulator.donate.prices.global-profit-booster.1}|!|${simulator.donate.prices.global-luck-booster.1}|!|${simulator.donate.prices.global-mineral-booster.1}|!|${simulator.donate.prices.global-ore-respawn-booster.1}'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.8.name'
                 key: global-booster-pack
                 rarityColor: *donate-rarityColor-3
               - price:
@@ -521,28 +366,11 @@ wada:
                       '10': ${simulator.donate.prices.local-booster-pack.10}
                 display: ${simulator.donate.displays.local-booster-pack}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §fВключает в себя:
-
-
-                  §d• §fБустер прибыли §7- §f ${simulator.donate.prices.local-profit-booster.1}
-
-                  §d• §fБустер удачи §7- §f ${simulator.donate.prices.local-luck-booster.1}
-
-                  §d• §fБустер минералов §7- §f ${simulator.donate.prices.local-mineral-booster.1}
-
-                  §d• §fБустер появления минералов §7- §f ${simulator.donate.prices.local-ore-respawn-booster.1}
-
-
-                  §d• §fКаждый бустер даёт множитель §5х1,5§f к своему показателю
-
-                  §d• §fКаждый эффект действует §530 минут§f
-
-                  §d• §fБонусы работают только для применившего игрока
-                name: Набор локальных бустеров
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.9.description|!|${simulator.donate.prices.local-profit-booster.1}|!|${simulator.donate.prices.local-luck-booster.1}|!|${simulator.donate.prices.local-mineral-booster.1}|!|${simulator.donate.prices.local-ore-respawn-booster.1}'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.items.9.name'
                 key: local-booster-pack
                 rarityColor: *donate-rarityColor
-          - name: Питомцы
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.name'
             items:
               - price:
                   type: dynamic
@@ -551,14 +379,8 @@ wada:
                       '1': ${simulator.donate.prices.pet-slot-1.1}
                 display: ${simulator.donate.displays.pet-slot-1}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §d• §fОткрывает первый дополнительный активный слот
-
-                  §d• §fПозволяет одновременно использовать ещё одного питомца
-
-
-                  §c• Действует только до конца текущего сезона
-                name: Слот питомца I
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.0.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.0.name'
                 key: pet-slot-1
                 rarityColor: *donate-rarityColor
               - price:
@@ -568,14 +390,8 @@ wada:
                       '1': ${simulator.donate.prices.pet-slot-2.1}
                 display: ${simulator.donate.displays.pet-slot-2}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §d• §fОткрывает второй дополнительный активный слот
-
-                  §d• §fПозволяет одновременно использовать ещё одного питомца
-
-
-                  §c• Действует только до конца текущего сезона
-                name: Слот питомца II
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.1.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.1.name'
                 key: pet-slot-2
                 rarityColor: *donate-rarityColor-3
               - price:
@@ -587,13 +403,8 @@ wada:
                       '10': ${simulator.donate.prices.awakening-protection-catalyst.10}
                 display: ${simulator.donate.displays.awakening-protection-catalyst}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fЗащищает выбранного питомца при пробуждении
-
-                  §d• §fСохраняет питомца при неудачной попытке пробуждения
-
-                  §d• §fРасходуется после применения
-                name: Катализатор защиты
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.2.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.2.name'
                 key: awakening-protection-catalyst
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -605,9 +416,8 @@ wada:
                       '10': ${simulator.donate.prices.rezonit.10}
                 display: ${simulator.donate.displays.rezonit}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fРезонит используется для пробуждения питомцев
-                name: Резонит
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.3.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.3.name'
                 key: rezonit
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -621,7 +431,7 @@ wada:
                 name: ${simulator.perk.best-pet-sorter.displayName}
                 key: game-object-sorter
                 rarityColor: *donate-rarityColor
-          - name: Кейсы
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.5.name'
             items:
               - price:
                   type: dynamic
@@ -656,7 +466,7 @@ wada:
                 name: ${simulator.perk.loot-box-auto-open.displayName}
                 key: ${simulator.perk.loot-box-auto-open.name}
                 rarityColor: *donate-rarityColor
-          - name: Пришельцы
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.6.name'
             items:
               - price:
                   type: dynamic
@@ -700,17 +510,7 @@ wada:
                       '10': ${simulator.donate.prices.evolution-selector.10}
                 display: ${simulator.donate.displays.evolution-selector}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fПозволяет самостоятельно выбрать эволюцию пришельца
-
-                  §d• §fВыбор применяется вместо случайного определения эволюции
-
-                  §d• §fПри использовании также расходуется эволит
-
-                  §d• §fРасходуется после применения
-
-
-                  §c• Применяется в инвентаре
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.6.items.3.description'
                 name: ${simulator.alien.evolution-selector.displayName}
                 key: ${simulator.alien.evolution-selector.name}
                 rarityColor: *donate-rarityColor-2
@@ -723,15 +523,7 @@ wada:
                       '10': ${simulator.donate.prices.evolution-cleanser.10}
                 display: ${simulator.donate.displays.evolution-cleanser}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fУдаляет выбранную эволюцию пришельца
-
-                  §d• §fПосле очистки пришелец сможет получить новую эволюцию
-
-                  §d• §fРасходуется после применения
-
-
-                  §c• Применяется в инвентаре
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.6.items.4.description'
                 name: ${simulator.alien.evolution-cleanser.displayName}
                 key: ${simulator.alien.evolution-cleanser.name}
                 rarityColor: *donate-rarityColor-2
@@ -764,19 +556,11 @@ wada:
                       '1': ${simulator.donate.prices.additional-slots.1}
                 display: ${simulator.donate.displays.additional-slots}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §d• §fДобавляет слоты инкубатора
-
-                  §d• §fДобавляет слоты лаборатории
-
-                  §d• §fРаботает на всех локациях
-
-
-                  §c• Действует только до конца текущего сезона
-                name: Дополнительные слоты
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.6.items.7.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.6.items.7.name'
                 key: additional-slots
                 rarityColor: *donate-rarityColor-3
-          - name: Перки
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.7.name'
             items:
               - price:
                   type: dynamic
@@ -796,16 +580,8 @@ wada:
                       '1': ${simulator.donate.prices.reset-rebirth-talent-tree.1}
                 display: ${simulator.donate.displays.reset-rebirth-talent-tree}
                 amount: *donate-amount-dropDown-2
-                description: >-
-                  §d• §fВозвращает дерево улучшений в начальное состояние
-
-                  §d• §fУдаляет выбранные в дереве улучшения
-
-                  §d• §fВозвращает потраченные на них очки
-
-
-                  §c• Применяется в инвентаре
-                name: Сброс дерева улучшений
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.7.items.1.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.7.items.1.name'
                 key: reset-rebirth-talent-tree
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -819,7 +595,7 @@ wada:
                 name: ${simulator.perk.jetpack.displayName}
                 key: ${simulator.perk.jetpack.name}
                 rarityColor: *donate-rarityColor
-          - name: Валюта
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.name'
             items:
               - price:
                   type: dynamic
@@ -830,11 +606,8 @@ wada:
                       '10': ${simulator.donate.prices.money-bag-small.10}
                 display: ${simulator.donate.displays.money-bag-small}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fПри покупке вы получите  §d%money%
-
-                  §d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу
-                name: Маленький мешок денег
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.items.0.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.items.0.name'
                 key: money-bag-small
                 rarityColor:
                   - 120
@@ -850,11 +623,8 @@ wada:
                       '10': ${simulator.donate.prices.money-bag-medium.10}
                 display: ${simulator.donate.displays.money-bag-medium}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fПри покупке вы получите  §d%money%
-
-                  §d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу
-                name: Средний мешок денег
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.items.1.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.items.1.name'
                 key: money-bag-medium
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -866,30 +636,27 @@ wada:
                       '10': ${simulator.donate.prices.money-bag-large.10}
                 display: ${simulator.donate.displays.money-bag-large}
                 amount: *donate-amount-dropDown
-                description: >-
-                  §d• §fПри покупке вы получите  §d%money%
-
-                  §d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу
-                name: Большой мешок денег
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.items.2.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.items.2.name'
                 key: money-bag-large
                 rarityColor: *donate-rarityColor
         banners:
           - image: ${simulator.storage}/alien/donate/banners/alien_banner_big.png
-            type: Рекомендуем
-            title: Наборы для быстрого старта
-            description: Стартовый и продвинутый наборы
+            type: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.0.type'
+            title: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.0.title'
+            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.0.description'
             clickAction: OPEN_CATEGORY
             clickValue: 3
           - image: ${simulator.storage}/alien/donate/banners/alien_banner_small_1.png?v=9642fb33ebb8
-            type: Подписка
-            title: VIP-подписка
-            description: Подписка на §51, 7 или 30 дней§f
+            type: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.1.type'
+            title: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.1.title'
+            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.1.description'
             clickAction: OPEN_CATEGORY
             clickValue: 3
           - image: ${simulator.storage}/alien/donate/banners/alien_banner_small_2.png?v=e1f35c967191
-            type: Бустеры
-            title: Бустеры
-            description: Глобальные и локальные усиления
+            type: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.2.type'
+            title: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.2.title'
+            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.2.description'
             clickAction: OPEN_CATEGORY
             clickValue: 4
         palette:
@@ -1165,18 +932,8 @@ wada:
               amounts:
                 - 1
               type: dropDown
-            description: >-
-              §fВключает в себя:
-
-
-              §d• §fАвто-скрещивание §7- §f ${simulator.donate.prices.auto-merge.1}
-
-              §d• §fАвтопродажа ресурсов §7- §f ${simulator.donate.prices.auto-sell.1}
-
-              §d• §fВыборщик эволюции §7- §f ${simulator.donate.prices.evolution-selector.1}
-
-              §d• §fОчиститель эволюции §7- §f ${simulator.donate.prices.evolution-cleanser.1}
-            name: Продвинутый набор
+            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.special.0.description|!|${simulator.donate.prices.auto-merge.1}|!|${simulator.donate.prices.auto-sell.1}|!|${simulator.donate.prices.evolution-selector.1}|!|${simulator.donate.prices.evolution-cleanser.1}'
+            name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.special.0.name'
             key: advanced-pack
             bannerImage: ${simulator.storage}/alien/donate/banners/advanced-pack-banner.png
             rarityColor:
@@ -1195,18 +952,8 @@ wada:
               amounts:
                 - 1
               type: dropDown
-            description: >-
-              §fВключает в себя:
-
-
-              §d• §fДжетпак §7- §f ${simulator.donate.prices.jetpack.1}
-
-              §d• §fВыборщик эволюции §7- §f ${simulator.donate.prices.evolution-selector.1}
-
-              §d• §fОчиститель эволюции §7- §f ${simulator.donate.prices.evolution-cleanser.1}
-
-              §d• §fВосстановление шахты §7- §f ${simulator.donate.prices.mine-refresher.1}
-            name: Стартовый набор
+            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.special.1.description|!|${simulator.donate.prices.jetpack.1}|!|${simulator.donate.prices.evolution-selector.1}|!|${simulator.donate.prices.evolution-cleanser.1}|!|${simulator.donate.prices.mine-refresher.1}'
+            name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.special.1.name'
             key: starter-pack
             rarityColor:
               - 76

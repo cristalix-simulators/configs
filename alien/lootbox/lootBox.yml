@@ -42,8 +42,7 @@ simulator:
         - type: multiple-open
           id: loot-box-x3-open
           modalType: ERROR
-          unavailableText: >-
-            §7Завершите квест §e«Космический спутник II»§7 на локации §b«Планета SCP»§7. Цель: открыть §a6 кейсов с питомцами§7
+          unavailableText: 'i18n.simulator.alien.lootbox.loot_box.loot_box.settings.options.4.unavailable_text'
           count: 3
         - type: multiple-open
           id: loot-box-x5-open
@@ -58,11 +57,8 @@ simulator:
         - 3
         - 5
     pet:
-      text: >-
-        Кейс с питомцами
-
-        %price%
-      title: Питомцы
+      text: 'i18n.simulator.alien.lootbox.loot_box.loot_box.pet.text'
+      title: 'i18n.simulator.alien.lootbox.loot_box.loot_box.pet.title'
       itemDisplay:
         itemStack:
           material: CLAY_BALL
@@ -75,11 +71,8 @@ simulator:
           nbt:
             aliensimulator: chest_dpet
     aura:
-      text: >-
-        Кейс с аурами
-
-        %price%
-      title: Ауры
+      text: 'i18n.simulator.alien.lootbox.loot_box.loot_box.aura.text'
+      title: 'i18n.simulator.alien.lootbox.loot_box.loot_box.aura.title'
       itemDisplay:
         itemStack:
           material: CLAY_BALL
