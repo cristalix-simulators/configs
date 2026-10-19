@@ -57,21 +57,21 @@ wada:
       - location: r-afk-text-0
         text: 'i18n.simulator.alien.ore.world_text.world_texts.0.text'
       - location: r-afk-text-1
-        text: 'i18n.simulator.alien.ore.world_text.world_texts.1.text'
+        text: 'i18n.simulator.alien.ore.world_text.world_texts.0.text'
       - location: r-afk-text-2
-        text: 'i18n.simulator.alien.ore.world_text.world_texts.2.text'
+        text: 'i18n.simulator.alien.ore.world_text.world_texts.0.text'
       - location: r-afk-text-3
-        text: 'i18n.simulator.alien.ore.world_text.world_texts.3.text'
+        text: 'i18n.simulator.alien.ore.world_text.world_texts.0.text'
       - location: r-afk-text-4
-        text: 'i18n.simulator.alien.ore.world_text.world_texts.4.text'
+        text: 'i18n.simulator.alien.ore.world_text.world_texts.0.text'
       - location: r-afk-text-5
-        text: 'i18n.simulator.alien.ore.world_text.world_texts.5.text'
+        text: 'i18n.simulator.alien.ore.world_text.world_texts.0.text'
       - location: r-afk-text-6
-        text: 'i18n.simulator.alien.ore.world_text.world_texts.6.text'
+        text: 'i18n.simulator.alien.ore.world_text.world_texts.0.text'
       - location: r-afk-text-7
-        text: 'i18n.simulator.alien.ore.world_text.world_texts.7.text'
+        text: 'i18n.simulator.alien.ore.world_text.world_texts.0.text'
       - location: r-afk-text-8
-        text: 'i18n.simulator.alien.ore.world_text.world_texts.8.text'
+        text: 'i18n.simulator.alien.ore.world_text.world_texts.0.text'
 simulator:
   ore:
     offlineRecyclingPercent: 0.6
@@ -119,7 +119,7 @@ simulator:
           mysterious-yellow-crystal: 1
     rawOres:
       - name: mysterious-green-crystal
-        displayName: 'i18n.simulator.alien.ore.ore.raw_ores.0.display_name'
+        displayName: 'i18n.simulator.alien.ore.ore.ores.0.display_name'
         description: 'i18n.simulator.alien.ore.ore.raw_ores.0.description'
         recycleProbability: 0.59
         modelDisplay:
@@ -135,8 +135,8 @@ simulator:
             - 0
           texturePath: texture
       - name: mysterious-purple-crystal
-        displayName: 'i18n.simulator.alien.ore.ore.raw_ores.1.display_name'
-        description: 'i18n.simulator.alien.ore.ore.raw_ores.1.description'
+        displayName: 'i18n.simulator.alien.ore.ore.ores.1.display_name'
+        description: 'i18n.simulator.alien.ore.ore.raw_ores.0.description'
         recycleProbability: 0.59
         modelDisplay:
           path: bedrock/crystals/mysterious_crystal.model
@@ -151,8 +151,8 @@ simulator:
             - 0
           texturePath: texture_2
       - name: mysterious-red-crystal
-        displayName: 'i18n.simulator.alien.ore.ore.raw_ores.2.display_name'
-        description: 'i18n.simulator.alien.ore.ore.raw_ores.2.description'
+        displayName: 'i18n.simulator.alien.ore.ore.ores.2.display_name'
+        description: 'i18n.simulator.alien.ore.ore.raw_ores.0.description'
         recycleProbability: 0.59
         modelDisplay:
           path: bedrock/crystals/mysterious_crystal.model
@@ -167,8 +167,8 @@ simulator:
             - 0
           texturePath: texture_3
       - name: mysterious-white-crystal
-        displayName: 'i18n.simulator.alien.ore.ore.raw_ores.3.display_name'
-        description: 'i18n.simulator.alien.ore.ore.raw_ores.3.description'
+        displayName: 'i18n.simulator.alien.ore.ore.ores.3.display_name'
+        description: 'i18n.simulator.alien.ore.ore.raw_ores.0.description'
         recycleProbability: 0.59
         modelDisplay:
           path: bedrock/crystals/mysterious_crystal.model
@@ -183,8 +183,8 @@ simulator:
             - 0
           texturePath: texture_4
       - name: mysterious-yellow-crystal
-        displayName: 'i18n.simulator.alien.ore.ore.raw_ores.4.display_name'
-        description: 'i18n.simulator.alien.ore.ore.raw_ores.4.description'
+        displayName: 'i18n.simulator.alien.ore.ore.ores.4.display_name'
+        description: 'i18n.simulator.alien.ore.ore.raw_ores.0.description'
         recycleProbability: 0.59
         modelDisplay:
           path: bedrock/crystals/mysterious_crystal.model
@@ -220,7 +220,7 @@ simulator:
         radius: 0
       - name: default-pickaxe
         displayName: 'i18n.simulator.alien.ore.ore.pickaxes.1.display_name'
-        description: 'i18n.simulator.alien.ore.ore.pickaxes.1.description'
+        description: 'i18n.simulator.alien.ore.ore.pickaxes.0.description'
         itemDisplay:
           type: bukkit-item
           itemStack:
@@ -267,7 +267,7 @@ simulator:
         height: 1.5
     evolites:
       - name: common-evolite
-        displayName: 'i18n.simulator.alien.ore.ore.evolites.0.display_name'
+        displayName: 'i18n.simulator.alien.evolite.block'
         description: 'i18n.simulator.alien.ore.ore.evolites.0.description'
         rarity: COMMON
         evolutions:
@@ -280,7 +280,7 @@ simulator:
         textureDisplay:
           path: simulator:textures/menu/evolite.png
       - name: rare-evolite
-        displayName: 'i18n.simulator.alien.ore.ore.evolites.1.display_name'
+        displayName: 'i18n.simulator.alien.evolite.block'
         description: 'i18n.simulator.alien.ore.ore.evolites.1.description'
         rarity: RARE
         evolutions:
@@ -293,7 +293,7 @@ simulator:
         textureDisplay:
           path: simulator:textures/menu/evolite_rare.png
       - name: epic-evolite
-        displayName: 'i18n.simulator.alien.ore.ore.evolites.2.display_name'
+        displayName: 'i18n.simulator.alien.evolite.block'
         description: 'i18n.simulator.alien.ore.ore.evolites.2.description'
         rarity: EPIC
         evolutions:
@@ -306,7 +306,7 @@ simulator:
         textureDisplay:
           path: simulator:textures/menu/evolite_epic.png
       - name: legendary-evolite
-        displayName: 'i18n.simulator.alien.ore.ore.evolites.3.display_name'
+        displayName: 'i18n.simulator.alien.evolite.block'
         description: 'i18n.simulator.alien.ore.ore.evolites.3.description'
         rarity: LEGENDARY
         evolutions:
@@ -319,7 +319,7 @@ simulator:
         textureDisplay:
           path: simulator:textures/menu/evolite_legendary.png
       - name: mythic-evolite
-        displayName: 'i18n.simulator.alien.ore.ore.evolites.4.display_name'
+        displayName: 'i18n.simulator.alien.evolite.block'
         description: 'i18n.simulator.alien.ore.ore.evolites.4.description'
         rarity: MYTHIC
         evolutions:

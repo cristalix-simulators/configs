@@ -12,13 +12,13 @@ simulator:
         price:
           '1': ${simulator.donate.prices.auto-grower.1}
         category: OTHER
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.1.human_description'
+        humanDescription: 'i18n.simulator.alien.auto_grower.header'
       - id: auto-merge
         display: ${simulator.donate.displays.auto-merge}
         price:
           '1': ${simulator.donate.prices.auto-merge.1}
         category: OTHER
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.2.human_description'
+        humanDescription: 'i18n.simulator.alien.settings.auto_merge'
       - id: cargo-module
         display: ${simulator.donate.displays.cargo-module}
         price:
@@ -36,19 +36,19 @@ simulator:
         price:
           '1': ${simulator.donate.prices.offline-egg-grow.1}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.5.human_description'
+        humanDescription: 'i18n.simulator.alien.perk.perk.offline_egg_grow.display_name'
       - id: pet-slot-1
         display: ${simulator.donate.displays.pet-slot-1}
         price:
           '1': ${simulator.donate.prices.pet-slot-1.1}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.6.human_description'
+        humanDescription: 'i18n.simulator.alien.perk.perk.pet_slot_1.display_name'
       - id: pet-slot-2
         display: ${simulator.donate.displays.pet-slot-2}
         price:
           '1': ${simulator.donate.prices.pet-slot-2.1}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.7.human_description'
+        humanDescription: 'i18n.simulator.alien.perk.perk.pet_slot_2.display_name'
       - id: evolution-cleanser
         display: ${simulator.donate.displays.evolution-cleanser}
         price:
@@ -56,7 +56,7 @@ simulator:
           '5': ${simulator.donate.prices.evolution-cleanser.5}
           '10': ${simulator.donate.prices.evolution-cleanser.10}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.8.human_description'
+        humanDescription: 'i18n.simulator.alien.alien.alien.evolution_cleanser.display_name'
         limit: -1
       - id: awakening-protection-catalyst
         display: ${simulator.donate.displays.awakening-protection-catalyst}
@@ -65,7 +65,7 @@ simulator:
           '5': ${simulator.donate.prices.awakening-protection-catalyst.5}
           '10': ${simulator.donate.prices.awakening-protection-catalyst.10}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.9.human_description'
+        humanDescription: 'i18n.simulator.alien.perk.perk.awakening_protection_catalyst.display_name'
         limit: -1
       - id: evolution-selector
         display: ${simulator.donate.displays.evolution-selector}
@@ -74,14 +74,14 @@ simulator:
           '5': ${simulator.donate.prices.evolution-selector.5}
           '10': ${simulator.donate.prices.evolution-selector.10}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.10.human_description'
+        humanDescription: 'i18n.simulator.alien.alien.alien.evolution_selector.display_name'
         limit: -1
       - id: game-object-sorter
         display: ${simulator.donate.displays.best-pet-sorter}
         price:
           '1': ${simulator.donate.prices.best-pet-sorter.1}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.11.human_description'
+        humanDescription: 'i18n.simulator.alien.perk.perk.best_pet_sorter.display_name'
       - id: reset-rebirth-talent-tree
         display: ${simulator.donate.displays.reset-rebirth-talent-tree}
         price:
@@ -153,7 +153,7 @@ simulator:
           '5': ${simulator.donate.prices.global-luck-booster.5}
           '10': ${simulator.donate.prices.global-luck-booster.10}
         category: BOOSTER
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.20.human_description'
+        humanDescription: 'i18n.simulator.alien.booster.booster.boosters.1.display_name'
         limit: -1
       - id: local-luck-booster
         display: ${simulator.donate.displays.local-luck-booster}
@@ -162,7 +162,7 @@ simulator:
           '5': ${simulator.donate.prices.local-luck-booster.5}
           '10': ${simulator.donate.prices.local-luck-booster.10}
         category: BOOSTER
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.21.human_description'
+        humanDescription: 'i18n.simulator.alien.booster.booster.boosters.5.display_name'
         limit: -1
       - id: global-mineral-booster
         display: ${simulator.donate.displays.global-mineral-booster}
@@ -171,7 +171,7 @@ simulator:
           '5': ${simulator.donate.prices.global-mineral-booster.5}
           '10': ${simulator.donate.prices.global-mineral-booster.10}
         category: BOOSTER
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.22.human_description'
+        humanDescription: 'i18n.simulator.alien.booster.booster.boosters.2.display_name'
         limit: -1
       - id: local-mineral-booster
         display: ${simulator.donate.displays.local-mineral-booster}
@@ -180,7 +180,7 @@ simulator:
           '5': ${simulator.donate.prices.local-mineral-booster.5}
           '10': ${simulator.donate.prices.local-mineral-booster.10}
         category: BOOSTER
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.23.human_description'
+        humanDescription: 'i18n.simulator.alien.booster.booster.boosters.6.display_name'
         limit: -1
       - id: global-ore-respawn-booster
         display: ${simulator.donate.displays.global-ore-respawn-booster}
@@ -189,7 +189,7 @@ simulator:
           '5': ${simulator.donate.prices.global-ore-respawn-booster.5}
           '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
         category: BOOSTER
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.24.human_description'
+        humanDescription: 'i18n.simulator.alien.booster.booster.boosters.3.display_name'
         limit: -1
       - id: local-ore-respawn-booster
         display: ${simulator.donate.displays.local-ore-respawn-booster}
@@ -198,7 +198,7 @@ simulator:
           '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
           '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
         category: BOOSTER
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.25.human_description'
+        humanDescription: 'i18n.simulator.alien.booster.booster.boosters.7.display_name'
         limit: -1
       - id: ufo
         display: ${simulator.donate.displays.ufo}
@@ -211,7 +211,7 @@ simulator:
         price:
           '1': ${simulator.donate.prices.donate-pickaxe.1}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.27.human_description'
+        humanDescription: 'i18n.simulator.alien.ore.ore.pickaxes.2.display_name'
       - id: offline-recycler
         display: ${simulator.donate.displays.offline-recycler}
         price:
@@ -223,7 +223,7 @@ simulator:
         price:
           '1': ${simulator.donate.prices.mineral-doubler.1}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.29.human_description'
+        humanDescription: 'i18n.simulator.alien.perk.perk.mineral_doubler.display_name'
       - id: mine-refresher
         display: ${simulator.donate.displays.mine-refresher}
         price:
@@ -344,19 +344,19 @@ simulator:
         price:
           '1': ${simulator.donate.prices.jetpack.1}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.36.human_description'
+        humanDescription: 'i18n.simulator.alien.perk.perk.jetpack.display_name'
       - id: auto-sell
         display: ${simulator.donate.displays.auto-sell}
         price:
           '1': ${simulator.donate.prices.auto-sell.1}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.37.human_description'
+        humanDescription: 'i18n.simulator.alien.perk.perk.auto_sell.display_name'
       - id: loot-box-fast-open
         display: ${simulator.donate.displays.loot-box-fast-open}
         price:
           '1': ${simulator.donate.prices.loot-box-fast-open.1}
         category: GAME_ITEM
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.38.human_description'
+        humanDescription: 'i18n.simulator.alien.perk.perk.loot_box_fast_open.display_name'
       - id: loot-box-auto-open
         price:
           '1': ${simulator.donate.prices.loot-box-auto-open.1}
@@ -430,7 +430,7 @@ simulator:
           '5': ${simulator.donate.prices.rezonit.5}
           '10': ${simulator.donate.prices.rezonit.10}
         category: GAME_CURRENCY
-        humanDescription: 'i18n.simulator.alien.donate.products.donate.products.49.human_description'
+        humanDescription: 'i18n.simulator.alien.resource.resource.resources.3.display_name'
         limit: -1
       - id: money-bag-small
         display: ${simulator.donate.displays.money-bag-small}
