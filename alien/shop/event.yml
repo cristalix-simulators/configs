@@ -6,10 +6,7 @@ wada:
         modelResourcePath: bedrock/npc/npc_event.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
-        customName: >-
-          ¨4ccfb0R2D2
-
-          §9<Магазин событий>
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.shop_event|!|i18n.simulator.alien.shop.event.shop.shops.0.display_name'
         metadata:
           shop: event-shop
           worldEntity: event-shop-npc
@@ -33,11 +30,11 @@ simulator:
   shop:
     shops:
       - id: event-shop
-        displayName: Магазин событий
+        displayName: 'i18n.simulator.alien.shop.event.shop.shops.0.display_name'
         paymentResources:
           - event-points
         categories:
-          - displayName: Предметы
+          - displayName: 'i18n.simulator.alien.shop.event.shop.shops.0.categories.0.display_name'
             products:
               - name: rezonit
                 price:

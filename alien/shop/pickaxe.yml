@@ -5,10 +5,7 @@ wada:
         location: pickaxe-shop0
         modelResourcePath: bedrock/npc/npc_pickaxe.model
         modelVersion: bedrockModel2
-        customName: >-
-          ¨4ccfb0Крэг
-
-          §9<Магазин кирок>
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.shop_pickaxe|!|i18n.simulator.alien.shop.pickaxe.shop.shops.0.display_name'
         metadata:
           shop: pickaxe-shop
           worldEntity: pickaxe-shop
@@ -32,11 +29,11 @@ simulator:
   shop:
     shops:
       - id: pickaxe-shop
-        displayName: Магазин кирок
+        displayName: 'i18n.simulator.alien.shop.pickaxe.shop.shops.0.display_name'
         paymentResources:
           - money
         categories:
-          - displayName: Кирки
+          - displayName: 'i18n.simulator.alien.shop.pickaxe.shop.shops.0.categories.0.display_name'
             products:
               - name: default-pickaxe
                 price:

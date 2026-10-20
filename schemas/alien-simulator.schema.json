@@ -545,6 +545,9 @@
                   "usePlayerPersonalization": {
                     "type": "boolean"
                   },
+                  "viewProvider": {
+                    "type": "object"
+                  },
                   "visibilityDistance": {
                     "type": "number"
                   },
@@ -1395,6 +1398,15 @@
                     "allItemsCategory": {
                       "type": "boolean"
                     },
+                    "backgroundAlpha": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "backgroundBlur": {
+                      "type": "number",
+                      "minimum": 0
+                    },
                     "backgroundImage": {
                       "type": "object",
                       "properties": {
@@ -1414,6 +1426,9 @@
                           "type": "string"
                         }
                       }
+                    },
+                    "backgroundImageEnabled": {
+                      "type": "boolean"
                     },
                     "bannerChangePeriod": {
                       "type": "string",
@@ -1697,6 +1712,18 @@
                         "modalScrollHandleColor": {
                           "$ref": "#/$defs/Color"
                         },
+                        "purchasedButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "purchasedButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "purchasedButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "purchasedButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
                         "tagBackgroundColor": {
                           "$ref": "#/$defs/Color"
                         },
@@ -1815,6 +1842,53 @@
                 "settings": {
                   "type": "object",
                   "properties": {
+                    "palette": {
+                      "type": "object",
+                      "properties": {
+                        "backgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "imageOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageIndicatorColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageIndicatorSelectedColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicButtonBackgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicButtonHoverOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicButtonOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicsScrollBarColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicsScrollHandleColor": {
+                          "$ref": "#/$defs/Color"
+                        }
+                      }
+                    },
                     "searchMode": {
                       "type": "string",
                       "enum": [
@@ -2040,6 +2114,13 @@
             },
             "inventoryBaseLimits": {
               "$ref": "#/$defs/Map(String,Integer)"
+            },
+            "unlimitedItems": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
             }
           }
         },
@@ -2147,9 +2228,13 @@
               "items": {
                 "type": "object",
                 "properties": {
-                  "boardKey": {
-                    "type": "string",
-                    "minLength": 1
+                  "boardKeys": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
                   },
                   "columns": {
                     "minItems": 1,
@@ -2168,7 +2253,8 @@
                           "enum": [
                             "RAW_NUMBER",
                             "SHORT_NUMBER",
-                            "NUMBER_WITH_DOT"
+                            "NUMBER_WITH_DOT",
+                            "TIME"
                           ]
                         },
                         "path": {
@@ -2336,9 +2422,27 @@
                         }
                       ]
                     }
+                  },
+                  "teleportY": {
+                    "type": "integer"
                   }
                 }
               }
+            }
+          }
+        },
+        "decorativeBlocks": {
+          "type": "object",
+          "properties": {
+            "blockIds": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "refreshRadiusChunks": {
+              "type": "integer",
+              "minimum": 1
             }
           }
         },
@@ -2924,48 +3028,119 @@
                     "type": "string",
                     "minLength": 1
                   },
+                  "next": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "requirements": {
+                          "type": "array",
+                          "items": {
+                            "anyOf": [
+                              {
+                                "$ref": "#/$defs/ResourceRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/RebirthRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/RebornRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/TeleportToWorldRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/CompleteQuestRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/JoinEventRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/GoToPointRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/BuyShopProductRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/TalkWithNpcRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/OpenLootBoxRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/AwakeObjectRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/WorldRequirement"
+                              }
+                            ]
+                          }
+                        },
+                        "stage": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  },
+                  "relativeTutorials": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
                   "requirements": {
                     "minItems": 1,
                     "type": "array",
                     "items": {
-                      "anyOf": [
-                        {
-                          "$ref": "#/$defs/ResourceRequirement"
+                      "type": "object",
+                      "properties": {
+                        "explanation": {
+                          "type": "string",
+                          "minLength": 1
                         },
-                        {
-                          "$ref": "#/$defs/RebirthRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/RebornRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/TeleportToWorldRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/CompleteQuestRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/JoinEventRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/GoToPointRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/BuyShopProductRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/TalkWithNpcRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/OpenLootBoxRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/AwakeObjectRequirement"
-                        },
-                        {
-                          "$ref": "#/$defs/WorldRequirement"
+                        "requirement": {
+                          "anyOf": [
+                            {
+                              "$ref": "#/$defs/ResourceRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/RebirthRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/RebornRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/TeleportToWorldRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/CompleteQuestRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/JoinEventRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/GoToPointRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/BuyShopProductRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/TalkWithNpcRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/OpenLootBoxRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/AwakeObjectRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/WorldRequirement"
+                            }
+                          ]
                         }
-                      ]
+                      }
                     }
                   },
                   "rewards": {
@@ -2976,6 +3151,10 @@
                   }
                 }
               }
+            },
+            "startStage": {
+              "type": "string",
+              "minLength": 1
             }
           }
         },
@@ -4072,10 +4251,6 @@
                     "type": "string",
                     "minLength": 1
                   },
-                  "increaseProbability": {
-                    "type": "number",
-                    "minimum": 0
-                  },
                   "name": {
                     "type": "string",
                     "minLength": 1
@@ -4205,6 +4380,11 @@
                   "name": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "recycleProbability": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 9223372036854775807
                   }
                 }
               }

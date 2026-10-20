@@ -1,0 +1,112 @@
+stages:
+  - format
+  - translate-i18n
+  - publish-i18n
+
+format-configs:
+  stage: format
+  image: python:3.12
+  resource_group: format-configs
+  rules:
+    # Never re-run on the formatter's own commit (GitLab also skips "[skip ci]").
+    - if: '$CI_COMMIT_MESSAGE =~ /\[skip ci\]/'
+      when: never
+    # Run on every branch pipeline.
+    - if: $CI_COMMIT_BRANCH
+      when: always
+    - when: never
+  script:
+    - git config user.name "configs formatter"
+    - git config user.email "configs-formatter@${CI_SERVER_HOST}"
+    - python format.py
+    - git add -A
+    - |
+      if git diff --cached --quiet; then
+        echo "No formatting changes."
+        exit 0
+      fi
+      git commit -m "chore: auto-format yml configs [skip ci]"
+      git push "https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git" "HEAD:${CI_COMMIT_BRANCH}"
+
+translate-i18n:
+  stage: translate-i18n
+  image: python:3.12
+  resource_group: translate-i18n
+  rules:
+    # Only translate on test and prod branches.
+    - if: '$CI_COMMIT_BRANCH == "test" || $CI_COMMIT_BRANCH == "prod"'
+      when: on_success
+    - when: never
+  script:
+    - |
+      set -eu
+      AUTH_URL="https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+      git fetch "$AUTH_URL" "$CI_COMMIT_BRANCH"
+      git reset --hard FETCH_HEAD
+    - python i18n/translator.py
+    - |
+      set -eu
+      git config user.name "configs i18n translator"
+      git config user.email "configs-i18n@${CI_SERVER_HOST}"
+      git add i18n
+      if git diff --cached --quiet; then
+        echo "No i18n translation changes."
+        exit 0
+      fi
+      git commit -m "chore: auto-translate i18n [skip ci]"
+      AUTH_URL="https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+      git push "$AUTH_URL" "HEAD:${CI_COMMIT_BRANCH}"
+  artifacts:
+    paths:
+      - i18n/
+    expire_in: 1 week
+
+publish-i18n:
+  stage: publish-i18n
+  image: python:3.12
+  resource_group: publish-i18n
+  rules:
+    # Never publish from the prod branch.
+    - if: '$CI_COMMIT_BRANCH == "prod"'
+      when: never
+    # Run on every other branch pipeline.
+    - if: $CI_COMMIT_BRANCH
+      when: on_success
+    - when: never
+  script:
+    - |
+      set -eu
+      : "${I18N_REPO_URL:?I18N_REPO_URL is not set}"
+      : "${I18N_REPO_TOKEN:?I18N_REPO_TOKEN is not set}"
+      : "${I18N_DEST_DIR:?I18N_DEST_DIR is not set}"
+
+      DEST_BRANCH="${I18N_DEST_BRANCH:-main}"
+      DEST_DIR="${I18N_DEST_DIR#/}"
+
+      case "$DEST_DIR" in
+        ""|"."|".."|*".."*)
+          echo "Invalid I18N_DEST_DIR: '$I18N_DEST_DIR'" >&2
+          exit 1
+          ;;
+      esac
+
+      AUTH_URL=$(printf '%s' "$I18N_REPO_URL" | sed -E "s#^https://#https://oauth2:${I18N_REPO_TOKEN}@#")
+
+      git clone --depth 1 --branch "$DEST_BRANCH" "$AUTH_URL" dest-repo
+
+      mkdir -p "dest-repo/$DEST_DIR"
+      find "dest-repo/$DEST_DIR" -mindepth 1 -delete
+      cp -a i18n/. "dest-repo/$DEST_DIR/"
+
+      cd dest-repo
+      git config user.name "configs i18n publisher"
+      git config user.email "configs-i18n@${CI_SERVER_HOST}"
+      git add -A
+
+      if git diff --cached --quiet; then
+        echo "No i18n changes."
+        exit 0
+      fi
+
+      git commit -m "${GITLAB_USER_NAME:-unknown} sync i18n (${CI_COMMIT_SHORT_SHA})"
+      git push origin "HEAD:${DEST_BRANCH}"

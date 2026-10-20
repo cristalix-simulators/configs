@@ -10,15 +10,15 @@ simulator:
 
     branches:
       - id: location-4
-        displayName: Заброшенный корабль
+        displayName: 'i18n.simulator.alien.quest.5.quest.branches.0.display_name'
         requirements:
           - id: quest-location-4-branch-requirement-1
             type: world
             worldId: '5'
         quests:
           - id: location-4-egg-supply
-            displayName: Поставка яиц I
-            description: Купить яйца — 60
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_0|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_1|!|60'
             requirements:
               - id: quest-location-4-egg-supply-requirement-1
                 type: buy-shop-product
@@ -38,8 +38,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/egg-price.png
 
           - id: location-4-egg-supply-stage-2
-            displayName: Поставка яиц II
-            description: Купить яйца — 240
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_0|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_1|!|240'
             requirements:
               - id: quest-location-4-egg-supply-stage-2-requirement-1
                 type: buy-shop-product
@@ -61,8 +61,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/egg-price.png
 
           - id: location-4-incubation
-            displayName: Работа инкубатора I
-            description: Вырастить пришельцев — 60
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_1|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.grow_aliens|!|60'
             requirements:
               - id: quest-location-4-incubation-requirement-1
                 type: grow-alien
@@ -82,8 +82,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/alien-base-stats.png
 
           - id: location-4-incubation-stage-2
-            displayName: Работа инкубатора II
-            description: Вырастить пришельцев — 240
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_1|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.grow_aliens|!|240'
             requirements:
               - id: quest-location-4-incubation-stage-2-requirement-1
                 type: grow-alien
@@ -103,8 +103,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/alien-base-stats.png
 
           - id: location-4-alien-merge
-            displayName: Сильнее вместе I
-            description: Объединить пришельцев — 20
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_2|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.merge_aliens|!|20'
             requirements:
               - id: quest-location-4-alien-merge-requirement-1
                 type: merge-alien
@@ -124,8 +124,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/merge-bonus.png
 
           - id: location-4-alien-merge-stage-2
-            displayName: Сильнее вместе II
-            description: Объединить пришельцев — 80
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_2|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.merge_aliens|!|80'
             requirements:
               - id: quest-location-4-alien-merge-stage-2-requirement-1
                 type: merge-alien
@@ -145,8 +145,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/merge-bonus.png
 
           - id: location-4-ore-stock
-            displayName: Запасы кристаллов I
-            description: Добыть блоки руды — 180
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_3|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.mine_ore|!|180'
             requirements:
               - id: quest-location-4-ore-stock-requirement-1
                 type: mine-ore
@@ -166,8 +166,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/mineral-amount.png
 
           - id: location-4-ore-stock-stage-2
-            displayName: Запасы кристаллов II
-            description: Добыть блоки руды — 720
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_3|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.mine_ore|!|720'
             requirements:
               - id: quest-location-4-ore-stock-stage-2-requirement-1
                 type: mine-ore
@@ -187,8 +187,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/mineral-amount.png
 
           - id: location-4-recycling
-            displayName: Работа переработчика I
-            description: Переработать руду — 135
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_4|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.recycle_ore|!|135'
             requirements:
               - id: quest-location-4-recycling-requirement-1
                 type: recycle-ore
@@ -208,8 +208,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/recycler-speed.png
 
           - id: location-4-recycling-stage-2
-            displayName: Работа переработчика II
-            description: Переработать руду — 540
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_4|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.recycle_ore|!|540'
             requirements:
               - id: quest-location-4-recycling-stage-2-requirement-1
                 type: recycle-ore
@@ -233,8 +233,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/recycler-speed.png
 
           - id: location-4-evolution
-            displayName: Новая особенность I
-            description: Применить эволиты — 5
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_5|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.apply_evolites|!|5'
             requirements:
               - id: quest-location-4-evolution-requirement-1
                 type: apply-evolite
@@ -255,8 +255,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/evolution-chance.png
 
           - id: location-4-evolution-stage-2
-            displayName: Новая особенность II
-            description: Применить эволиты — 15
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_5|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.apply_evolites|!|15'
             requirements:
               - id: quest-location-4-evolution-stage-2-requirement-1
                 type: apply-evolite
@@ -280,8 +280,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/evolution-chance.png
 
           - id: location-4-pet-case
-            displayName: Космический спутник I
-            description: Открыть кейсы с питомцами этой локации — 2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_6|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_0|!|2'
             requirements:
               - id: quest-location-4-pet-case-requirement-1
                 type: open-loot-box
@@ -303,8 +303,8 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-4-pet-case-stage-2
-            displayName: Космический спутник II
-            description: Открыть кейсы с питомцами этой локации — 6
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_6|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_0|!|6'
             requirements:
               - id: quest-location-4-pet-case-stage-2-requirement-1
                 type: open-loot-box
@@ -328,8 +328,8 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-4-ship-restoration
-            displayName: Восстановление корабля I
-            description: "Купить яйца — 60\nОткрыть кейсы с питомцами этой локации — 2"
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_19|!|I'
+            description: 'i18n.simulator.alien.quest.objectives_2|!|i18n.simulator.alien.quest.actions.action_1|!|60|!|i18n.simulator.alien.quest.actions.action_0|!|2'
             requirements:
               - id: quest-location-4-ship-restoration-requirement-1
                 type: buy-shop-product
@@ -359,8 +359,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/egg-price.png
 
           - id: location-4-ship-restoration-stage-2
-            displayName: Восстановление корабля II
-            description: "Купить яйца — 240\nОткрыть кейсы с питомцами этой локации — 6"
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_19|!|II'
+            description: 'i18n.simulator.alien.quest.objectives_2|!|i18n.simulator.alien.quest.actions.action_1|!|240|!|i18n.simulator.alien.quest.actions.action_0|!|6'
             requirements:
               - id: quest-location-4-ship-restoration-stage-2-requirement-1
                 type: buy-shop-product
@@ -389,8 +389,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/egg-price.png
 
           - id: location-4-pet-awakening
-            displayName: Пробуждение экипажа I
-            description: Успешно пробудить питомцев — 1
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_20|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_2|!|1'
             requirements:
               - id: quest-location-4-pet-awakening-requirement-1
                 type: awake-object
@@ -411,8 +411,8 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-4-pet-awakening-stage-2
-            displayName: Пробуждение экипажа II
-            description: Успешно пробудить питомцев — 2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_20|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_2|!|2'
             requirements:
               - id: quest-location-4-pet-awakening-stage-2-requirement-1
                 type: awake-object
@@ -433,8 +433,8 @@ simulator:
                 path: simulator:textures/menu/menu_pet.png
 
           - id: location-4-event-participation
-            displayName: Сигнал тревоги I
-            description: Принять участие в событиях — 1
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_21|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_3|!|1'
             requirements:
               - id: quest-location-4-event-participation-requirement-1
                 type: join-event
@@ -454,8 +454,8 @@ simulator:
                 path: ${simulator.storage}/upgrade/icons/event-chance.png
 
           - id: location-4-event-participation-stage-2
-            displayName: Сигнал тревоги II
-            description: Принять участие в событиях — 2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_21|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_3|!|2'
             requirements:
               - id: quest-location-4-event-participation-stage-2-requirement-1
                 type: join-event
@@ -517,7 +517,7 @@ simulator:
 #              - location-4-alien-merge
 
 #          - id: location-4-mining-shift
-#            displayName: Шахтёрская смена
+#            displayName: Шахтерская смена
 #            description: Добудьте §e50 блоков руды§r и переработайте §e30 единиц§r
 #            requirements:
 #              - id: quest-location-4-mining-shift-requirement-1

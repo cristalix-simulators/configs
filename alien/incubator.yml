@@ -3,7 +3,7 @@ wada:
     tycoonPlates:
       - &plate-1
         location: sell-zone0
-        label: Продать все
+        label: 'i18n.simulator.alien.incubator.tycoon_plate.tycoon_plates.0.label'
         hitboxHeight: 2.5
         size:
           - 2.5
@@ -34,69 +34,69 @@ simulator:
     initialSlots:
       '1':
         don-incubator: 7
-        base-incubator: 14
+        base-incubator: 7
       '2':
         don-incubator: 8
-        base-incubator: 16
+        base-incubator: 8
       '3':
         don-incubator: 7
-        base-incubator: 14
+        base-incubator: 7
       '4':
         don-incubator: 8
-        base-incubator: 16
+        base-incubator: 8
       '5':
         don-incubator: 7
-        base-incubator: 14
+        base-incubator: 7
       '6':
         don-incubator: 8
-        base-incubator: 16
+        base-incubator: 8
       '7':
         don-incubator: 7
-        base-incubator: 14
+        base-incubator: 7
       '8':
         don-incubator: 7
-        base-incubator: 14
+        base-incubator: 7
       '9':
         don-incubator: 6
-        base-incubator: 12
+        base-incubator: 6
     factorySlots:
       '1':
         don-factory: 7
-        base-factory: 14
+        base-factory: 7
       '2':
         don-factory: 7
-        base-factory: 14
+        base-factory: 7
       '3':
         don-factory: 7
-        base-factory: 14
+        base-factory: 7
       '4':
         don-factory: 7
-        base-factory: 14
+        base-factory: 7
       '5':
         don-factory: 7
-        base-factory: 14
+        base-factory: 7
       '6':
         don-factory: 7
-        base-factory: 14
+        base-factory: 7
       '7':
         don-factory: 7
-        base-factory: 14
+        base-factory: 7
       '8':
         don-factory: 7
-        base-factory: 14
+        base-factory: 7
       '9':
         don-factory: 6
-        base-factory: 12
+        base-factory: 6
     slots:
       - id: don-incubator
-        displayName: '§6%location%, слот #%index%'
+        displayName: 'i18n.simulator.alien.incubator.incubator.slots.0.display_name'
         allowedPlaceTypes:
           - egg
         modelDisplay:
           path: bedrock/incubator/incubator_platform.model
           texturePath: texture_2
       - id: base-incubator
-        displayName: '%location%, слот #%index%'
+        displayName: 'i18n.simulator.alien.incubator.incubator.slots.1.display_name'
         allowedPlaceTypes:
           - egg
         modelDisplay:
@@ -104,14 +104,14 @@ simulator:
           texturePath: texture
         free: true
       - id: don-factory
-        displayName: '§6%location%, слот #%index%'
+        displayName: 'i18n.simulator.alien.incubator.incubator.slots.0.display_name'
         allowedPlaceTypes:
           - alien
         modelDisplay:
           path: bedrock/incubator/incubator_platform.model
           texturePath: texture_2
       - id: base-factory
-        displayName: '%location%, слот #%index%'
+        displayName: 'i18n.simulator.alien.incubator.incubator.slots.1.display_name'
         allowedPlaceTypes:
           - alien
         modelDisplay:
