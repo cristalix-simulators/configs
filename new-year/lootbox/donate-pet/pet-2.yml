@@ -9,7 +9,11 @@ simulator:
   lootBox:
     lootBoxes:
       - id: lb-dpet2
-        itemDisplay: ${simulator.lootBox.donatePet.itemDisplay}
+        itemDisplay:
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              bedrockModel: bedrock/chests/midnight_chest.model
         location: lb-dpet2
         textKey: lb-dpet2
         currency: donate

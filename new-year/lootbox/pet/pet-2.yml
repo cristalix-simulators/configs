@@ -9,7 +9,11 @@ simulator:
   lootBox:
     lootBoxes:
       - id: lb-pet2
-        itemDisplay: ${simulator.lootBox.pet.itemDisplay}
+        itemDisplay:
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              bedrockModel: bedrock/chests/merry_chest.model
         location: lb-pet2
         textKey: lb-pet2
         currency: money
