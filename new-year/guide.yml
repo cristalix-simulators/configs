@@ -1,8 +1,12 @@
 simulator:
   guide:
+    startStage: introduction
+
     stages:
       - id: introduction
         displayName: Знакомство
+        next: []
+
         requirements:
           - explanation: "Накопите 1 000 000 000 монет"
             requirement:
@@ -10,6 +14,7 @@ simulator:
               id: introduction-money
               resourceName: money
               value: 1000000000
+
         rewards:
           - type: game-object
             id: introduction-reward
