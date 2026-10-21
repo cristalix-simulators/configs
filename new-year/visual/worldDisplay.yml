@@ -67,3 +67,69 @@ simulator:
           size:
           - 96
           - 96
+
+        - key: ecoll-dis2
+          location: ecoll-dis2
+          display: ${simulator.donate.displays.auto-event-gift-collection}
+          size:
+          - 32
+          - 32
+        - key: fly-dis2
+          location: fly-dis2
+          display: ${simulator.donate.displays.angel-wings}
+          size:
+          - 32
+          - 32
+        - key: cata-dis2
+          location: cata-dis2
+          display: ${simulator.donate.displays.pet-protection-catalyst}
+          size:
+          - 32
+          - 32
+        - key: shears-dis2
+          location: shears-dis2
+          display:
+            type: model
+            path: bedrock/tools/peppermint_shears.model
+            texturePath: texture
+            animation: idle
+          size:
+          - 32
+          - 32
+        - key: elf-dis2
+          location: elf-dis2
+          display: ${simulator.donate.displays.tireless-elves}
+          size:
+          - 32
+          - 32
+        - key: toy-dis2
+          location: toy-dis2
+          display:
+            type: model
+            path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+            animation: idle
+          size:
+          - 32
+          - 32
+        - key: rec-dis2
+          location: rec-dis2
+          display: ${simulator.donate.displays.recycler-speed-x2}
+          size:
+          - 32
+          - 32
+        - key: axe-dis2
+          location: axe-dis2
+          display:
+            type: bukkit-item
+            itemStack:
+              material: DIAMOND_AXE
+              unbreakable: true
+              nbt:
+                nye: axe_donate
+                NoEquipped: '1'
+                CanDestroy:
+                  - minecraft:log
+                  - minecraft:log2
+          size:
+          - 96
+          - 96

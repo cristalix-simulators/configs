@@ -18,3 +18,21 @@ wada:
 
         metadata:
           patron-menu: "true"
+
+      - &patron-npc-l2
+        location: patron-npc-2
+
+        shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 16
+
+        modelResourcePath: bedrock/npcs/spirit_santacim.model
+        modelVersion: bedrockModel
+        currentModelAnimationId: idle
+
+        customName: >-
+          Хранитель покровителей
+
+          §a<Покровители>
+
+        metadata:
+          patron-menu: "true"
