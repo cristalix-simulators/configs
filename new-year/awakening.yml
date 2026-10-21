@@ -31,7 +31,7 @@ simulator:
     beamSourcePoint: beam-spawn
     defaultBeamColor: RED
     lazerDisplays:
-      '1':
+      '1': &awakening-lazer
         location: beam-spawn
         display:
           type: model
@@ -39,9 +39,9 @@ simulator:
           texturePath: texture_1
           scale: 0.9
           animation: animation
-        size:
-          - 1
-          - 1
+        size: [1, 1]
+
+      '2': *awakening-lazer
 
     firstPhaseDuration: PT1.5S
     secondPhaseDuration: PT4.75S
