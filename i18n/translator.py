@@ -7,10 +7,12 @@ their key structure matches the source exactly. Existing translations are
 kept unless they are missing, structurally invalid, or have the wrong
 placeholder/protected-token layout; obsolete keys are dropped.
 
-The translator uses the public Google Translate web endpoint by default (no
-API keys required). All protected tokens (%s/%d/%a/%%, %color%, %bind:..%,
-section codes, hex color codes, private-use icon chars) are masked before
-translation and restored afterwards. A fragment-based fallback guarantees
+Translation uses free hosted services that need no API keys, tried in order
+with automatic fallback (``TRANSLATOR_PROVIDERS``, default
+``google,microsoft,mymemory``). All
+protected tokens (%s/%d/%a/%%, %color%, %bind:..%, section codes, hex color
+codes, private-use icon chars) are masked before translation and restored
+afterwards. A fragment-based fallback guarantees
 that printf placeholders keep their original order even if the provider
 reorders text.
 """
@@ -21,7 +23,6 @@ import argparse
 import html
 import json
 import os
-import random
 import re
 import sys
 import time
@@ -32,7 +33,7 @@ from pathlib import Path
 from typing import Callable, Dict, Iterable, List, Optional, Tuple
 
 TARGET_LOCALES: Tuple[str, ...] = ("en_US", "hy_AM", "tr_TR", "uk_UA", "uz_UZ")
-GOOGLE_CODES: Dict[str, str] = {
+LANGUAGE_CODES: Dict[str, str] = {
     "en_US": "en",
     "hy_AM": "hy",
     "tr_TR": "tr",
@@ -40,6 +41,7 @@ GOOGLE_CODES: Dict[str, str] = {
     "uz_UZ": "uz",
 }
 SOURCE_LOCALE = "ru_RU"
+SOURCE_CODE = "ru"
 
 # Protected tokens. Each becomes a numbered mask marker.
 _PRINTF_RE = re.compile(r"%[sdaf]|%%")
@@ -67,12 +69,12 @@ def _env_int(name: str, default: int) -> int:
 
 DELAY_MS = _env_int("TRANSLATOR_DELAY_MS", 150)
 TIMEOUT = _env_int("TRANSLATOR_TIMEOUT", 30)
-MAX_BATCH_CHARS = _env_int("TRANSLATOR_MAX_BATCH_CHARS", 3500)
-MAX_BATCH_LINES = _env_int("TRANSLATOR_MAX_BATCH_LINES", 40)
 MAX_RETRIES = _env_int("TRANSLATOR_MAX_RETRIES", 4)
+RETRY_429_BASE = _env_int("TRANSLATOR_429_BASE_DELAY", 10)
+RETRY_429_CAP = _env_int("TRANSLATOR_429_MAX_DELAY", 120)
 USER_AGENT = os.environ.get(
     "TRANSLATOR_USER_AGENT",
-    "Mozilla/5.0 (compatible; i18n-translator/1.0)",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36",
 )
 
 # ---------------------------------------------------------------------------
@@ -170,68 +172,199 @@ class Translator:
         raise NotImplementedError
 
 
-class GoogleWebTranslator(Translator):
-    """Free Google Translate web endpoint."""
+class ProviderError(RuntimeError):
+    """A provider could not translate a batch (quota, ban, outage, bad reply)."""
+
+
+def _http(url: str, data: Optional[bytes] = None, headers: Optional[Dict[str, str]] = None) -> bytes:
+    """HTTP request with retries/backoff on 429, 5xx and network errors."""
+    all_headers = {"User-Agent": USER_AGENT}
+    all_headers.update(headers or {})
+    last_error: Optional[Exception] = None
+    for attempt in range(MAX_RETRIES):
+        req = urllib.request.Request(url, data=data, headers=all_headers, method="POST" if data is not None else "GET")
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            if 400 <= exc.code < 500 and exc.code != 429:
+                raise ProviderError(f"HTTP {exc.code} from {url.split('?')[0]}") from exc
+            last_error = exc
+        except (urllib.error.URLError, TimeoutError) as exc:
+            last_error = exc
+        time.sleep(_backoff_delay(last_error, attempt))
+    raise ProviderError(f"request to {url.split('?')[0]} failed: {last_error!r}")
+
+
+def _backoff_delay(exc: Optional[Exception], attempt: int) -> float:
+    if getattr(exc, "code", None) == 429:
+        headers = getattr(exc, "headers", None)
+        retry_after = headers.get("Retry-After") if headers is not None else None
+        if retry_after is not None:
+            try:
+                return max(float(retry_after), 1.0)
+            except ValueError:
+                pass
+        return min(RETRY_429_BASE * (2 ** attempt), RETRY_429_CAP)
+    return min(2 ** attempt, 8)
+
+
+class Provider:
+    """One hosted translation service. ``translate_batch`` raises ProviderError."""
+
+    name = "provider"
+    max_batch_chars = 3500
+    max_batch_lines = 40
+
+    def translate_batch(self, lines: List[str], target_code: str) -> List[str]:
+        raise NotImplementedError
+
+
+class GoogleWebProvider(Provider):
+    """Free Google Translate web endpoint (``client=gtx``)."""
+
+    name = "google"
+    _SEP = "\n__I18N_SEP__\n"
+
+    def translate_batch(self, lines: List[str], target_code: str) -> List[str]:
+        query = urllib.parse.urlencode({"client": "gtx", "sl": SOURCE_CODE, "tl": target_code, "dt": "t"})
+        body = urllib.parse.urlencode({"q": self._SEP.join(lines)}).encode("utf-8")
+        raw = _http(
+            "https://translate.googleapis.com/translate_a/single?" + query,
+            data=body,
+            headers={"Content-Type": "application/x-www-form-urlencoded;charset=utf-8"},
+        )
+        try:
+            parsed = json.loads(raw.decode("utf-8"))
+            translated = "".join(part[0] for part in parsed[0] if part and part[0] is not None)
+        except (ValueError, TypeError, IndexError) as exc:
+            raise ProviderError(f"unexpected Google response: {exc!r}") from exc
+        return [html.unescape(part) for part in translated.split(self._SEP)]
+
+
+class MicrosoftEdgeProvider(Provider):
+    """Microsoft Translator via the free token used by the Edge browser."""
+
+    name = "microsoft"
+    max_batch_chars = 10000
+    max_batch_lines = 100
+    _TOKEN_TTL = 8 * 60
+
+    def __init__(self) -> None:
+        self._token: Optional[str] = None
+        self._token_time = 0.0
+
+    def _auth(self) -> str:
+        if self._token is None or time.monotonic() - self._token_time > self._TOKEN_TTL:
+            self._token = _http("https://edge.microsoft.com/translate/auth").decode("utf-8").strip()
+            self._token_time = time.monotonic()
+        return self._token
+
+    def translate_batch(self, lines: List[str], target_code: str) -> List[str]:
+        query = urllib.parse.urlencode({"api-version": "3.0", "from": SOURCE_CODE, "to": target_code, "textType": "plain"})
+        raw = _http(
+            "https://api-edge.cognitive.microsofttranslator.com/translate?" + query,
+            data=json.dumps([{"Text": line} for line in lines]).encode("utf-8"),
+            headers={"Authorization": "Bearer " + self._auth(), "Content-Type": "application/json"},
+        )
+        try:
+            parsed = json.loads(raw.decode("utf-8"))
+            return [item["translations"][0]["text"] for item in parsed]
+        except (ValueError, TypeError, KeyError, IndexError) as exc:
+            raise ProviderError(f"unexpected Microsoft response: {exc!r}") from exc
+
+
+class MyMemoryProvider(Provider):
+    """MyMemory public API: one line per request, small daily quota.
+
+    Set ``MYMEMORY_EMAIL`` to raise the anonymous quota.
+    """
+
+    name = "mymemory"
+    max_batch_lines = 1
+
+    def translate_batch(self, lines: List[str], target_code: str) -> List[str]:
+        out: List[str] = []
+        for line in lines:
+            params = {"q": line, "langpair": f"{SOURCE_CODE}|{target_code}"}
+            email = os.environ.get("MYMEMORY_EMAIL")
+            if email:
+                params["de"] = email
+            raw = _http("https://api.mymemory.translated.net/get?" + urllib.parse.urlencode(params))
+            try:
+                parsed = json.loads(raw.decode("utf-8"))
+                status = int(parsed.get("responseStatus", 0))
+                text = parsed["responseData"]["translatedText"]
+            except (ValueError, TypeError, KeyError) as exc:
+                raise ProviderError(f"unexpected MyMemory response: {exc!r}") from exc
+            if status != 200 or not isinstance(text, str):
+                raise ProviderError(f"MyMemory status {status}: {parsed.get('responseDetails')!r}")
+            out.append(html.unescape(text))
+        return out
+
+
+PROVIDERS: Dict[str, Callable[[], Provider]] = {
+    "google": GoogleWebProvider,
+    "microsoft": MicrosoftEdgeProvider,
+    "mymemory": MyMemoryProvider,
+}
+
+
+class FallbackTranslator(Translator):
+    """Tries providers in order; a provider that fails is skipped for the rest of the run."""
+
+    def __init__(self, providers: List[Provider]) -> None:
+        if not providers:
+            raise ValueError("no translation providers configured")
+        self._providers = providers
 
     def translate_lines(self, lines: List[str], target_code: str) -> List[str]:
-        if not lines:
-            return []
-        batches = _chunk_lines(lines, MAX_BATCH_CHARS, MAX_BATCH_LINES)
         out: List[str] = []
-        for batch in batches:
-            translated = self._translate_batch(batch, target_code)
-            if translated is None:
-                for line in batch:
-                    single = self._translate_batch([line], target_code)
-                    if single is None or len(single) != 1:
-                        raise RuntimeError(f"translation failed for line: {line!r}")
-                    out.append(single[0])
-                    time.sleep(DELAY_MS / 1000.0)
-            else:
-                out.extend(translated)
+        pending = list(lines)
+        while pending:
+            if not self._providers:
+                raise RuntimeError("all translation providers failed")
+            provider = self._providers[0]
+            batch = _chunk_lines(pending, provider.max_batch_chars, provider.max_batch_lines)[0]
+            try:
+                translated = self._translate_with(provider, batch, target_code)
+            except ProviderError as exc:
+                print(f"provider {provider.name} failed, switching: {exc}", file=sys.stderr)
+                self._providers.pop(0)
+                continue
+            out.extend(translated)
+            pending = pending[len(batch):]
             time.sleep(DELAY_MS / 1000.0)
         return out
 
-    def _translate_batch(self, lines: List[str], target_code: str) -> Optional[List[str]]:
-        sentinel = "\n__I18N_SEP__\n"
-        payload_text = sentinel.join(lines)
-        params = {
-            "client": "gtx",
-            "sl": "ru",
-            "tl": target_code,
-            "dt": "t",
-        }
-        data = urllib.parse.urlencode(params).encode("utf-8")
-        data = data + b"&" + urllib.parse.urlencode({"q": payload_text}).encode("utf-8")
-        url = "https://translate.googleapis.com/translate_a/single"
-        last_error: Optional[Exception] = None
-        for attempt in range(MAX_RETRIES):
-            try:
-                req = urllib.request.Request(
-                    url,
-                    data=data,
-                    headers={"User-Agent": USER_AGENT},
-                    method="POST",
-                )
-                with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-                    raw = resp.read().decode("utf-8")
-                parsed = json.loads(raw)
-                translated = "".join(
-                    part[0] for part in parsed[0] if part and part[0] is not None
-                )
-                parts = translated.split(sentinel)
-                if len(parts) != len(lines):
-                    return None
-                return [html.unescape(p) for p in parts]
-            except (urllib.error.HTTPError, urllib.error.URLError, json.JSONDecodeError, TimeoutError, ValueError) as exc:
-                last_error = exc
-                status = getattr(exc, "code", None)
-                if status is not None and 400 <= status < 500 and status != 429:
-                    return None
-                time.sleep(min(2 ** attempt, 8))
-        if last_error is not None:
-            raise RuntimeError(f"translation request failed: {last_error!r}")
-        return None
+    @staticmethod
+    def _translate_with(provider: Provider, batch: List[str], target_code: str) -> List[str]:
+        translated = provider.translate_batch(batch, target_code)
+        if len(translated) == len(batch):
+            return translated
+        if len(batch) == 1:
+            raise ProviderError(f"{provider.name} returned wrong number of lines")
+        # Provider merged or split lines: retry line by line.
+        result: List[str] = []
+        for line in batch:
+            single = provider.translate_batch([line], target_code)
+            if len(single) != 1:
+                raise ProviderError(f"{provider.name} returned wrong number of lines")
+            result.append(single[0])
+            time.sleep(DELAY_MS / 1000.0)
+        return result
+
+
+def build_translator(names: Optional[str] = None) -> FallbackTranslator:
+    names = names or os.environ.get("TRANSLATOR_PROVIDERS") or "google,microsoft,mymemory"
+    providers: List[Provider] = []
+    for name in (n.strip() for n in names.split(",")):
+        if not name:
+            continue
+        if name not in PROVIDERS:
+            raise ValueError(f"unknown provider {name!r} (known: {', '.join(PROVIDERS)})")
+        providers.append(PROVIDERS[name]())
+    return FallbackTranslator(providers)
 
 
 def _chunk_lines(lines: List[str], max_chars: int, max_lines: int) -> List[List[str]]:
@@ -506,7 +639,7 @@ def process_root(
         for locale in targets:
             target_path = module_dir / f"{locale}.json"
             existing = _read_json(target_path)
-            target_code = GOOGLE_CODES[locale]
+            target_code = LANGUAGE_CODES[locale]
             result = translate_document(source, existing, target_code, translator, cache)
             new_text = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
             old_text = target_path.read_text(encoding="utf-8") if target_path.exists() else None
@@ -542,8 +675,8 @@ def main(argv: Optional[List[str]] = None) -> int:
             print(f"unknown target locale(s): {', '.join(unknown)}", file=sys.stderr)
             return 2
 
-    translator = GoogleWebTranslator()
     try:
+        translator = build_translator()
         changed = process_root(root, translator, targets=targets, dry_run=args.dry_run, verbose=args.verbose)
     except Exception as exc:  # noqa: BLE001
         print(f"translation failed: {exc!r}", file=sys.stderr)
