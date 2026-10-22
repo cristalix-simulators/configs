@@ -3,7 +3,7 @@ wada:
     talentTrees:
       - key: rebirth_tree
         title: Снежинка улучшений
-        description: Зимнее дерево перерождения
+        description: "Постоянные улучшения персонажа"
         rules:
           requireConnectionToStart: true
           resetAllowed: true
@@ -56,11 +56,11 @@ wada:
           linkColor: '#54798C'
           activeLinkColor: '#A7F3FF'
         texts:
-          points: 'Очки: %a'
-          progress: 'Прогресс: %a/%b'
-          pathCost: 'Стоимость пути: %a'
-          rank: 'Уровень %a/%b'
-          cost: 'Стоимость: %a'
+          points: "Доступно очков: %a"
+          progress: "Изучено улучшений: %a/%b"
+          pathCost: "Стоимость улучшений на пути: %a"
+          rank: "Уровень улучшения: %a/%b"
+          cost: "Стоимость улучшения: %a"
         nodes:
           - nodeId: '1'
             rankCosts: [1]
@@ -71,7 +71,7 @@ wada:
             size: 104
             maxRank: 1
             title: Сердце зимы
-            description: Начало зимнего дерева улучшений
+            description: "Начальный узел дерева улучшений"
             iconTexture: simulator:textures/upgrade/icons/winter-heart.png
             iconScale: 0.7
           - nodeId: '101'

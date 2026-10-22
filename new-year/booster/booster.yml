@@ -4,8 +4,8 @@ simulator:
       - &income-booster
         type: stat-booster
         name: local-profit-booster
-        displayName: Локальный бустер дохода
-        description: Добавляет 50% к деньгам за доставку подарков на 30 минут только вам
+        displayName: "Личный бустер дохода"
+        description: "Увеличивает деньги за доставку подарков на 30 минут только вам"
         textureDisplay:
           path: ${simulator.donate.displays.local-profit-booster.path}
         itemDisplay:
@@ -23,14 +23,14 @@ simulator:
       - <<: *income-booster
         name: global-profit-booster
         displayName: Глобальный бустер дохода
-        description: Добавляет 50% к деньгам за доставку подарков на 30 минут всем игрокам
+        description: "Увеличивает деньги за доставку подарков на 30 минут всем игрокам"
         boosterType: GLOBAL
 
       - &production-booster
         <<: *income-booster
         name: local-production-booster
-        displayName: Локальный бустер добычи
-        description: Добавляет 50% к добыче древесины и цветов на 30 минут только вам
+        displayName: "Личный бустер добычи"
+        description: "Увеличивает добычу древесины и цветов на 30 минут только вам"
         textureDisplay:
           path: ${simulator.donate.displays.local-production-booster.path}
         stat:
@@ -42,14 +42,14 @@ simulator:
       - <<: *production-booster
         name: global-production-booster
         displayName: Глобальный бустер добычи
-        description: Добавляет 50% к добыче древесины и цветов на 30 минут всем игрокам
+        description: "Увеличивает добычу древесины и цветов на 30 минут всем игрокам"
         boosterType: GLOBAL
 
       - &harvest-booster
         <<: *income-booster
         name: local-ore-respawn-booster
-        displayName: Локальный бустер скорости добычи
-        description: Добавляет 50% к скорости добычи на 30 минут только вам
+        displayName: "Личный бустер скорости добычи"
+        description: "Увеличивает скорость добычи на 30 минут только вам"
         textureDisplay:
           path: ${simulator.donate.displays.local-ore-respawn-booster.path}
         stat:
@@ -61,14 +61,14 @@ simulator:
       - <<: *harvest-booster
         name: global-ore-respawn-booster
         displayName: Глобальный бустер скорости добычи
-        description: Добавляет 50% к скорости добычи на 30 минут всем игрокам
+        description: "Увеличивает скорость добычи на 30 минут всем игрокам"
         boosterType: GLOBAL
 
       - &snowflake-booster
         <<: *income-booster
         name: local-snowflake-booster
-        displayName: Локальный бустер снежинок
-        description: Добавляет 50% к снежинкам за добычу на 30 минут только вам
+        displayName: "Личный бустер снежинок"
+        description: "Увеличивает количество снежинок за добычу на 30 минут только вам"
         textureDisplay:
           path: ${simulator.donate.displays.local-snowflake-booster.path}
         stat:
@@ -80,5 +80,5 @@ simulator:
       - <<: *snowflake-booster
         name: global-snowflake-booster
         displayName: Глобальный бустер снежинок
-        description: Добавляет 50% к снежинкам за добычу на 30 минут всем игрокам
+        description: "Увеличивает количество снежинок за добычу на 30 минут всем игрокам"
         boosterType: GLOBAL

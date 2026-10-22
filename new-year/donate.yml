@@ -16,7 +16,7 @@ simulator:
         emoji: ✦
         color: '#3b84a6ff'
         text: Бустер
-        tooltip: Временно усиливает игровой прогресс
+        tooltip: "Временно усиливает характеристики"
       exclusive:
         emoji: ✧
         color: '#c8922eff'
@@ -26,7 +26,7 @@ simulator:
         emoji: ⚙
         color: '#327fa6ff'
         text: Автоматизация
-        tooltip: Автоматизирует работу зимней мастерской
+        tooltip: "Автоматизирует отдельные действия в мастерской"
       offline:
         emoji: ☾
         color: '#315f8fff'
@@ -415,7 +415,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.inventory-donate-slots.1}
       category: GAME_ITEM
-      humanDescription: Дополнительные 100 слотов для игрушек, питомцев и аур
+      humanDescription: "Добавляет по 100 мест для игрушек, питомцев и аур"
       limit: 1
     - id: gift-inventory-donate-slots
       display: ${simulator.donate.displays.gift-inventory-donate-slots}
@@ -453,7 +453,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.winter-workshop-key.1}
       category: GAME_ITEM
-      humanDescription: Зимний ключ доступа ко всем меню
+      humanDescription: "Открывает доступ к меню новогоднего режима"
     - id: legendary-shears
       display: ${simulator.donate.displays.legendary-shears}
       price:
@@ -516,7 +516,7 @@ simulator:
         '5': ${simulator.donate.prices.local-profit-booster.5}
         '10': ${simulator.donate.prices.local-profit-booster.10}
       category: BOOSTER
-      humanDescription: Локальный бустер дохода
+      humanDescription: "Личный бустер дохода"
       limit: -1
     - id: local-production-booster
       display: ${simulator.donate.displays.local-production-booster}
@@ -525,7 +525,7 @@ simulator:
         '5': ${simulator.donate.prices.local-production-booster.5}
         '10': ${simulator.donate.prices.local-production-booster.10}
       category: BOOSTER
-      humanDescription: Локальный бустер добычи
+      humanDescription: "Личный бустер добычи"
       limit: -1
     - id: local-ore-respawn-booster
       display: ${simulator.donate.displays.local-ore-respawn-booster}
@@ -534,7 +534,7 @@ simulator:
         '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
         '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
       category: BOOSTER
-      humanDescription: Локальный бустер скорости добычи
+      humanDescription: "Личный бустер скорости добычи"
       limit: -1
     - id: local-snowflake-booster
       display: ${simulator.donate.displays.local-snowflake-booster}
@@ -543,7 +543,7 @@ simulator:
         '5': ${simulator.donate.prices.local-snowflake-booster.5}
         '10': ${simulator.donate.prices.local-snowflake-booster.10}
       category: BOOSTER
-      humanDescription: Локальный бустер снежинок
+      humanDescription: "Личный бустер снежинок"
       limit: -1
     - id: local-booster-pack
       display: ${simulator.donate.displays.local-booster-pack}
@@ -552,7 +552,7 @@ simulator:
         '5': ${simulator.donate.prices.local-booster-pack.5}
         '10': ${simulator.donate.prices.local-booster-pack.10}
       category: BOOSTER
-      humanDescription: Набор локальных бустеров
+      humanDescription: "Набор личных бустеров"
       limit: -1
     - id: global-booster-pack
       display: ${simulator.donate.displays.global-booster-pack}
@@ -574,7 +574,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.offline-elf-income.1}
       category: GAME_ITEM
-      humanDescription: Эльфы работают офлайн с половиной обычной скорости
+      humanDescription: "Эльфы работают вне игры с половиной обычной скорости"
       limit: 1
 
     - id: extra-energy
@@ -664,13 +664,13 @@ simulator:
       price:
         '1': ${simulator.donate.prices.angel-wings.1}
       category: GAME_ITEM
-      humanDescription: Крылья ангела с возможностью полёта
+      humanDescription: "Крылья ангела с возможностью полета"
     - id: fast-nature-respawn
       display: ${simulator.donate.displays.fast-nature-respawn}
       price:
         '1': ${simulator.donate.prices.fast-nature-respawn.1}
       category: GAME_ITEM
-      humanDescription: Быстрый респавн цветков и деревьев
+      humanDescription: "Ускоряет восстановление цветов и деревьев"
     - id: rare-flower-luck
       display: ${simulator.donate.displays.rare-flower-luck}
       price:
@@ -762,7 +762,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.premium-battle-pass.1}
       category: GAME_ITEM
-      humanDescription: Тестовый премиум батлпасс
+      humanDescription: "Премиум боевого пропуска"
 
     - id: special-battle-pass
       display:
@@ -771,7 +771,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.special-battle-pass.1}
       category: GAME_ITEM
-      humanDescription: Тестовый премиум батлпасс с дополнительным уровнем
+      humanDescription: "Премиум боевого пропуска с дополнительным уровнем"
 
     - id: gift-battle-pass
       display:
@@ -780,7 +780,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.gift-battle-pass.1}
       category: GAME_ITEM
-      humanDescription: Тестовый батлпасс в подарок
+      humanDescription: "Боевой пропуск в подарок"
 
     - id: battle-pass-skip-level
       display:
@@ -789,7 +789,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.battle-pass-skip-level.1}
       category: GAME_ITEM
-      humanDescription: Пропуск одного уровня тестового батлпасса
+      humanDescription: "Добавляет один уровень боевого пропуска"
   bundles:
     - id: local-booster-pack
       products:
