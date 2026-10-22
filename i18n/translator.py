@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Translate i18n JSON files from ru_RU to the configured target locales.
 
-Source of truth is ``ru_RU.json`` in every ``i18n/*/`` directory. Target
+Source of truth is every ``ru_RU.json`` under ``i18n/`` (any depth, e.g.
+``i18n/core/<feature>/ru_RU.json``). Target
 files (en_US, hy_AM, tr_TR, uk_UA, uz_UZ) are created or updated so that
 their key structure matches the source exactly. Existing translations are
 kept unless they are missing, structurally invalid, or have the wrong
@@ -628,10 +629,10 @@ def process_root(
     targets = list(targets) if targets else list(TARGET_LOCALES)
     cache: Dict[str, str] = {}
     changed_files = 0
-    for module_dir in sorted(p for p in root.iterdir() if p.is_dir()):
-        source_path = module_dir / f"{SOURCE_LOCALE}.json"
-        if not source_path.exists():
+    for source_path in sorted(root.rglob(f"{SOURCE_LOCALE}.json")):
+        if any(part.startswith(".") for part in source_path.relative_to(root).parts):
             continue
+        module_dir = source_path.parent
         source = _read_json(source_path)
         if not isinstance(source, dict):
             print(f"skip {source_path}: not a JSON object", file=sys.stderr)
