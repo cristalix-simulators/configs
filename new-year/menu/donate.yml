@@ -20,7 +20,12 @@ wada:
           - key: legendary-axe
             limit: 1
             name: Легендарный топор
-            description: "§b• §fТопор для рубки деревьев\n\n§b• §fИмеет §eотдельные улучшения"
+            description: |-
+              §b• §fТопор для рубки деревьев
+
+              §b• §fИмеет §eотдельные улучшения
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display:
@@ -51,7 +56,12 @@ wada:
           - key: legendary-shears
             limit: 1
             name: Легендарные ножницы
-            description: "§b• §fНожницы для сбора цветов\n\n§b• §fИмеют §eотдельные улучшения"
+            description: |-
+              §b• §fНожницы для сбора цветов
+
+              §b• §fИмеют §eотдельные улучшения
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.legendary-shears}
@@ -68,7 +78,14 @@ wada:
             - 255
           - key: legendary-tool-pack
             name: Набор легендарных инструментов
-            description: "§fВключает в себя:\n\n§b• §fЛегендарный топор\n\n§b• §fЛегендарные ножницы"
+            description: |-
+              §fВключает в себя:
+
+              §b• §fЛегендарный топор
+
+              §b• §fЛегендарные ножницы
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.value}
             rarityColor:
@@ -87,7 +104,10 @@ wada:
           items:
           - key: loot-box-x5-open
             name: Открытие кейсов §bx5§f
-            description: "§b• §fОткрывает по §e5§f кейсов одновременно"
+            description: |-
+              §b• §fОткрывает по §e5§f кейсов одновременно
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.loot-box-x5-open}
@@ -107,7 +127,12 @@ wada:
             - 255
           - key: gift-sack
             name: Подарочный мешок
-            description: "§b• §fСодержит §e5 случайных подарков\n\n§b• §fНаграды выдаются при открытии мешка"
+            description: |-
+              §b• §fСодержит §e5 случайных подарков
+
+              §b• §fНаграды выдаются при открытии мешка
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.gift-sack}
@@ -120,7 +145,10 @@ wada:
             rarityColor: *id004
           - key: loot-box-fast-open
             name: Быстрое открытие кейсов
-            description: §b• §fУскоряет прокрутку и получение награды из кейса
+            description: |-
+              §b• §fУскоряет прокрутку и получение награды из кейса
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.loot-box-fast-open}
@@ -133,7 +161,10 @@ wada:
             rarityColor: *id004
           - key: loot-box-auto-open
             name: Автооткрытие кейсов
-            description: §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
+            description: |-
+              §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.loot-box-auto-open}
@@ -147,7 +178,12 @@ wada:
           - key: patron-slot
             limit: 1
             name: Слот покровителя
-            description: "§b• §fДобавляет §e1 активный слот §fдля покровителя\n§b• §fПозволяет использовать еще одного покровителя\n§b• §fСам покровитель в покупку не входит"
+            description: |-
+              §b• §fДобавляет §e1 активный слот §fдля покровителя
+              §b• §fПозволяет использовать еще одного покровителя
+              §b• §fСам покровитель в покупку не входит
+
+              §c• §fДействует до конца сезона
             tags: []
             display: ${simulator.donate.displays.patron-slot}
             price:
@@ -160,7 +196,11 @@ wada:
           - key: pet-slot-1
             limit: 1
             name: Слот питомца I
-            description: "§b• §fОткрывает первый дополнительный активный слот\n§b• §fПозволяет одновременно использовать еще одного питомца"
+            description: |-
+              §b• §fОткрывает первый дополнительный активный слот
+              §b• §fПозволяет одновременно использовать еще одного питомца
+
+              §c• §fДействует до конца сезона
             tags: []
             display: ${simulator.donate.displays.pet-slot-1}
             price:
@@ -173,7 +213,11 @@ wada:
           - key: pet-slot-2
             limit: 1
             name: Слот питомца II
-            description: "§b• §fОткрывает второй дополнительный активный слот\n§b• §fПозволяет одновременно использовать еще одного питомца"
+            description: |-
+              §b• §fОткрывает второй дополнительный активный слот
+              §b• §fПозволяет одновременно использовать еще одного питомца
+
+              §c• §fДействует до конца сезона
             tags: []
             display: ${simulator.donate.displays.pet-slot-2}
             price:
@@ -226,7 +270,12 @@ wada:
           - key: local-profit-booster
             limit: -1
             name: "Личный бустер дохода"
-            description: "§b• §fУвеличивает деньги за доставку подарков\n\n§b• §fДействует 30 минут только на вас"
+            description: |-
+              §b• §fУвеличивает деньги за доставку подарков
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.local-profit-booster}
@@ -248,7 +297,12 @@ wada:
           - key: local-production-booster
             limit: -1
             name: "Личный бустер добычи"
-            description: "§b• §fУвеличивает количество добываемой древесины и цветов\n\n§b• §fДействует 30 минут только на вас"
+            description: |-
+              §b• §fУвеличивает количество добываемой древесины и цветов
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.local-production-booster}
@@ -266,7 +320,12 @@ wada:
           - key: local-ore-respawn-booster
             limit: -1
             name: "Личный бустер скорости добычи"
-            description: "§b• §fУвеличивает скорость добычи\n\n§b• §fДействует 30 минут только на вас"
+            description: |-
+              §b• §fУвеличивает скорость добычи
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.local-ore-respawn-booster}
@@ -284,7 +343,12 @@ wada:
           - key: local-snowflake-booster
             limit: -1
             name: "Личный бустер снежинок"
-            description: "§b• §fУвеличивает количество снежинок за добычу\n\n§b• §fДействует 30 минут только на вас"
+            description: |-
+              §b• §fУвеличивает количество снежинок за добычу
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.local-snowflake-booster}
@@ -302,7 +366,10 @@ wada:
           - key: global-profit-booster
             limit: -1
             name: Глобальный бустер дохода
-            description: "§b• §fУвеличивает деньги за доставку подарков для всех игроков на 30 минут"
+            description: |-
+              §b• §fУвеличивает деньги за доставку подарков для всех игроков на 30 минут
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.global-profit-booster}
@@ -324,7 +391,10 @@ wada:
           - key: global-production-booster
             limit: -1
             name: Глобальный бустер добычи
-            description: "§b• §fУвеличивает добычу древесины и цветов для всех игроков на 30 минут"
+            description: |-
+              §b• §fУвеличивает добычу древесины и цветов для всех игроков на 30 минут
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.global-production-booster}
@@ -342,7 +412,10 @@ wada:
           - key: global-ore-respawn-booster
             limit: -1
             name: Глобальный бустер скорости добычи
-            description: "§b• §fУвеличивает скорость добычи для всех игроков на 30 минут"
+            description: |-
+              §b• §fУвеличивает скорость добычи для всех игроков на 30 минут
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.global-ore-respawn-booster}
@@ -360,7 +433,10 @@ wada:
           - key: global-snowflake-booster
             limit: -1
             name: Глобальный бустер снежинок
-            description: "§b• §fУвеличивает количество снежинок за добычу для всех игроков на 30 минут"
+            description: |-
+              §b• §fУвеличивает количество снежинок за добычу для всех игроков на 30 минут
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.global-snowflake-booster}
@@ -378,7 +454,12 @@ wada:
           - key: local-booster-pack
             limit: -1
             name: "Набор личных бустеров"
-            description: "§fВключает четыре личных бустера:\n\n§b• §fДоход, количество ресурсов, скорость добычи и снежинки"
+            description: |-
+              §fВключает четыре личных бустера:
+
+              §b• §fДоход, количество ресурсов, скорость добычи и снежинки
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.local-booster-pack}
@@ -396,7 +477,12 @@ wada:
           - key: global-booster-pack
             limit: -1
             name: Набор глобальных бустеров
-            description: "§fВключает четыре глобальных бустера:\n\n§b• §fДоход, количество ресурсов, скорость добычи и снежинки"
+            description: |-
+              §fВключает четыре глобальных бустера:
+
+              §b• §fДоход, количество ресурсов, скорость добычи и снежинки
+
+              §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.exclusive}
             rarityColor:
@@ -437,7 +523,10 @@ wada:
             rarityColor: [72, 156, 194, 255]
           - key: best-pet-sorter
             name: Снежный сортировщик
-            description: §b• §fАвтоматически выбирает лучших доступных питомцев
+            description: |-
+              §b• §fАвтоматически выбирает лучших доступных питомцев
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.best-pet-sorter}
@@ -452,7 +541,10 @@ wada:
             rarityColor: *id007
           - key: offline-elf-income
             name: Офлайн-работа эльфов
-            description: "§b• §fЭльфы работают и восстанавливают энергию вне игры с половиной обычной скорости"
+            description: |-
+              §b• §fЭльфы работают и восстанавливают энергию вне игры с половиной обычной скорости
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.offline}
             display: ${simulator.donate.displays.offline-elf-income}
@@ -468,7 +560,10 @@ wada:
           - key: offline-processing
             limit: 1
             name: Офлайн-переработка
-            description: "Перерабатывает загруженную древесину и цветы вне игры с половиной обычной скорости"
+            description: |-
+              Перерабатывает загруженную древесину и цветы вне игры с половиной обычной скорости
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.offline}
             display: ${simulator.donate.displays.offline-processing}
@@ -484,7 +579,10 @@ wada:
           - key: recycler-speed-x2
             limit: 1
             name: Быстрая переработка
-            description: "Удваивает скорость переработки древесины и цветов с учетом улучшений персонажа"
+            description: |-
+              Удваивает скорость переработки древесины и цветов с учетом улучшений персонажа
+
+              §c• §fДействует до конца сезона
             tags:
               - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.recycler-speed-x2}
@@ -499,7 +597,10 @@ wada:
             rarityColor: [ 210, 154, 55, 255 ]
           - key: auto-grower
             name: Бригада эльфов
-            description: "§b• §fЭльфы добывают материалы для мастерской"
+            description: |-
+              §b• §fЭльфы добывают материалы для мастерской
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.auto-grower}
@@ -514,10 +615,12 @@ wada:
             rarityColor: *id007
           - key: auto-gift-delivery
             name: Почта Деда Мороза
-            description: '§b• §fАвтоматически отправляет собранные подарки в центральный мешок
+            description: |-
+              §b• §fАвтоматически отправляет собранные подарки в центральный мешок
 
+              §b• §fНе требует переносить подарки вручную
 
-              §b• §fНе требует переносить подарки вручную'
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.auto-gift-delivery}
@@ -537,7 +640,12 @@ wada:
             - 255
           - key: auto-event-gift-collection
             name: Ивентовый сборщик
-            description: "§b• §fАвтоматически собирает подарки новогодних событий\n\n§b• §fПодбор каждого подарка вручную не требуется"
+            description: |-
+              §b• §fАвтоматически собирает подарки новогодних событий
+
+              §b• §fПодбор каждого подарка вручную не требуется
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.auto-event-gift-collection}
@@ -550,7 +658,12 @@ wada:
             rarityColor: *id011
           - key: tireless-elves
             name: Неутомимые эльфы
-            description: "§b• §fЭльфы больше не накапливают усталость\n\n§b• §fПри заполненном хранилище помощники все равно остановятся"
+            description: |-
+              §b• §fЭльфы больше не накапливают усталость
+
+              §b• §fПри заполненном хранилище помощники все равно остановятся
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.tireless-elves}
@@ -564,7 +677,10 @@ wada:
           - key: extra-energy
             limit: 1
             name: Больше энергии
-            description: "Удваивает максимальный запас энергии эльфов с учетом обычных улучшений"
+            description: |-
+              Удваивает максимальный запас энергии эльфов с учетом обычных улучшений
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.extra-energy}
@@ -578,7 +694,10 @@ wada:
           - key: fast-energy-recovery
             limit: 1
             name: Быстрое восстановление энергии
-            description: "Удваивает скорость восстановления энергии эльфов с учетом обычных улучшений"
+            description: |-
+              Удваивает скорость восстановления энергии эльфов с учетом обычных улучшений
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.fast-energy-recovery}
@@ -592,7 +711,10 @@ wada:
           - key: extra-elf-slot
             limit: 1
             name: Дополнительное место для эльфов
-            description: "Добавляет одно рабочее место в каждой секции каждой локации. Эльф приобретается отдельно"
+            description: |-
+              Добавляет одно рабочее место в каждой секции каждой локации. Эльф приобретается отдельно
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.extra-elf-slot}
@@ -605,7 +727,14 @@ wada:
             rarityColor: *id011
           - key: elf-skin
             name: Праздничный облик эльфов
-            description: "§b• §fМеняет внешний вид всех нанятых эльфов\n\n§b• §fОблик сохраняется после перерождения\n\n§b• §fНе влияет на скорость и объем добычи"
+            description: |-
+              §b• §fМеняет внешний вид всех нанятых эльфов
+
+              §b• §fОблик сохраняется после перерождения
+
+              §b• §fНе влияет на скорость и объем добычи
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.elf-skin}
@@ -618,10 +747,12 @@ wada:
             rarityColor: *id011
           - key: gift-storage-expansion
             name: Большой склад
-            description: '§b• §fДобавляет места на складе готовых подарков
+            description: |-
+              §b• §fДобавляет места на складе готовых подарков
 
+              §b• §fПозволяет подготовить больше подарков к ночной доставке
 
-              §b• §fПозволяет подготовить больше подарков к ночной доставке'
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.gift-storage-expansion}
@@ -634,10 +765,12 @@ wada:
             rarityColor: *id011
           - key: material-storage-expansion
             name: Большое хранилище
-            description: '§b• §fДобавляет места для сырья и компонентов
+            description: |-
+              §b• §fДобавляет места для сырья и компонентов
 
+              §b• §fЭльфы и переработчики реже останавливаются из-за заполнения
 
-              §b• §fЭльфы и переработчики реже останавливаются из-за заполнения'
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.material-storage-expansion}
@@ -650,10 +783,12 @@ wada:
             rarityColor: *id011
           - key: fast-order-refresh
             name: Постоянный заказчик
-            description: '§b• §fСокращает ожидание нового предложения
+            description: |-
+              §b• §fСокращает ожидание нового предложения
 
+              §b• §fПозволяет быстрее подобрать подходящий заказ
 
-              §b• §fПозволяет быстрее подобрать подходящий заказ'
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.fast-order-refresh}
@@ -668,7 +803,12 @@ wada:
           items:
           - key: angel-wings
             name: Крылья ангела
-            description: "§b• §fПозволяют летать\n\n§b• §fПомогают добираться до крыш для доставки"
+            description: |-
+              §b• §fПозволяют летать
+
+              §b• §fПомогают добираться до крыш для доставки
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.angel-wings}
@@ -685,10 +825,12 @@ wada:
             - 255
           - key: fast-nature-respawn
             name: "Быстрое восстановление природы"
-            description: '§b• §fУскоряет восстановление цветков
+            description: |-
+              §b• §fУскоряет восстановление цветков
 
+              §b• §fУскоряет восстановление срубленных деревьев
 
-              §b• §fУскоряет восстановление срубленных деревьев'
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.fast-nature-respawn}
@@ -705,10 +847,12 @@ wada:
             - 255
           - key: rare-flower-luck
             name: Удача цветовода
-            description: '§b• §fПовышает шанс появления более редких цветов
+            description: |-
+              §b• §fПовышает шанс появления более редких цветов
 
+              §b• §fДействует при каждом восстановлении цветков
 
-              §b• §fДействует при каждом восстановлении цветков'
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.rare-flower-luck}
@@ -725,7 +869,12 @@ wada:
             - 255
           - key: winter-workshop-key
             name: Зимний ключ
-            description: "§b• §fОткрывает доступ к меню новогоднего режима\n\n§b• §fПозволяет открывать их из любой точки мира"
+            description: |-
+              §b• §fОткрывает доступ к меню новогоднего режима
+
+              §b• §fПозволяет открывать их из любой точки мира
+
+              §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.winter-workshop-key}
@@ -745,7 +894,10 @@ wada:
             - key: gift-storage-donate-slots
               limit: 1
               name: Расширение хранилища подарков
-              description: Постоянно добавляет 100 слотов в хранилище подарков
+              description: |-
+                Добавляет 100 слотов в хранилище подарков
+
+                §c• §fДействует до конца сезона
               display: ${simulator.donate.displays.gift-storage-donate-slots}
               price:
                 type: dynamic
@@ -759,7 +911,10 @@ wada:
             - key: inventory-donate-slots
               limit: 1
               name: Расширение инвентаря игрушек
-              description: Постоянно добавляет по 100 слотов для игрушек, питомцев и аур
+              description: |-
+                Добавляет по 100 слотов для игрушек, питомцев и аур
+
+                §c• §fДействует до конца сезона
               display: ${simulator.donate.displays.inventory-donate-slots}
               price:
                 type: dynamic
@@ -773,7 +928,10 @@ wada:
             - key: gift-inventory-donate-slots
               limit: 1
               name: Вместительный мешок
-              description: "Удваивает количество слотов для переноса подарков с учетом улучшений персонажа"
+              description: |-
+                Удваивает количество слотов для переноса подарков с учетом улучшений персонажа
+
+                §c• §fДействует до конца сезона
               display: ${simulator.donate.displays.gift-inventory-donate-slots}
               price:
                 type: dynamic
