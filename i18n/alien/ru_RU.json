@@ -4,14 +4,14 @@
       "bind_category": "Симулятор пришельцев",
       "common": {
         "unexpected_error": "§cПроизошла непредвиденная ошибка",
-        "name_with_tier": "%s %s",
+        "name_with_tier": "%a %a",
         "from_location": "%a из локации «%a»",
         "location_names": {
           "location_9": "Кристальные пещеры",
           "location_10": "Неоновый мегаполис",
           "location_11": "Ядро древней планеты"
         },
-        "colored_name": "%s%a",
+        "colored_name": "%a%a",
         "ordinal_masculine": {
           "first": "первый",
           "second": "второй"
@@ -28,7 +28,7 @@
         "open_link_hint": " Открыть ссылку"
       },
       "alien": {
-        "tier": "Тир §9%s",
+        "tier": "Тир §9%a",
         "alien": {
           "aliens": {
             "0": {
@@ -224,7 +224,7 @@
         }
       },
       "ore": {
-        "recycle_chance": "Шанс переработки §a%s%%",
+        "recycle_chance": "Шанс переработки §a%a%%",
         "tycoon_plate": {
           "tycoon_plates": {
             "0": {
@@ -296,7 +296,7 @@
         }
       },
       "egg": {
-        "rescued": "§7Вы спасли яйцо и получили §a%s§7 %s!",
+        "rescued": "§7Вы спасли яйцо и получили §a%a§7 %a!",
         "point": {
           "one": "очко",
           "few": "очка",
@@ -304,9 +304,9 @@
         },
         "delivery_zone": "Зона сдачи",
         "limit": "§cВы не можете взять больше 1 яйца за раз!",
-        "hatched": "%s%s§r вылупился из %s«%s»§r на локации §a«%s»",
+        "hatched": "%a%a§r вылупился из %a«%a»§r на локации §a«%a»",
         "growth": "Рост",
-        "speed_up_for": "Ускорить за %s",
+        "speed_up_for": "Ускорить за %a",
         "take_confirm": "§cВы уверены, что хотите забрать яйцо? Время вылупления сбросится!",
         "remove": "Убрать",
         "grow_speedup_description": "Ускорение роста яйца",
@@ -314,7 +314,7 @@
         "label": "Яйца",
         "from_location": "%a из локации «%a». Используется в инкубаторе для выращивания пришельца",
         "name": "Яйцо",
-        "name_with_tier": "%a яйцо %s",
+        "name_with_tier": "%a яйцо %a",
         "name_rarity": {
           "common": "Обычное",
           "rare": "Редкое",
@@ -332,8 +332,8 @@
         },
         "spawn_toast": "§dРазрыв пространства! §7Галактическая гидра скоро появится...",
         "vulnerable_toast": "§aГидра потеряла неуязвимость — можно стрелять!",
-        "awakened_toast": "§c«%s» пробудилась!",
-        "label": "%s%s §7— §f%s%% §8| §7Фаза: §f%s",
+        "awakened_toast": "§c«%a» пробудилась!",
+        "label": "%a%a §7— §f%a%% §8| §7Фаза: §f%a",
         "stellar_hunt_start": "§5Звёздная охота: §dворонка стягивает, следом ракеты!",
         "phase_two_toast": "§5Фаза 2: Звёздная охота! §7Гидра комбинирует силы голов.",
         "shield_down": "§aЩит гидры спал! §7Она получает полный урон.",
@@ -373,7 +373,7 @@
       },
       "evolution": {
         "possible_title": "Возможные эволюции",
-        "possible_range_title": "Возможные эволюции (от %s до %s)",
+        "possible_range_title": "Возможные эволюции (от %a до %a)",
         "title": "Эволюции",
         "none": "Нет эволюций",
         "no_selected": " §cНе выбрана эволюция",
@@ -480,7 +480,7 @@
       "evolite": {
         "apply_description": " §7Используйте §eэволит§7, чтобы наложить §eслучайную§7 эволюцию. §dОпределенную§7 эволюцию можно выбрать при использовании §d«Выборщик эволюции»§7",
         "apply_button": "Применить эволит",
-        "apply_confirm": "Вы уверены, что хотите использовать %s«%s»§r?",
+        "apply_confirm": "Вы уверены, что хотите использовать %a«%a»§r?",
         "use_selector_button": "Использовать выборщик",
         "use_selector_confirm": "Вы уверены, что хотите использовать §d«Выборщик эволюции»§r? Выбранный эволит также будет потрачен",
         "block": "Эволит",
@@ -518,7 +518,7 @@
         "inventory_block": "Инвентарь",
         "fill_eggs": "Заполнить яйцами",
         "claim_ready": "Забрать готовых",
-        "max_eggs": "Максимум яиц (%s) уже находится в авто-выращивателе",
+        "max_eggs": "Максимум яиц (%a) уже находится в авто-выращивателе",
         "structure": {
           "structures": {
             "0": {
@@ -526,6 +526,14 @@
             }
           }
         }
+      },
+      "auto_incubator": {
+        "header": "Авто-инкубатор",
+        "growing_stat": "Растет",
+        "nothing_growing": "Ничего не растет",
+        "eggs_stat": "Яиц загружено",
+        "aliens_stat": "Готово пришельцев",
+        "locked": "Авто-инкубатор откроется после %a перерождения"
       },
       "incubator": {
         "slot_place_empty": "Здесь будут Ваши предметы",
@@ -549,10 +557,10 @@
         "incubator": {
           "slots": {
             "0": {
-              "display_name": "§6%s, слот #%s"
+              "display_name": "§6%a, слот #%a"
             },
             "1": {
-              "display_name": "%s, слот #%s"
+              "display_name": "%a, слот #%a"
             }
           }
         }
@@ -567,7 +575,7 @@
         "slot_empty_text": "Пусто",
         "slot_free_tooltip": "Слот никем не занят",
         "slot_unavailable_tooltip": "Слот недоступен",
-        "production_per_minute": "%s/мин"
+        "production_per_minute": "%a/мин"
       },
       "alien_info": {
         "stats_hint": "%color%Здесь вы можете увидеть все характеристики пришельца",
@@ -584,7 +592,7 @@
         "eggs_page": "Яйца",
         "eggs_empty": "Здесь будут Ваши яйца",
         "delete": " Удалить",
-        "confirm_use": "Вы уверены, что хотите использовать §a«%s?»§r"
+        "confirm_use": "Вы уверены, что хотите использовать §a«%a?»§r"
       },
       "settings": {
         "aliens_group": "пришельцы",
@@ -603,23 +611,23 @@
         "category_alien": "Пришельцы"
       },
       "service": {
-        "offline_income": "§dОфлайн-доход§r: Вы получили %s §a%s§r эфира за §a%s§r",
-        "sell_all_ether": "Вы продали весь эфир за §r%s§a%s§r",
-        "merge_success": "Скрещивание успешно! Вы получили пришельца %s«%s»§r (тир §a%s§r)§r",
-        "max_evolutions": "§cУ пришельца максимальное количество эволюций: %s",
-        "already_has_evolution": "§cУ пришельца уже есть эволюция «%s»",
+        "offline_income": "§dОфлайн-доход§r: Вы получили %a §a%a§r эфира за §a%a§r",
+        "sell_all_ether": "Вы продали весь эфир за §r%a§a%a§r",
+        "merge_success": "Скрещивание успешно! Вы получили пришельца %a«%a»§r (тир §a%a§r)§r",
+        "max_evolutions": "§cУ пришельца максимальное количество эволюций: %a",
+        "already_has_evolution": "§cУ пришельца уже есть эволюция «%a»",
         "no_evolution_selector": "У вас нет «Выборщика эволюции»",
-        "evolution_added": "%s«%s»§r получил эволюцию %s«%s»§r!",
-        "has_no_evolution": "У пришельца нет эволюции «%s»",
+        "evolution_added": "%a«%a»§r получил эволюцию %a«%a»§r!",
+        "has_no_evolution": "У пришельца нет эволюции «%a»",
         "no_evolution_cleanser": "У вас нет «Очистителя эволюции»",
-        "evolution_removed": "Эволюция «%s» удалена",
+        "evolution_removed": "Эволюция «%a» удалена",
         "slot_not_found": "Слот не найден",
         "no_alien_in_slot": "В слоте нет пришельца",
-        "no_evolite_item": "У вас нет «%s»",
-        "evolution_unavailable": "Эволюция «%s» недоступна",
+        "no_evolite_item": "У вас нет «%a»",
+        "evolution_unavailable": "Эволюция «%a» недоступна",
         "mine_refreshed": "Шахта успешно обновлена!",
-        "afk_zone_boost": "§aВы стоите в §6§lАФК-зоне§r§a. §aПока Вы находитесь в ней, переработчик руды работает на §e§l%s%%§r§a быстрее",
-        "offline_recycling": "§dОфлайн-переработка§r: Вы получили §a%s§r эволита за §a%s§r"
+        "afk_zone_boost": "§aВы стоите в §6§lАФК-зоне§r§a. §aПока Вы находитесь в ней, переработчик руды работает на §e§l%a%%§r§a быстрее",
+        "offline_recycling": "§dОфлайн-переработка§r: Вы получили §a%a§r эволита за §a%a§r"
       },
       "requirement": {
         "apply_evolite": "Примените эволит",
@@ -865,7 +873,7 @@
               }
             }
           },
-          "points_description": "При спасении дает %d очков"
+          "points_description": "При спасении дает %a очков"
         },
         "galactic_boss": {
           "entity": {
@@ -1499,7 +1507,7 @@
               "§d• §fВыделенный тег возле ника",
               "§d• §fВозможность сменить игровой реалм",
               "§d• §fУдалённый доступ к игровым меню §7(/remote menu)",
-              "§d• §fНа %s больше опыта за выполнение заданий Боевого пропуска",
+              "§d• §fНа %a больше опыта за выполнение заданий Боевого пропуска",
               "§d• §fГарантированные §53§f ивентовые монеты за посещение события"
             ]
           },
@@ -1608,7 +1616,7 @@
             "display_name": "Офлайн-рост яиц",
             "description": [
               "§d• §fЯйца продолжают расти, пока вы не на сервере",
-              "§d• §fВ офлайне яйца растут со скоростью §5%s§f от обычной",
+              "§d• §fВ офлайне яйца растут со скоростью §5%a§f от обычной",
               "",
               "§c• Действует только до конца текущего сезона"
             ]
@@ -1669,14 +1677,14 @@
           }
         },
         "pet_slot": {
-          "name": "Слот питомца %s",
+          "name": "Слот питомца %a",
           "description": [
             "§d• §fОткрывает %a дополнительный активный слот",
             "§d• §fПозволяет одновременно использовать ещё одного питомца",
             "§c• Действует только до конца текущего сезона"
           ]
         },
-        "loot_box_multi_open_name": "Открытие кейсов x%d"
+        "loot_box_multi_open_name": "Открытие кейсов x%a"
       },
       "pet": {
         "pet": {
@@ -2137,189 +2145,189 @@
             "products": {
               "0": {
                 "human_description": "Дополнительные слоты в инкубаторе и лаборатории",
-                "human_description_count": "Дополнительные слоты в инкубаторе и лаборатории x%s"
+                "human_description_count": "Дополнительные слоты в инкубаторе и лаборатории x%a"
               },
               "1": {
-                "human_description_count": "Авто-выращиватель x%s"
+                "human_description_count": "Авто-выращиватель x%a"
               },
               "2": {
-                "human_description_count": "Авто-скрещивание пришельцев x%s"
+                "human_description_count": "Авто-скрещивание пришельцев x%a"
               },
               "3": {
                 "human_description": "Расширение хранилища",
-                "human_description_count": "Расширение хранилища x%s"
+                "human_description_count": "Расширение хранилища x%a"
               },
               "4": {
                 "human_description": "Офлайн-доход пришельцев",
-                "human_description_count": "Офлайн-доход пришельцев x%s"
+                "human_description_count": "Офлайн-доход пришельцев x%a"
               },
               "5": {
-                "human_description_count": "Офлайн-рост яиц x%s"
+                "human_description_count": "Офлайн-рост яиц x%a"
               },
               "6": {
-                "human_description_count": "Слот питомца I x%s"
+                "human_description_count": "Слот питомца I x%a"
               },
               "7": {
-                "human_description_count": "Слот питомца II x%s"
+                "human_description_count": "Слот питомца II x%a"
               },
               "8": {
-                "human_description_count": "Очиститель эволюции x%s"
+                "human_description_count": "Очиститель эволюции x%a"
               },
               "9": {
-                "human_description_count": "Катализатор защиты x%s"
+                "human_description_count": "Катализатор защиты x%a"
               },
               "10": {
-                "human_description_count": "Выборщик эволюции x%s"
+                "human_description_count": "Выборщик эволюции x%a"
               },
               "11": {
-                "human_description_count": "Сортировщик лучших питомцев x%s"
+                "human_description_count": "Сортировщик лучших питомцев x%a"
               },
               "12": {
                 "human_description": "Сброс дерева улучшений",
-                "human_description_count": "Сброс дерева улучшений x%s"
+                "human_description_count": "Сброс дерева улучшений x%a"
               },
               "13": {
-                "human_description_count": "VIP-подписка на 1 день x%s"
+                "human_description_count": "VIP-подписка на 1 день x%a"
               },
               "14": {
-                "human_description_count": "VIP-подписка на 7 дней x%s"
+                "human_description_count": "VIP-подписка на 7 дней x%a"
               },
               "15": {
-                "human_description_count": "VIP-подписка на 30 дней x%s"
+                "human_description_count": "VIP-подписка на 30 дней x%a"
               },
               "16": {
-                "human_description_count": "Набор глобальных бустеров x%s"
+                "human_description_count": "Набор глобальных бустеров x%a"
               },
               "17": {
-                "human_description_count": "Набор локальных бустеров x%s"
+                "human_description_count": "Набор локальных бустеров x%a"
               },
               "18": {
                 "human_description": "Глобальный бустер денег",
-                "human_description_count": "Глобальный бустер денег x%s"
+                "human_description_count": "Глобальный бустер денег x%a"
               },
               "19": {
                 "human_description": "Локальный бустер денег",
-                "human_description_count": "Локальный бустер денег x%s"
+                "human_description_count": "Локальный бустер денег x%a"
               },
               "20": {
-                "human_description_count": "Глобальный бустер удачи x%s"
+                "human_description_count": "Глобальный бустер удачи x%a"
               },
               "21": {
-                "human_description_count": "Локальный бустер удачи x%s"
+                "human_description_count": "Локальный бустер удачи x%a"
               },
               "22": {
-                "human_description_count": "Глобальный бустер минералов x%s"
+                "human_description_count": "Глобальный бустер минералов x%a"
               },
               "23": {
-                "human_description_count": "Локальный бустер минералов x%s"
+                "human_description_count": "Локальный бустер минералов x%a"
               },
               "24": {
-                "human_description_count": "Глобальный бустер появления минералов x%s"
+                "human_description_count": "Глобальный бустер появления минералов x%a"
               },
               "25": {
-                "human_description_count": "Локальный бустер появления минералов x%s"
+                "human_description_count": "Локальный бустер появления минералов x%a"
               },
               "26": {
                 "human_description": "НЛО для сбора руды",
-                "human_description_count": "НЛО для сбора руды x%s"
+                "human_description_count": "НЛО для сбора руды x%a"
               },
               "27": {
-                "human_description_count": "Квантовая кирка x%s"
+                "human_description_count": "Квантовая кирка x%a"
               },
               "28": {
                 "human_description": "Офлайн-переработка",
-                "human_description_count": "Офлайн-переработка x%s"
+                "human_description_count": "Офлайн-переработка x%a"
               },
               "29": {
-                "human_description_count": "Удвоитель минералов x%s"
+                "human_description_count": "Удвоитель минералов x%a"
               },
               "30": {
                 "human_description": "Восстановитель шахт",
-                "human_description_count": "Восстановитель шахт x%s"
+                "human_description_count": "Восстановитель шахт x%a"
               },
               "31": {
                 "human_description": "Ящик с минералами",
-                "human_description_count": "Ящик с минералами x%s"
+                "human_description_count": "Ящик с минералами x%a"
               },
               "32": {
                 "human_description": "Премиальный Боевой пропуск",
-                "human_description_count": "Премиальный Боевой пропуск x%s"
+                "human_description_count": "Премиальный Боевой пропуск x%a"
               },
               "33": {
                 "human_description": "Премиальный Боевой пропуск и 20 уровней",
-                "human_description_count": "Премиальный Боевой пропуск и 20 уровней x%s"
+                "human_description_count": "Премиальный Боевой пропуск и 20 уровней x%a"
               },
               "34": {
                 "human_description": "Боевой пропуск в подарок",
-                "human_description_count": "Боевой пропуск в подарок x%s"
+                "human_description_count": "Боевой пропуск в подарок x%a"
               },
               "35": {
                 "human_description": "Пропуск уровня Боевого пропуска",
-                "human_description_count": "Пропуск уровня Боевого пропуска x%s"
+                "human_description_count": "Пропуск уровня Боевого пропуска x%a"
               },
               "36": {
-                "human_description_count": "Джетпак x%s"
+                "human_description_count": "Джетпак x%a"
               },
               "37": {
-                "human_description_count": "Автопродажа ресурсов x%s"
+                "human_description_count": "Автопродажа ресурсов x%a"
               },
               "38": {
-                "human_description_count": "Быстрое открытие кейсов x%s"
+                "human_description_count": "Быстрое открытие кейсов x%a"
               },
               "39": {
                 "human_description": "Автоматическое открытие кейсов",
-                "human_description_count": "Автоматическое открытие кейсов x%s"
+                "human_description_count": "Автоматическое открытие кейсов x%a"
               },
               "40": {
                 "human_description": "Открытие 5 кейсов одновременно",
-                "human_description_count": "Открытие 5 кейсов одновременно x%s"
+                "human_description_count": "Открытие 5 кейсов одновременно x%a"
               },
               "41": {
                 "human_description": "Стартовый набор",
-                "human_description_count": "Стартовый набор x%s"
+                "human_description_count": "Стартовый набор x%a"
               },
               "42": {
                 "human_description": "Продвинутый набор",
-                "human_description_count": "Продвинутый набор x%s"
+                "human_description_count": "Продвинутый набор x%a"
               },
               "43": {
                 "human_description": "Панель управления пришельцами",
-                "human_description_count": "Панель управления пришельцами x%s"
+                "human_description_count": "Панель управления пришельцами x%a"
               },
               "44": {
                 "human_description": "Набор шахтера",
-                "human_description_count": "Набор шахтера x%s"
+                "human_description_count": "Набор шахтера x%a"
               },
               "45": {
                 "human_description": "Запуск события «Метеоритный дождь»",
-                "human_description_count": "Запуск события «Метеоритный дождь» x%s"
+                "human_description_count": "Запуск события «Метеоритный дождь» x%a"
               },
               "46": {
                 "human_description": "Запуск события «Галактический босс»",
-                "human_description_count": "Запуск события «Галактический босс» x%s"
+                "human_description_count": "Запуск события «Галактический босс» x%a"
               },
               "47": {
                 "human_description": "Запуск события «Спасение яиц»",
-                "human_description_count": "Запуск события «Спасение яиц» x%s"
+                "human_description_count": "Запуск события «Спасение яиц» x%a"
               },
               "48": {
                 "human_description": "Запуск события «Звездная экспедиция»",
-                "human_description_count": "Запуск события «Звездная экспедиция» x%s"
+                "human_description_count": "Запуск события «Звездная экспедиция» x%a"
               },
               "49": {
-                "human_description_count": "Резонит x%s"
+                "human_description_count": "Резонит x%a"
               },
               "50": {
                 "human_description": "Маленький мешок с деньгами",
-                "human_description_count": "Маленький мешок с деньгами x%s"
+                "human_description_count": "Маленький мешок с деньгами x%a"
               },
               "51": {
                 "human_description": "Средний мешок с деньгами",
-                "human_description_count": "Средний мешок с деньгами x%s"
+                "human_description_count": "Средний мешок с деньгами x%a"
               },
               "52": {
                 "human_description": "Большой мешок с деньгами",
-                "human_description_count": "Большой мешок с деньгами x%s"
+                "human_description_count": "Большой мешок с деньгами x%a"
               }
             }
           }
@@ -2346,7 +2354,7 @@
         },
         "label": [
           "Кейс с %a",
-          "%s"
+          "%a"
         ]
       },
       "menu": {
@@ -2398,10 +2406,10 @@
                         "description": [
                           "§fВключает в себя:",
                           "",
-                          "§d• §fКвантовая кирка с добычей в области §53x3x3§f §7- §f %s",
-                          "§d• §fНЛО для автоматического сбора руды §7- §f %s",
-                          "§d• §fЛокальный бустер минералов §7- §f %s",
-                          "§d• §fУдвоитель минералов - §550%%§f шанс получить §5х2§f минералов §7- §f %s"
+                          "§d• §fКвантовая кирка с добычей в области §53x3x3§f §7- §f %a",
+                          "§d• §fНЛО для автоматического сбора руды §7- §f %a",
+                          "§d• §fЛокальный бустер минералов §7- §f %a",
+                          "§d• §fУдвоитель минералов - §550%%§f шанс получить §5х2§f минералов §7- §f %a"
                         ],
                         "name": "Набор шахтёра"
                       }
@@ -2491,7 +2499,7 @@
                     "items": {
                       "0": {
                         "description": [
-                          "§d• §fПри покупке вы получите  §d%s",
+                          "§d• §fПри покупке вы получите  §d%a",
                           "§d• §fИтоговая сумма рассчитывается по вашему текущему прогрессу"
                         ]
                       }
@@ -2520,7 +2528,7 @@
             "",
             "§c• Действует только до конца текущего сезона"
           ],
-          "subscription_name": "VIP-подписка на %d %a",
+          "subscription_name": "VIP-подписка на %a %a",
           "booster_bundle_name": "Набор %a бустеров",
           "money_bag_name": "%a мешок денег",
           "booster_stat_dative": {
@@ -2534,7 +2542,7 @@
             "local": "на вас"
           },
           "booster_description": [
-            "§d• §fБонус к %a: §5+%d%%§f",
+            "§d• §fБонус к %a: §5+%a%%§f",
             "§d• §fДействует %a",
             "§d• §fПродолжительность: §530 минут§f",
             "§d• §fПовторное использование продлевает время действия",
@@ -2548,10 +2556,10 @@
           "booster_bundle_description": [
             "§fВключает в себя:",
             "",
-            "§d• §fБустер прибыли §7- §f %s",
-            "§d• §fБустер удачи §7- §f %s",
-            "§d• §fБустер минералов §7- §f %s",
-            "§d• §fБустер появления минералов §7- §f %s",
+            "§d• §fБустер прибыли §7- §f %a",
+            "§d• §fБустер удачи §7- §f %a",
+            "§d• §fБустер минералов §7- §f %a",
+            "§d• §fБустер появления минералов §7- §f %a",
             "",
             "§d• §fКаждый бустер даёт множитель §5х1,5§f к своему показателю",
             "§d• §fКаждый эффект действует §530 минут§f",
@@ -2560,10 +2568,10 @@
           "four_item_bundle_description": [
             "§fВключает в себя:",
             "",
-            "§d• §f%a §7- §f %s",
-            "§d• §f%a §7- §f %s",
-            "§d• §f%a §7- §f %s",
-            "§d• §f%a §7- §f %s"
+            "§d• §f%a §7- §f %a",
+            "§d• §f%a §7- §f %a",
+            "§d• §f%a §7- §f %a",
+            "§d• §f%a §7- §f %a"
           ]
         },
         "tutorial": {
@@ -2884,7 +2892,7 @@
           "name_32": "Воля улья",
           "name_33": "Зов улья"
         },
-        "name_with_rank": "%a %s",
+        "name_with_rank": "%a %a",
         "actions": {
           "action_0": "Открыть кейсы с питомцами этой локации",
           "action_1": "Купить яйца",
@@ -2896,10 +2904,10 @@
           "recycle_ore": "Переработать руду",
           "apply_evolites": "Применить эволиты"
         },
-        "objective_with_amount": "%a - %d",
+        "objective_with_amount": "%a - %a",
         "objectives_2": [
-          "%a - %d",
-          "%a - %d"
+          "%a - %a",
+          "%a - %a"
         ]
       },
       "rebirth": {
