@@ -7,7 +7,7 @@ wada:
         modelResourcePath: bedrock/npc/npc_guide.model
         modelVersion: bedrockModel2
         currentModelAnimationId: animation.orbitalguide.idle
-        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.title|!|i18n.simulator.alien.npc.roles.guide'
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.guide.stages.0.requirements.0.dialog.title|!|i18n.simulator.alien.npc.roles.guide'
         metadata:
           worldEntity: guide-npc
           guideMenu: true
@@ -61,30 +61,30 @@ simulator:
       - guide-0
     stages:
       - id: introduction
-        displayName: 'i18n.simulator.alien.guide.guide.stages.0.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.0.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
               id: talk-introduction
               npcKey: guide-1
               dialog: &guide-dialog
-                title: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.title'
+                title: 'i18n.simulator.alien.guide.stages.0.requirements.0.dialog.title'
                 dialogLines:
                   - &guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.0.requirements.0.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.0.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.0.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.0.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.0.requirements.0.explanation'
         next:
           - stage: buy-egg
             requirements:
@@ -97,21 +97,21 @@ simulator:
       - id: earn-egg-money
         relativeTutorials:
           - eggs
-        displayName: 'i18n.simulator.alien.guide.guide.stages.1.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.1.display_name'
         requirements:
           - requirement:
               type: resource
               id: earn-egg-money
               resourceName: money
               value: 1000
-            explanation: 'i18n.simulator.alien.guide.guide.stages.1.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.1.requirements.0.explanation'
         next:
           - stage: buy-egg
 
       - id: buy-egg
         relativeTutorials:
           - eggs
-        displayName: 'i18n.simulator.alien.guide.guide.stages.2.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.2.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -121,27 +121,27 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.2.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.2.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.2.requirements.0.dialog.post_click_dialog_lines.1.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.requirement.dialog.post_click_dialog_lines.2.text'
+                    text: 'i18n.simulator.alien.guide.stages.2.requirements.0.dialog.post_click_dialog_lines.2.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.0.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.2.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.2.requirements.0.explanation'
           - requirement:
               type: buy-shop-product
               id: buy-egg
               shopName: egg-shop-0
               productId: base-egg-0
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.2.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.2.requirements.1.explanation'
         next:
           - stage: grow-alien
 
@@ -149,32 +149,32 @@ simulator:
         relativeTutorials:
           - eggs
           - aliens
-        displayName: 'i18n.simulator.alien.guide.guide.stages.3.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.3.display_name'
         requirements:
           - requirement:
               type: place-egg
               id: place-egg
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.3.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.3.requirements.0.explanation'
           - requirement:
               type: grow-alien
               id: grow-alien
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.3.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.3.requirements.1.explanation'
         next:
           - stage: sell-ether
 
       - id: sell-ether
         relativeTutorials:
           - aliens
-        displayName: 'i18n.simulator.alien.guide.guide.stages.4.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.4.display_name'
         requirements:
           - requirement:
               type: resource
               id: sell-ether-money
               resourceName: money
               value: 1000
-            explanation: 'i18n.simulator.alien.guide.guide.stages.4.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.4.requirements.0.explanation'
         next:
           - stage: buy-second-egg
             requirements:
@@ -187,21 +187,21 @@ simulator:
       - id: earn-second-egg-money
         relativeTutorials:
           - eggs
-        displayName: 'i18n.simulator.alien.guide.guide.stages.5.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.5.display_name'
         requirements:
           - requirement:
               type: resource
               id: earn-second-egg-money
               resourceName: money
               value: 1000
-            explanation: 'i18n.simulator.alien.guide.guide.stages.5.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.5.requirements.0.explanation'
         next:
           - stage: buy-second-egg
 
       - id: buy-second-egg
         relativeTutorials:
           - eggs
-        displayName: 'i18n.simulator.alien.guide.guide.stages.6.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.6.display_name'
         requirements:
           - requirement:
               type: buy-shop-product
@@ -209,7 +209,7 @@ simulator:
               shopName: egg-shop-0
               productId: base-egg-0
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.6.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.6.requirements.0.explanation'
         next:
           - stage: grow-second-alien
 
@@ -217,52 +217,52 @@ simulator:
         relativeTutorials:
           - eggs
           - aliens
-        displayName: 'i18n.simulator.alien.guide.guide.stages.7.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.7.display_name'
         requirements:
           - requirement:
               type: place-egg
               id: place-second-egg
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.7.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.7.requirements.0.explanation'
           - requirement:
               type: grow-alien
               id: grow-second-alien
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.7.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.7.requirements.1.explanation'
         next:
           - stage: merge-alien
 
       - id: merge-alien
         relativeTutorials:
           - aliens
-        displayName: 'i18n.simulator.alien.guide.guide.stages.8.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.8.display_name'
         requirements:
           - requirement:
               type: merge-alien
               id: merge-guide-aliens
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.8.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.8.requirements.0.explanation'
         next:
           - stage: earn-pickaxe-money
 
       - id: earn-pickaxe-money
         relativeTutorials:
           - mine
-        displayName: 'i18n.simulator.alien.guide.guide.stages.9.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.9.display_name'
         requirements:
           - requirement:
               type: resource
               id: earn-pickaxe-money
               resourceName: money
               value: 10000
-            explanation: 'i18n.simulator.alien.guide.guide.stages.9.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.9.requirements.0.explanation'
         next:
           - stage: buy-pickaxe
 
       - id: buy-pickaxe
         relativeTutorials:
           - mine
-        displayName: 'i18n.simulator.alien.guide.guide.stages.10.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.10.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -272,32 +272,32 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.10.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.10.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.10.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.10.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.10.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.10.requirements.0.explanation'
           - requirement:
               type: buy-shop-product
               id: buy-pickaxe
               shopName: pickaxe-shop
               productId: default-pickaxe
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.10.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.10.requirements.1.explanation'
         next:
           - stage: mine-ore
 
       - id: mine-ore
         relativeTutorials:
           - mine
-        displayName: 'i18n.simulator.alien.guide.guide.stages.11.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.11.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -307,30 +307,30 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.11.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.11.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.11.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.11.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.11.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.11.requirements.0.explanation'
           - requirement:
               type: mine-ore
               id: mine-ore
               quantity: 15
-            explanation: 'i18n.simulator.alien.guide.guide.stages.11.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.11.requirements.1.explanation'
         next:
           - stage: recycle-ore
 
       - id: recycle-ore
         relativeTutorials:
           - recycler
-        displayName: 'i18n.simulator.alien.guide.guide.stages.12.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.12.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -340,32 +340,32 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.12.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.12.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.12.requirements.0.dialog.post_click_dialog_lines.1.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.post_click_dialog_lines.2.text'
+                    text: 'i18n.simulator.alien.guide.stages.12.requirements.0.dialog.post_click_dialog_lines.2.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.12.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.12.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.12.requirements.0.explanation'
           - requirement:
               type: recycle-ore
               id: recycle-ore
               quantity: 15
-            explanation: 'i18n.simulator.alien.guide.guide.stages.12.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.12.requirements.1.explanation'
         next:
           - stage: alien-evolution
 
       - id: alien-evolution
         relativeTutorials:
           - evolite
-        displayName: 'i18n.simulator.alien.guide.guide.stages.13.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.13.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -375,28 +375,28 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.13.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.13.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.13.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.13.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.13.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.13.requirements.0.explanation'
           - requirement:
               type: apply-evolite
               id: apply-evolite
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.13.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.13.requirements.1.explanation'
         next:
           - stage: quests
 
       - id: quests
-        displayName: 'i18n.simulator.alien.guide.guide.stages.14.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.14.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -406,25 +406,25 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.14.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.14.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines: []
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.14.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.14.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.14.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.14.requirements.0.explanation'
           - requirement:
               type: complete-quest
               id: complete-quest
               branchId: location-0
               quantity: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.14.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.14.requirements.1.explanation'
         next:
           - stage: rebirth
 
       - id: rebirth
-        displayName: 'i18n.simulator.alien.guide.guide.stages.15.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.15.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -434,21 +434,21 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.15.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.15.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.15.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.15.requirements.0.dialog.post_click_dialog_lines.0.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.0.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.15.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.15.requirements.0.explanation'
           - requirement:
               type: reborn
               id: reborn
               times: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.15.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.15.requirements.1.explanation'
         next:
           - stage: world-teleport
 
@@ -463,28 +463,28 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.16.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.16.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.16.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.16.requirements.0.dialog.post_click_dialog_lines.0.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.0.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.0.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.16.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.16.requirements.0.explanation'
           - requirement:
               type: teleport-to-world
               id: teleport-to-world
               worldName: '2'
-            explanation: 'i18n.simulator.alien.guide.guide.stages.16.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.16.requirements.1.explanation'
         next:
           - stage: spin-pet
 
       - id: spin-pet
         relativeTutorials:
           - pets
-        displayName: 'i18n.simulator.alien.guide.guide.stages.17.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.17.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -494,18 +494,18 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.17.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.17.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.17.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.17.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.17.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.17.requirements.0.explanation'
           - requirement:
               type: open-loot-box
               id: open-pet
@@ -513,7 +513,7 @@ simulator:
                 - pet0
                 - donate-pet0
               count: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.17.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.17.requirements.1.explanation'
         rewards:
           - type: game-object
             name: rezonit
@@ -534,31 +534,31 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.18.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.18.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.18.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.18.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.18.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.18.requirements.0.explanation'
           - requirement:
               type: awake-object
               id: awake-pet
               objectType: pet
               count: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.18.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.18.requirements.1.explanation'
         next:
           - stage: event-trial
 
       - id: event-trial
         relativeTutorials:
           - events
-        displayName: 'i18n.simulator.alien.guide.guide.stages.19.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.19.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -568,28 +568,28 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.19.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.19.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.19.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.19.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.19.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.19.requirements.0.explanation'
           - requirement:
               type: join-event
               id: join-event
               times: 1
-            explanation: 'i18n.simulator.alien.guide.guide.stages.19.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.19.requirements.1.explanation'
         next:
           - stage: finale
 
       - id: finale
-        displayName: 'i18n.simulator.alien.guide.guide.stages.20.display_name'
+        displayName: 'i18n.simulator.alien.guide.stages.20.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
@@ -599,18 +599,18 @@ simulator:
                 <<: *guide-dialog
                 dialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.20.requirements.0.dialog.dialog_lines.0.text'
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.20.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.20.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.requirement.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.20.requirements.0.dialog.answer_options.0.text'
               showPathArrow: true
               markerColor: YELLOW
               showMarker: false
-            explanation: 'i18n.simulator.alien.guide.guide.stages.20.requirements.0.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.20.requirements.0.explanation'
         rewards:
           - type: game-object
             name: money
