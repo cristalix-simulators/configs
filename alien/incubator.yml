@@ -33,75 +33,93 @@ simulator:
       inputEggsLimit: 100
     autoIncubatorSlots:
       '1':
-        base-incubator:
-          - requiredRebirth: 0
-            eggsLimit: 10
+        auto-incubator:
+          - eggsLimit: 10
             aliensLimit: 20
-          - requiredRebirth: 3
+          - requirements:
+              - id: auto-incubator-1-1-requirement-1
+                type: rebirth
+                value: 3
             eggsLimit: 15
             aliensLimit: 20
       '2':
-        base-incubator:
-          - requiredRebirth: 0
-            eggsLimit: 10
+        auto-incubator:
+          - eggsLimit: 10
             aliensLimit: 20
-          - requiredRebirth: 3
+          - requirements:
+              - id: auto-incubator-2-1-requirement-1
+                type: rebirth
+                value: 3
             eggsLimit: 15
             aliensLimit: 20
       '3':
-        base-incubator:
-          - requiredRebirth: 0
-            eggsLimit: 10
+        auto-incubator:
+          - eggsLimit: 10
             aliensLimit: 20
-          - requiredRebirth: 3
+          - requirements:
+              - id: auto-incubator-3-1-requirement-1
+                type: rebirth
+                value: 3
             eggsLimit: 15
             aliensLimit: 20
       '4':
-        base-incubator:
-          - requiredRebirth: 0
-            eggsLimit: 10
+        auto-incubator:
+          - eggsLimit: 10
             aliensLimit: 20
-          - requiredRebirth: 3
+          - requirements:
+              - id: auto-incubator-4-1-requirement-1
+                type: rebirth
+                value: 3
             eggsLimit: 15
             aliensLimit: 20
       '5':
-        base-incubator:
-          - requiredRebirth: 0
-            eggsLimit: 10
+        auto-incubator:
+          - eggsLimit: 10
             aliensLimit: 20
-          - requiredRebirth: 3
+          - requirements:
+              - id: auto-incubator-5-1-requirement-1
+                type: rebirth
+                value: 3
             eggsLimit: 15
             aliensLimit: 20
       '6':
-        base-incubator:
-          - requiredRebirth: 0
-            eggsLimit: 10
+        auto-incubator:
+          - eggsLimit: 10
             aliensLimit: 20
-          - requiredRebirth: 3
+          - requirements:
+              - id: auto-incubator-6-1-requirement-1
+                type: rebirth
+                value: 3
             eggsLimit: 15
             aliensLimit: 20
       '7':
-        base-incubator:
-          - requiredRebirth: 0
-            eggsLimit: 10
+        auto-incubator:
+          - eggsLimit: 10
             aliensLimit: 20
-          - requiredRebirth: 3
+          - requirements:
+              - id: auto-incubator-7-1-requirement-1
+                type: rebirth
+                value: 3
             eggsLimit: 15
             aliensLimit: 20
       '8':
-        base-incubator:
-          - requiredRebirth: 0
-            eggsLimit: 10
+        auto-incubator:
+          - eggsLimit: 10
             aliensLimit: 20
-          - requiredRebirth: 3
+          - requirements:
+              - id: auto-incubator-8-1-requirement-1
+                type: rebirth
+                value: 3
             eggsLimit: 15
             aliensLimit: 20
       '9':
-        base-incubator:
-          - requiredRebirth: 0
-            eggsLimit: 10
+        auto-incubator:
+          - eggsLimit: 10
             aliensLimit: 20
-          - requiredRebirth: 3
+          - requirements:
+              - id: auto-incubator-9-1-requirement-1
+                type: rebirth
+                value: 3
             eggsLimit: 15
             aliensLimit: 20
     initialSlots:
@@ -170,6 +188,14 @@ simulator:
           texturePath: texture_2
       - id: base-incubator
         displayName: 'i18n.simulator.alien.incubator.slots.base.display_name'
+        allowedPlaceTypes:
+          - egg
+        modelDisplay:
+          path: bedrock/incubator/incubator_platform.model
+          texturePath: texture
+        free: true
+      - id: auto-incubator
+        displayName: 'i18n.simulator.alien.incubator.slots.auto.display_name'
         allowedPlaceTypes:
           - egg
         modelDisplay:
