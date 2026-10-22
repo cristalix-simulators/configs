@@ -6,7 +6,7 @@ wada:
         modelResourcePath: bedrock/npc/npc_event.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
-        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.shop_event|!|i18n.simulator.alien.shop.event.shops.0.display_name'
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.shop_event|!|i18n.simulator.alien.shop.event.shops.event_shop.display_name'
         metadata:
           shop: event-shop
           worldEntity: event-shop-npc
@@ -30,11 +30,11 @@ simulator:
   shop:
     shops:
       - id: event-shop
-        displayName: 'i18n.simulator.alien.shop.event.shops.0.display_name'
+        displayName: 'i18n.simulator.alien.shop.event.shops.event_shop.display_name'
         paymentResources:
           - event-points
         categories:
-          - displayName: 'i18n.simulator.alien.shop.event.shops.0.categories.0.display_name'
+          - displayName: 'i18n.simulator.alien.shop.event.shops.event_shop.categories.0.display_name'
             products:
               - name: rezonit
                 price:

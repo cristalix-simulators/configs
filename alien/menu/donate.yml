@@ -11,9 +11,9 @@ wada:
         currencies:
           - key: donate
             emoji: 
-            tooltip: 'i18n.simulator.alien.resource.resources.0.display_name'
+            tooltip: 'i18n.simulator.alien.resource.resources.donate.display_name'
         categories:
-          - name: 'i18n.simulator.alien.guide.stages.11.display_name'
+          - name: 'i18n.simulator.alien.guide.stages.mine_ore.display_name'
             items:
               - price:
                   type: dynamic
@@ -25,8 +25,8 @@ wada:
                   amounts:
                     - 1
                   type: dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.0.description'
-                name: 'i18n.simulator.alien.ore.ufos.0.display_name'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.mine.items.ufo.description'
+                name: 'i18n.simulator.alien.ore.ufos.ufo.display_name'
                 key: ufo
                 rarityColor: &donate-rarityColor-3
                   - 255
@@ -40,8 +40,8 @@ wada:
                       '1': ${simulator.donate.prices.donate-pickaxe.1}
                 display: ${simulator.donate.displays.donate-pickaxe}
                 amount: *donate-amount-dropDown-2
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.1.description'
-                name: 'i18n.simulator.alien.ore.pickaxes.2.display_name'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.mine.items.donate_pickaxe.description'
+                name: 'i18n.simulator.alien.ore.pickaxes.donate_pickaxe.display_name'
                 key: donate-pickaxe
                 rarityColor: &donate-rarityColor
                   - 158
@@ -84,8 +84,8 @@ wada:
                     - 5
                     - 10
                   type: dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.4.description'
-                name: 'i18n.simulator.alien.ore.mine_refreshers.0.display_name'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.mine.items.mine_refresher.description'
+                name: 'i18n.simulator.alien.ore.mine_refreshers.mine_refresher.display_name'
                 key: mine-refresher
                 rarityColor:
                   - 120
@@ -101,8 +101,8 @@ wada:
                       '10': ${simulator.donate.prices.mineral-box.10}
                 display: ${simulator.donate.displays.mineral-box}
                 amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.5.description'
-                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.5.name'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.mine.items.mineral_box.description'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.mine.items.mineral_box.name'
                 key: mineral-box
                 rarityColor:
                   - 120
@@ -127,11 +127,11 @@ wada:
                       '1': ${simulator.donate.prices.miner-pack.1}
                 display: ${simulator.donate.displays.miner-pack}
                 amount: *donate-amount-dropDown-2
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.7.description|!|${simulator.donate.prices.donate-pickaxe.1}|!|${simulator.donate.prices.ufo.1}|!|${simulator.donate.prices.local-mineral-booster.1}|!|${simulator.donate.prices.mineral-doubler.1}'
-                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.0.items.7.name'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.mine.items.miner_pack.description|!|${simulator.donate.prices.donate-pickaxe.1}|!|${simulator.donate.prices.ufo.1}|!|${simulator.donate.prices.local-mineral-booster.1}|!|${simulator.donate.prices.mineral-doubler.1}'
+                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.mine.items.miner_pack.name'
                 key: miner-pack
                 rarityColor: *donate-rarityColor-3
-          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.1.name'
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.events.name'
             items:
               - price:
                   type: dynamic
@@ -140,8 +140,8 @@ wada:
                       '1': ${simulator.donate.prices.meteor-shower.1}
                 display: ${simulator.donate.displays.meteor-shower}
                 amount: *donate-amount-dropDown-2
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.1.items.0.description'
-                name: 'i18n.simulator.alien.event.events.0.display_name'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.events.items.meteor_shower.description'
+                name: 'i18n.simulator.alien.event.events.meteor_shower.display_name'
                 key: meteor-shower
                 rarityColor: &donate-rarityColor-4
                   - 255
@@ -173,8 +173,8 @@ wada:
                       '1': ${simulator.donate.prices.egg-rescue.1}
                 display: ${simulator.donate.displays.egg-rescue}
                 amount: *donate-amount-dropDown-2
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.1.items.1.description'
-                name: 'i18n.simulator.alien.event.events.1.display_name'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.events.items.egg_rescue.description'
+                name: 'i18n.simulator.alien.event.events.egg_rescue.display_name'
                 key: egg-rescue
                 rarityColor: *donate-rarityColor-4
 #              - price:
@@ -195,7 +195,7 @@ wada:
 #                name: Звездная экспедиция
 #                key: star-expedition
 #                rarityColor: *donate-rarityColor-4
-          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.2.name'
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.subscription.name'
             items:
               - price:
                   type: dynamic
@@ -238,7 +238,7 @@ wada:
                   - 86
                   - 170
                   - 255
-          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.name'
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.boosters.name'
             items:
               - price:
                   type: dynamic
@@ -370,7 +370,7 @@ wada:
                 name: 'i18n.simulator.alien.menu.donate.booster_bundle_name|!|i18n.simulator.alien.booster.scope_genitive_plural.local'
                 key: local-booster-pack
                 rarityColor: *donate-rarityColor
-          - name: 'i18n.simulator.alien.guide.stages.17.display_name'
+          - name: 'i18n.simulator.alien.guide.stages.spin_pet.display_name'
             items:
               - price:
                   type: dynamic
@@ -403,7 +403,7 @@ wada:
                       '10': ${simulator.donate.prices.awakening-protection-catalyst.10}
                 display: ${simulator.donate.displays.awakening-protection-catalyst}
                 amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.2.description'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.pets.items.awakening_protection_catalyst.description'
                 name: 'i18n.simulator.alien.perk.awakening_protection_catalyst.display_name'
                 key: awakening-protection-catalyst
                 rarityColor: *donate-rarityColor-2
@@ -416,8 +416,8 @@ wada:
                       '10': ${simulator.donate.prices.rezonit.10}
                 display: ${simulator.donate.displays.rezonit}
                 amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.4.items.3.description'
-                name: 'i18n.simulator.alien.resource.resources.3.display_name'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.pets.items.rezonit.description'
+                name: 'i18n.simulator.alien.resource.resources.rezonit.display_name'
                 key: rezonit
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -431,7 +431,7 @@ wada:
                 name: ${simulator.perk.best-pet-sorter.displayName}
                 key: game-object-sorter
                 rarityColor: *donate-rarityColor
-          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.5.name'
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.loot_boxes.name'
             items:
               - price:
                   type: dynamic
@@ -510,7 +510,7 @@ wada:
                       '10': ${simulator.donate.prices.evolution-selector.10}
                 display: ${simulator.donate.displays.evolution-selector}
                 amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.6.items.3.description'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.aliens.items.evolution_selector.description'
                 name: ${simulator.alien.evolution-selector.displayName}
                 key: ${simulator.alien.evolution-selector.name}
                 rarityColor: *donate-rarityColor-2
@@ -523,7 +523,7 @@ wada:
                       '10': ${simulator.donate.prices.evolution-cleanser.10}
                 display: ${simulator.donate.displays.evolution-cleanser}
                 amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.6.items.4.description'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.aliens.items.evolution_cleanser.description'
                 name: ${simulator.alien.evolution-cleanser.displayName}
                 key: ${simulator.alien.evolution-cleanser.name}
                 rarityColor: *donate-rarityColor-2
@@ -560,7 +560,7 @@ wada:
                 name: 'i18n.simulator.alien.perk.additional_slots.display_name'
                 key: additional-slots
                 rarityColor: *donate-rarityColor-3
-          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.7.name'
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.perks.name'
             items:
               - price:
                   type: dynamic
@@ -580,8 +580,8 @@ wada:
                       '1': ${simulator.donate.prices.reset-rebirth-talent-tree.1}
                 display: ${simulator.donate.displays.reset-rebirth-talent-tree}
                 amount: *donate-amount-dropDown-2
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.7.items.1.description'
-                name: 'i18n.simulator.alien.donate.products.12.human_description'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.perks.items.reset_rebirth_talent_tree.description'
+                name: 'i18n.simulator.alien.donate.products.reset_rebirth_talent_tree.human_description'
                 key: reset-rebirth-talent-tree
                 rarityColor: *donate-rarityColor-2
               - price:
@@ -595,7 +595,7 @@ wada:
                 name: ${simulator.perk.jetpack.displayName}
                 key: ${simulator.perk.jetpack.name}
                 rarityColor: *donate-rarityColor
-          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.name'
+          - name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.currency.name'
             items:
               - price:
                   type: dynamic
@@ -606,7 +606,7 @@ wada:
                       '10': ${simulator.donate.prices.money-bag-small.10}
                 display: ${simulator.donate.displays.money-bag-small}
                 amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.items.0.description'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.currency.items.money_bag.description'
                 name: 'i18n.simulator.alien.menu.donate.money_bag_name|!|i18n.simulator.alien.common.size_masculine.small'
                 key: money-bag-small
                 rarityColor:
@@ -623,7 +623,7 @@ wada:
                       '10': ${simulator.donate.prices.money-bag-medium.10}
                 display: ${simulator.donate.displays.money-bag-medium}
                 amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.items.0.description'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.currency.items.money_bag.description'
                 name: 'i18n.simulator.alien.menu.donate.money_bag_name|!|i18n.simulator.alien.common.size_masculine.medium'
                 key: money-bag-medium
                 rarityColor: *donate-rarityColor-2
@@ -636,27 +636,27 @@ wada:
                       '10': ${simulator.donate.prices.money-bag-large.10}
                 display: ${simulator.donate.displays.money-bag-large}
                 amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.8.items.0.description'
+                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.currency.items.money_bag.description'
                 name: 'i18n.simulator.alien.menu.donate.money_bag_name|!|i18n.simulator.alien.common.size_masculine.large'
                 key: money-bag-large
                 rarityColor: *donate-rarityColor
         banners:
           - image: ${simulator.storage}/alien/donate/banners/alien_banner_big.png
-            type: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.0.type'
-            title: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.0.title'
-            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.0.description'
+            type: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.starter_kits.type'
+            title: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.starter_kits.title'
+            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.starter_kits.description'
             clickAction: OPEN_CATEGORY
             clickValue: 3
           - image: ${simulator.storage}/alien/donate/banners/alien_banner_small_1.png?v=9642fb33ebb8
-            type: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.2.name'
-            title: 'i18n.simulator.alien.perk.perks.0.display_name'
-            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.1.description'
+            type: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.subscription.name'
+            title: 'i18n.simulator.alien.perk.perks.vip_perk.display_name'
+            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.subscription.description'
             clickAction: OPEN_CATEGORY
             clickValue: 3
           - image: ${simulator.storage}/alien/donate/banners/alien_banner_small_2.png?v=e1f35c967191
-            type: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.name'
-            title: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.3.name'
-            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.2.description'
+            type: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.boosters.name'
+            title: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.boosters.name'
+            description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.banners.boosters.description'
             clickAction: OPEN_CATEGORY
             clickValue: 4
         palette:
@@ -933,7 +933,7 @@ wada:
                 - 1
               type: dropDown
             description: 'i18n.simulator.alien.menu.donate.four_item_bundle_description|!|i18n.simulator.alien.auto_grower.auto_merge|!|${simulator.donate.prices.auto-merge.1}|!|i18n.simulator.alien.perk.auto_sell.display_name|!|${simulator.donate.prices.auto-sell.1}|!|i18n.simulator.alien.alien.evolution_selector.display_name|!|${simulator.donate.prices.evolution-selector.1}|!|i18n.simulator.alien.alien.evolution_cleanser.display_name|!|${simulator.donate.prices.evolution-cleanser.1}'
-            name: 'i18n.simulator.alien.donate.products.42.human_description'
+            name: 'i18n.simulator.alien.donate.products.advanced_pack.human_description'
             key: advanced-pack
             bannerImage: ${simulator.storage}/alien/donate/banners/advanced-pack-banner.png
             rarityColor:
@@ -952,8 +952,8 @@ wada:
               amounts:
                 - 1
               type: dropDown
-            description: 'i18n.simulator.alien.menu.donate.four_item_bundle_description|!|i18n.simulator.alien.perk.jetpack.display_name|!|${simulator.donate.prices.jetpack.1}|!|i18n.simulator.alien.alien.evolution_selector.display_name|!|${simulator.donate.prices.evolution-selector.1}|!|i18n.simulator.alien.alien.evolution_cleanser.display_name|!|${simulator.donate.prices.evolution-cleanser.1}|!|i18n.simulator.alien.ore.mine_refreshers.0.display_name|!|${simulator.donate.prices.mine-refresher.1}'
-            name: 'i18n.simulator.alien.donate.products.41.human_description'
+            description: 'i18n.simulator.alien.menu.donate.four_item_bundle_description|!|i18n.simulator.alien.perk.jetpack.display_name|!|${simulator.donate.prices.jetpack.1}|!|i18n.simulator.alien.alien.evolution_selector.display_name|!|${simulator.donate.prices.evolution-selector.1}|!|i18n.simulator.alien.alien.evolution_cleanser.display_name|!|${simulator.donate.prices.evolution-cleanser.1}|!|i18n.simulator.alien.ore.mine_refreshers.mine_refresher.display_name|!|${simulator.donate.prices.mine-refresher.1}'
+            name: 'i18n.simulator.alien.donate.products.starter_pack.human_description'
             key: starter-pack
             rarityColor:
               - 76
