@@ -16,6 +16,12 @@ simulator:
           group: NewYearEve
           name: "1"
         entityMetadata:
+          - type: npc
+            id: guide-npc
+            description: Пошаговое обучение у Рейна
+            display:
+              type: texture
+              path: ${simulator.storage}/new-year/npc/heads/npc_mechanics.png
           - &location-menu-npc-0
             type: npc
             id: location-npc

@@ -1,22 +1,579 @@
+wada:
+  npc:
+    npcs:
+      - &nye-guide-menu
+        location: guide-0-npc1
+        key: guide-0
+        modelResourcePath: bedrock/npcs/npc_rain.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.rain.idle
+        customName: >-
+          §fРейн
+
+          §a<Гайд>
+        metadata:
+          worldEntity: guide-npc
+          guideMenu: true
+      - &nye-guide-stage
+        <<: *nye-guide-menu
+        location: guide-1-npc1
+        key: guide-1
+        visibleWhenEmpty: false
+        metadata:
+          worldEntity: guide-npc
+      - <<: *nye-guide-stage
+        location: guide-2-npc1
+        key: guide-2
+      - <<: *nye-guide-stage
+        location: guide-3-npc1
+        key: guide-3
+      - <<: *nye-guide-stage
+        location: guide-4-npc1
+        key: guide-4
+      - <<: *nye-guide-stage
+        location: guide-5-npc1
+        key: guide-5
+      - <<: *nye-guide-stage
+        location: guide-6-npc1
+        key: guide-6
+      - <<: *nye-guide-stage
+        location: guide-7-npc1
+        key: guide-7
+      - <<: *nye-guide-stage
+        location: guide-8-npc1
+        key: guide-8
+      - <<: *nye-guide-stage
+        location: guide-9-npc1
+        key: guide-9
+      - <<: *nye-guide-stage
+        location: guide-10-npc1
+        key: guide-10
+      - <<: *nye-guide-stage
+        location: guide-11-npc1
+        key: guide-11
+      - <<: *nye-guide-stage
+        location: guide-12-npc1
+        key: guide-12
+      - <<: *nye-guide-stage
+        location: guide-13-npc1
+        key: guide-13
+      - <<: *nye-guide-stage
+        location: guide-14-npc1
+        key: guide-14
+      - <<: *nye-guide-stage
+        location: guide-15-npc1
+        key: guide-15
+
+# Этапы завершает диалог с Рейном. Проверки добычи, крафта и доставки требуют обработчиков плагина.
 simulator:
   guide:
     startStage: introduction
-
+    hiddenObjectIds:
+      - guide-0
     stages:
       - id: introduction
-        displayName: Знакомство
-        next: []
-
+        displayName: Начало
         requirements:
-          - explanation: "Накопи 1 000 000 000 денег"
-            requirement:
-              type: resource
-              id: introduction-money
-              resourceName: money
-              value: 1000000000
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-introduction
+              npcKey: guide-1
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Привет! Я §aРейн§r. Покажу, как подготовить первый §aподарок§r и заработать на его доставке"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Начнем с §aцветов§r и §aдревесины§r. Из них получаются краска и бумага для упаковки"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Потом получим §aигрушку§r, соберем подарок и отнесем его в город. Доставка доступна только §aночью§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Сначала отправляйся на §aцветочную поляну§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "Начать"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Поговори с Рейном о первом подарке: тебе понадобятся краска, бумага и игрушка"
+        next:
+          - stage: flowers
 
-        rewards:
-          - type: game-object
-            id: introduction-reward
-            name: money
-            quantity: 1
+      - id: flowers
+        displayName: Цветы
+        relativeTutorials:
+          - flower-harvesting
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-flowers
+              npcKey: guide-2
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Для первого подарка нужна §aкраска§r. Ее получают из цветов"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Найди §aСнежный первоцвет§r на цветочной поляне и собери его §aножницами§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Дождись завершения сбора. Из обычного цветка получится обычная краска"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "За сбор ты также получаешь §aснежинки§r. Они пригодятся для найма и улучшения эльфов"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "К цветам"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Узнай у Рейна, как собирать цветы. Для первой упаковки подготовь один Снежный первоцвет"
+        next:
+          - stage: flower-recycling
+
+      - id: flower-recycling
+        displayName: Переработка цветов
+        relativeTutorials:
+          - wood-processing
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-flower-recycling
+              npcKey: guide-3
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Теперь превратим цветок в §aкраску§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "У цветочной поляны найди переработчик и встань на плиту §a«Сдать все цветы»§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Дождись обработки. Из Снежного первоцвета получится §aобычная краска§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Для первой упаковки достаточно §aодной краски§r. Дальше отправимся за древесиной"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "К переработчику"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Поговори с Рейном о переработке цветов. Загрузи цветок через плиту «Сдать все цветы» и дождись обычной краски"
+        next:
+          - stage: wood
+
+      - id: wood
+        displayName: Деревья
+        relativeTutorials:
+          - wood-harvesting
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-wood
+              npcKey: guide-4
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Следующий материал - §aбумага§r. Для нее нужна древесина"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Отправляйся в §aлес§r и руби доступную ель §aтопором§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Добыча требует нескольких ударов. После вырубки дерево восстановится"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Для первой упаковки подготовь §a5 единиц древесины§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "В лес"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Узнай у Рейна, как добывать древесину. Подготовь 5 единиц для бумаги"
+        next:
+          - stage: wood-recycling
+
+      - id: wood-recycling
+        displayName: Переработка древесины
+        relativeTutorials:
+          - wood-processing
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-wood-recycling
+              npcKey: guide-5
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Из древесины переработчик делает §aбумагу§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Найди у леса плиту §a«Сдать все бревна»§r и загрузи древесину"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Дождись переработки. Для обычной упаковки нужны §a5 единиц бумаги§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Краску и бумагу сохрани для фабрики. Теперь нужна §aигрушка§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "Сделать бумагу"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Поговори с Рейном о переработке древесины. Используй плиту «Сдать все бревна» и подготовь 5 единиц бумаги"
+        next:
+          - stage: toy-machines
+
+      - id: toy-machines
+        displayName: Автоматы с игрушками
+        relativeTutorials:
+          - toy-machines
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-toy-machines
+              npcKey: guide-6
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Внутри подарка должна быть §aигрушка§r. Ее можно получить в автомате на фабрике"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Подойди к §aизумрудному автомату§r и нажми §aПКМ§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Полученная игрушка появится в инвентаре. Ее редкость, состояние и вес указаны в карточке"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "После использования автомату нужно §a30 секунд§r до следующей попытки"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "К автомату"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Узнай у Рейна, как получить игрушку. Используй изумрудный автомат на фабрике"
+        next:
+          - stage: wrapping-paper
+
+      - id: wrapping-paper
+        displayName: Крафт бумаги
+        relativeTutorials:
+          - wrapping-paper
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-wrapping-paper
+              npcKey: guide-7
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Бумага и краска готовы. Сделаем §aупаковочную бумагу§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Открой станцию §a«Создать упаковочную бумагу»§r и выбери обычную упаковку"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Один рецепт расходует §a5 единиц бумаги§r и §a1 обычную краску§r. Базовое время изготовления - §a5 секунд§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Дождись готовой упаковки и переходи к упаковочному столу"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "Создать упаковку"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Поговори с Рейном о рецепте упаковки. Подготовь обычную упаковочную бумагу из 5 единиц бумаги и 1 обычной краски"
+        next:
+          - stage: gift-crafting
+
+      - id: gift-crafting
+        displayName: Крафт подарков
+        relativeTutorials:
+          - gift-assembly
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-gift-crafting
+              npcKey: guide-8
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Теперь соберем §aподарок§r из игрушки и подготовленной упаковки"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Открой станцию §a«Упаковать подарок»§r. Выбери компоненты и начни сборку"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Следуй подсказкам стола и складывай коробку. Каждый подарок упаковывается вручную"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Готовую коробку отправь на §aсклад подарков§r. Оттуда ее можно забрать для доставки"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "Упаковать"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Узнай у Рейна, как собрать подарок. Заверши упаковку на столе и отправь готовый подарок на склад"
+        next:
+          - stage: gift-delivery
+
+      - id: gift-delivery
+        displayName: Отнести подарок
+        relativeTutorials:
+          - night-delivery
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-gift-delivery
+              npcKey: guide-9
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Подарок готов. Осталось доставить его через §aдымоход§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Забери подарок со §aсклада§r, выбери его для доставки и найди отмеченный дымоход"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Дождись §aночи§r. Днем можно продолжать добычу и упаковку, пока идет таймер"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Наведи прицел на дымоход, зажми §aПКМ§r и следи за траекторией. Отпусти кнопку, чтобы бросить подарок"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "За успешную доставку ты получишь §aденьги§r. Для заказов проверяй требования к подарку и награду в меню"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "На доставку"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Поговори с Рейном о доставке. Забери подарок со склада и ночью брось его в дымоход, удерживая и отпуская ПКМ"
+        next:
+          - stage: patrons
+
+      - id: patrons
+        displayName: Покровители
+        relativeTutorials:
+          - patrons
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-patrons
+              npcKey: guide-10
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "§aПокровители§r дают бонусы к доходу, добыче и другим характеристикам"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Обратись к §aВелесу§r и открой коллекцию покровителей"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Для случайного покровителя нужен §aключ§r. Один ключ собирается из §a10 осколков§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Когда получишь покровителя, выбери его для активного слота. Бонусы указаны в карточке"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "К покровителям"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Узнай у Рейна о покровителях, ключах и активных слотах. Коллекция открывается у Велеса"
+        next:
+          - stage: pet-case
+
+      - id: pet-case
+        displayName: Кейс с питомцами
+        relativeTutorials:
+          - lootboxes
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-pet-case
+              npcKey: guide-11
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "§aПитомцы§r помогают зарабатывать и добывать материалы"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "На площади найди обычный §aкейс с питомцами§r. Одно открытие стоит §a100 денег§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Перед открытием можно посмотреть награды и их шансы. Питомец выбирается случайно"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Открой коллекцию и помести полученного питомца в §aактивный слот§r, чтобы получить его бонусы"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "К кейсу"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Поговори с Рейном о кейсах. Полученного питомца нужно активировать в коллекции, чтобы его бонусы работали"
+        next:
+          - stage: awakening
+
+      - id: awakening
+        displayName: Пробуждение
+        relativeTutorials:
+          - awakening
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-awakening
+              npcKey: guide-12
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "§aПробуждение§r позволяет усилить питомца, но попытка может закончиться неудачей"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Обратись к §aИноту§r, выбери питомца и посмотри стоимость и шанс успеха"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Для попытки нужен §aКристалл пробуждения§r. Перед запуском проверь все указанные расходы"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "§aКатализатор защиты§r сохраняет питомца при неудаче. Если хочешь использовать защиту, включи ее до начала попытки"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "К Пробудителю"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Узнай у Рейна о пробуждении и защите питомца. Шанс, стоимость и выбранная защита показаны у Инота перед попыткой"
+        next:
+          - stage: quests
+
+      - id: quests
+        displayName: Квестовик
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-quests
+              npcKey: guide-13
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "У §aИскрика§r можно брать задания и получать награды за их выполнение"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Найди Искрика на площади и открой список заданий"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Выбери доступное задание, прочитай требования и награды, затем возьми его"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Прогресс показан в меню. Возвращайся к заданиям, когда готов перейти к следующей цели"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "К заданиям"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Поговори с Рейном о заданиях Искрика. Перед началом проверь требования и награды выбранного задания"
+        next:
+          - stage: event-gifts
+
+      - id: event-gifts
+        displayName: Подарки и событие
+        relativeTutorials:
+          - santa-bag
+          - santa-presents
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-event-gifts
+              npcKey: guide-14
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "На площади стоит §aобщий мешок Санты§r. Складывай в него подарки вместе с другими игроками, чтобы запустить событие"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Открой меню мешка и сдай подарки. Они заполняют общий мешок, а его прогресс виден всем игрокам"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Когда мешок наполнится, над картой пролетит §aСанта§r и начнет разбрасывать подарки"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Нажми §aПКМ§r по упавшему подарку, чтобы получить случайную награду. Подарки исчезают со временем, так что не задерживайся"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "Понятно"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Поговори с Рейном об общем мешке и подарках Санты. Для продолжения обучения достаточно разговора"
+        next:
+          - stage: finale
+
+      - id: finale
+        displayName: Конец
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-finale
+              npcKey: guide-15
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Теперь ты знаешь, как устроена §aновогодняя мастерская§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Добывай материалы, упаковывай §aподарки§r и доставляй их §aночью§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Улучшай инструменты, нанимай §aэльфов§r и подбирай питомцев и покровителей под свою задачу"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Если забудешь, как работает механика, открой §a«Механики»§r. Там собраны объяснения и подсказки"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "Готово"
+              showPathArrow: true
+              markerColor: YELLOW
+              showMarker: false
+            explanation: "Заверши разговор с Рейном. Подробности о добыче, подарках, доставке и помощниках доступны в меню «Механики»"
+        next: []
