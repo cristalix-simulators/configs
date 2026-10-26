@@ -86,7 +86,8 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
+              - &entity-hint
+                type: entity
                 handlerId: entity
                 text: 'i18n.simulator.alien.guide.stages.introduction.display_name'
                 objectKey: guide-1
@@ -119,11 +120,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.buy_egg.display_name'
                 objectKey: guide-2
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.buy_egg.requirements.0.explanation'
           - requirement:
               type: buy-shop-product
@@ -132,8 +131,7 @@ simulator:
               productId: base-egg-0
               quantity: 1
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: asdfafadfs  2er
                 metadataValue: egg-shop
             explanation: 'i18n.simulator.alien.guide.stages.buy_egg.requirements.1.explanation'
@@ -151,7 +149,8 @@ simulator:
               id: place-egg
               quantity: 1
             hints:
-              - type: incubator-slot
+              - &incubator-slot-hint
+                type: incubator-slot
                 handlerId: incubator-slot
                 text: "Right-click the slot to place an egg"
                 empty: true
@@ -177,7 +176,8 @@ simulator:
               resourceName: money
               value: 1000
             hints:
-              - type: location
+              - &location-hint
+                type: location
                 handlerId: location
                 text: asdf
                 objectKey: sell-zone-0
@@ -217,6 +217,10 @@ simulator:
               shopName: egg-shop-0
               productId: base-egg-0
               quantity: 1
+            hints:
+              - <<: *entity-hint
+                text: asdfafadfs  2er
+                metadataValue: egg-shop
             explanation: 'i18n.simulator.alien.guide.stages.buy_second_egg.requirements.0.explanation'
         next:
           - stage: grow-second-alien
@@ -232,12 +236,7 @@ simulator:
               id: place-second-egg
               quantity: 1
             hints:
-              - type: incubator-slot
-                handlerId: incubator-slot
-                text: "Right-click the slot to place an egg"
-                empty: true
-                factory: false
-                anyIfNotFound: true
+              - <<: *incubator-slot-hint
             explanation: 'i18n.simulator.alien.guide.stages.grow_second_alien.requirements.0.explanation'
           - requirement:
               type: grow-alien
@@ -296,11 +295,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.buy_pickaxe.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.buy_pickaxe.display_name'
                 objectKey: guide-4
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.buy_pickaxe.requirements.0.explanation'
           - requirement:
               type: buy-shop-product
@@ -334,11 +331,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.mine_ore.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.mine_ore.display_name'
                 objectKey: guide-5
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.mine_ore.requirements.0.explanation'
           - requirement:
               type: mine-ore
@@ -372,11 +367,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.recycle_ore.display_name'
                 objectKey: guide-6
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.explanation'
           - requirement:
               type: recycle-ore
@@ -408,11 +401,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.alien_evolution.display_name'
                 objectKey: guide-7
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.0.explanation'
           - requirement:
               type: apply-evolite
@@ -438,11 +429,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.quests.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.quests.display_name'
                 objectKey: guide-9
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.quests.requirements.0.explanation'
           - requirement:
               type: complete-quest
@@ -471,11 +460,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.rebirth.display_name'
                 objectKey: guide-8
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.rebirth.requirements.0.explanation'
           - requirement:
               type: reborn
@@ -503,11 +490,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.control_panel.locations_block'
                 objectKey: guide-8
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.explanation'
           - requirement:
               type: teleport-to-world
@@ -539,11 +524,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.spin_pet.display_name'
                 objectKey: guide-10
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.explanation'
           - requirement:
               type: open-loot-box
@@ -582,11 +565,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.hydra.phase.awakening'
                 objectKey: guide-11
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.explanation'
           - requirement:
               type: awake-object
@@ -619,11 +600,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.event_trial.display_name'
                 objectKey: guide-12
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.explanation'
           - requirement:
               type: join-event
@@ -653,11 +632,9 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.finale.requirements.0.dialog.answer_options.0.text'
             hints:
-              - type: entity
-                handlerId: entity
+              - <<: *entity-hint
                 text: 'i18n.simulator.alien.guide.stages.finale.display_name'
                 objectKey: guide-13
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.finale.requirements.0.explanation'
         rewards:
           - type: game-object
