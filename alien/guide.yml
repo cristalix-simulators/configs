@@ -87,12 +87,6 @@ simulator:
             explanation: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.explanation'
         next:
           - stage: buy-egg
-            requirements:
-              - type: resource
-                id: buy-egg-money
-                resourceName: money
-                value: 1000
-          - stage: earn-egg-money
 
       - id: buy-egg
         relativeTutorials:
