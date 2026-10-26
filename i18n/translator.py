@@ -11,7 +11,7 @@ placeholder/protected-token layout; obsolete keys are dropped.
 Translation uses free hosted services that need no API keys, tried in order
 with automatic fallback (``TRANSLATOR_PROVIDERS``, default
 ``google,microsoft,mymemory``). All
-protected tokens (%s/%d/%a/%%, %color%, %bind:..%, section codes, hex color
+protected tokens (%s/%d/%a/%%, @color@, %bind:..%, section codes, hex color
 codes, private-use icon chars) are masked before translation and restored
 afterwards. A fragment-based fallback guarantees
 that printf placeholders keep their original order even if the provider
@@ -46,7 +46,7 @@ SOURCE_CODE = "ru"
 
 # Protected tokens. Each becomes a numbered mask marker.
 _PRINTF_RE = re.compile(r"%[sdaf]|%%")
-_CUSTOM_RE = re.compile(r"%[A-Za-z_][A-Za-z0-9_:-]*%")
+_CUSTOM_RE = re.compile(r"%[A-Za-z_][A-Za-z0-9_:-]*%|@[A-Za-z_][A-Za-z0-9_]*@")
 _SECTION_RE = re.compile(r"§[0-9a-fk-or]")
 _HEX_RE = re.compile(r"¨[0-9a-fA-F]{6}")
 _PRIVATE_RE = re.compile(r"[\ue000-\uf8ff]")
@@ -100,7 +100,7 @@ def protected_tokens(text: str) -> List[str]:
 
 
 _COMBINED_PROTECT_RE = re.compile(
-    r"%[sdaf]|%%|%[A-Za-z_][A-Za-z0-9_:-]*%|§[0-9a-fk-or]|¨[0-9a-fA-F]{6}|[\ue000-\uf8ff]"
+    r"%[sdaf]|%%|%[A-Za-z_][A-Za-z0-9_:-]*%|@[A-Za-z_][A-Za-z0-9_]*@|§[0-9a-fk-or]|¨[0-9a-fA-F]{6}|[\ue000-\uf8ff]"
 )
 
 

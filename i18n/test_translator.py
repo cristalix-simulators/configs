@@ -32,17 +32,17 @@ class FakeTranslator:
 
 class TestMasking(unittest.TestCase):
     def test_mask_restore_roundtrip(self):
-        src = "a %s b %d c %a d %% e %color% f %bind:Гайд% g §a h ¨2a65bd i \ue000"
+        src = "a %s b %d c %a d %% e @color@ f %bind:Гайд% g §a h ¨2a65bd i \ue000"
         masked, tokens = translator._mask(src)
         self.assertNotIn("%s", masked)
         restored = translator._unmask(masked, tokens)
         self.assertEqual(restored, src)
 
     def test_protected_tokens_list(self):
-        src = "%s %color% §a ¨ffffff \ue000"
+        src = "%s @color@ §a ¨ffffff \ue000"
         toks = translator.protected_tokens(src)
         self.assertIn("%s", toks)
-        self.assertIn("%color%", toks)
+        self.assertIn("@color@", toks)
         self.assertIn("§a", toks)
         self.assertIn("¨ffffff", toks)
 
