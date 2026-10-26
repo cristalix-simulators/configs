@@ -2,30 +2,36 @@ wada:
   tycoonPlate:
     tycoonPlates:
       - &plate-1
+        key: ore-in-plate-0
         location: ore-in-plate0
         label: 'i18n.simulator.alien.ore.tycoon_plates.ore_in_plate0.label'
         hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
+        size: [2, 2, 2]
         metadata:
-          ore-input-zone: true
+          ore-input-zonet: true
       - <<: *plate-1
+        key: ore-in-plate-1
         location: ore-in-plate1
       - <<: *plate-1
+        key: ore-in-plate-2
         location: ore-in-plate2
       - <<: *plate-1
+        key: ore-in-plate-3
         location: ore-in-plate3
       - <<: *plate-1
+        key: ore-in-plate-4
         location: ore-in-plate4
       - <<: *plate-1
+        key: ore-in-plate-5
         location: ore-in-plate5
       - <<: *plate-1
+        key: ore-in-plate-6
         location: ore-in-plate6
       - <<: *plate-1
+        key: ore-in-plate-7
         location: ore-in-plate7
       - <<: *plate-1
+        key: ore-in-plate-8
         location: ore-in-plate8
   zone:
     zones:
