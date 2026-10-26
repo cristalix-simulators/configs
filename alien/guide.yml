@@ -94,20 +94,6 @@ simulator:
                 value: 1000
           - stage: earn-egg-money
 
-      - id: earn-egg-money
-        relativeTutorials:
-          - eggs
-        displayName: 'i18n.simulator.alien.guide.stages.earn_egg_money.display_name'
-        requirements:
-          - requirement:
-              type: resource
-              id: earn-egg-money
-              resourceName: money
-              value: 1000
-            explanation: 'i18n.simulator.alien.guide.stages.earn_egg_money.requirements.0.explanation'
-        next:
-          - stage: buy-egg
-
       - id: buy-egg
         relativeTutorials:
           - eggs
@@ -141,6 +127,10 @@ simulator:
               shopName: egg-shop-0
               productId: base-egg-0
               quantity: 1
+            hint:
+              type: entity
+              handlerId: entity
+              metadataValue: egg-shop
             explanation: 'i18n.simulator.alien.guide.stages.buy_egg.requirements.1.explanation'
         next:
           - stage: grow-alien
