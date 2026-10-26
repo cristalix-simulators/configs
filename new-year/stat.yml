@@ -53,13 +53,13 @@ simulator:
         description: Увеличивает удачу игрока
         textDisplay:
           text: "-"
-        defaultValue: 1
-        minValue: 1
+        defaultValue: 0
+        minValue: 0
 
       - type: percent
         name: processing-speed
         displayName: Переработка
-        description: Ускоряет переработку сырья на фабрике
+        description: Ускоряет переработку древесины в бумагу и цветов в краску
         textDisplay:
           text: "-"
         defaultValue: 1
@@ -85,8 +85,8 @@ simulator:
 
       - type: percent
         name: paper-production-speed
-        displayName: "Производство бумаги"
-        description: Ускоряет создание бумаги из древесины
+        displayName: Производство упаковочной бумаги
+        description: Ускоряет создание упаковочной бумаги
         textDisplay:
           text: "-"
         defaultValue: 1
