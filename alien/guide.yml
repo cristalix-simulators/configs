@@ -3,8 +3,6 @@ wada:
     npcs:
       - &npc-guide
         location: guide-0-npc0
-        hitboxWidth: 1.6
-        hitboxHeight: 2.4
         key: guide-0
         modelResourcePath: bedrock/npc/npc_guide.model
         modelVersion: bedrockModel2
@@ -86,12 +84,12 @@ simulator:
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.answer_options.0.text'
             hints:
-              - &entity-hint
-                type: entity
-                handlerId: entity
+              - <<: &entity-hint
+                  type: entity
+                  handlerId: entity
+                  showPathArrow: true
                 text: 'i18n.simulator.alien.guide.stages.introduction.display_name'
                 objectKey: guide-1
-                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.explanation'
         next:
           - stage: buy-egg
