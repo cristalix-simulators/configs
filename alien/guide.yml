@@ -129,7 +129,6 @@ simulator:
               productId: base-egg-0
               quantity: 1
             hints:
-              # Not merged from *entity-hint: its replay also carries objectKey of the hint that defines the anchor
               - type: entity
                 handlerId: entity
                 showPathArrow: true
@@ -182,6 +181,7 @@ simulator:
                 handlerId: location
                 text: asdf
                 objectKey: sell-zone-0
+                size: [2.5, 2.5, 2.5]
                 showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.sell_ether.requirements.0.explanation'
         next:
@@ -309,6 +309,12 @@ simulator:
               shopName: pickaxe-shop
               productId: default-pickaxe
               quantity: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: asdfafadfs  2er
+                metadataValue: pickaxe-shop
             explanation: 'i18n.simulator.alien.guide.stages.buy_pickaxe.requirements.1.explanation'
         next:
           - stage: mine-ore
