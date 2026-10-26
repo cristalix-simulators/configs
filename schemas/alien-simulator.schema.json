@@ -3024,6 +3024,9 @@
                     "type": "string",
                     "minLength": 1
                   },
+                  "hidden": {
+                    "type": "boolean"
+                  },
                   "id": {
                     "type": "string",
                     "minLength": 1
@@ -3099,6 +3102,69 @@
                         "explanation": {
                           "type": "string",
                           "minLength": 1
+                        },
+                        "hint": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "elementId": {
+                                  "type": "string"
+                                },
+                                "handlerId": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "text": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "type": {
+                                  "const": "element"
+                                }
+                              },
+                              "required": [
+                                "type"
+                              ]
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "handlerId": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "metadataKey": {
+                                  "type": "string"
+                                },
+                                "metadataValue": {
+                                  "type": "string"
+                                },
+                                "objectKey": {
+                                  "type": "string"
+                                },
+                                "showMarker": {
+                                  "type": "boolean"
+                                },
+                                "showPathArrow": {
+                                  "type": "boolean"
+                                },
+                                "showWaypointArrow": {
+                                  "type": "boolean"
+                                },
+                                "text": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "type": {
+                                  "const": "entity"
+                                }
+                              },
+                              "required": [
+                                "type"
+                              ]
+                            }
+                          ]
                         },
                         "requirement": {
                           "anyOf": [
@@ -4179,6 +4245,9 @@
             {
               "type": "object",
               "properties": {
+                "autoIncubatorSlots": {
+                  "type": "object"
+                },
                 "factorySlots": {
                   "$ref": "#/$defs/Map(String,Map(String,Integer))",
                   "minProperties": 1
@@ -5704,15 +5773,6 @@
         "npcKey": {
           "type": "string",
           "minLength": 1
-        },
-        "showMarker": {
-          "type": "boolean"
-        },
-        "showPathArrow": {
-          "type": "boolean"
-        },
-        "showWaypointArrow": {
-          "type": "boolean"
         },
         "vanillaDialog": {
           "type": "object",
