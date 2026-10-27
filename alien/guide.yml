@@ -222,7 +222,6 @@ simulator:
               productId: base-egg-0
               quantity: 1
             hints:
-              # Not merged from *entity-hint: its replay also carries objectKey of the hint that defines the anchor
               - type: entity
                 handlerId: entity
                 showPathArrow: true
@@ -501,6 +500,12 @@ simulator:
               type: reborn
               id: reborn
               times: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: asdfafadfs  2er
+                metadataValue: rebirth
             explanation: 'i18n.simulator.alien.guide.stages.rebirth.requirements.1.explanation'
         next:
           - stage: world-teleport
