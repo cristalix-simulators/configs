@@ -15,8 +15,8 @@ simulator:
                 dialogLines:
                   - &guide-dialog-line
                     text: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.0.dialog.dialog_lines.0.text'
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                    dialogIcon: ${simulator.guide.dialogLine.dialogIcon}
+                    iconValue: ${simulator.guide.dialogLine.iconValue}
                 postClickDialogLines:
                   - <<: *guide-dialog-line
                     text: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.0.dialog.post_click_dialog_lines.0.text'
@@ -38,7 +38,7 @@ simulator:
             hints:
               - type: incubator-slot
                 handlerId: incubator-slot
-                text: "Right-click the slot to place an egg"
+                text: 'i18n.simulator.alien.guide.hint.open_slot'
                 empty: false
                 slotType: FACTORY
                 anyIfNotFound: false

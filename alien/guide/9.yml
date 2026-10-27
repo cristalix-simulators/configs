@@ -15,8 +15,8 @@ simulator:
                 dialogLines:
                   - &guide-dialog-line
                     text: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.dialog.dialog_lines.0.text'
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                    dialogIcon: ${simulator.guide.dialogLine.dialogIcon}
+                    iconValue: ${simulator.guide.dialogLine.iconValue}
                 postClickDialogLines:
                   - <<: *guide-dialog-line
                     text: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.dialog.post_click_dialog_lines.0.text'
@@ -40,7 +40,7 @@ simulator:
             hints:
               - type: location
                 handlerId: location
-                text: asdf
+                text: 'i18n.simulator.alien.guide.hint.recycle_ore'
                 objectKey: ore-in-plate-0
                 size: [ 2, 2, 2 ]
                 showPathArrow: true

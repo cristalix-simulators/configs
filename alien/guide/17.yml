@@ -13,8 +13,8 @@ simulator:
                 dialogLines:
                   - &guide-dialog-line
                     text: 'i18n.simulator.alien.guide.stages.finale.requirements.0.dialog.dialog_lines.0.text'
-                    dialogIcon: TEXT
-                    iconValue: ' '
+                    dialogIcon: ${simulator.guide.dialogLine.dialogIcon}
+                    iconValue: ${simulator.guide.dialogLine.iconValue}
                 postClickDialogLines:
                   - <<: *guide-dialog-line
                     text: 'i18n.simulator.alien.guide.stages.finale.requirements.0.dialog.post_click_dialog_lines.0.text'
