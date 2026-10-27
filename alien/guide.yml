@@ -134,6 +134,9 @@ simulator:
                 showPathArrow: true
                 text: asdfafadfs  2er
                 metadataValue: egg-shop
+              - type: element
+                handlerId: shop-menu
+                sequenceId: shop-menu
             explanation: 'i18n.simulator.alien.guide.stages.buy_egg.requirements.1.explanation'
         next:
           - stage: grow-alien
@@ -315,6 +318,9 @@ simulator:
                 showPathArrow: true
                 text: asdfafadfs  2er
                 metadataValue: pickaxe-shop
+              - type: element
+                handlerId: shop-menu
+                sequenceId: shop-menu
             explanation: 'i18n.simulator.alien.guide.stages.buy_pickaxe.requirements.1.explanation'
         next:
           - stage: mine-ore
@@ -424,6 +430,13 @@ simulator:
               type: apply-evolite
               id: apply-evolite
               quantity: 1
+            hints:
+              - type: incubator-slot
+                handlerId: incubator-slot
+                text: "Right-click the slot to place an egg"
+                empty: false
+                factory: true
+                anyIfNotFound: false
             explanation: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.1.explanation'
         next:
           - stage: quests
@@ -440,7 +453,6 @@ simulator:
                 dialogLines:
                   - <<: *guide-dialog-line
                     text: 'i18n.simulator.alien.guide.stages.quests.requirements.0.dialog.dialog_lines.0.text'
-                postClickDialogLines: []
                 answerOptions:
                   - text: 'i18n.simulator.alien.guide.stages.quests.requirements.0.dialog.answer_options.0.text'
             hints:
@@ -453,6 +465,12 @@ simulator:
               id: complete-quest
               branchId: location-0
               quantity: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: asdfafadfs  2er
+                metadataValue: quest
             explanation: 'i18n.simulator.alien.guide.stages.quests.requirements.1.explanation'
         next:
           - stage: rebirth
@@ -651,8 +669,3 @@ simulator:
                 text: 'i18n.simulator.alien.guide.stages.finale.display_name'
                 objectKey: guide-13
             explanation: 'i18n.simulator.alien.guide.stages.finale.requirements.0.explanation'
-        rewards:
-          - type: game-object
-            name: money
-            quantity: 100
-        next: []
