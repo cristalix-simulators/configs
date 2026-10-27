@@ -1,0 +1,23 @@
+simulator:
+  guide:
+    stages:
+      - id: buy-second-egg
+        relativeTutorials:
+          - eggs
+        displayName: 'i18n.simulator.alien.guide.stages.buy_second_egg.display_name'
+        requirements:
+          - requirement:
+              type: buy-shop-product
+              id: buy-second-egg
+              shopName: egg-shop-0
+              productId: base-egg-0
+              quantity: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: asdfafadfs  2er
+                metadataValue: egg-shop
+            explanation: 'i18n.simulator.alien.guide.stages.buy_second_egg.requirements.0.explanation'
+        next:
+          - stage: grow-second-alien

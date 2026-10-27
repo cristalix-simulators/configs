@@ -1,0 +1,16 @@
+simulator:
+  guide:
+    stages:
+      - id: earn-second-egg-money
+        relativeTutorials:
+          - eggs
+        displayName: 'i18n.simulator.alien.guide.stages.earn_second_egg_money.display_name'
+        requirements:
+          - requirement:
+              type: resource
+              id: earn-second-egg-money
+              resourceName: money
+              value: 1000
+            explanation: 'i18n.simulator.alien.guide.stages.earn_second_egg_money.requirements.0.explanation'
+        next:
+          - stage: buy-second-egg

@@ -1,0 +1,36 @@
+simulator:
+  guide:
+    stages:
+      - id: world-teleport
+        displayName: 'i18n.simulator.alien.control_panel.locations_block'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-world
+              npcKey: guide-8
+              dialog:
+                title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
+                dialogLines:
+                  - &guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.dialog.post_click_dialog_lines.0.text'
+                answerOptions:
+                  - text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
+                objectKey: guide-8
+            explanation: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.explanation'
+          - requirement:
+              type: teleport-to-world
+              id: teleport-to-world
+              worldName: '2'
+            explanation: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.1.explanation'
+        next:
+          - stage: spin-pet

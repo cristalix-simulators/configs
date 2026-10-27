@@ -1,0 +1,15 @@
+simulator:
+  guide:
+    stages:
+      - id: merge-alien
+        relativeTutorials:
+          - aliens
+        displayName: 'i18n.simulator.alien.guide.stages.merge_alien.display_name'
+        requirements:
+          - requirement:
+              type: merge-alien
+              id: merge-guide-aliens
+              quantity: 1
+            explanation: 'i18n.simulator.alien.guide.stages.merge_alien.requirements.0.explanation'
+        next:
+          - stage: earn-pickaxe-money

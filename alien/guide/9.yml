@@ -1,0 +1,49 @@
+simulator:
+  guide:
+    stages:
+      - id: recycle-ore
+        relativeTutorials:
+          - recycler
+        displayName: 'i18n.simulator.alien.guide.stages.recycle_ore.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-6
+              npcKey: guide-6
+              dialog:
+                title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
+                dialogLines:
+                  - &guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.dialog.post_click_dialog_lines.0.text'
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.dialog.post_click_dialog_lines.1.text'
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.dialog.post_click_dialog_lines.2.text'
+                answerOptions:
+                  - text: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
+                objectKey: guide-6
+            explanation: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.0.explanation'
+          - requirement:
+              type: recycle-ore
+              id: recycle-ore
+              quantity: 10
+            hints:
+              - type: location
+                handlerId: location
+                text: asdf
+                objectKey: ore-in-plate-0
+                size: [ 2, 2, 2 ]
+                showPathArrow: true
+            explanation: 'i18n.simulator.alien.guide.stages.recycle_ore.requirements.1.explanation'
+        next:
+          - stage: alien-evolution

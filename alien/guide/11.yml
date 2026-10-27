@@ -1,0 +1,45 @@
+simulator:
+  guide:
+    stages:
+      - id: quests
+        displayName: 'i18n.simulator.alien.guide.stages.quests.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-quest
+              npcKey: guide-9
+              dialog:
+                title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
+                dialogLines:
+                  - &guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.quests.requirements.0.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.post_click_dialog_lines.0.text'
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.post_click_dialog_lines.1.text'
+                answerOptions:
+                  - text: 'i18n.simulator.alien.guide.stages.quests.requirements.0.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
+                objectKey: guide-9
+            explanation: 'i18n.simulator.alien.guide.stages.quests.requirements.0.explanation'
+          - requirement:
+              type: complete-quest
+              id: complete-quest
+              branchId: location-0
+              quantity: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: asdfafadfs  2er
+                metadataValue: quest
+            explanation: 'i18n.simulator.alien.guide.stages.quests.requirements.1.explanation'
+        next:
+          - stage: rebirth

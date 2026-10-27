@@ -1,0 +1,29 @@
+simulator:
+  guide:
+    stages:
+      - id: sell-ether
+        relativeTutorials:
+          - aliens
+        displayName: 'i18n.simulator.alien.guide.stages.sell_ether.display_name'
+        requirements:
+          - requirement:
+              type: resource
+              id: sell-ether-money
+              resourceName: money
+              value: 1000
+            hints:
+              - type: location
+                handlerId: location
+                text: asdf
+                objectKey: sell-zone-0
+                size: [2.5, 2.5, 2.5]
+                showPathArrow: true
+            explanation: 'i18n.simulator.alien.guide.stages.sell_ether.requirements.0.explanation'
+        next:
+          - stage: buy-second-egg
+            requirements:
+              - type: resource
+                id: buy-second-egg-money
+                resourceName: money
+                value: 1000
+          - stage: earn-second-egg-money

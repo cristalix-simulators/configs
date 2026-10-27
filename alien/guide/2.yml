@@ -1,0 +1,28 @@
+simulator:
+  guide:
+    stages:
+      - id: grow-alien
+        relativeTutorials:
+          - eggs
+          - aliens
+        displayName: 'i18n.simulator.alien.guide.stages.grow_alien.display_name'
+        requirements:
+          - requirement:
+              type: place-egg
+              id: place-egg
+              quantity: 1
+            hints:
+              - type: incubator-slot
+                handlerId: incubator-slot
+                text: "Right-click the slot to place an egg"
+                empty: true
+                factory: false
+                anyIfNotFound: true
+            explanation: 'i18n.simulator.alien.guide.stages.grow_alien.requirements.0.explanation'
+          - requirement:
+              type: grow-alien
+              id: grow-alien
+              quantity: 1
+            explanation: 'i18n.simulator.alien.guide.stages.grow_alien.requirements.1.explanation'
+        next:
+          - stage: sell-ether

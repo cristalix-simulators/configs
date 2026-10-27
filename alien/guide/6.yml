@@ -1,0 +1,16 @@
+simulator:
+  guide:
+    stages:
+      - id: earn-pickaxe-money
+        relativeTutorials:
+          - mine
+        displayName: 'i18n.simulator.alien.guide.stages.earn_pickaxe_money.display_name'
+        requirements:
+          - requirement:
+              type: resource
+              id: earn-pickaxe-money
+              resourceName: money
+              value: 5000
+            explanation: 'i18n.simulator.alien.guide.stages.earn_pickaxe_money.requirements.0.explanation'
+        next:
+          - stage: buy-pickaxe

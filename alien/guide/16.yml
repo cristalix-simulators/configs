@@ -1,0 +1,40 @@
+simulator:
+  guide:
+    stages:
+      - id: event-trial
+        relativeTutorials:
+          - events
+        displayName: 'i18n.simulator.alien.guide.stages.event_trial.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-event
+              npcKey: guide-12
+              dialog:
+                title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
+                dialogLines:
+                  - &guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.post_click_dialog_lines.0.text'
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.post_click_dialog_lines.1.text'
+                answerOptions:
+                  - text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
+                objectKey: guide-12
+            explanation: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.explanation'
+          - requirement:
+              type: join-event
+              id: join-event
+              times: 1
+            explanation: 'i18n.simulator.alien.guide.stages.event_trial.requirements.1.explanation'
+        next:
+          - stage: finale
