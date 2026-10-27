@@ -31,6 +31,10 @@ simulator:
               type: teleport-to-world
               id: teleport-to-world
               worldName: '2'
+            hints:
+              - type: element
+                handlerId: world-menu
+                sequenceId: world-menu
             explanation: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.1.explanation'
         next:
           - stage: spin-pet

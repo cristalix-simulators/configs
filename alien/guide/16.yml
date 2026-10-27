@@ -35,6 +35,13 @@ simulator:
               type: join-event
               id: join-event
               times: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: asdf
+                point: portal-dis0
+                size: [ 1.5, 1.5, 1.5 ] # todo: set proper size
+                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.event_trial.requirements.1.explanation'
         next:
           - stage: finale

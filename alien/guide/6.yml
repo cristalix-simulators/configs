@@ -11,6 +11,13 @@ simulator:
               id: earn-pickaxe-money
               resourceName: money
               value: 5000
+            hints:
+              - type: location
+                handlerId: location
+                text: asdf
+                objectKey: sell-zone-0
+                size: [ 2.5, 2.5, 2.5 ]
+                showPathArrow: true
             explanation: 'i18n.simulator.alien.guide.stages.earn_pickaxe_money.requirements.0.explanation'
         next:
           - stage: buy-pickaxe

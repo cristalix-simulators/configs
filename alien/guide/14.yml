@@ -38,6 +38,16 @@ simulator:
                 - pet0
                 - donate-pet0
               count: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: asdf
+                point: lb-pet0
+                size: [ 1.5, 1.5, 1.5 ]
+                showPathArrow: true
+              - type: element
+                handlerId: loot-box-menu
+                sequenceId: loot-box-menu
             explanation: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.1.explanation'
         rewards:
           - type: game-object
