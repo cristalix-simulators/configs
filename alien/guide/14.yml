@@ -1,57 +1,48 @@
 simulator:
   guide:
     stages:
-      - id: spin-pet
+      - id: awakening
         relativeTutorials:
-          - pets
-        displayName: 'i18n.simulator.alien.guide.stages.spin_pet.display_name'
+          - awakening
+        displayName: 'i18n.simulator.alien.hydra.phase.awakening'
         requirements:
           - requirement:
               type: talk-with-npc
-              id: talk-pet
-              npcKey: guide-10
+              id: talk-awakening
+              npcKey: guide-11
               dialog:
                 title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
                 dialogLines:
                   - &guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
                 text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
-                objectKey: guide-10
-            explanation: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.explanation'
+                objectKey: guide-11
+            explanation: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.explanation'
           - requirement:
-              type: open-loot-box
-              id: open-pet
-              lootBoxIds:
-                - pet0
-                - donate-pet0
+              type: awake-object
+              id: awake-pet
+              objectType: pet
+              countFailures: true
               count: 1
             hints:
-              - type: location
-                handlerId: location
-                text: asdf
-                point: lb-pet0
-                size: [ 1.5, 1.5, 1.5 ]
+              - type: entity
+                handlerId: entity
                 showPathArrow: true
-              - type: element
-                handlerId: loot-box-menu
-                sequenceId: loot-box-menu
-            explanation: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.1.explanation'
-        rewards:
-          - type: game-object
-            name: rezonit
-            quantity: 1
+                text: asdfafadfs  2er
+                metadataValue: awakening
+            explanation: 'i18n.simulator.alien.guide.stages.awakening.requirements.1.explanation'
         next:
-          - stage: awakening
+          - stage: event-trial

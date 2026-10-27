@@ -1,47 +1,44 @@
 simulator:
   guide:
     stages:
-      - id: event-trial
-        relativeTutorials:
-          - events
-        displayName: 'i18n.simulator.alien.guide.stages.event_trial.display_name'
+      - id: world-teleport
+        displayName: 'i18n.simulator.alien.control_panel.locations_block'
         requirements:
           - requirement:
               type: talk-with-npc
-              id: talk-event
-              npcKey: guide-12
+              id: talk-world
+              npcKey: guide-8
               dialog:
                 title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
                 dialogLines:
                   - &guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.post_click_dialog_lines.0.text'
-                  - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.dialog.post_click_dialog_lines.0.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
                 text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
-                objectKey: guide-12
-            explanation: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.explanation'
+                objectKey: guide-8
+            explanation: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.explanation'
           - requirement:
-              type: join-event
-              id: join-event
-              times: 1
+              type: teleport-to-world
+              id: teleport-to-world
+              worldName: '2'
             hints:
-              - type: location
-                handlerId: location
-                text: asdf
-                point: portal-dis0
-                size: [ 1.5, 1.5, 1.5 ] # todo: set proper size
-                showPathArrow: true
-            explanation: 'i18n.simulator.alien.guide.stages.event_trial.requirements.1.explanation'
+              - type: element
+                handlerId: world-menu
+                sequenceId: world-menu
+              - type: element
+                handlerId: main-hud
+                sequenceId: alien.main-hud-currency
+                showHintKey: world-bind
+            explanation: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.1.explanation'
         next:
           - stage: finale

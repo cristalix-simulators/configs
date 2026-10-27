@@ -1,48 +1,47 @@
 simulator:
   guide:
     stages:
-      - id: awakening
+      - id: event-trial
         relativeTutorials:
-          - awakening
-        displayName: 'i18n.simulator.alien.hydra.phase.awakening'
+          - events
+        displayName: 'i18n.simulator.alien.guide.stages.event_trial.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
-              id: talk-awakening
-              npcKey: guide-11
+              id: talk-event
+              npcKey: guide-12
               dialog:
                 title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
                 dialogLines:
                   - &guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.post_click_dialog_lines.0.text'
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.dialog.post_click_dialog_lines.1.text'
+                    text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
                 text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
-                objectKey: guide-11
-            explanation: 'i18n.simulator.alien.guide.stages.awakening.requirements.0.explanation'
+                objectKey: guide-12
+            explanation: 'i18n.simulator.alien.guide.stages.event_trial.requirements.0.explanation'
           - requirement:
-              type: awake-object
-              id: awake-pet
-              objectType: pet
-              countFailures: true
-              count: 1
+              type: join-event
+              id: join-event
+              times: 1
             hints:
-              - type: entity
-                handlerId: entity
+              - type: location
+                handlerId: location
+                text: asdf
+                point: portal-dis0
+                size: [ 1.5, 1.5, 1.5 ] # todo: set proper size
                 showPathArrow: true
-                text: asdfafadfs  2er
-                metadataValue: awakening
-            explanation: 'i18n.simulator.alien.guide.stages.awakening.requirements.1.explanation'
+            explanation: 'i18n.simulator.alien.guide.stages.event_trial.requirements.1.explanation'
         next:
-          - stage: event-trial
+          - stage: world-teleport

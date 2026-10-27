@@ -1,44 +1,57 @@
 simulator:
   guide:
     stages:
-      - id: world-teleport
-        displayName: 'i18n.simulator.alien.control_panel.locations_block'
+      - id: spin-pet
+        relativeTutorials:
+          - pets
+        displayName: 'i18n.simulator.alien.guide.stages.spin_pet.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
-              id: talk-world
-              npcKey: guide-8
+              id: talk-pet
+              npcKey: guide-10
               dialog:
                 title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
                 dialogLines:
                   - &guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.dialog.dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
                   - <<: *guide-dialog-line
-                    text: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.dialog.post_click_dialog_lines.0.text'
+                    text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.post_click_dialog_lines.0.text'
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.post_click_dialog_lines.1.text'
                 answerOptions:
-                  - text: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.answer_options.0.text'
+                  - text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
                 text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
-                objectKey: guide-8
-            explanation: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.0.explanation'
+                objectKey: guide-10
+            explanation: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.explanation'
           - requirement:
-              type: teleport-to-world
-              id: teleport-to-world
-              worldName: '2'
+              type: open-loot-box
+              id: open-pet
+              lootBoxIds:
+                - pet0
+                - donate-pet0
+              count: 1
             hints:
+              - type: location
+                handlerId: location
+                text: asdf
+                point: lb-pet0
+                size: [ 1.5, 1.5, 1.5 ]
+                showPathArrow: true
               - type: element
-                handlerId: world-menu
-                sequenceId: world-menu
-              - type: element
-                handlerId: main-hud
-                sequenceId: alien.main-hud-currency
-                showHintKey: world-bind
-            explanation: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.1.explanation'
+                handlerId: loot-box-menu
+                sequenceId: loot-box-menu
+            explanation: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.1.explanation'
+        rewards:
+          - type: game-object
+            name: rezonit
+            quantity: 1
         next:
-          - stage: spin-pet
+          - stage: awakening
