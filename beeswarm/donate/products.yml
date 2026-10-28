@@ -1,0 +1,14 @@
+simulator:
+  donate:
+    prices:
+      vip:
+        '1': 99
+    products:
+      - id: vip
+        display:
+          type: texture
+          path: ${simulator.storage}/beeswarm/donate/vip.png
+        price:
+          '1': ${simulator.donate.prices.vip.1}
+        category: OTHER
+        humanDescription: 'VIP-статус'

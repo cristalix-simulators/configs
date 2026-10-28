@@ -1,0 +1,31 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: loot-box-pet0
+        location: t-pet0
+        text: 'Яйцо питомца'
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: pet0
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CHEST
+        location: lb-pet0
+        textKey: loot-box-pet0
+        currency: honey
+        price:
+          '1': 1000
+        rewards:
+          - gameObjectId: bumblebee
+            probability: 1.0
+        settings:
+          title: 'Яйцо питомца'
+          options:
+            - type: speed-roll
+              id: loot-box-default-open
+              speed: DEFAULT
+            - type: multiple-open
+              id: loot-box-x1-open
+              count: 1

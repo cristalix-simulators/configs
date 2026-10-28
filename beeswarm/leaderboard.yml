@@ -1,0 +1,25 @@
+wada:
+  board:
+    boards:
+      - key: lb-honey0
+        location: lb-honey0
+        title: 'Топ по меду'
+        columns:
+          - name: 'Игрок'
+            size: 35
+          - name: 'Мед'
+            size: 35
+simulator:
+  leaderboard:
+    leaderboards:
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 100
+        updateInterval: ${simulator.leaderboard.updateInterval}
+        boardKeys:
+          - lb-honey0
+        columns:
+          - provider: player
+          - provider: player_resource
+            resource: honey
+            format: SHORT_NUMBER
+            rank: true
