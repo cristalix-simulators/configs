@@ -2,25 +2,27 @@ newYear:
   giftCraft:
     assetBaseUrl: simulator:textures/menu/background/gift-craft-background-static.png
 
-    wrappingSpritesheets:
-      COMMON: simulator:textures/menu/gift-craft-wrap-common.png
-      RARE: simulator:textures/menu/gift-craft-wrap-rare.png
-      EPIC: simulator:textures/menu/gift-craft-wrap-epic.png
-      LEGENDARY: simulator:textures/menu/gift-craft-wrap-legendary.png
-      MYTHIC: simulator:textures/menu/gift-craft-wrap-mythic.png
-
-    wrappingFrames:
-      frameWidth: 372
-      frameHeight: 372
-      frameCount: 6
-      layout: VERTICAL
-
-    wrappingStyles:
-      CLASSIC: simulator:textures/menu/gift-craft-wrap-mythic.png
-      SNOWFLAKES: simulator:textures/menu/gift-craft-wrap-rare.png
-      STARS: simulator:textures/menu/gift-craft-wrap-legendary.png
-      CANDY: simulator:textures/menu/gift-craft-wrap-epic.png
-      FIR_TREES: simulator:textures/menu/gift-craft-wrap-common.png
+    assembly:
+      pressureRise: 45
+      pressureFall: 35
+      pressureMin: 40
+      pressureMax: 70
+      pressureOverload: 90
+      pressureWorkSeconds: 1.2
+      stampMin: 35
+      stampMax: 65
+      stampPeriodSeconds: 2.8
+      twistTurns: 1
+      alignTolerance: 1.25
+      tableModel: bedrock/gifts/assembly/table.model
+      pressModel: bedrock/gifts/assembly/press.model
+      boxModel: bedrock/gifts/assembly/box.model
+      sackModel: bedrock/gifts/assembly/sack.model
+      candyModel: bedrock/gifts/assembly/candy.model
+      pressBoxModel: bedrock/gifts/assembly/press_box.model
+      modelScale: 6.5
+      pitch: -20
+      yaw: 35
 
     stations:
       - point: gift-craft-l1
