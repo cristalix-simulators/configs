@@ -25,6 +25,18 @@ wada:
           awakening-machine: starter-awakening
           worldEntity: awakening-npc
 
+      - location: awakening-npc3
+        modelResourcePath: bedrock/npcs/npc_awakening.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: >-
+          §fИнот
+
+          §a<Пробудитель>
+        metadata:
+          awakening-machine: starter-awakening
+          worldEntity: awakening-npc
+
 simulator:
   awakening:
     targetObjectPoint: awak-target
@@ -42,6 +54,7 @@ simulator:
         size: [1, 1]
 
       '2': *awakening-lazer
+      '3': *awakening-lazer
 
     firstPhaseDuration: PT1.5S
     secondPhaseDuration: PT4.75S

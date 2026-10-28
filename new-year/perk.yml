@@ -65,6 +65,17 @@ simulator:
           animation: idle
           baseSize: 45
 
+      - name: toy-machine-l3
+        displayName: Автомат игрушек третьего уровня
+        description: Открывает доступ к донатному автомату игрушек третьего уровня
+        textureDisplay:
+          path: simulator:textures/menu/menu_toys.png
+        display:
+          type: model
+          path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+          animation: idle
+          baseSize: 45
+
       - name: extra-energy
         displayName: Больше энергии
         description: "Удваивает максимальный запас энергии эльфов с учетом обычных улучшений"

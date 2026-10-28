@@ -106,6 +106,22 @@ newYear:
 
         rewardPool: location-2
 
+      - worldId: '3'
+        bagPoint: santa-bag-3
+        target: 3
+
+        flightArea:
+          firstCornerPoint: san-ar-a-3
+          secondCornerPoint: san-ar-b-3
+
+          minGroundY: 0
+          maxGroundY: 150
+
+          minHeightAboveGround: 12
+          maxHeightAboveGround: 18
+
+        rewardPool: location-3
+
     rewardPools:
       location-1:
         entries:
@@ -159,6 +175,57 @@ newYear:
                 quantity: 1
 
       location-2:
+        entries:
+          - id: money-small
+            weight: 30
+            rewards:
+              - type: game-object
+                name: money
+                quantity: 500
+
+          - id: money-large
+            weight: 10
+            rewards:
+              - type: game-object
+                name: money
+                quantity: 1500
+
+          - id: wrapping-paper
+            weight: 10
+            rewards:
+              - type: game-object
+                name: rare-wrapping-paper
+                quantity: 24
+
+          - id: paint
+            weight: 20
+            rewards:
+              - type: game-object
+                name: rare-paint
+                quantity: 12
+
+          - id: paper
+            weight: 20
+            rewards:
+              - type: game-object
+                name: paper
+                quantity: 32
+
+          - id: awakening-crystal
+            weight: 8
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+
+          - id: protection-catalyst
+            weight: 2
+            rewards:
+              - type: game-object
+                name: awakening-protection-catalyst
+                quantity: 1
+
+      location-3:
         entries:
           - id: money-small
             weight: 30

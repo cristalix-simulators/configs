@@ -115,3 +115,60 @@ simulator:
           size:
           - 96
           - 96
+
+        - key: ecoll-dis3
+          location: ecoll-dis3
+          display: ${simulator.donate.displays.auto-event-gift-collection}
+          size:
+          - 32
+          - 32
+        - key: fly-dis3
+          location: fly-dis3
+          display: ${simulator.donate.displays.angel-wings}
+          size:
+          - 32
+          - 32
+        - key: cata-dis3
+          location: cata-dis3
+          display: ${simulator.donate.displays.pet-protection-catalyst}
+          size:
+          - 32
+          - 32
+        - key: shears-dis3
+          location: shears-dis3
+          display:
+            type: model
+            path: bedrock/tools/peppermint_shears.model
+            texturePath: texture
+            animation: idle
+          size:
+          - 32
+          - 32
+        - key: elf-dis3
+          location: elf-dis3
+          display: ${simulator.donate.displays.tireless-elves}
+          size:
+          - 32
+          - 32
+        - key: rec-dis3
+          location: rec-dis3
+          display: ${simulator.donate.displays.recycler-speed-x2}
+          size:
+          - 32
+          - 32
+        - key: axe-dis3
+          location: axe-dis3
+          display:
+            type: bukkit-item
+            itemStack:
+              material: DIAMOND_AXE
+              unbreakable: true
+              nbt:
+                nye: axe_donate
+                NoEquipped: '1'
+                CanDestroy:
+                  - minecraft:log
+                  - minecraft:log2
+          size:
+          - 96
+          - 96

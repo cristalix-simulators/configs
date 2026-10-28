@@ -88,3 +88,47 @@ wada:
         metadata:
           tool-upgrade-category: axe
           worldEntity: npc2-upgrade2
+
+      - location: npc1-upgrade3
+        shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 32
+        modelResourcePath: bedrock/npcs/npc_upgrade1.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+
+        equipment:
+          HAND:
+            material: SHEARS
+            unbreakable: true
+            nbt:
+              nye: shears_donate
+
+        customName: >-
+          §fИмбирчик
+
+          §a<Улучшение>
+        metadata:
+          tool-upgrade-category: shears
+          worldEntity: npc1-upgrade3
+
+      - location: npc2-upgrade3
+        shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 32
+        modelResourcePath: bedrock/npcs/npc_upgrade2.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+
+        equipment:
+          HAND:
+            material: DIAMOND_AXE
+            unbreakable: true
+            nbt:
+              nye: axe_donate
+
+        customName: >-
+          §fПряничек
+
+          §a<Улучшение>
+        metadata:
+          tool-upgrade-category: axe
+          worldEntity: npc2-upgrade3
