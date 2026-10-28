@@ -39,6 +39,11 @@ simulator:
                 handlerId: main-hud
                 sequenceId: alien.main-hud-currency
                 showHintKey: world-bind
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.open_world_teleport'
+                metadataValue: world-teleport
             explanation: 'i18n.simulator.alien.guide.stages.world_teleport.requirements.1.explanation'
         next:
           - stage: finale

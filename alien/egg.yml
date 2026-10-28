@@ -21,13 +21,6 @@ simulator:
         skipGrowPrice:
           min: 1
           max: 10
-        evolutions: &egg-evolutions
-          - fragile
-          - greed
-          - common-extraction
-          - fortune
-          - impulse
-          - recovery
       - name: rare-egg-0
         displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|I'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
@@ -132,7 +125,13 @@ simulator:
         skipGrowPrice:
           min: 1
           max: 10
-        evolutions: *egg-evolutions
+        evolutions: &egg-evolutions
+          - fragile
+          - greed
+          - common-extraction
+          - fortune
+          - impulse
+          - recovery
       - name: rare-egg-1
         displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|II'
         description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.brainrot_planet.display_name'
