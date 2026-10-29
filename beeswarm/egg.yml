@@ -1,0 +1,25 @@
+simulator:
+  beeswarm:
+    egg:
+      eggs:
+        - type: specific-bee-egg
+          name: basic-egg
+          displayName: 'Обычное яйцо'
+          description: 'Из него вылупится обычная пчела'
+          itemDisplay:
+            type: bukkit-item
+            itemStack:
+              material: EGG
+          beeName: basic-bee
+        - type: random-bee-egg
+          name: random-egg
+          displayName: 'Случайное яйцо'
+          description: 'Из него вылупится случайная пчела'
+          itemDisplay:
+            type: bukkit-item
+            itemStack:
+              material: EGG
+          beeProbabilities:
+            COMMON: 0.7
+            RARE: 0.25
+            EPIC: 0.05

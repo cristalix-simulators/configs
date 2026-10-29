@@ -1,6 +1,14 @@
 simulator:
   stat:
     stats:
+      - type: flat
+        name: capacity
+        displayName: 'Вместимость'
+        description: 'Увеличивает вместимость рюкзака для пыльцы'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: pollen
         displayName: 'Пыльца'
@@ -9,3 +17,29 @@ simulator:
           text: '+'
         defaultValue: 0
         minValue: 0
+      - type: percent
+        name: critical-chance
+        displayName: 'Шанс крита'
+        description: 'Увеличивает шанс критического сбора пыльцы'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+        maxValue: 1
+      - type: percent
+        name: critical-power
+        displayName: 'Сила крита'
+        description: 'Увеличивает количество пыльцы при критическом сборе'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: instant-conversion
+        displayName: 'Мгновенная переработка'
+        description: 'Доля собранной пыльцы, сразу превращаемая в мед'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+        maxValue: 1

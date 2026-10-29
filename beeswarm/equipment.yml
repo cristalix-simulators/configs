@@ -21,7 +21,10 @@ simulator:
                   min: 0
                   max: 0
           cooldown: PT0.5S
-          radius: 0
+          digPattern:
+            type: static
+            pattern:
+              - '+'
         - type: apparel
           name: basic-backpack
           displayName: 'Рюкзак'
