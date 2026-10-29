@@ -1,10 +1,17 @@
 newYear:
   toyMachine:
+    freeTokenInterval: PT10M
+    freeTokenLimit: 3
+    initialFreeTokens: 1
+    tokenPrices:
+      1: 250
+      2: 1000
+    displayedToys: 8
+    animationDuration: PT4.5S
     toyMachines:
       - name: emerald-toy-machine-l1
         level: 1
         point: toy1-machine-1
-        cooldown: PT30S
         displayName: Изумрудный автомат игрушек
 
         modelDisplay:
@@ -19,7 +26,6 @@ newYear:
       - name: purple-toy-machine-l1
         level: 1
         point: toy2-machine-1
-        cooldown: PT30S
         displayName: Фиолетовый автомат игрушек
 
         modelDisplay:
@@ -35,7 +41,6 @@ newYear:
         donateProductId: toy-machine-l1
         level: 1
         point: toy3-dmachine-1
-        cooldown: PT30S
         displayName: Розовый автомат игрушек
 
         modelDisplay:
@@ -50,7 +55,6 @@ newYear:
       - name: emerald-toy-machine-l2
         level: 2
         point: toy1-machine-2
-        cooldown: PT30S
         displayName: Изумрудный автомат игрушек
 
         modelDisplay:
@@ -65,7 +69,6 @@ newYear:
       - name: purple-toy-machine-l2
         level: 2
         point: toy2-machine-2
-        cooldown: PT30S
         displayName: Фиолетовый автомат игрушек
 
         modelDisplay:
@@ -81,7 +84,6 @@ newYear:
         donateProductId: toy-machine-l2
         level: 2
         point: toy3-dmachine-2
-        cooldown: PT30S
         displayName: Розовый автомат игрушек
 
         modelDisplay:
