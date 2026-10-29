@@ -1,0 +1,115 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: lb-aura3
+        location: t-aura3
+        text: ${simulator.lootBox.aura.text}
+
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: lb-aura3
+        itemDisplay: ${simulator.lootBox.aura.itemDisplay}
+        location: lb-aura3
+        textKey: lb-aura3
+        currency: money
+        price:
+          '1': 100
+          '3': 300
+          '5': 500
+        rewards:
+          - gameObjectId: frost-rosette
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: polar-star
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: ice-crown
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: frozen-lake
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: icicle-wheel
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: comet-wishes
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: ice-palace
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: festive-confetti
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: glacier-lotus
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: snow-spiral-stair
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: frost-butterfly
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: iceberg-cluster
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: frozen-roots
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: frozen-tide
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: winter-sun
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: ribbon-diamonds
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: glass-teardrops
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: frost-lace
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: tree-topper
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: spool-of-wishes
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: music-box
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: winter-starfall
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: seven-wishes
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: winter-nebula
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: north-portal
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: confetti-vortex
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: golden-hourglass
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: festive-mandala
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: winter-heart
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: hundred-wishes-tree
+            probability: 0.0333
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+        settings:
+          title: ${simulator.lootBox.aura.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          enableDropHide: ${simulator.lootBox.settings.enableDropHide}
+          options: ${simulator.lootBox.settings.options}
