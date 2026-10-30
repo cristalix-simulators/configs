@@ -16,7 +16,8 @@ simulator:
           group: NewYearEve
           name: "1"
         entityMetadata:
-          - type: npc
+          - &location-guide-npc
+            type: npc
             id: guide-npc
             description: Пошаговое обучение у Рейна
             display:
@@ -89,6 +90,7 @@ simulator:
           group: NewYearEve
           name: "2"
         entityMetadata:
+          - *location-guide-npc
           - *location-menu-npc-0
           - *location-menu-npc-1
           - *location-menu-npc-2
@@ -110,6 +112,7 @@ simulator:
           group: NewYearEve
           name: "3"
         entityMetadata:
+          - *location-guide-npc
           - *location-menu-npc-0
           - *location-menu-npc-1
           - *location-menu-npc-2

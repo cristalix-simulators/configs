@@ -14,6 +14,12 @@ wada:
         metadata:
           worldEntity: guide-npc
           guideMenu: true
+      - <<: *nye-guide-menu
+        location: guide-0-npc2
+        key: guide-0-l2
+      - <<: *nye-guide-menu
+        location: guide-0-npc3
+        key: guide-0-l3
       - &nye-guide-stage
         <<: *nye-guide-menu
         location: guide-1-npc1
@@ -69,6 +75,8 @@ simulator:
     startStage: introduction
     hiddenObjectIds:
       - guide-0
+      - guide-0-l2
+      - guide-0-l3
     stages:
       - id: introduction
         displayName: Начало
