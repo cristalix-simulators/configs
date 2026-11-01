@@ -7,6 +7,7 @@ newYear:
     tools:
       - name: regular-shears
         category: shears
+        useCooldown: PT0.5S
         displayName: Праздничные ножницы
         description: Обычные ножницы для сбора цветов
 
@@ -20,9 +21,9 @@ newYear:
             unbreakable: true
 
         upgrades:
-          efficiency:
-            displayName: Эффективность
-            description: Увеличивает скорость сбора цветов
+          damage:
+            displayName: Сила ножниц
+            description: Увеличивает урон по цветам
             format: MULTIPLIER
             initialValue: 1.0
             levels:
@@ -200,6 +201,7 @@ newYear:
       - name: legendary-shears
         donateProductId: legendary-shears
         category: shears
+        useCooldown: PT0.5S
         displayName: Легендарные ножницы
         description: "Ножницы для сбора цветов с отдельными улучшениями"
 
@@ -213,9 +215,9 @@ newYear:
             unbreakable: true
 
         upgrades:
-          efficiency:
-            displayName: Эффективность
-            description: Увеличивает скорость сбора цветов
+          damage:
+            displayName: Сила ножниц
+            description: Увеличивает урон по цветам
             format: MULTIPLIER
             initialValue: 2.0
             levels:

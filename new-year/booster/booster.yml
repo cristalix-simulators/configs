@@ -49,7 +49,7 @@ simulator:
         <<: *income-booster
         name: local-ore-respawn-booster
         displayName: "Личный бустер скорости добычи"
-        description: "Увеличивает скорость добычи на 30 минут только вам"
+        description: "Увеличивает частоту ударов по цветам и деревьям на 30 минут только вам"
         textureDisplay:
           path: ${simulator.donate.displays.local-ore-respawn-booster.path}
         stat:
@@ -61,7 +61,7 @@ simulator:
       - <<: *harvest-booster
         name: global-ore-respawn-booster
         displayName: Глобальный бустер скорости добычи
-        description: "Увеличивает скорость добычи на 30 минут всем игрокам"
+        description: "Увеличивает частоту ударов по цветам и деревьям на 30 минут всем игрокам"
         boosterType: GLOBAL
 
       - &snowflake-booster
