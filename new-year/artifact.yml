@@ -3,6 +3,15 @@
 newYear:
   artifact:
     maxActiveArtifacts: 4
+    # Rarity weights are multiplied by this factor raised to the artifact rarity rank.
+    # This improves rarity after a successful drop roll; artifact-drop still controls that roll.
+    flowerRarityMultipliers:
+      COMMON: 1.0
+      RARE: 1.25
+      EPIC: 1.5
+      LEGENDARY: 2.0
+      MYTHIC: 3.0
+      SECRET: 4.0
     rarityWeights:
       COMMON: 10000
       RARE: 2500
