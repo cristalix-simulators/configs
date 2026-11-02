@@ -95,7 +95,7 @@ simulator:
         '1': 699
         '5': 3299
         '10': 6399
-      best-pet-sorter:
+      game-object-sorter:
         '1': 349
       offline-elf-income:
         '1': 599
@@ -246,7 +246,7 @@ simulator:
       global-booster-pack:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/global-booster-pack.png?t=1
-      best-pet-sorter:
+      game-object-sorter:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/best-pet-sorter.png
       offline-elf-income:
@@ -579,12 +579,13 @@ simulator:
       category: BOOSTER
       humanDescription: Набор глобальных бустеров
       limit: -1
-    - id: best-pet-sorter
-      display: ${simulator.donate.displays.best-pet-sorter}
+    - id: game-object-sorter
+      display: ${simulator.donate.displays.game-object-sorter}
       price:
-        '1': ${simulator.donate.prices.best-pet-sorter.1}
-      category: BOOSTER
-      humanDescription: Автоматический выбор лучших питомцев
+        '1': ${simulator.donate.prices.game-object-sorter.1}
+      category: GAME_ITEM
+      humanDescription: Сортировка питомцев и артефактов по редкости и характеристикам
+      limit: 1
     - id: offline-elf-income
       display: ${simulator.donate.displays.offline-elf-income}
       price:

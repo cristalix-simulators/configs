@@ -521,20 +521,22 @@ wada:
               type: dropDown
               amounts: [1]
             rarityColor: [72, 156, 194, 255]
-          - key: best-pet-sorter
+          - key: game-object-sorter
+            limit: 1
             name: Снежный сортировщик
             description: |-
-              §b• §fАвтоматически выбирает лучших доступных питомцев
+              §b• §fСортировка питомцев и артефактов по редкости
+              §b• §fВыбор характеристик и их приоритета при сортировке
 
               §c• §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
-            display: ${simulator.donate.displays.best-pet-sorter}
+            display: ${simulator.donate.displays.game-object-sorter}
             price:
               type: dynamic
               price:
                 donate:
-                  '1': ${simulator.donate.prices.best-pet-sorter.1}
+                  '1': ${simulator.donate.prices.game-object-sorter.1}
             amount:
               type: dropDown
               amounts: [1]
