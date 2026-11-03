@@ -1,29 +1,36 @@
 simulator:
   quest:
-    branches:
-      - id: main
-        displayName: Основные задания
-
-        quests:
-          - id: test-money
-            displayName: Первые деньги
-
-            nodeSettings:
-              pos: [0, 0]
-              size: [48, 48]
-
-              texture:
-                type: texture
-                path: simulator:textures/resource/money.png
-
-            requirements:
-              - type: resource
-                id: test-money-requirement
-                resourceName: money
-                value: 1
-
-            rewards:
-              - type: game-object
-                id: test-money-reward
-                name: money
-                quantity: 1
+    nodeSettings:
+      size: [128, 128]
+      locked: ${simulator.storage}/upgrade/frames/normal-locked.png
+      excluded: ${simulator.storage}/upgrade/frames/normal-excluded.png
+      available: ${simulator.storage}/upgrade/frames/normal-available.png
+      affordable: ${simulator.storage}/upgrade/frames/normal-affordable.png
+      unlocked: ${simulator.storage}/upgrade/frames/normal-unlocked.png
+    menuSettings:
+      backgroundTexture: ${simulator.storage}/new-year/upgrade/background/winter-panorama-crisp.png
+      backgroundMode: FILL
+      backgroundParallax: 0.16
+      backgroundWidth: 5120
+      backgroundHeight: 1440
+      decorDisplays:
+        - type: texture
+          path: ${simulator.storage}/new-year/upgrade/decor/snow-crystal-crisp.png
+        - type: texture
+          path: ${simulator.storage}/new-year/upgrade/decor/bauble-crisp.png
+        - type: texture
+          path: ${simulator.storage}/new-year/upgrade/decor/winter-heart-crisp.png
+      decorCount: 6
+      decorFrames: 120
+      dottedBackground: false
+      linkColors:
+        lockedFill: '#182B38'
+        lockedStroke: '#54798C'
+        availableFill: '#326479'
+        availableStroke: '#A7F3FF'
+        unlockedFill: '#82D9EB'
+        unlockedStroke: '#E0FAFF'
+        excludedFill: '#202830'
+        excludedStroke: '#48545E'
+      minScale: 0.35
+      maxScale: 1.35

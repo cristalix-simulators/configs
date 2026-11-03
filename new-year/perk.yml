@@ -99,3 +99,21 @@ simulator:
         description: "Перерабатывает загруженную древесину и цветы вне игры с половиной обычной скорости"
         textureDisplay:
           path: ${simulator.donate.displays.offline-processing.path}
+
+      - name: loot-box-x3-open
+        displayName: Тройное открытие кейсов
+        description: Открывает 3 кейса одновременно. Награда за задания локации Снежная
+        textureDisplay:
+          path: simulator:textures/menu/menu_pet.png
+
+      - name: patron-quest-slot
+        displayName: Квестовый слот покровителя
+        description: Открывает второй активный слот покровителя. Награда за задания Зачарованного леса
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/upgrades/patron-slot.png
+
+      - name: pet-quest-slot
+        displayName: Квестовый слот питомца
+        description: Добавляет один активный слот питомца. Награда за задания локации Сердце стужи
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/pets/pet-slot-1.png
