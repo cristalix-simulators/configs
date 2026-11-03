@@ -6,5 +6,5 @@ simulator:
       database: ${MONGO_DATABASE}
       playerCollection: ${MONGO_PLAYER_COLLECTION}
       hosts:
-        - ${MONGO_HOSTS}
+        - ${MONGO_HOSTS:db2.hive.c7x.dev:27017,db3.hive.c7x.dev:27017,db4.hive.c7x.dev:27017,db5.hive.c7x.dev:27017,db6.hive.c7x.dev:27017}
       replicaSet: ${MONGO_REPLICA:cri0}
