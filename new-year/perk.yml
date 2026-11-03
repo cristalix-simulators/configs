@@ -1,0 +1,119 @@
+simulator:
+  perk:
+    perks:
+      - name: pet-slot-1
+        displayName: Слот питомца I
+        description: Добавляет один активный слот питомца
+        textureDisplay:
+          path: ${simulator.donate.displays.pet-slot-1.path}
+
+      - name: pet-slot-2
+        displayName: Слот питомца II
+        description: "Добавляет еще один активный слот питомца"
+        textureDisplay:
+          path: ${simulator.donate.displays.pet-slot-2.path}
+
+      - name: offline-elf-income
+        displayName: Офлайн-работа эльфов
+        description: "Эльфы работают и восстанавливают энергию вне игры с половиной обычной скорости"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/workshop/offline-income.png
+
+      - name: extra-elf-slot
+        displayName: Дополнительное место для эльфов
+        description: Открывает дополнительное рабочее место в каждой секции каждой локации
+        textureDisplay:
+          path: simulator:textures/donate/upgrades/elf-slot.png
+
+      - name: gift-storage-donate-slots
+        displayName: Расширение хранилища подарков
+        description: Добавляет 100 мест в хранилище подарков
+        textureDisplay:
+          path: simulator:textures/donate/upgrades/gift-storage-plus100.png
+
+      - name: inventory-donate-slots
+        displayName: Расширение инвентаря игрушек
+        description: "Добавляет по 100 мест для игрушек, питомцев и аур"
+        textureDisplay:
+          path: simulator:textures/donate/upgrades/toy-inventory-plus100.png
+
+      - name: gift-inventory-donate-slots
+        displayName: Вместительный мешок
+        description: "Удваивает вместимость мешка с учетом обычных улучшений"
+        textureDisplay:
+          path: simulator:textures/donate/upgrades/gift-inventory-x2.png
+
+      - name: toy-machine-l1
+        displayName: Автомат игрушек первого уровня
+        description: Открывает доступ к донатному автомату игрушек первого уровня
+        textureDisplay:
+          path: simulator:textures/menu/menu_toys.png
+        display:
+          type: model
+          path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+          animation: idle
+          baseSize: 45
+
+      - name: toy-machine-l2
+        displayName: Автомат игрушек второго уровня
+        description: Открывает доступ к донатному автомату игрушек второго уровня
+        textureDisplay:
+          path: simulator:textures/menu/menu_toys.png
+        display:
+          type: model
+          path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+          animation: idle
+          baseSize: 45
+
+      - name: toy-machine-l3
+        displayName: Автомат игрушек третьего уровня
+        description: Открывает доступ к донатному автомату игрушек третьего уровня
+        textureDisplay:
+          path: simulator:textures/menu/menu_toys.png
+        display:
+          type: model
+          path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+          animation: idle
+          baseSize: 45
+
+      - name: extra-energy
+        displayName: Больше энергии
+        description: "Удваивает максимальный запас энергии эльфов с учетом обычных улучшений"
+        textureDisplay:
+          path: simulator:textures/donate/upgrades/elf-energy-x2.png
+
+      - name: fast-energy-recovery
+        displayName: Быстрое восстановление энергии
+        description: "Удваивает скорость восстановления энергии эльфов с учетом обычных улучшений"
+        textureDisplay:
+          path: simulator:textures/donate/upgrades/elf-energy-recovery.png
+
+      - name: recycler-speed-x2
+        displayName: Быстрая переработка
+        description: "Удваивает скорость переработки древесины и цветов"
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+
+      - name: offline-processing
+        displayName: Офлайн-переработка
+        description: "Перерабатывает загруженную древесину и цветы вне игры с половиной обычной скорости"
+        textureDisplay:
+          path: ${simulator.donate.displays.offline-processing.path}
+
+      - name: loot-box-x3-open
+        displayName: Тройное открытие кейсов
+        description: Открывает 3 кейса одновременно. Награда за задания локации Снежная
+        textureDisplay:
+          path: ${simulator.storage}/new-year/quest/v1/icons/triple-open.png
+
+      - name: patron-quest-slot
+        displayName: Квестовый слот покровителя
+        description: Открывает второй активный слот покровителя. Награда за задания Зачарованного леса
+        textureDisplay:
+          path: ${simulator.storage}/new-year/quest/v1/icons/patron-slot.png
+
+      - name: pet-quest-slot
+        displayName: Квестовый слот питомца
+        description: Добавляет один активный слот питомца. Награда за задания локации Сердце стужи
+        textureDisplay:
+          path: ${simulator.storage}/new-year/quest/v1/icons/pet-slot.png

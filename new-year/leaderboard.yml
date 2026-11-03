@@ -1,0 +1,129 @@
+wada:
+  board:
+    boards:
+      - key: lb-money1
+        location: lb-money1
+        title: Топ по балансу
+        columns:
+          - name: Игрок
+            size: 35
+          - name: "Деньги"
+            size: 35
+
+      - key: lb-gift1
+        location: lb-gift1
+        title: Топ по подаркам
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Подарки
+            size: 35
+
+      - key: lb-rebirth1
+        location: lb-rebirth1
+        title: Топ по перерождениям
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Перерождения
+            size: 35
+
+      - key: lb-money2
+        location: lb-money2
+        title: Топ по балансу
+        columns:
+          - name: Игрок
+            size: 35
+          - name: "Деньги"
+            size: 35
+
+      - key: lb-gift2
+        location: lb-gift2
+        title: Топ по подаркам
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Подарки
+            size: 35
+
+      - key: lb-rebirth2
+        location: lb-rebirth2
+        title: Топ по перерождениям
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Перерождения
+            size: 35
+
+      - key: lb-money3
+        location: lb-money3
+        title: Топ по балансу
+        columns:
+          - name: Игрок
+            size: 35
+          - name: "Деньги"
+            size: 35
+
+      - key: lb-gift3
+        location: lb-gift3
+        title: Топ по подаркам
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Подарки
+            size: 35
+
+      - key: lb-rebirth3
+        location: lb-rebirth3
+        title: Топ по перерождениям
+        columns:
+          - name: Игрок
+            size: 35
+          - name: Перерождения
+            size: 35
+
+simulator:
+  leaderboard:
+    leaderboards:
+      - boardKeys:
+          - lb-money1
+          - lb-money2
+          - lb-money3
+        entriesLimit: 100
+        updateInterval: PT1M
+        showSelfContent: true
+        columns:
+          - provider: player
+          - provider: player_resource
+            resource: money
+            format: SHORT_NUMBER
+            rank: true
+
+      - boardKeys:
+          - lb-gift1
+          - lb-gift2
+          - lb-gift3
+        entriesLimit: 100
+        updateInterval: PT1M
+        showSelfContent: true
+        columns:
+          - provider: player
+          - provider: player_statistics
+            criterion: gift
+            period: ALL
+            format: SHORT_NUMBER
+            rank: true
+
+      - boardKeys:
+          - lb-rebirth1
+          - lb-rebirth2
+          - lb-rebirth3
+        entriesLimit: 100
+        updateInterval: PT1M
+        showSelfContent: true
+        columns:
+          - provider: player
+          - provider: player_document
+            path: rebirthStore.rebirth
+            format: RAW_NUMBER
+            rank: true

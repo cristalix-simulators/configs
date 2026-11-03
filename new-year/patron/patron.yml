@@ -1,0 +1,327 @@
+newYear:
+  patron:
+    fragmentsPerKey: 10
+    rollMillis: 4500
+
+    secondSlotRequiresQuest: true
+    questSlotPerk: patron-quest-slot
+    donateSlotProduct: patron-slot
+
+    patrons:
+      winter-helper:
+        displayName: Снегурочка
+        rarity: COMMON
+        weight: 25
+
+        display: &patron-display
+          path: bedrock/patrons/snow_maiden.model
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 32
+          pos: [0, 20, 0]
+          rotation: [0, 200, 0]
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.10
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.05
+
+      gingerbread:
+        displayName: Пряничный человечек
+        rarity: COMMON
+        weight: 25
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/gingerbread.model
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.10
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.05
+
+      gift-keeper:
+        displayName: Зимний волшебник
+        rarity: RARE
+        weight: 20
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/winter_wizard.model
+
+        stats:
+          - type: percent
+            name: income-bonus
+            value: 0.15
+
+          - type: percent
+            name: paper-production-speed
+            value: 0.10
+
+      elf-king:
+        displayName: Король эльфов
+        rarity: RARE
+        weight: 16
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/elf_king.model
+
+        stats:
+          - type: percent
+            name: energy-capacity
+            value: 0.20
+
+          - type: percent
+            name: energy-recovery
+            value: 0.20
+
+          - type: percent
+            name: income-bonus
+            value: 0.10
+
+      snow-queen:
+        displayName: Снежная королева
+        rarity: RARE
+        weight: 16
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/snow_queen.model
+
+        stats:
+          - type: percent
+            name: snowflake-bonus
+            value: 0.35
+
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+      frost-king:
+        displayName: Ледяной король
+        rarity: RARE
+        weight: 16
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/frost_king.model
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.35
+
+          - type: percent
+            name: harvest-speed
+            value: 0.20
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.20
+
+      father-frost:
+        displayName: Дед Мороз
+        rarity: RARE
+        weight: 16
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/father_frost.model
+
+        stats:
+          - type: percent
+            name: income-bonus
+            value: 0.40
+
+          - type: percent
+            name: paper-production-speed
+            value: 0.25
+
+          - type: percent
+            name: processing-speed
+            value: 0.25
+
+      nutcracker:
+        displayName: Щелкунчик
+        rarity: RARE
+        weight: 16
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/nutcracker.model
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+          - type: percent
+            name: harvest-speed
+            value: 0.10
+
+      jack-frost:
+        displayName: Джек Фрост
+        rarity: RARE
+        weight: 16
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/jack_frost.model
+
+        stats:
+          - type: percent
+            name: snowflake-bonus
+            value: 0.35
+
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+      yeti:
+        displayName: Йети
+        rarity: EPIC
+        weight: 10
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/yeti.model
+          baseSize: 36
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+          - type: percent
+            name: harvest-speed
+            value: 0.10
+
+      ice-spirit:
+        displayName: Ледяной дух
+        rarity: LEGENDARY
+        weight: 5
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/ice_spirit.model
+          baseSize: 36
+          pos: [3, 20, 0]
+
+        stats:
+          - type: percent
+            name: snowflake-bonus
+            value: 0.25
+
+          - type: percent
+            name: harvest-speed
+            value: 0.10
+
+      krampus:
+        displayName: Крампус
+        rarity: MYTHIC
+        weight: 1.5
+
+        display:
+          path: bedrock/patrons/krampus.model
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 32
+          pos: [-3, 22, 0]
+          rotation: [0, 200, 0]
+
+        stats:
+          - type: percent
+            name: income-bonus
+            value: 0.50
+
+          - type: percent
+            name: production-bonus
+            value: 0.40
+
+          - type: percent
+            name: harvest-speed
+            value: 0.25
+
+      ice-dragon:
+        displayName: Ледяной дракон
+        rarity: SECRET
+        weight: 0.5
+
+        display:
+          path: bedrock/patrons/ice_dragon.model
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 32
+          pos: [-1, 7, 0]
+          rotation: [0, 195, 0]
+
+        stats:
+          - type: percent
+            name: income-bonus
+            value: 0.60
+
+          - type: percent
+            name: production-bonus
+            value: 0.50
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.50
+
+    podiums:
+      - &patron-podium-1
+        worldId: '1'
+        slot: 0
+        point: patron-pod-1
+
+      - &patron-podium-2
+        worldId: '1'
+        slot: 1
+        point: patron-pod-2
+
+      - &patron-podium-3
+        worldId: '1'
+        slot: 2
+        point: patron-pod-3
+
+      - &patron-podium-l2-1
+        worldId: '2'
+        slot: 0
+        point: patron-pod-1-l2
+
+      - &patron-podium-l2-2
+        worldId: '2'
+        slot: 1
+        point: patron-pod-2-l2
+
+      - &patron-podium-l2-3
+        worldId: '2'
+        slot: 2
+        point: patron-pod-3-l2
+
+      - &patron-podium-l3-1
+        worldId: '3'
+        slot: 0
+        point: patron-pod-1
+
+      - &patron-podium-l3-2
+        worldId: '3'
+        slot: 1
+        point: patron-pod-2
+
+      - &patron-podium-l3-3
+        worldId: '3'
+        slot: 2
+        point: patron-pod-3

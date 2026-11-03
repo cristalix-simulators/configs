@@ -1,0 +1,34 @@
+newYear:
+  friendBoost:
+    enabled: true
+
+    realmTypes:
+      - NYE
+    excludedRealmIds: []
+    excludeLobbyRealms: false
+
+    bonusPerFriend: 0.05
+    maxFriends: 10
+
+    stats:
+      - income-bonus
+      - snowflake-bonus
+
+    refreshSeconds: 15
+    requestTimeoutSeconds: 8
+    staleAfterSeconds: 30
+    friendsCacheSeconds: 60
+
+    pageSize: 100
+    maxPages: 100
+
+    display:
+      enabled: true
+      title: "×{multiplier}"
+      ownerName: "Друзья"
+      description: |-
+        Друзей на режиме: {friends}
+        Учитывается для бонуса: {countedFriends}/{maxFriends}
+        Доход и снежинки: +{bonusPercent}%
+      color: GREEN
+      texture: ""

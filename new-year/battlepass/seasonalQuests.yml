@@ -1,0 +1,19 @@
+simulator:
+  battlePass:
+    questCategories:
+      - id: seasonal
+        displayName: Сезонные
+        quests:
+          - xpReward: 100
+            requirement:
+              type: resource
+              id: ny-bp-seasonal-money
+              resourceName: money
+              value: 5000
+
+          - xpReward: 100
+            requirement:
+              type: resource
+              id: ny-bp-seasonal-snowflakes
+              resourceName: snowflakes
+              value: 50

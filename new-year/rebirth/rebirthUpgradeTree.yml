@@ -1,0 +1,668 @@
+wada:
+  talent:
+    talentTrees:
+      - key: rebirth_tree
+        title: Снежинка улучшений
+        description: "Постоянные улучшения персонажа"
+        rules:
+          requireConnectionToStart: true
+          resetAllowed: true
+          refundAllowed: true
+          upgradeTimeoutMillis: 10000
+          usePoints: true
+          schemeVersion: 1
+        style:
+          backgroundTexture: ${simulator.storage}/new-year/upgrade/background/winter-panorama-crisp.png
+          backgroundParallax: 0.16
+          backgroundMode: FILL
+          backgroundWidth: 5120
+          backgroundHeight: 1440
+          decorTextures:
+            - ${simulator.storage}/new-year/upgrade/decor/snow-crystal-crisp.png
+            - ${simulator.storage}/new-year/upgrade/decor/bauble-crisp.png
+            - ${simulator.storage}/new-year/upgrade/decor/winter-heart-crisp.png
+          decorCount: 6
+          decorFrames: 120
+          frames:
+            START: &winter-start-frames
+              locked: simulator:textures/upgrade/frames/start-locked.png
+              excluded: simulator:textures/upgrade/frames/start-excluded.png
+              available: simulator:textures/upgrade/frames/start-available.png
+              affordable: simulator:textures/upgrade/frames/start-affordable.png
+              unlocked: simulator:textures/upgrade/frames/start-unlocked.png
+            NORMAL: &winter-normal-frames
+              locked: simulator:textures/upgrade/frames/normal-locked.png
+              excluded: simulator:textures/upgrade/frames/normal-excluded.png
+              available: simulator:textures/upgrade/frames/normal-available.png
+              affordable: simulator:textures/upgrade/frames/normal-affordable.png
+              unlocked: simulator:textures/upgrade/frames/normal-unlocked.png
+            NOTABLE: *winter-normal-frames
+            KEYSTONE: *winter-start-frames
+            DECORATION: *winter-normal-frames
+          linkColors:
+            lockedFill: '#182B38'
+            lockedStroke: '#54798C'
+            availableFill: '#326479'
+            availableStroke: '#A7F3FF'
+            unlockedFill: '#82D9EB'
+            unlockedStroke: '#E0FAFF'
+            excludedFill: '#202830'
+            excludedStroke: '#48545E'
+          coloredLinks: true
+          animatedLinks: true
+          dottedBackground: false
+          minZoom: 0.35
+          maxZoom: 1.35
+          linkColor: '#54798C'
+          activeLinkColor: '#A7F3FF'
+        texts:
+          points: "Доступно очков: %a"
+          progress: "Изучено улучшений: %a/%b"
+          pathCost: "Стоимость улучшений на пути: %a"
+          rank: "Уровень улучшения: %a/%b"
+          cost: "Стоимость улучшения: %a"
+        nodes:
+          - nodeId: '1'
+            rankCosts: [1]
+            kind: START
+            pos:
+              - 0
+              - 0
+            size: 104
+            maxRank: 1
+            title: Сердце зимы
+            description: "Начальный узел дерева улучшений"
+            iconTexture: simulator:textures/upgrade/icons/winter-heart.png
+            iconScale: 0.7
+          - nodeId: '101'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 0
+              - -180
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Доставка 1
+            description: 'Ветка улучшений: Доставка'
+            iconTexture: simulator:textures/upgrade/icons/gift-income.png
+            iconScale: 0.7
+          - nodeId: '102'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 0
+              - -360
+            size: 64
+            maxRank: 1
+            parents:
+              - '101'
+            title: Доставка 2
+            description: 'Ветка улучшений: Доставка'
+            iconTexture: simulator:textures/upgrade/icons/gift-income.png
+            iconScale: 0.7
+          - nodeId: '103'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 0
+              - -540
+            size: 80
+            maxRank: 1
+            parents:
+              - '102'
+            title: Доставка 3
+            description: 'Ветка улучшений: Доставка'
+            iconTexture: simulator:textures/upgrade/icons/gift-income.png
+            iconScale: 0.7
+          - nodeId: '104'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -110
+              - -300
+            size: 64
+            maxRank: 1
+            parents:
+              - '101'
+            title: Доставка 4
+            description: 'Ветка улучшений: Доставка'
+            iconTexture: simulator:textures/upgrade/icons/gift-income.png
+            iconScale: 0.7
+          - nodeId: '105'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 110
+              - -300
+            size: 64
+            maxRank: 1
+            parents:
+              - '101'
+            title: Доставка 5
+            description: 'Ветка улучшений: Доставка'
+            iconTexture: simulator:textures/upgrade/icons/gift-income.png
+            iconScale: 0.7
+          - nodeId: '106'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -110
+              - -470
+            size: 64
+            maxRank: 1
+            parents:
+              - '102'
+            title: Доставка 6
+            description: 'Ветка улучшений: Доставка'
+            iconTexture: simulator:textures/upgrade/icons/gift-income.png
+            iconScale: 0.7
+          - nodeId: '107'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 110
+              - -470
+            size: 64
+            maxRank: 1
+            parents:
+              - '102'
+            title: Доставка 7
+            description: 'Ветка улучшений: Доставка'
+            iconTexture: simulator:textures/upgrade/icons/gift-income.png
+            iconScale: 0.7
+          - nodeId: '201'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 156
+              - -90
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Снежинки 1
+            description: 'Ветка улучшений: Снежинки'
+            iconTexture: simulator:textures/upgrade/icons/snowflakes.png
+            iconScale: 0.7
+          - nodeId: '202'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 312
+              - -180
+            size: 64
+            maxRank: 1
+            parents:
+              - '201'
+            title: Снежинки 2
+            description: 'Ветка улучшений: Снежинки'
+            iconTexture: simulator:textures/upgrade/icons/snowflakes.png
+            iconScale: 0.7
+          - nodeId: '203'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 468
+              - -270
+            size: 80
+            maxRank: 1
+            parents:
+              - '202'
+            title: Снежинки 3
+            description: 'Ветка улучшений: Снежинки'
+            iconTexture: simulator:textures/upgrade/icons/snowflakes.png
+            iconScale: 0.7
+          - nodeId: '204'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 205
+              - -245
+            size: 64
+            maxRank: 1
+            parents:
+              - '201'
+            title: Снежинки 4
+            description: 'Ветка улучшений: Снежинки'
+            iconTexture: simulator:textures/upgrade/icons/snowflakes.png
+            iconScale: 0.7
+          - nodeId: '205'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 315
+              - -55
+            size: 64
+            maxRank: 1
+            parents:
+              - '201'
+            title: Снежинки 5
+            description: 'Ветка улучшений: Снежинки'
+            iconTexture: simulator:textures/upgrade/icons/snowflakes.png
+            iconScale: 0.7
+          - nodeId: '206'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 352
+              - -330
+            size: 64
+            maxRank: 1
+            parents:
+              - '202'
+            title: Снежинки 6
+            description: 'Ветка улучшений: Снежинки'
+            iconTexture: simulator:textures/upgrade/icons/snowflakes.png
+            iconScale: 0.7
+          - nodeId: '207'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 462
+              - -140
+            size: 64
+            maxRank: 1
+            parents:
+              - '202'
+            title: Снежинки 7
+            description: 'Ветка улучшений: Снежинки'
+            iconTexture: simulator:textures/upgrade/icons/snowflakes.png
+            iconScale: 0.7
+          - nodeId: '301'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 156
+              - 90
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Добыча 1
+            description: 'Ветка улучшений: Добыча'
+            iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
+            iconScale: 0.7
+          - nodeId: '302'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 312
+              - 180
+            size: 64
+            maxRank: 1
+            parents:
+              - '301'
+            title: Добыча 2
+            description: 'Ветка улучшений: Добыча'
+            iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
+            iconScale: 0.7
+          - nodeId: '303'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 468
+              - 270
+            size: 80
+            maxRank: 1
+            parents:
+              - '302'
+            title: Добыча 3
+            description: 'Ветка улучшений: Добыча'
+            iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
+            iconScale: 0.7
+          - nodeId: '304'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 315
+              - 55
+            size: 64
+            maxRank: 1
+            parents:
+              - '301'
+            title: Добыча 4
+            description: 'Ветка улучшений: Добыча'
+            iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
+            iconScale: 0.7
+          - nodeId: '305'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 205
+              - 245
+            size: 64
+            maxRank: 1
+            parents:
+              - '301'
+            title: Добыча 5
+            description: 'Ветка улучшений: Добыча'
+            iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
+            iconScale: 0.7
+          - nodeId: '306'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 462
+              - 140
+            size: 64
+            maxRank: 1
+            parents:
+              - '302'
+            title: Добыча 6
+            description: 'Ветка улучшений: Добыча'
+            iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
+            iconScale: 0.7
+          - nodeId: '307'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 352
+              - 330
+            size: 64
+            maxRank: 1
+            parents:
+              - '302'
+            title: Добыча 7
+            description: 'Ветка улучшений: Добыча'
+            iconTexture: simulator:textures/upgrade/icons/harvest-speed.png
+            iconScale: 0.7
+          - nodeId: '401'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 0
+              - 180
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Материалы 1
+            description: 'Ветка улучшений: Материалы'
+            iconTexture: simulator:textures/upgrade/icons/materials.png
+            iconScale: 0.7
+          - nodeId: '402'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 0
+              - 360
+            size: 64
+            maxRank: 1
+            parents:
+              - '401'
+            title: Материалы 2
+            description: 'Ветка улучшений: Материалы'
+            iconTexture: simulator:textures/upgrade/icons/materials.png
+            iconScale: 0.7
+          - nodeId: '403'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 0
+              - 540
+            size: 80
+            maxRank: 1
+            parents:
+              - '402'
+            title: Материалы 3
+            description: 'Ветка улучшений: Материалы'
+            iconTexture: simulator:textures/upgrade/icons/materials.png
+            iconScale: 0.7
+          - nodeId: '404'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 110
+              - 300
+            size: 64
+            maxRank: 1
+            parents:
+              - '401'
+            title: Материалы 4
+            description: 'Ветка улучшений: Материалы'
+            iconTexture: simulator:textures/upgrade/icons/materials.png
+            iconScale: 0.7
+          - nodeId: '405'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -110
+              - 300
+            size: 64
+            maxRank: 1
+            parents:
+              - '401'
+            title: Материалы 5
+            description: 'Ветка улучшений: Материалы'
+            iconTexture: simulator:textures/upgrade/icons/materials.png
+            iconScale: 0.7
+          - nodeId: '406'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 110
+              - 470
+            size: 64
+            maxRank: 1
+            parents:
+              - '402'
+            title: Материалы 6
+            description: 'Ветка улучшений: Материалы'
+            iconTexture: simulator:textures/upgrade/icons/materials.png
+            iconScale: 0.7
+          - nodeId: '407'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -110
+              - 470
+            size: 64
+            maxRank: 1
+            parents:
+              - '402'
+            title: Материалы 7
+            description: 'Ветка улучшений: Материалы'
+            iconTexture: simulator:textures/upgrade/icons/materials.png
+            iconScale: 0.7
+          - nodeId: '501'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - -156
+              - 90
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Курьер 1
+            description: 'Ветка улучшений: Курьер'
+            iconTexture: simulator:textures/upgrade/icons/courier-speed.png
+            iconScale: 0.7
+          - nodeId: '502'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -312
+              - 180
+            size: 64
+            maxRank: 1
+            parents:
+              - '501'
+            title: Курьер 2
+            description: 'Ветка улучшений: Курьер'
+            iconTexture: simulator:textures/upgrade/icons/courier-speed.png
+            iconScale: 0.7
+          - nodeId: '503'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - -468
+              - 270
+            size: 80
+            maxRank: 1
+            parents:
+              - '502'
+            title: Курьер 3
+            description: 'Ветка улучшений: Курьер'
+            iconTexture: simulator:textures/upgrade/icons/courier-speed.png
+            iconScale: 0.7
+          - nodeId: '504'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -205
+              - 245
+            size: 64
+            maxRank: 1
+            parents:
+              - '501'
+            title: Курьер 4
+            description: 'Ветка улучшений: Курьер'
+            iconTexture: simulator:textures/upgrade/icons/courier-speed.png
+            iconScale: 0.7
+          - nodeId: '505'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -315
+              - 55
+            size: 64
+            maxRank: 1
+            parents:
+              - '501'
+            title: Курьер 5
+            description: 'Ветка улучшений: Курьер'
+            iconTexture: simulator:textures/upgrade/icons/courier-speed.png
+            iconScale: 0.7
+          - nodeId: '506'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -352
+              - 330
+            size: 64
+            maxRank: 1
+            parents:
+              - '502'
+            title: Курьер 6
+            description: 'Ветка улучшений: Курьер'
+            iconTexture: simulator:textures/upgrade/icons/courier-speed.png
+            iconScale: 0.7
+          - nodeId: '507'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -462
+              - 140
+            size: 64
+            maxRank: 1
+            parents:
+              - '502'
+            title: Курьер 7
+            description: 'Ветка улучшений: Курьер'
+            iconTexture: simulator:textures/upgrade/icons/courier-speed.png
+            iconScale: 0.7
+          - nodeId: '601'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - -156
+              - -90
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Эльфы 1
+            description: 'Ветка улучшений: Эльфы'
+            iconTexture: simulator:textures/upgrade/icons/elves.png
+            iconScale: 0.7
+          - nodeId: '602'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -312
+              - -180
+            size: 64
+            maxRank: 1
+            parents:
+              - '601'
+            title: Эльфы 2
+            description: 'Ветка улучшений: Эльфы'
+            iconTexture: simulator:textures/upgrade/icons/elves.png
+            iconScale: 0.7
+          - nodeId: '603'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - -468
+              - -270
+            size: 80
+            maxRank: 1
+            parents:
+              - '602'
+            title: Эльфы 3
+            description: 'Ветка улучшений: Эльфы'
+            iconTexture: simulator:textures/upgrade/icons/elves.png
+            iconScale: 0.7
+          - nodeId: '604'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -315
+              - -55
+            size: 64
+            maxRank: 1
+            parents:
+              - '601'
+            title: Эльфы 4
+            description: 'Ветка улучшений: Эльфы'
+            iconTexture: simulator:textures/upgrade/icons/elves.png
+            iconScale: 0.7
+          - nodeId: '605'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -205
+              - -245
+            size: 64
+            maxRank: 1
+            parents:
+              - '601'
+            title: Эльфы 5
+            description: 'Ветка улучшений: Эльфы'
+            iconTexture: simulator:textures/upgrade/icons/elves.png
+            iconScale: 0.7
+          - nodeId: '606'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -462
+              - -140
+            size: 64
+            maxRank: 1
+            parents:
+              - '602'
+            title: Эльфы 6
+            description: 'Ветка улучшений: Эльфы'
+            iconTexture: simulator:textures/upgrade/icons/elves.png
+            iconScale: 0.7
+          - nodeId: '607'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -352
+              - -330
+            size: 64
+            maxRank: 1
+            parents:
+              - '602'
+            title: Эльфы 7
+            description: 'Ветка улучшений: Эльфы'
+            iconTexture: simulator:textures/upgrade/icons/elves.png
+            iconScale: 0.7
+        buttons:
+          - buttonId: reset
+            label: Сбросить улучшения
+            color: RED

@@ -1,0 +1,84 @@
+simulator:
+  booster:
+    boosters:
+      - &income-booster
+        type: stat-booster
+        name: local-profit-booster
+        displayName: "Личный бустер дохода"
+        description: "Увеличивает деньги за доставку подарков на 30 минут только вам"
+        textureDisplay:
+          path: ${simulator.donate.displays.local-profit-booster.path}
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: PAPER
+        boosterType: LOCAL
+        stat:
+          type: percent
+          name: income-bonus
+          value: 1.5
+        duration: PT30M
+        emoji: 
+
+      - <<: *income-booster
+        name: global-profit-booster
+        displayName: Глобальный бустер дохода
+        description: "Увеличивает деньги за доставку подарков на 30 минут всем игрокам"
+        boosterType: GLOBAL
+
+      - &production-booster
+        <<: *income-booster
+        name: local-production-booster
+        displayName: "Личный бустер добычи"
+        description: "Увеличивает добычу древесины и цветов на 30 минут только вам"
+        textureDisplay:
+          path: ${simulator.donate.displays.local-production-booster.path}
+        stat:
+          type: percent
+          name: production-bonus
+          value: 1.5
+        emoji: 
+
+      - <<: *production-booster
+        name: global-production-booster
+        displayName: Глобальный бустер добычи
+        description: "Увеличивает добычу древесины и цветов на 30 минут всем игрокам"
+        boosterType: GLOBAL
+
+      - &harvest-booster
+        <<: *income-booster
+        name: local-ore-respawn-booster
+        displayName: "Личный бустер скорости добычи"
+        description: "Увеличивает частоту ударов по цветам и деревьям на 30 минут только вам"
+        textureDisplay:
+          path: ${simulator.donate.displays.local-ore-respawn-booster.path}
+        stat:
+          type: percent
+          name: harvest-speed
+          value: 1.5
+        emoji: 
+
+      - <<: *harvest-booster
+        name: global-ore-respawn-booster
+        displayName: Глобальный бустер скорости добычи
+        description: "Увеличивает частоту ударов по цветам и деревьям на 30 минут всем игрокам"
+        boosterType: GLOBAL
+
+      - &snowflake-booster
+        <<: *income-booster
+        name: local-snowflake-booster
+        displayName: "Личный бустер снежинок"
+        description: "Увеличивает количество снежинок за добычу на 30 минут только вам"
+        textureDisplay:
+          path: ${simulator.donate.displays.local-snowflake-booster.path}
+        stat:
+          type: percent
+          name: snowflake-bonus
+          value: 1.5
+        emoji: 
+
+      - <<: *snowflake-booster
+        name: global-snowflake-booster
+        displayName: Глобальный бустер снежинок
+        description: "Увеличивает количество снежинок за добычу на 30 минут всем игрокам"
+        boosterType: GLOBAL

@@ -1,0 +1,100 @@
+wada:
+  npc:
+    npcs:
+      - location: awakening-npc1
+        modelResourcePath: bedrock/npcs/npc_awakening.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: >-
+          §fИнот
+
+          §a<Пробудитель>
+        metadata:
+          awakening-machine: starter-awakening
+          worldEntity: awakening-npc
+
+      - location: awakening-npc2
+        modelResourcePath: bedrock/npcs/npc_awakening.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: >-
+          §fИнот
+
+          §a<Пробудитель>
+        metadata:
+          awakening-machine: starter-awakening
+          worldEntity: awakening-npc
+
+      - location: awakening-npc3
+        modelResourcePath: bedrock/npcs/npc_awakening.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: >-
+          §fИнот
+
+          §a<Пробудитель>
+        metadata:
+          awakening-machine: starter-awakening
+          worldEntity: awakening-npc
+
+simulator:
+  awakening:
+    targetObjectPoint: awak-target
+    beamSourcePoint: beam-spawn
+    defaultBeamColor: RED
+    lazerDisplays:
+      '1': &awakening-lazer
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer.model
+          texturePath: texture_1
+          scale: 0.9
+          animation: animation
+        size: [1, 1]
+
+      '2': *awakening-lazer
+      '3': *awakening-lazer
+
+    firstPhaseDuration: PT1.5S
+    secondPhaseDuration: PT4.75S
+    successPhaseDuration: PT1.6S
+    failedPhaseDuration: PT2.1S
+
+    successAnimation: success
+    failedAnimation: explode
+
+    statUpgradePercent: 0.1
+
+    protectionCatalyst:
+      name: awakening-protection-catalyst
+      displayName: Катализатор защиты
+      description: "Сохраняет питомца при неудачном пробуждении"
+      textureDisplay:
+        path: ${simulator.storage}/new-year/donate/pets/pet-protection-catalyst.png
+
+    machines:
+      - id: starter-awakening
+        rezonitPrice: 1
+
+        objectTypes:
+          - pet
+
+        probabilities:
+          COMMON: 0.5
+          RARE: 0.5
+          EPIC: 0.5
+          LEGENDARY: 0.5
+          MYTHIC: 0.5
+          SECRET: 0.5
+
+        upgradePercents:
+          COMMON: 0.1
+          RARE: 0.1
+          EPIC: 0.1
+          LEGENDARY: 0.1
+          MYTHIC: 0.1
+          SECRET: 0.1
+
+        paymentResources:
+          money: 100

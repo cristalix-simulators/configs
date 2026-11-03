@@ -1,0 +1,94 @@
+simulator:
+  lootBox:
+    dropSounds:
+      common: &new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_common.ogg
+        volume: 100.0
+        pitch: 1.0
+        attenuation: NONE
+        skipIfAlreadyPlaying: true
+      rare:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_rare.ogg
+      epic:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_epic.ogg
+      legendary:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_legendary.ogg
+      mythic:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_mythic.ogg
+      secret:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_secret.ogg
+
+    settings:
+      enableBan: false
+      enableDropHide: false
+      options:
+        - type: speed-roll
+          id: loot-box-default-open
+          speed: DEFAULT
+
+        - type: speed-roll
+          id: loot-box-fast-open
+          modalType: DONATE
+          speed: FAST
+
+        - type: speed-roll
+          id: loot-box-auto-open
+          modalType: DONATE
+          speed: AUTO
+
+        - type: multiple-open
+          id: loot-box-x1-open
+          count: 1
+
+        - type: multiple-open
+          id: loot-box-x3-open
+          modalType: ERROR
+          unavailableText: |-
+            §7Завершите цепочку квестов локации §bСнежная§7, чтобы открывать §a3 кейса одновременно
+          count: 3
+
+        - type: multiple-open
+          id: loot-box-x5-open
+          modalType: DONATE
+          count: 5
+
+    pet:
+      text: >-
+        Кейс с питомцами
+
+        %price%
+      title: Кейс с питомцами
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            bedrockModel: bedrock/chests/christmas_2025_chest.model
+
+    donatePet:
+      text: >-
+        Донатный кейс
+
+        %price%
+      title: Донатный кейс
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            bedrockModel: bedrock/chests/gold_chest.model
+
+    aura:
+      text: >-
+        Кейс с аурами
+
+        %price%
+      title: Кейс с аурами
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            bedrockModel: bedrock/chests/chest_aura.model

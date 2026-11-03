@@ -1,0 +1,464 @@
+newYear:
+  tool:
+    defaultTools:
+      shears: regular-shears
+      axe: regular-axe
+
+    tools:
+      - name: regular-shears
+        category: shears
+        useCooldown: PT0.5S
+        displayName: Праздничные ножницы
+        description: Обычные ножницы для сбора цветов
+
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: SHEARS
+            nbt:
+              nye: shears
+              NoEquipped: "1"
+            unbreakable: true
+
+        upgrades:
+          attack-speed:
+            displayName: Скорость ударов
+            description: Уменьшает время между ударами ножниц
+            format: MULTIPLIER
+            initialValue: 1.0
+            levels:
+              - level: 1
+                value: 1.25
+                cost:
+                  money: 150
+              - level: 2
+                value: 1.5
+                cost:
+                  money: 400
+              - level: 3
+                value: 2.0
+                cost:
+                  money: 1000
+              - level: 4
+                value: 2.5
+                cost:
+                  money: 2500
+
+          artifact-drop:
+            displayName: Поиск артефактов
+            description: Повышает шанс выпадения артефакта при добыче
+            format: PERCENT
+            initialValue: 0.01
+            levels:
+              - level: 1
+                value: 0.015
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.02
+                cost:
+                  money: 5000
+              - level: 3
+                value: 0.03
+                cost:
+                  money: 15000
+              - level: 4
+                value: 0.04
+                cost:
+                  money: 50000
+
+          damage:
+            displayName: Сила ножниц
+            description: Увеличивает урон по цветам
+            format: MULTIPLIER
+            initialValue: 1.0
+            levels:
+              - level: 1
+                value: 1.1
+                cost:
+                  money: 100
+              - level: 2
+                value: 1.25
+                cost:
+                  money: 250
+              - level: 3
+                value: 1.5
+                cost:
+                  money: 1000
+              - level: 4
+                value: 2
+                cost:
+                  money: 25000
+                requirements:
+                  - type: rebirth
+                    value: 2
+
+          snowflake-drop:
+            displayName: Снежная удача
+            description: Увеличивает количество получаемых снежинок
+            format: MULTIPLIER
+            initialValue: 1.0
+            levels:
+              - level: 1
+                value: 1.1
+                cost:
+                  money: 500
+              - level: 2
+                value: 1.25
+                cost:
+                  money: 2500
+              - level: 3
+                value: 1.35
+                cost:
+                  money: 10000
+              - level: 4
+                value: 1.5
+                cost:
+                  money: 20000
+
+          double-drop:
+            displayName: Двойной урожай
+            description: "Повышает шанс двойной добычи цветов"
+            format: PERCENT
+            initialValue: 0.0
+            levels:
+              - level: 1
+                value: 0.05
+                cost:
+                  money: 100
+              - level: 2
+                value: 0.1
+                cost:
+                  money: 100
+              - level: 3
+                value: 0.2
+                cost:
+                  money: 2500
+              - level: 4
+                value: 0.5
+                cost:
+                  money: 10000
+              - level: 4
+                value: 0.75
+                cost:
+                  money: 100000
+                requirements:
+                  - type: rebirth
+                    value: 2
+
+      - name: regular-axe
+        category: axe
+        useCooldown: PT1S
+        displayName: Новогодний топор
+        description: Топор для рубки праздничных деревьев
+
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: DIAMOND_AXE
+            nbt:
+              nye: axe
+              NoEquipped: "1"
+            unbreakable: true
+
+        upgrades:
+          artifact-drop:
+            displayName: Поиск артефактов
+            description: Повышает шанс выпадения артефакта при добыче
+            format: PERCENT
+            initialValue: 0.001
+            levels:
+              - level: 1
+                value: 0.0015
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.002
+                cost:
+                  money: 5000
+              - level: 3
+                value: 0.003
+                cost:
+                  money: 15000
+              - level: 4
+                value: 0.004
+                cost:
+                  money: 50000
+
+          efficiency:
+            displayName: Эффективность
+            description: Увеличивает скорость рубки
+            format: MULTIPLIER
+            initialValue: 1.0
+            levels:
+              - level: 1
+                value: 1.25
+                cost:
+                  money: 150
+
+              - level: 2
+                value: 1.5
+                cost:
+                  money: 400
+
+              - level: 3
+                value: 2
+                cost:
+                  money: 1000
+
+              - level: 4
+                value: 2.5
+                cost:
+                  money: 2000
+
+          strength:
+            displayName: Сила
+            description: Увеличивает добычу древесины за один удар
+            format: NUMBER
+            initialValue: 1
+            levels:
+              - level: 1
+                value: 2
+                cost:
+                  money: 300
+
+              - level: 2
+                value: 3
+                cost:
+                  money: 800
+
+              - level: 3
+                value: 4
+                cost:
+                  money: 5000
+
+              - level: 4
+                value: 5
+                cost:
+                  money: 15000
+
+          critical-drop:
+            displayName: Критическая добыча
+            description: "Повышает шанс увеличенной добычи древесины"
+            format: PERCENT
+            initialValue: 0.0
+            levels:
+              - level: 1
+                value: 0.05
+                cost:
+                  money: 600
+
+          snowflake-drop:
+            displayName: Снежная удача
+            description: Увеличивает количество получаемых снежинок
+            format: MULTIPLIER
+            initialValue: 1.0
+            levels:
+              - level: 1
+                value: 1.25
+                cost:
+                  money: 500
+              - level: 2
+                value: 1.5
+                cost:
+                  money: 2500
+              - level: 3
+                value: 2.0
+                cost:
+                  money: 10000
+
+      - name: legendary-shears
+        donateProductId: legendary-shears
+        category: shears
+        useCooldown: PT0.5S
+        displayName: Легендарные ножницы
+        description: "Ножницы для сбора цветов с отдельными улучшениями"
+
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: SHEARS
+            nbt:
+              nye: shears_donate
+              NoEquipped: "1"
+            unbreakable: true
+
+        upgrades:
+          attack-speed:
+            displayName: Скорость ударов
+            description: Уменьшает время между ударами ножниц
+            format: MULTIPLIER
+            initialValue: 1.0
+            levels:
+              - level: 1
+                value: 1.25
+                cost:
+                  money: 500
+              - level: 2
+                value: 1.5
+                cost:
+                  money: 1500
+              - level: 3
+                value: 2.0
+                cost:
+                  money: 4000
+              - level: 4
+                value: 2.5
+                cost:
+                  money: 8000
+
+          artifact-drop:
+            displayName: Поиск артефактов
+            description: Повышает шанс выпадения артефакта при добыче
+            format: PERCENT
+            initialValue: 0.02
+            levels:
+              - level: 1
+                value: 0.025
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.03
+                cost:
+                  money: 5000
+              - level: 3
+                value: 0.04
+                cost:
+                  money: 15000
+              - level: 4
+                value: 0.05
+                cost:
+                  money: 50000
+
+          damage:
+            displayName: Сила ножниц
+            description: Увеличивает урон по цветам
+            format: MULTIPLIER
+            initialValue: 2.0
+            levels:
+              - level: 1
+                value: 2.5
+                cost:
+                  money: 1000
+              - level: 2
+                value: 3.0
+                cost:
+                  money: 5000
+
+          snowflake-drop:
+            displayName: Снежная удача
+            description: Увеличивает количество снежинок
+            format: MULTIPLIER
+            initialValue: 1.5
+            levels:
+              - level: 1
+                value: 2.0
+                cost:
+                  money: 1000
+              - level: 2
+                value: 2.5
+                cost:
+                  money: 5000
+
+          double-drop:
+            displayName: Двойной урожай
+            description: "Повышает шанс двойной добычи цветов"
+            format: PERCENT
+            initialValue: 0.1
+            levels:
+              - level: 1
+                value: 0.2
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.3
+                cost:
+                  money: 5000
+
+      - name: legendary-axe
+        donateProductId: legendary-axe
+        category: axe
+        useCooldown: PT1S
+        displayName: Легендарный топор
+        description: "Топор для рубки деревьев с отдельными улучшениями"
+
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: DIAMOND_AXE
+            nbt:
+              nye: axe_donate
+              NoEquipped: "1"
+              CanDestroy:
+                - minecraft:log
+                - minecraft:log2
+            unbreakable: true
+
+        upgrades:
+          artifact-drop:
+            displayName: Поиск артефактов
+            description: Повышает шанс выпадения артефакта при добыче
+            format: PERCENT
+            initialValue: 0.002
+            levels:
+              - level: 1
+                value: 0.0025
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.003
+                cost:
+                  money: 5000
+              - level: 3
+                value: 0.004
+                cost:
+                  money: 15000
+              - level: 4
+                value: 0.005
+                cost:
+                  money: 50000
+
+          efficiency:
+            displayName: Эффективность
+            description: Увеличивает скорость рубки
+            format: MULTIPLIER
+            initialValue: 2.0
+            levels:
+              - level: 1
+                value: 2.5
+                cost:
+                  money: 1000
+              - level: 2
+                value: 3.0
+                cost:
+                  money: 5000
+
+          strength:
+            displayName: Сила
+            description: Увеличивает добычу древесины за удар
+            format: NUMBER
+            initialValue: 2
+            levels:
+              - level: 1
+                value: 3
+                cost:
+                  money: 1000
+              - level: 2
+                value: 4
+                cost:
+                  money: 5000
+
+          snowflake-drop:
+            displayName: Снежная удача
+            description: Увеличивает количество снежинок
+            format: MULTIPLIER
+            initialValue: 1.5
+            levels:
+              - level: 1
+                value: 2.0
+                cost:
+                  money: 1000
+              - level: 2
+                value: 2.5
+                cost:
+                  money: 5000

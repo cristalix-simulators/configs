@@ -1,0 +1,1284 @@
+wada:
+  addons:
+    donateMenu:
+      settings:
+        backgroundImage:
+          path: ${simulator.storage}/new-year/donate/background/donate_background_snow.png
+          frames: 32
+          fps: 28
+          type: texture
+        allItemsCategory: true
+        promoCode: false
+        discount: 0
+        currencies:
+        - key: donate
+          emoji: 
+          tooltip: Донат-валюта
+        categories:
+        - name: Инструменты
+          items:
+          - key: legendary-axe
+            limit: 1
+            name: Легендарный топор
+            description: |-
+              §b• §fТопор для рубки деревьев
+
+              §b• §fИмеет §eотдельные улучшения
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display:
+              type: bukkit-item
+              itemStack:
+                material: DIAMOND_AXE
+                unbreakable: true
+                nbt:
+                  nye: axe_donate
+                  NoEquipped: '1'
+                  CanDestroy:
+                  - minecraft:log
+                  - minecraft:log2
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.legendary-axe.1}
+            amount: &id001
+              type: dropDown
+              amounts:
+              - 1
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+          - key: legendary-shears
+            limit: 1
+            name: Легендарные ножницы
+            description: |-
+              §b• §fНожницы для сбора цветов
+
+              §b• §fИмеют §eотдельные улучшения
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.legendary-shears}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.legendary-shears.1}
+            amount: *id001
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+          - key: legendary-tool-pack
+            name: Набор легендарных инструментов
+            description: |-
+              §fВключает в себя:
+
+              §b• §fЛегендарный топор
+
+              §b• §fЛегендарные ножницы
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.value}
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+            display: ${simulator.donate.displays.legendary-tool-pack}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.legendary-tool-pack.1}
+            amount: *id001
+        - name: Питомцы и кейсы
+          items:
+          - key: loot-box-x5-open
+            name: Открытие кейсов §bx5§f
+            description: |-
+              §b• §fОткрывает по §e5§f кейсов одновременно
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.loot-box-x5-open}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.loot-box-x5-open.1}
+            amount: &id003
+              type: dropDown
+              amounts:
+              - 1
+            rarityColor: &id004
+            - 72
+            - 156
+            - 194
+            - 255
+          - key: gift-sack
+            name: Подарочный мешок
+            description: |-
+              §b• §fСодержит §e5 случайных подарков
+
+              §b• §fНаграды выдаются при открытии мешка
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.new}
+            display: ${simulator.donate.displays.gift-sack}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.gift-sack.1}
+            amount: *id003
+            rarityColor: *id004
+          - key: loot-box-fast-open
+            name: Быстрое открытие кейсов
+            description: |-
+              §b• §fУскоряет прокрутку и получение награды из кейса
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.new}
+            display: ${simulator.donate.displays.loot-box-fast-open}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.loot-box-fast-open.1}
+            amount: *id003
+            rarityColor: *id004
+          - key: loot-box-auto-open
+            name: Автооткрытие кейсов
+            description: |-
+              §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.loot-box-auto-open}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.loot-box-auto-open.1}
+            amount: *id003
+            rarityColor: *id004
+          - key: patron-slot
+            limit: 1
+            name: Слот покровителя
+            description: |-
+              §b• §fДобавляет §e1 активный слот §fдля покровителя
+              §b• §fПозволяет использовать еще одного покровителя
+              §b• §fСам покровитель в покупку не входит
+
+              §c• §fДействует до конца сезона
+            tags: []
+            display: ${simulator.donate.displays.patron-slot}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.patron-slot.1}
+            amount: *id003
+            rarityColor: *id004
+          - key: pet-slot-1
+            limit: 1
+            name: Слот питомца I
+            description: |-
+              §b• §fОткрывает первый дополнительный активный слот
+              §b• §fПозволяет одновременно использовать еще одного питомца
+
+              §c• §fДействует до конца сезона
+            tags: []
+            display: ${simulator.donate.displays.pet-slot-1}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.pet-slot-1.1}
+            amount: *id003
+            rarityColor: *id004
+          - key: pet-slot-2
+            limit: 1
+            name: Слот питомца II
+            description: |-
+              §b• §fОткрывает второй дополнительный активный слот
+              §b• §fПозволяет одновременно использовать еще одного питомца
+
+              §c• §fДействует до конца сезона
+            tags: []
+            display: ${simulator.donate.displays.pet-slot-2}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.pet-slot-2.1}
+            amount: *id003
+            rarityColor: *id004
+          - key: awakening-crystal
+            name: Кристалл пробуждения
+            description: "§b• §fМатериал для пробуждения питомцев\n\n§b• §fИспользуется у Пробудителя"
+            tags:
+            - ${simulator.donate.tags.new}
+            display: ${simulator.donate.displays.awakening-crystal}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.awakening-crystal.1}
+                  '5': ${simulator.donate.prices.awakening-crystal.5}
+                  '10': ${simulator.donate.prices.awakening-crystal.10}
+            amount: &id013
+              type: dropDown
+              amounts:
+              - 1
+              - 5
+              - 10
+            rarityColor: *id004
+          - key: pet-protection-catalyst
+            name: Катализатор защиты
+            description: '§b• §fИспользуется при пробуждении питомца
+
+
+              §b• §fСохраняет питомца при неудачной попытке пробуждения'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.pet-protection-catalyst}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.pet-protection-catalyst.1}
+                  '5': ${simulator.donate.prices.pet-protection-catalyst.5}
+                  '10': ${simulator.donate.prices.pet-protection-catalyst.10}
+            amount: *id013
+            rarityColor: *id004
+        - name: Бустеры
+          items:
+          - key: local-profit-booster
+            limit: -1
+            name: "Личный бустер дохода"
+            description: |-
+              §b• §fУвеличивает деньги за доставку подарков
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.local-profit-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.local-profit-booster.1}
+                  '5': ${simulator.donate.prices.local-profit-booster.5}
+                  '10': ${simulator.donate.prices.local-profit-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: &id007
+            - 72
+            - 156
+            - 194
+            - 255
+          - key: local-production-booster
+            limit: -1
+            name: "Личный бустер добычи"
+            description: |-
+              §b• §fУвеличивает количество добываемой древесины и цветов
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.local-production-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.local-production-booster.1}
+                  '5': ${simulator.donate.prices.local-production-booster.5}
+                  '10': ${simulator.donate.prices.local-production-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id007
+          - key: local-ore-respawn-booster
+            limit: -1
+            name: "Личный бустер скорости добычи"
+            description: |-
+              §b• §fУвеличивает частоту ударов по цветам и деревьям
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.local-ore-respawn-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
+                  '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
+                  '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id007
+          - key: local-snowflake-booster
+            limit: -1
+            name: "Личный бустер снежинок"
+            description: |-
+              §b• §fУвеличивает количество снежинок за добычу
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.local-snowflake-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.local-snowflake-booster.1}
+                  '5': ${simulator.donate.prices.local-snowflake-booster.5}
+                  '10': ${simulator.donate.prices.local-snowflake-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id007
+          - key: global-profit-booster
+            limit: -1
+            name: Глобальный бустер дохода
+            description: |-
+              §b• §fУвеличивает деньги за доставку подарков для всех игроков на 30 минут
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.global-profit-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.global-profit-booster.1}
+                  '5': ${simulator.donate.prices.global-profit-booster.5}
+                  '10': ${simulator.donate.prices.global-profit-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: &id009
+            - 72
+            - 156
+            - 194
+            - 255
+          - key: global-production-booster
+            limit: -1
+            name: Глобальный бустер добычи
+            description: |-
+              §b• §fУвеличивает добычу древесины и цветов для всех игроков на 30 минут
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.global-production-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.global-production-booster.1}
+                  '5': ${simulator.donate.prices.global-production-booster.5}
+                  '10': ${simulator.donate.prices.global-production-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id009
+          - key: global-ore-respawn-booster
+            limit: -1
+            name: Глобальный бустер скорости добычи
+            description: |-
+              §b• §fУвеличивает частоту ударов по цветам и деревьям для всех игроков на 30 минут
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.global-ore-respawn-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.global-ore-respawn-booster.1}
+                  '5': ${simulator.donate.prices.global-ore-respawn-booster.5}
+                  '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id009
+          - key: global-snowflake-booster
+            limit: -1
+            name: Глобальный бустер снежинок
+            description: |-
+              §b• §fУвеличивает количество снежинок за добычу для всех игроков на 30 минут
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.global-snowflake-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.global-snowflake-booster.1}
+                  '5': ${simulator.donate.prices.global-snowflake-booster.5}
+                  '10': ${simulator.donate.prices.global-snowflake-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id009
+          - key: local-booster-pack
+            limit: -1
+            name: "Набор личных бустеров"
+            description: |-
+              §fВключает четыре личных бустера:
+
+              §b• §fДоход, количество ресурсов, скорость добычи и снежинки
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.local-booster-pack}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.local-booster-pack.1}
+                  '5': ${simulator.donate.prices.local-booster-pack.5}
+                  '10': ${simulator.donate.prices.local-booster-pack.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id007
+          - key: global-booster-pack
+            limit: -1
+            name: Набор глобальных бустеров
+            description: |-
+              §fВключает четыре глобальных бустера:
+
+              §b• §fДоход, количество ресурсов, скорость добычи и снежинки
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            rarityColor:
+            - 72
+            - 156
+            - 194
+            - 255
+            display: ${simulator.donate.displays.global-booster-pack}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.global-booster-pack.1}
+                  '5': ${simulator.donate.prices.global-booster-pack.5}
+                  '10': ${simulator.donate.prices.global-booster-pack.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+        - name: Мастерская
+          items:
+          - key: upgrade-tree-reset
+            limit: -1
+            name: Сброс ветки улучшений
+            description: |-
+              §b• §fСбрасывает выбранные улучшения в дереве
+              §b• §fВозвращает §eвсе потраченные очки§f для повторного распределения
+              §b• §fОдна покупка - §eодин сброс
+            tags: []
+            display: ${simulator.donate.displays.upgrade-tree-reset}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.upgrade-tree-reset.1}
+            amount:
+              type: dropDown
+              amounts: [1]
+            rarityColor: [72, 156, 194, 255]
+          - key: game-object-sorter
+            limit: 1
+            name: Снежный сортировщик
+            description: |-
+              §b• §fСортировка питомцев и артефактов по редкости
+              §b• §fВыбор характеристик и их приоритета при сортировке
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.automation}
+            display: ${simulator.donate.displays.game-object-sorter}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.game-object-sorter.1}
+            amount:
+              type: dropDown
+              amounts: [1]
+            rarityColor: *id007
+          - key: offline-elf-income
+            name: Офлайн-работа эльфов
+            description: |-
+              §b• §fЭльфы работают и восстанавливают энергию вне игры с половиной обычной скорости
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.offline}
+            display: ${simulator.donate.displays.offline-elf-income}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.offline-elf-income.1}
+            amount:
+              type: dropDown
+              amounts: [1]
+            rarityColor: *id007
+          - key: offline-processing
+            limit: 1
+            name: Офлайн-переработка
+            description: |-
+              Перерабатывает загруженную древесину и цветы вне игры с половиной обычной скорости
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.offline}
+            display: ${simulator.donate.displays.offline-processing}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.offline-processing.1}
+            amount:
+              type: dropDown
+              amounts: [1]
+            rarityColor: *id007
+          - key: recycler-speed-x2
+            limit: 1
+            name: Быстрая переработка
+            description: |-
+              Удваивает скорость переработки древесины и цветов с учетом улучшений персонажа
+
+              §c• §fДействует до конца сезона
+            tags:
+              - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.recycler-speed-x2}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.recycler-speed-x2.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: auto-grower
+            name: Бригада эльфов
+            description: |-
+              §b• §fЭльфы добывают материалы для мастерской
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.automation}
+            display: ${simulator.donate.displays.auto-grower}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.auto-grower.1}
+            amount:
+              type: dropDown
+              amounts: [1]
+            rarityColor: *id007
+          - key: auto-gift-delivery
+            name: Почта Деда Мороза
+            description: |-
+              §b• §fАвтоматически отправляет собранные подарки в центральный мешок
+
+              §b• §fНе требует переносить подарки вручную
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.automation}
+            display: ${simulator.donate.displays.auto-gift-delivery}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.auto-gift-delivery.1}
+            amount: &id010
+              type: dropDown
+              amounts:
+              - 1
+            rarityColor: &id011
+            - 72
+            - 156
+            - 194
+            - 255
+          - key: auto-event-gift-collection
+            name: Ивентовый сборщик
+            description: |-
+              §b• §fАвтоматически собирает подарки новогодних событий
+
+              §b• §fПодбор каждого подарка вручную не требуется
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.automation}
+            display: ${simulator.donate.displays.auto-event-gift-collection}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.auto-event-gift-collection.1}
+            amount: *id010
+            rarityColor: *id011
+          - key: tireless-elves
+            name: Неутомимые эльфы
+            description: |-
+              §b• §fЭльфы больше не накапливают усталость
+
+              §b• §fПри заполненном хранилище помощники все равно остановятся
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.tireless-elves}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.tireless-elves.1}
+            amount: *id010
+            rarityColor: *id011
+          - key: extra-energy
+            limit: 1
+            name: Больше энергии
+            description: |-
+              Удваивает максимальный запас энергии эльфов с учетом обычных улучшений
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.extra-energy}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.extra-energy.1}
+            amount: *id010
+            rarityColor: *id011
+          - key: fast-energy-recovery
+            limit: 1
+            name: Быстрое восстановление энергии
+            description: |-
+              Удваивает скорость восстановления энергии эльфов с учетом обычных улучшений
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.fast-energy-recovery}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.fast-energy-recovery.1}
+            amount: *id010
+            rarityColor: *id011
+          - key: extra-elf-slot
+            limit: 1
+            name: Дополнительное место для эльфов
+            description: |-
+              Добавляет одно рабочее место в каждой секции каждой локации. Эльф приобретается отдельно
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.extra-elf-slot}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.extra-elf-slot.1}
+            amount: *id010
+            rarityColor: *id011
+          - key: elf-skin
+            name: Праздничный облик эльфов
+            description: |-
+              §b• §fМеняет внешний вид всех нанятых эльфов
+
+              §b• §fОблик сохраняется после перерождения
+
+              §b• §fНе влияет на скорость и объем добычи
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.elf-skin}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.elf-skin.1}
+            amount: *id010
+            rarityColor: *id011
+          - key: gift-storage-expansion
+            name: Большой склад
+            description: |-
+              §b• §fДобавляет места на складе готовых подарков
+
+              §b• §fПозволяет подготовить больше подарков к ночной доставке
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.gift-storage-expansion}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.gift-storage-expansion.1}
+            amount: *id010
+            rarityColor: *id011
+          - key: material-storage-expansion
+            name: Большое хранилище
+            description: |-
+              §b• §fДобавляет места для сырья и компонентов
+
+              §b• §fЭльфы и переработчики реже останавливаются из-за заполнения
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.material-storage-expansion}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.material-storage-expansion.1}
+            amount: *id010
+            rarityColor: *id011
+          - key: fast-order-refresh
+            name: Постоянный заказчик
+            description: |-
+              §b• §fСокращает ожидание нового предложения
+
+              §b• §fПозволяет быстрее подобрать подходящий заказ
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.new}
+            display: ${simulator.donate.displays.fast-order-refresh}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.fast-order-refresh.1}
+            amount: *id010
+            rarityColor: *id011
+        - name: Перки
+          items:
+          - key: angel-wings
+            name: Крылья ангела
+            description: |-
+              §b• §fПозволяют летать
+
+              §b• §fПомогают добираться до крыш для доставки
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.angel-wings}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.angel-wings.1}
+            amount: *id001
+            rarityColor:
+            - 238
+            - 244
+            - 255
+            - 255
+          - key: fast-nature-respawn
+            name: "Быстрое восстановление природы"
+            description: |-
+              §b• §fУскоряет восстановление цветков
+
+              §b• §fУскоряет восстановление срубленных деревьев
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.automation}
+            display: ${simulator.donate.displays.fast-nature-respawn}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.fast-nature-respawn.1}
+            amount: *id001
+            rarityColor:
+            - 91
+            - 190
+            - 118
+            - 255
+          - key: rare-flower-luck
+            name: Удача цветовода
+            description: |-
+              §b• §fПовышает шанс появления более редких цветов
+
+              §b• §fДействует при каждом восстановлении цветков
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.rare-flower-luck}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.rare-flower-luck.1}
+            amount: *id001
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+          - key: winter-workshop-key
+            name: Зимний ключ
+            description: |-
+              §b• §fОткрывает доступ к меню новогоднего режима
+
+              §b• §fПозволяет открывать их из любой точки мира
+
+              §c• §fДействует до конца сезона
+            tags:
+            - ${simulator.donate.tags.exclusive}
+            display: ${simulator.donate.displays.winter-workshop-key}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.winter-workshop-key.1}
+            amount: *id001
+            rarityColor:
+            - 210
+            - 154
+            - 55
+            - 255
+        - name: Вместимость
+          items:
+            - key: gift-storage-donate-slots
+              limit: 1
+              name: Расширение хранилища подарков
+              description: |-
+                Добавляет 100 слотов в хранилище подарков
+
+                §c• §fДействует до конца сезона
+              display: ${simulator.donate.displays.gift-storage-donate-slots}
+              price:
+                type: dynamic
+                price:
+                  donate:
+                    '1': ${simulator.donate.prices.gift-storage-donate-slots.1}
+              amount:
+                type: dropDown
+                amounts: [ 1 ]
+              rarityColor: [ 210, 154, 55, 255 ]
+            - key: inventory-donate-slots
+              limit: 1
+              name: Расширение инвентаря игрушек
+              description: |-
+                Добавляет по 100 слотов для игрушек, питомцев и аур
+
+                §c• §fДействует до конца сезона
+              display: ${simulator.donate.displays.inventory-donate-slots}
+              price:
+                type: dynamic
+                price:
+                  donate:
+                    '1': ${simulator.donate.prices.inventory-donate-slots.1}
+              amount:
+                type: dropDown
+                amounts: [ 1 ]
+              rarityColor: [ 210, 154, 55, 255 ]
+            - key: gift-inventory-donate-slots
+              limit: 1
+              name: Вместительный мешок
+              description: |-
+                Удваивает количество слотов для переноса подарков с учетом улучшений персонажа
+
+                §c• §fДействует до конца сезона
+              display: ${simulator.donate.displays.gift-inventory-donate-slots}
+              price:
+                type: dynamic
+                price:
+                  donate:
+                    '1': ${simulator.donate.prices.gift-inventory-donate-slots.1}
+              amount:
+                type: dropDown
+                amounts: [ 1 ]
+              rarityColor: [ 210, 154, 55, 255 ]
+        banners:
+        - tags:
+          - ${simulator.donate.tags.value}
+          image: ${simulator.storage}/new-year/donate/banners/winter_starter.png
+          type: Питомцы и кейсы
+          title: Быстрое открытие
+          description: "Ускоряет открытие новогодних кейсов"
+          clickAction: OPEN_CATEGORY
+          clickValue: 0
+        - tags:
+          - ${simulator.donate.tags.exclusive}
+          image: ${simulator.storage}/new-year/donate/banners/frost_fox.png
+          type: Питомцы и кейсы
+          title: Дополнительные слоты
+          description: "Увеличивает число активных питомцев"
+          clickAction: OPEN_CATEGORY
+          clickValue: 0
+        - tags:
+          - ${simulator.donate.tags.new}
+          image: ${simulator.storage}/new-year/donate/banners/magic_snow_globe.png
+          type: Питомцы и кейсы
+          title: Открытие сразу пяти кейсов
+          description: "Открывает пять кейсов одновременно"
+          clickAction: OPEN_CATEGORY
+          clickValue: 0
+        palette:
+          menuScrollHandleColor:
+          - 238
+          - 201
+          - 145
+          - 235
+          menuScrollBarColor:
+          - 48
+          - 27
+          - 24
+          - 190
+          categoryScrollColor:
+          - 48
+          - 27
+          - 24
+          - 0
+          categoryScrollOutlineColor:
+          - 244
+          - 218
+          - 177
+          - 0
+          categoryButtonDefaultColor:
+          - 76
+          - 43
+          - 35
+          - 248
+          categoryButtonHoverColor:
+          - 122
+          - 72
+          - 53
+          - 255
+          categoryButtonActiveColor:
+          - 152
+          - 96
+          - 53
+          - 255
+          categoryButtonDisabledColor:
+          - 86
+          - 67
+          - 59
+          - 235
+          bannerTextBackgroundColor:
+          - 43
+          - 24
+          - 22
+          - 220
+          bannerOutlineColor:
+          - 244
+          - 218
+          - 177
+          - 180
+          bannerButtonDefaultColor:
+          - 152
+          - 96
+          - 53
+          - 255
+          bannerButtonHoverColor:
+          - 183
+          - 122
+          - 71
+          - 255
+          bannerButtonActiveColor:
+          - 112
+          - 67
+          - 38
+          - 255
+          bannerButtonDisabledColor:
+          - 105
+          - 83
+          - 66
+          - 255
+          itemBackgroundColor:
+          - 70
+          - 40
+          - 34
+          - 245
+          itemOutlineColor:
+          - 226
+          - 174
+          - 111
+          - 180
+          itemHoverBackgroundColor:
+          - 91
+          - 53
+          - 42
+          - 250
+          itemHoverOutlineColor:
+          - 244
+          - 218
+          - 177
+          - 255
+          modalBackgroundColor:
+          - 51
+          - 29
+          - 26
+          - 247
+          modalDividerColor:
+          - 226
+          - 174
+          - 111
+          - 255
+          modalScrollHandleColor:
+          - 238
+          - 201
+          - 145
+          - 235
+          modalScrollBarColor:
+          - 48
+          - 27
+          - 24
+          - 190
+          dropdownColor:
+          - 82
+          - 47
+          - 38
+          - 255
+          contentItemBackgroundColor:
+          - 70
+          - 40
+          - 34
+          - 240
+          amountButtonDefaultColor:
+          - 152
+          - 96
+          - 53
+          - 255
+          amountButtonHoverColor:
+          - 183
+          - 122
+          - 71
+          - 255
+          amountFailBaseColor:
+          - 102
+          - 78
+          - 67
+          - 255
+          amountFailColor:
+          - 218
+          - 76
+          - 72
+          - 255
+          buyButtonDefaultColor:
+          - 152
+          - 96
+          - 53
+          - 255
+          buyButtonHoverColor:
+          - 183
+          - 122
+          - 71
+          - 255
+          buyButtonActiveColor:
+          - 112
+          - 67
+          - 38
+          - 255
+          buyButtonDisabledColor:
+          - 105
+          - 83
+          - 66
+          - 255
+          topUpButtonDefaultColor:
+          - 152
+          - 96
+          - 53
+          - 255
+          topUpButtonHoverColor:
+          - 183
+          - 122
+          - 71
+          - 255
+          topUpButtonActiveColor:
+          - 112
+          - 67
+          - 38
+          - 255
+          topUpButtonDisabledColor:
+          - 105
+          - 83
+          - 66
+          - 255
+          unavailableButtonDefaultColor:
+          - 133
+          - 69
+          - 65
+          - 255
+          unavailableButtonHoverColor:
+          - 177
+          - 91
+          - 82
+          - 255
+          unavailableButtonActiveColor:
+          - 98
+          - 49
+          - 49
+          - 255
+          unavailableButtonDisabledColor:
+          - 85
+          - 65
+          - 62
+          - 235
+          giftButtonDefaultColor:
+          - 152
+          - 96
+          - 53
+          - 255
+          giftButtonHoverColor:
+          - 183
+          - 122
+          - 71
+          - 255
+          giftButtonActiveColor:
+          - 112
+          - 67
+          - 38
+          - 255
+          giftButtonDisabledColor:
+          - 105
+          - 83
+          - 66
+          - 255
+          confirmButtonDefaultColor:
+          - 152
+          - 96
+          - 53
+          - 255
+          confirmButtonHoverColor:
+          - 183
+          - 122
+          - 71
+          - 255
+          confirmButtonActiveColor:
+          - 112
+          - 67
+          - 38
+          - 255
+          confirmButtonDisabledColor:
+          - 105
+          - 83
+          - 66
+          - 255
+          cancelButtonDefaultColor:
+          - 176
+          - 76
+          - 57
+          - 255
+          cancelButtonHoverColor:
+          - 224
+          - 116
+          - 83
+          - 255
+          cancelButtonActiveColor:
+          - 127
+          - 52
+          - 43
+          - 255
+          cancelButtonDisabledColor:
+          - 99
+          - 70
+          - 62
+          - 235
+          tagBackgroundColor:
+          - 244
+          - 218
+          - 177
+          - 255
+          tagTextColor:
+          - 76
+          - 40
+          - 31
+          - 255
+        special:
+        - clazz: special
+          key: starter-pack
+          name: Стартовый набор
+          description: "§b• §fСостав набора пока не указан"
+          bannerImage: ${simulator.storage}/new-year/donate/banners/frost_fox.png
+          tags:
+          - ${simulator.donate.tags.value}
+          rarityColor:
+          - 72
+          - 156
+          - 194
+          - 255
+          display: ${simulator.donate.displays.starter-pack}
+          price:
+            type: dynamic
+            price:
+              donate:
+                '1': ${simulator.donate.prices.starter-pack.1}
+          amount: &id012
+            type: dropDown
+            amounts:
+            - 1
+        - clazz: special
+          key: advanced-pack
+          name: Продвинутый набор
+          description: "§b• §fСостав набора пока не указан"
+          bannerImage: ${simulator.storage}/new-year/donate/banners/winter_starter.png
+          tags:
+          - ${simulator.donate.tags.exclusive}
+          rarityColor:
+          - 210
+          - 154
+          - 55
+          - 255
+          display: ${simulator.donate.displays.advanced-pack}
+          price:
+            type: dynamic
+            price:
+              donate:
+                '1': ${simulator.donate.prices.advanced-pack.1}
+          amount: *id012

@@ -1,0 +1,20 @@
+simulator:
+  event:
+    events:
+      - type: new-year
+        id: bootstrap-event
+        displayName: Новогоднее событие
+        description: "Новогоднее событие"
+        minPlayers: 1
+        maxPlayers: 100
+        duration: PT15M
+        participationPointsReward: 0
+        pointsReward:
+          '1': 1
+        previewTexture: simulator:textures/resource/money.png
+        tags:
+          - "Новогоднее"
+        times:
+          - '23:59'
+        titleItemStack:
+          material: SNOW_BALL

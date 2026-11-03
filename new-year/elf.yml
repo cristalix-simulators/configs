@@ -1,0 +1,595 @@
+newYear:
+  elf:
+    currencyResourceName: snowflakes
+
+    menu:
+      backgroundPath: ${simulator.storage}/new-year/menu/elf-menu-background.png?t=1
+
+    tickInterval: PT1S
+    maximumCompletionsPerTick: 100
+
+    energy:
+      initial: 100
+      maximum: 100
+      regenerationPerMinute: 10
+      restartThreshold: 30
+
+    donate:
+      offlineWorkPerkId: offline-elf-income
+      extraEnergyPerkId: extra-energy
+      energyCapacityMultiplier: 2
+      fastEnergyRecoveryPerkId: fast-energy-recovery
+      energyRecoveryMultiplier: 2.0
+      extraSlotPerkId: extra-elf-slot
+      additionalSlotsPerSection: 1
+
+    locations:
+      - worldId: '1'
+        enabled: true
+
+        sections:
+          WOOD:
+            enabled: true
+            depositPoint: wd-rec-plate-1
+            idleAnimation: idle.wood
+            walkAnimation: walk.wood
+            workAnimation: work.wood
+            displayName: Лес
+            elfDisplayName: Эльф-лесоруб
+            elfDescription: "Добывает древесину и доставляет ее в переработку"
+
+            resourceLevel: 1
+            regularSlots: 2
+            energyPerCycle: 3
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT12S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-wood-sp-1-1
+                mapX: 112
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-1-2
+                mapX: 225
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-1-3
+                mapX: 112
+                mapY: 402
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: Эффективность
+                description: Увеличивает количество древесины за рабочий цикл
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: Скорость
+                description: Уменьшает время добычи древесины
+                levels:
+                  - {level: 1, value: 10, cost: 150}
+                  - {level: 2, value: 8, cost: 500}
+                  - {level: 3, value: 6, cost: 1500}
+                  - {level: 4, value: 4, cost: 4500}
+                  - {level: 5, value: 3, cost: 12000}
+
+              CAPACITY:
+                displayName: Вместительность
+                description: Увеличивает количество древесины в одной партии
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: Логистика
+                description: Уменьшает время доставки древесины в переработку
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+          FLOWERS:
+            enabled: true
+            depositPoint: fl-rec-plate-1
+            idleAnimation: idle.flower
+            walkAnimation: walk.flower
+            workAnimation: work.flower
+            displayName: Цветочная поляна
+            elfDisplayName: Эльф-сборщик
+            elfDescription: Собирает случайные цветы и доставляет их в переработку
+
+            resourceLevel: 1
+            regularSlots: 2
+            energyPerCycle: 2
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT10S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-fl-sp-1-1
+                mapX: 500
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-1-2
+                mapX: 613
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-1-3
+                mapX: 500
+                mapY: 402
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: Эффективность
+                description: Увеличивает количество цветов за рабочий цикл
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: Скорость
+                description: Уменьшает время сбора цветов
+                levels:
+                  - {level: 1, value: 8, cost: 150}
+                  - {level: 2, value: 6, cost: 500}
+                  - {level: 3, value: 4, cost: 1500}
+                  - {level: 4, value: 3, cost: 4500}
+                  - {level: 5, value: 2, cost: 12000}
+
+              CAPACITY:
+                displayName: Вместительность
+                description: Увеличивает количество цветов в одной партии
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: Логистика
+                description: Уменьшает время доставки цветов в переработку
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+      - worldId: '2'
+        enabled: true
+
+        sections:
+          WOOD:
+            enabled: true
+            depositPoint: wd-rec-plate-2
+            idleAnimation: idle.wood
+            walkAnimation: walk.wood
+            workAnimation: work.wood
+            displayName: Лес
+            elfDisplayName: Эльф-лесоруб
+            elfDescription: "Добывает древесину и доставляет ее в переработку"
+
+            resourceLevel: 2
+            regularSlots: 2
+            energyPerCycle: 3
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT12S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-wood-sp-2-1
+                mapX: 112
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-2-2
+                mapX: 225
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-2-3
+                mapX: 112
+                mapY: 402
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: Эффективность
+                description: Увеличивает количество древесины за рабочий цикл
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: Скорость
+                description: Уменьшает время добычи древесины
+                levels:
+                  - {level: 1, value: 10, cost: 150}
+                  - {level: 2, value: 8, cost: 500}
+                  - {level: 3, value: 6, cost: 1500}
+                  - {level: 4, value: 4, cost: 4500}
+                  - {level: 5, value: 3, cost: 12000}
+
+              CAPACITY:
+                displayName: Вместительность
+                description: Увеличивает количество древесины в одной партии
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: Логистика
+                description: Уменьшает время доставки древесины в переработку
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+          FLOWERS:
+            enabled: true
+            depositPoint: fl-rec-plate-2
+            idleAnimation: idle.flower
+            walkAnimation: walk.flower
+            workAnimation: work.flower
+            displayName: Цветочная поляна
+            elfDisplayName: Эльф-сборщик
+            elfDescription: Собирает случайные цветы и доставляет их в переработку
+
+            resourceLevel: 2
+            regularSlots: 2
+            energyPerCycle: 2
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT10S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-fl-sp-2-1
+                mapX: 500
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-2-2
+                mapX: 613
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-2-3
+                mapX: 500
+                mapY: 402
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: Эффективность
+                description: Увеличивает количество цветов за рабочий цикл
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: Скорость
+                description: Уменьшает время сбора цветов
+                levels:
+                  - {level: 1, value: 8, cost: 150}
+                  - {level: 2, value: 6, cost: 500}
+                  - {level: 3, value: 4, cost: 1500}
+                  - {level: 4, value: 3, cost: 4500}
+                  - {level: 5, value: 2, cost: 12000}
+
+              CAPACITY:
+                displayName: Вместительность
+                description: Увеличивает количество цветов в одной партии
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: Логистика
+                description: Уменьшает время доставки цветов в переработку
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+      - worldId: '3'
+        enabled: true
+
+        sections:
+          WOOD:
+            enabled: true
+            depositPoint: wd-rec-plate-3
+            idleAnimation: idle.wood
+            walkAnimation: walk.wood
+            workAnimation: work.wood
+            displayName: Лес
+            elfDisplayName: Эльф-лесоруб
+            elfDescription: "Добывает древесину и доставляет ее в переработку"
+
+            resourceLevel: 3
+            regularSlots: 2
+            energyPerCycle: 3
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT12S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-wood-sp-3-1
+                mapX: 112
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-3-2
+                mapX: 225
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-3-3
+                mapX: 112
+                mapY: 402
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: Эффективность
+                description: Увеличивает количество древесины за рабочий цикл
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: Скорость
+                description: Уменьшает время добычи древесины
+                levels:
+                  - {level: 1, value: 10, cost: 150}
+                  - {level: 2, value: 8, cost: 500}
+                  - {level: 3, value: 6, cost: 1500}
+                  - {level: 4, value: 4, cost: 4500}
+                  - {level: 5, value: 3, cost: 12000}
+
+              CAPACITY:
+                displayName: Вместительность
+                description: Увеличивает количество древесины в одной партии
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: Логистика
+                description: Уменьшает время доставки древесины в переработку
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+          FLOWERS:
+            enabled: true
+            depositPoint: fl-rec-plate-3
+            idleAnimation: idle.flower
+            walkAnimation: walk.flower
+            workAnimation: work.flower
+            displayName: Цветочная поляна
+            elfDisplayName: Эльф-сборщик
+            elfDescription: Собирает случайные цветы и доставляет их в переработку
+
+            resourceLevel: 3
+            regularSlots: 2
+            energyPerCycle: 2
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT10S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-fl-sp-3-1
+                mapX: 500
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-3-2
+                mapX: 613
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-3-3
+                mapX: 500
+                mapY: 402
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: Эффективность
+                description: Увеличивает количество цветов за рабочий цикл
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: Скорость
+                description: Уменьшает время сбора цветов
+                levels:
+                  - {level: 1, value: 8, cost: 150}
+                  - {level: 2, value: 6, cost: 500}
+                  - {level: 3, value: 4, cost: 1500}
+                  - {level: 4, value: 3, cost: 4500}
+                  - {level: 5, value: 2, cost: 12000}
+
+              CAPACITY:
+                displayName: Вместительность
+                description: Увеличивает количество цветов в одной партии
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: Логистика
+                description: Уменьшает время доставки цветов в переработку
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}

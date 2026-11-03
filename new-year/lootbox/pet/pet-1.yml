@@ -1,0 +1,68 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: lb-pet1
+        location: t-pet1
+        text: ${simulator.lootBox.pet.text}
+
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: lb-pet1
+        itemDisplay: ${simulator.lootBox.pet.itemDisplay}
+
+        menuDisplay:
+          size: [ 32, 32 ]
+          pos: [ 66, 6.5, 0 ]
+          rotation: [ 0, 210, 0 ]
+          scale: 0.9
+
+        location: lb-pet1
+        textKey: lb-pet1
+        currency: money
+        price:
+          '1': 100
+          '3': 300
+          '5': 500
+        rewards:
+          - gameObjectId: festive-duck
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: little-christmas-tree
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: scarf-duck
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: little-santa
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: sergeant-santa
+            probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: festive-fox
+            probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: little-grinch
+            probability: 0.08
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: living-gift
+            probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: snow-golem
+            probability: 0.05
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: ice-spirit
+            probability: 0.03
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: snowman-in-hat
+            probability: 0.02
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
+          - gameObjectId: winter-snowman
+            probability: 0.01
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
+        settings:
+          title: ${simulator.lootBox.pet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          enableDropHide: ${simulator.lootBox.settings.enableDropHide}
+          options: ${simulator.lootBox.settings.options}

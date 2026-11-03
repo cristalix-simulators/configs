@@ -1,0 +1,29 @@
+simulator:
+  resource:
+    resources:
+      - name: money
+        displayName: Деньги
+        description: "Валюта для покупки улучшений и открытия кейсов"
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+        textDisplay:
+          text: 
+        shortFormat: true
+      - name: snowflakes
+        displayName: Снежинки
+        description: Награда за сбор цветов и рубку деревьев
+        textDisplay:
+          text: 
+        shortFormat: true
+
+      - name: rezonit
+        displayName: Кристалл пробуждения
+        description: Используется для пробуждения питомцев
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+        shortFormat: false
+
+    initialResources:
+      money: 1000
+      snowflakes: 0
+      rezonit: 0

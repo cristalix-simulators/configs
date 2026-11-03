@@ -1,0 +1,112 @@
+simulator:
+  battlePass:
+    rewardQuality:
+      common: &ny-bp-common
+        id: common
+        title: Обычная
+        color: '#ffffffff'
+
+      premium: &ny-bp-premium
+        id: premium
+        title: Премиум
+        color: '#ffd700ff'
+
+    levels:
+      - requiredXp: 100
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-1-money
+              name: money
+              quantity: 100
+            icon:
+              type: textured
+              texture: simulator:textures/resource/money.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 100 денег
+              description: "Награда обычной линии за первый уровень"
+
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-1-money
+              name: money
+              quantity: 200
+            icon:
+              type: textured
+              texture: simulator:textures/resource/money.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 200 денег
+              description: "Награда премиальной линии за первый уровень"
+
+      - requiredXp: 100
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-2-money
+              name: money
+              quantity: 300
+            icon:
+              type: textured
+              texture: simulator:textures/resource/money.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 300 денег
+              description: "Награда обычной линии за второй уровень"
+
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-2-money
+              name: money
+              quantity: 600
+            icon:
+              type: textured
+              texture: simulator:textures/resource/money.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 600 денег
+              description: "Награда премиальной линии за второй уровень"
+
+      - requiredXp: 100
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-3-money
+              name: money
+              quantity: 500
+            icon:
+              type: textured
+              texture: simulator:textures/resource/money.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 500 денег
+              description: "Награда обычной линии за третий уровень"
+
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-3-money
+              name: money
+              quantity: 1000
+            icon:
+              type: textured
+              texture: simulator:textures/resource/money.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 1000 денег
+              description: "Награда премиальной линии за третий уровень"

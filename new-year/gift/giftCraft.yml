@@ -1,0 +1,47 @@
+newYear:
+  giftCraft:
+    assetBaseUrl: simulator:textures/menu/background/gift-craft-background-static.png
+
+    assembly:
+      pressureRise: 45
+      pressureFall: 35
+      pressureMin: 40
+      pressureMax: 70
+      pressureOverload: 90
+      pressureWorkSeconds: 1.2
+      stampMin: 35
+      stampMax: 65
+      stampPeriodSeconds: 2.8
+      twistTurns: 1
+      alignTolerance: 3.0
+      tableModel: bedrock/gifts/assembly/table.model
+      pressModel: bedrock/gifts/assembly/press.model
+      boxModel: bedrock/gifts/assembly/box.model
+      sackModel: bedrock/gifts/assembly/sack.model
+      candyModel: bedrock/gifts/assembly/candy.model
+      pressBoxModel: bedrock/gifts/assembly/press_box.model
+      modelScale: 5.0
+      pitch: -20
+      yaw: 35
+
+    stations:
+      - point: gift-craft-l1
+        level: 1
+        key: gift-craft-l1
+        text: "УПАКОВАТЬ\nПОДАРОК"
+        size: [3.75, 1.0]
+        texture: "simulator:textures/world/gift.png"
+
+      - point: gift-craft-l2
+        level: 2
+        key: gift-craft-l2
+        text: "УПАКОВАТЬ\nПОДАРОК"
+        size: [3.75, 1.0]
+        texture: "simulator:textures/world/gift.png"
+
+      - point: gift-craft-l3
+        level: 3
+        key: gift-craft-l3
+        text: "УПАКОВАТЬ\nПОДАРОК"
+        size: [3.75, 1.0]
+        texture: "simulator:textures/world/gift.png"

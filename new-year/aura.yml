@@ -1,0 +1,389 @@
+simulator:
+  aura:
+    auras:
+      # Aura gallery 003
+      - name: frost-rosette
+        displayName: Морозный узор
+        description: Ледяные ветви раскрываются волной от центра к краям
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frost-rosette.png?t=1
+          frames: 64
+          fps: 16
+          hash: 898ee7e77d7642685ca2531156834d8adde9ef6d
+        rarity: COMMON
+        stats: &new-year-aura-stats
+          count:
+            min: 1
+            max: 4
+          stats:
+            - type: percent
+              name: income-bonus
+              value:
+                min: 0.05
+                max: 0.10
+
+            - type: percent
+              name: snowflake-bonus
+              value:
+                min: 0.05
+                max: 0.10
+
+            - type: percent
+              name: harvest-speed
+              value:
+                min: 0.05
+                max: 0.10
+
+            - type: percent
+              name: speed
+              value:
+                min: 0.02
+                max: 0.05
+
+      # Aura gallery 004
+      - name: polar-star
+        displayName: Полярная звезда
+        description: "Лучи полярной звезды мерцают в окружении движущихся спутников"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/polar-star.png?t=1
+          frames: 64
+          fps: 16
+          hash: 10302b0bcdd5d030491c1aa90049e28eea186d52
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 006
+      - name: ice-crown
+        displayName: Ледяная корона
+        description: "Кристаллы поочередно растут и ловят блики"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/ice-crown.png?t=1
+          frames: 64
+          fps: 16
+          hash: cdff68b4e02e602356cfdb55f693e07d28aec698
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 007
+      - name: frozen-lake
+        displayName: Зимнее озеро
+        description: Кольцевые волны расходятся под узором ледяных трещин
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frozen-lake.png?t=1
+          frames: 64
+          fps: 16
+          hash: bda90995883fe136cea3eac7e34a57842b7bf5d9
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 008
+      - name: icicle-wheel
+        displayName: Хоровод сосулек
+        description: Два ряда ледяных осколков движутся навстречу друг другу
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/icicle-wheel.png?t=1
+          frames: 64
+          fps: 16
+          hash: 2d2e8b094e133242e118898cc8068cd93c61539e
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 024
+      - name: comet-wishes
+        displayName: Комета желаний
+        description: "Две яркие звезды движутся по кругу, оставляя светящиеся хвосты"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/comet-wishes.png?t=1
+          frames: 64
+          fps: 16
+          hash: 47a70e348943e5d7ab05dad5aec26d372a498626
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 028
+      - name: ice-palace
+        displayName: Ледяной дворец
+        description: Восемь ледяных шпилей раскрываются вокруг снежной печати
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/ice-palace.png?t=1
+          frames: 64
+          fps: 16
+          hash: 7e281c27b89de457261cdf7df8b3d8c14c6d62fa
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 029
+      - name: festive-confetti
+        displayName: Праздничное конфетти
+        description: Конфетти и серпантин разлетаются из праздничной звезды
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/festive-confetti.png?t=1
+          frames: 64
+          fps: 16
+          hash: b694f77cf9a2dac5900ab186cd134b3624289891
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 035
+      - name: glacier-lotus
+        displayName: Ледяной лотос
+        description: Прозрачные лепестки раскрываются в двух встречных рядах
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/glacier-lotus.png?t=1
+          frames: 64
+          fps: 16
+          hash: e581a374a76542b884449975a69696775f5669c6
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 036
+      - name: snow-spiral-stair
+        displayName: Снежная спираль
+        description: Ступени из снега поднимаются по расширяющейся спирали
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/snow-spiral-stair.png?t=1
+          frames: 64
+          fps: 16
+          hash: 80dd2e3e376382d4f315916cd510733c3d0400e9
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 038
+      - name: frost-butterfly
+        displayName: Бабочка мороза
+        description: Четыре узорчатых крыла раскрываются, оставляя ледяную пыль
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frost-butterfly.png?t=1
+          frames: 64
+          fps: 16
+          hash: 2bee2268a4c3284cbc182afaca7280c23758a265
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 040
+      - name: iceberg-cluster
+        displayName: Осколки айсберга
+        description: Шесть крупных льдин покачиваются вокруг треснувшего ледяного ядра
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/iceberg-cluster.png?t=1
+          frames: 64
+          fps: 16
+          hash: 1fa8fe3db8cf63a23983ca238be90b98c2dad131
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 046
+      - name: frozen-roots
+        displayName: Ледяные корни
+        description: "Свет струится по разветвленным корням под снежной печатью"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frozen-roots.png?t=1
+          frames: 64
+          fps: 16
+          hash: 81759111f66ac34e278cb0585bb57b662e5ef311
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 049
+      - name: frozen-tide
+        displayName: Ледяной прибой
+        description: Четыре волны перекатываются к центру с гребнями из инея
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frozen-tide.png?t=1
+          frames: 64
+          fps: 16
+          hash: 361e6940780199b2649e99d3e71c2023f7c8a512
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 050
+      - name: winter-sun
+        displayName: Зимнее солнце
+        description: "Теплый солнечный круг светится сквозь ледяные лучи"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/winter-sun.png?t=1
+          frames: 64
+          fps: 16
+          hash: 177a703bcfc9bbd0e92557a708fa017cb2f39d80
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 063
+      - name: ribbon-diamonds
+        displayName: Ромбы из лент
+        description: Ленты переплетаются в четыре ромба с бегущими бликами
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/ribbon-diamonds.png?t=1
+          frames: 64
+          fps: 16
+          hash: 4112c11d11b0a5bd72a2185f15afd16750c0d07f
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 064
+      - name: glass-teardrops
+        displayName: Стеклянные капли
+        description: Каплевидные подвески раскачиваются и ловят холодные блики
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/glass-teardrops.png?t=1
+          frames: 64
+          fps: 16
+          hash: 0f36c847bbb7dbf9e2ad0358cff0fb4819ad914d
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 069
+      - name: frost-lace
+        displayName: Снежное кружево
+        description: Кружевные петли расходятся вокруг вышитой снежинки
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frost-lace.png?t=1
+          frames: 64
+          fps: 16
+          hash: 390e48dc2a359f3e6b9ca2cd3a64cc258c25d8b5
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 070
+      - name: tree-topper
+        displayName: "Макушка елки"
+        description: "Звезда мерцает над ярусами еловых ветвей"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/tree-topper.png?t=1
+          frames: 64
+          fps: 16
+          hash: bf93e952f06465506a7017ce5c38665cdf014ea5
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 075
+      - name: spool-of-wishes
+        displayName: Нити желаний
+        description: "Нити сматываются с четырех катушек и складываются в звезду"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/spool-of-wishes.png?t=1
+          frames: 64
+          fps: 16
+          hash: 095f481b70e0b8f16abf3f0e0b189ce6f5d9f057
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 077
+      - name: music-box
+        displayName: Музыкальная шкатулка
+        description: "Ноты кружатся вокруг золотого ключа среди дрожащих нотных линий"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/music-box.png?t=1
+          frames: 64
+          fps: 16
+          hash: 33ff8d716e2bc82167116e5f85736c6aee14ef83
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 084
+      - name: winter-starfall
+        displayName: Зимний звездопад
+        description: "Звезды падают по диагонали и исчезают в снежном полумесяце"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/winter-starfall.png?t=1
+          frames: 64
+          fps: 16
+          hash: 631fe18b41ae68682b99cce2ba3bf842d7048eb5
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 086
+      - name: seven-wishes
+        displayName: Семь желаний
+        description: "Семь звезд соединяются световыми нитями и поочередно вспыхивают"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/seven-wishes.png?t=1
+          frames: 64
+          fps: 16
+          hash: d786d7c844dc439e435692a22928f8ff7939e17d
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 088
+      - name: winter-nebula
+        displayName: Зимняя туманность
+        description: "Петли туманности пульсируют вокруг россыпи ледяных звезд"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/winter-nebula.png?t=1
+          frames: 64
+          fps: 16
+          hash: 043385146866b657f42260e39f88b005f747c69d
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 090
+      - name: north-portal
+        displayName: Врата севера
+        description: "Три шестигранника вращаются внутри кольца полярных звезд"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/north-portal.png?t=1
+          frames: 64
+          fps: 16
+          hash: c86e26f9ac8ed9aae9a11816b9ab52ddc3fb9dce
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 094
+      - name: confetti-vortex
+        displayName: Вихрь серпантина
+        description: Три ленты серпантина завиваются вокруг россыпи конфетти
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/confetti-vortex.png?t=1
+          frames: 64
+          fps: 16
+          hash: b25cf3273e24ba013ade955fbe1cba11313f6b42
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 096
+      - name: golden-hourglass
+        displayName: Золотая минута
+        description: Золотые песчинки вращаются между двумя раскрывающимися чашами
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/golden-hourglass.png?t=1
+          frames: 64
+          fps: 16
+          hash: edc6c97c0cafa5984ac895ff236cb1615388953d
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 098
+      - name: festive-mandala
+        displayName: Праздничная мандала
+        description: Восемь красно-золотых лепестков раскрываются между еловыми узорами
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/festive-mandala.png?t=1
+          frames: 64
+          fps: 16
+          hash: f1bf329218c3ec28f42dad24645108bc27d988f5
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 099
+      - name: winter-heart
+        displayName: Сердце зимы
+        description: Ледяное сердце пульсирует среди розовых искр и снежинок
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/winter-heart.png?t=1
+          frames: 64
+          fps: 16
+          hash: 688026908d22f9f3c8e5e777df88b1d4ed037143
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 100
+      - name: hundred-wishes-tree
+        displayName: "Елка ста желаний"
+        description: "Елочка сияет в золотой арке, огни и падающие звезды сменяют друг друга"
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/hundred-wishes-tree.png?t=1
+          frames: 64
+          fps: 16
+          hash: c285ad2725c76ee6ccaf53f87c20bf7eeff2cbb7
+        rarity: COMMON
+        stats: *new-year-aura-stats
