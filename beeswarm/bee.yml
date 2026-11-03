@@ -21,3 +21,281 @@ simulator:
                 value:
                   min: 0
                   max: 0
+      abilities:
+        # Boosts
+        - type: boost
+          name: white-boost
+          displayName: 'Белый буст'
+          modelDisplay: {path: bedrock/token/white-boost.zip, texturePath: white-boost}
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          buff: {id: white-boost, duration: PT15S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/white-boost.png', stats: [{stat: white-pollen, value: 0.2}]}
+        - type: boost
+          name: red-boost
+          displayName: 'Красный буст'
+          modelDisplay: {path: bedrock/token/red-boost.zip, texturePath: red-boost}
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          buff: {id: red-boost, duration: PT15S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/red-boost.png', stats: [{stat: red-pollen, value: 0.2}]}
+        - type: boost
+          name: blue-boost
+          displayName: 'Синий буст'
+          modelDisplay: {path: bedrock/token/blue-boost.zip, texturePath: blue-boost}
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          buff: {id: blue-boost, duration: PT15S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/blue-boost.png', stats: [{stat: blue-pollen, value: 0.2}]}
+        - type: boost
+          name: haste
+          displayName: 'Скорость'
+          modelDisplay: {path: bedrock/token/haste.zip, texturePath: haste}
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          buff: {id: haste, duration: PT20S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/haste.png', stats: [{stat: move-speed, value: 0.015}]}
+        - type: boost
+          name: baby-love
+          displayName: 'Маленькая любовь'
+          modelDisplay: {path: bedrock/token/baby-love.zip, texturePath: baby-love}
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          buff: {id: baby-love, duration: PT30S, maxStacks: 1, icon: '${simulator.storage}/beeswarm/effect/ability/baby-love.png', stats: [{stat: pollen, value: 1}, {stat: luck, value: 0.25}]}
+        - type: boost
+          name: focus
+          displayName: 'Фокус'
+          modelDisplay: {path: bedrock/token/focus.zip, texturePath: focus}
+          tokenLifetime: PT15S
+          spawnTypes: [IDLING]
+          buff: {id: focus, duration: PT20S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/focus.png', stats: [{stat: critical-chance, value: 0.03}]}
+        - type: boost
+          name: melody
+          displayName: 'Мелодия'
+          modelDisplay: {path: bedrock/token/melody.zip, texturePath: melody}
+          tokenLifetime: PT15S
+          spawnTypes: [IDLING]
+          buff: {id: melody, duration: PT30S, maxStacks: 1, icon: '${simulator.storage}/beeswarm/effect/ability/melody.png', stats: [{stat: critical-power, value: 1}]}
+        - type: boost
+          name: rage
+          displayName: 'Ярость'
+          modelDisplay: {path: bedrock/token/rage.zip, texturePath: rage}
+          tokenLifetime: PT15S
+          spawnTypes: [ATTACKING]
+          buff: {id: rage, duration: PT45S, maxStacks: 3, icon: '${simulator.storage}/beeswarm/effect/ability/rage.png', stats: [{stat: bee-attack, value: 0.2}]}
+        - type: boost
+          name: inspire
+          displayName: 'Вдохновение'
+          modelDisplay: {path: bedrock/token/inspire.zip, texturePath: inspire}
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          buff: {id: inspire, duration: PT6S, maxStacks: 50, icon: '${simulator.storage}/beeswarm/effect/ability/inspire.png', stats: [{stat: pollen, value: 1}]}
+        # Bear morphs
+        - type: bear-morph
+          name: black-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay: {path: bedrock/token/black-bear-morph.zip, texturePath: black-bear-morph}
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          skinUrl: '${simulator.storage}/beeswarm/entity/bear/blackbear.png'
+          buff: {id: black-bear-morph, duration: PT30S, maxStacks: 1, icon: '${simulator.storage}/beeswarm/effect/ability/morph/black-bear-morph.png', stats: [{stat: pollen, value: 1}, {stat: bee-pollen, value: 1}, {stat: tool-pollen, value: 1}]}
+        - type: bear-morph
+          name: brown-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay: {path: bedrock/token/brown-bear-morph.zip, texturePath: brown-bear-morph}
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          skinUrl: '${simulator.storage}/beeswarm/entity/bear/brownbear.png'
+          buff: {id: brown-bear-morph, duration: PT30S, maxStacks: 1, icon: '${simulator.storage}/beeswarm/effect/ability/morph/brown-bear-morph.png', stats: [{stat: pollen, value: 1}, {stat: bomb-pollen, value: 1}, {stat: tool-pollen, value: 1}]}
+        - type: bear-morph
+          name: panda-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay: {path: bedrock/token/panda-bear-morph.zip, texturePath: panda-bear-morph}
+          tokenLifetime: PT15S
+          spawnTypes: [ATTACKING]
+          skinUrl: '${simulator.storage}/beeswarm/entity/bear/pandabear.png'
+          buff: {id: panda-bear-morph, duration: PT30S, maxStacks: 1, icon: '${simulator.storage}/beeswarm/effect/ability/morph/panda-bear-morph.png', stats: [{stat: move-speed, value: 0.07}, {stat: defense, value: 0.5}, {stat: bee-attack, value: 1}]}
+        - type: bear-morph
+          name: polar-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay: {path: bedrock/token/polar-bear-morph.zip, texturePath: polar-bear-morph}
+          tokenLifetime: PT15S
+          spawnTypes: [ATTACKING]
+          skinUrl: '${simulator.storage}/beeswarm/entity/bear/polarbear.png'
+          buff: {id: polar-bear-morph, duration: PT30S, maxStacks: 1, icon: '${simulator.storage}/beeswarm/effect/ability/morph/polar-bear-morph.png', stats: [{stat: critical-chance, value: 0.1}, {stat: critical-power, value: 1}]}
+        - type: bear-morph
+          name: science-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay: {path: bedrock/token/science-bear-morph.zip, texturePath: science-bear-morph}
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          skinUrl: '${simulator.storage}/beeswarm/entity/bear/sciencebear.png'
+          buff: {id: science-bear-morph, duration: PT30S, maxStacks: 1, icon: '${simulator.storage}/beeswarm/effect/ability/morph/science-bear-morph.png', stats: [{stat: instant-conversion, value: 0.1}, {stat: instant-bomb-conversion, value: 0.1}, {stat: pollen, value: 1.5}]}
+        # Bombs
+        - type: bomb
+          name: buzz-bomb
+          displayName: 'Шумная бомба'
+          modelDisplay: {path: bedrock/token/buzz-bomb.zip, texturePath: buzz-bomb}
+          tokenLifetime: PT15S
+          pollenAmount: 1
+          radius: 1
+          buff: {id: buzz-bomb, duration: PT4S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/buzz-bomb.png', stats: [{stat: bomb-pollen, value: 0.04}]}
+        - type: bomb
+          name: red-bomb
+          displayName: 'Красная бомба'
+          modelDisplay: {path: bedrock/token/red-bomb.zip, texturePath: red-bomb}
+          tokenLifetime: PT15S
+          color: RED
+          pollenAmount: 1
+          radius: 1
+          buff: {id: red-bomb, duration: PT4S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/red-bomb.png', stats: [{stat: bomb-pollen, value: 0.05}]}
+        - type: bomb
+          name: blue-bomb
+          displayName: 'Синяя бомба'
+          modelDisplay: {path: bedrock/token/blue-bomb.zip, texturePath: blue-bomb}
+          tokenLifetime: PT15S
+          color: BLUE
+          pollenAmount: 1
+          radius: 1
+          buff: {id: blue-bomb, duration: PT4S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/blue-bomb.png', stats: [{stat: bomb-pollen, value: 0.05}]}
+        - type: bomb
+          name: buzz-bomb-plus
+          displayName: 'Улучшенная шумная бомба'
+          modelDisplay: {path: bedrock/token/buzz-bomb-plus.zip, texturePath: buzz-bomb-plus}
+          tokenLifetime: PT15S
+          pollenAmount: 4
+          radius: 1
+          buff: {id: buzz-bomb-plus, duration: PT4S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/buzz-bomb-plus.png', stats: [{stat: bomb-pollen, value: 0.08}]}
+        - type: bomb
+          name: red-bomb-plus
+          displayName: 'Улучшенная красная бомба'
+          modelDisplay: {path: bedrock/token/red-bomb-plus.zip, texturePath: red-bomb-plus}
+          tokenLifetime: PT15S
+          color: RED
+          pollenAmount: 2
+          radius: 1
+          buff: {id: red-bomb-plus, duration: PT4S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/red-bomb-plus.png', stats: [{stat: bomb-pollen, value: 0.1}]}
+        - type: bomb
+          name: blue-bomb-plus
+          displayName: 'Улучшенная синяя бомба'
+          modelDisplay: {path: bedrock/token/blue-bomb-plus.zip, texturePath: blue-bomb-plus}
+          tokenLifetime: PT15S
+          color: BLUE
+          pollenAmount: 2
+          radius: 1
+          buff: {id: blue-bomb-plus, duration: PT4S, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/blue-bomb-plus.png', stats: [{stat: bomb-pollen, value: 0.1}]}
+        # Field abilities
+        - type: beam-storm
+          name: beam-storm
+          displayName: 'Лучевой шторм'
+          modelDisplay: {path: bedrock/token/beam-storm.zip, texturePath: beam-storm}
+          tokenLifetime: PT15S
+          baseAmount: 25
+          perLevel: 2
+        - type: triangulation
+          name: triangulation
+          displayName: 'Триангуляция'
+          modelDisplay: {path: bedrock/token/triangulation.zip, texturePath: triangulation}
+          tokenLifetime: PT15S
+          duration: PT3S
+          pollen: 10
+          pollenPerLevel: 2
+        - type: pollen-mark
+          name: pollen-mark
+          displayName: 'Пыльцевая зона'
+          modelDisplay: {path: bedrock/token/pollen-mark.zip, texturePath: pollen-mark}
+          tokenLifetime: PT15S
+          size: 7
+          duration: PT7S
+          perLevelDuration: PT0.2S
+          markModelDisplay: {path: bedrock/mark/pollen-mark-model.zip, texturePath: pollen-mark-model}
+          buff: {id: pollen-mark, maxStacks: 10, icon: '${simulator.storage}/beeswarm/effect/ability/pollen-mark.png', stats: [{stat: pollen, value: 0.5}]}
+        - type: token-link
+          name: token-link
+          displayName: 'Связыватель'
+          modelDisplay: {path: bedrock/token/token-link.zip, texturePath: token-link}
+          tokenLifetime: PT15S
+        - type: heart-wave
+          name: heart-wave
+          displayName: 'Сердечная волна'
+          modelDisplay: {path: bedrock/token/heart-wave.zip, texturePath: heart-wave}
+          tokenLifetime: PT15S
+          sizeLevelDivisor: 3
+          bond: 80
+          hearts:
+            - ['-+-+-', '+++++', '-+++-', '--+--']
+            - ['-++-++-', '+++++++', '+++++++', '-+++++-', '--+++--', '---+---']
+            - ['-+++-+++-', '+++++++++', '+++++++++', '+++++++++', '-+++++++-', '--+++++--', '---+++---', '----+----']
+            - ['--+++-+++--', '-+++++++++-', '+++++++++++', '+++++++++++', '+++++++++++', '-+++++++++-', '--+++++++--', '---+++++---', '----+++----', '-----+-----']
+            - ['--+++---+++--', '-+++++-+++++-', '+++++++++++++', '+++++++++++++', '+++++++++++++', '+++++++++++++', '-+++++++++++-', '--+++++++++--', '---+++++++---', '----+++++----', '-----+++-----', '------+------']
+        # Flower states
+        - type: glob
+          name: glob
+          displayName: 'Шарик липкой слизи'
+          modelDisplay: {path: bedrock/token/glob.zip, texturePath: glob}
+          tokenLifetime: PT15S
+          radius: 3
+          gooDuration: PT4S
+        - type: gumdrop-barrage
+          name: gumdrop-barrage
+          displayName: 'Град липкой слизи'
+          modelDisplay: {path: bedrock/token/gumdrop-barrage.zip, texturePath: gumdrop-barrage}
+          tokenLifetime: PT15S
+          spread: 13
+          amount: 13
+          gooDuration: PT4S
+        - type: ice-blast
+          name: ice-blast
+          displayName: 'Ледяной взрыв'
+          modelDisplay: {path: bedrock/token/ice-blast.zip, texturePath: ice-blast}
+          tokenLifetime: PT15S
+          radius: 5
+          pollenAmount: 7
+          levelMultiplier: 0.8
+        - type: water
+          name: water
+          displayName: 'Обливание'
+          modelDisplay: {path: bedrock/token/water.zip, texturePath: water}
+          tokenLifetime: PT15S
+          radius: 5
+          duration: PT10S
+        - type: flower-tsunami
+          name: flower-tsunami
+          displayName: 'Цветочное цунами'
+          modelDisplay: {path: bedrock/token/flower-tsunami.zip, texturePath: flower-tsunami}
+          tokenLifetime: PT15S
+          baseRadius: 3
+          radiusPerLevel: 0.5
+          duration: PT5S
+          perLevelDuration: PT0.3S
+        - type: easter-bunny
+          name: easter-bunny
+          displayName: 'Пасхальный кролик'
+          modelDisplay: {path: bedrock/token/easter-bunny.zip, texturePath: easter-bunny}
+          tokenLifetime: PT15S
+          radius: 4
+          lifetime: PT10S
+          perLevelLifetime: PT0.5S
+          bunnies:
+            - type: BROWN
+              buff: {id: easter-bunny-brown, icon: '${simulator.storage}/beeswarm/effect/ability/easter-bunny-brown.png', stats: [{stat: pollen, value: 0.5}, {stat: bee-pollen, value: 0.5}]}
+            - type: BLACK
+              buff: {id: easter-bunny-black, icon: '${simulator.storage}/beeswarm/effect/ability/easter-bunny-black.png', stats: [{stat: bomb-pollen, value: 0.5}, {stat: move-speed, value: 0.2}]}
+            - type: GOLD
+              buff: {id: easter-bunny-gold, icon: '${simulator.storage}/beeswarm/effect/ability/easter-bunny-gold.png', stats: [{stat: instant-conversion, value: 0.05}, {stat: honey-per-pollen, value: 0.03}]}
+        # Combat
+        - type: impale
+          name: impale
+          displayName: 'Острый шип'
+          modelDisplay: {path: bedrock/token/impale.zip, texturePath: impale}
+          tokenLifetime: PT15S
+          damagePercent: 0.005
+          minDamage: 550
+          maxDamage: 4000
+        - type: shooting-spike
+          name: shooting-spike
+          displayName: 'Выстреливающие шипы'
+          modelDisplay: {path: bedrock/token/shooting-spike.zip, texturePath: shooting-spike}
+          tokenLifetime: PT15S
+          spikesPerLevel: 1
+          radius: 10
+          minDamage: 25
+          maxDamage: 130
+          slowDuration: PT5S
+          slowMultiplier: 0.7
