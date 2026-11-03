@@ -2,16 +2,27 @@ simulator:
   permission:
     permissions:
       b05e4b16-2b9c-11ee-8a22-a620890c036c:
-        - '*'
+        - "*"
       f2953ad1-f197-11eb-acca-1cb72caa35fd:
-        - '*'
+        - "*"
       0c121da0-38fb-11ee-9a84-a620890c036c:
-        - '*'
-      0c3f6074-6e64-11ed-b82b-1cb72cb014ae:
-        - '*'
+        - "*"
 profiles:
+  dev:
+    simulator:
+      permission:
+        globalPermissions:
+          - simulator.start-event
+          - simulator.fake
+          - simulator.add-resource
+          - simulator.clear-data
+          - simulator.donate.free-donate
   test:
     simulator:
       permission:
-        permissions:
-          - 'TODO: эээ права на гм и чо там еще для тестов им надо'
+        globalPermissions:
+#          - simulator.start-event
+          - simulator.fake
+#          - simulator.add-resource
+#          - simulator.clear-data
+          - simulator.donate.free-donate

@@ -1,0 +1,42 @@
+simulator:
+  beeswarm:
+    sprout:
+      sprouts:
+        - name: sprout
+          displayName: 'Проросток'
+          textureDisplay:
+            path: ${simulator.storage}/beeswarm/sprout/sprout.png
+          spawnProbability: 0.1
+          rewards:
+            - itemName: treat
+              probability: 0.7
+              quantity:
+                min: 1
+                max: 3
+            - itemName: royal-jelly
+              probability: 0.25
+              quantity:
+                min: 1
+                max: 1
+            - itemName: basic-egg
+              probability: 0.05
+              quantity:
+                min: 1
+                max: 1
+          health:
+            min: 100
+            max: 150
+          lifetime: PT30S
+          fieldRewards:
+            sunflower-field:
+              - itemName: treat
+                probability: 0.5
+                quantity:
+                  min: 2
+                  max: 4
+            clover-field:
+              - itemName: royal-jelly
+                probability: 0.2
+                quantity:
+                  min: 1
+                  max: 1

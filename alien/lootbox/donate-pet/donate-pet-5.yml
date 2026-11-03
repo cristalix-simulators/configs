@@ -13,34 +13,46 @@ simulator:
         textKey: loot-box-donate-pet5
         currency: donate
         price:
-          '1': 219
-          '3': 657
-          '5': 1095
+          '1': ${simulator.donate.prices.donate-pet-loot-box-5.1}
+          '3': ${simulator.donate.prices.donate-pet-loot-box-5.3}
+          '5': ${simulator.donate.prices.donate-pet-loot-box-5.5}
         rewards:
           - gameObjectId: maintenance-blob
-            probability: 0.1
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: bronze-bot
-            probability: 0.1
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: service-terminal
-            probability: 0.1
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: cargo-drone
-            probability: 0.1
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: monitor-drone
-            probability: 0.1
+            probability: 0.09
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: tv-unit
-            probability: 0.1
+            probability: 0.09
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: reactor-monitor
-            probability: 0.1
+            probability: 0.09
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: magenta-drone
-            probability: 0.08
+            probability: 0.07
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: security-automaton
-            probability: 0.08
+            probability: 0.07
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: armored-automaton
             probability: 0.06
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: golden-cyclops
-            probability: 0.05
+            probability: 0.04
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: berserker-chassis
-            probability: 0.03
+            probability: 0.01
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}

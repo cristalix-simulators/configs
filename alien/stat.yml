@@ -2,174 +2,66 @@ simulator:
   stat:
     stats:
       - type: percent
+        name: luck
+        displayName: 'i18n.simulator.alien.stat.stats.luck.display_name'
+        description: 'i18n.simulator.alien.stat.stats.luck.description'
+        textDisplay:
+          text: 
+        softCap: 2
+        defaultValue: 0
+        minValue: 0
+      - type: percent
         name: speed
-        displayName: Скорость
-        description: Скорость ходьбы
-        textureDisplay:
-          path: simulator:textures/stat/speed.png
-      - type: flat
-        name: money
-        displayName: Деньги
-        description: Деньги игрока
-        textureDisplay:
-          path: simulator:textures/stat/money.png
+        displayName: 'i18n.simulator.alien.stat.stats.speed.display_name'
+        description: 'i18n.simulator.alien.stat.stats.speed.description'
+        textDisplay:
+          text: 
+        softCap: 1
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: production-amount
-        displayName: Доход в тик
-        description: Количество материала или монет за тик производства
-        textureDisplay:
-          path: simulator:textures/stat/production-amount.png
+        displayName: 'i18n.simulator.alien.stat.stats.production_amount.display_name'
+        description: 'i18n.simulator.alien.stat.stats.production_amount.description'
+        textDisplay:
+          text: 
+        softCap: 16
+        defaultValue: 0
+        minValue: 0
       - type: percent
-        name: production-speed
-        displayName: Скорость производства
-        description: Процентный модификатор скорости производства
-        textureDisplay:
-          path: simulator:textures/stat/production-speed.png
-      - type: flat
-        name: storage-capacity
-        displayName: Вместимость
-        description: Максимум накопленного материала
-        textureDisplay:
-          path: simulator:textures/stat/storage-capacity.png
+        name: money
+        displayName: 'i18n.simulator.alien.hud.money'
+        description: 'i18n.simulator.alien.stat.stats.money.description'
+        textDisplay:
+          text: 
+        softCap: 0.5
+        defaultValue: 0
+        minValue: 0
       - type: percent
         name: double-chance
-        displayName: Шанс x2
-        description: Вероятность удвоить доход за тик
-        textureDisplay:
-          path: simulator:textures/stat/double-chance.png
-      - type: percent
-        name: evolution-chance
-        displayName: Шанс эволюции
-        description: Вероятность получить эволюцию при выращивании или открытии яйца
-        textureDisplay:
-          path: simulator:textures/stat/evolution-chance.png
-      - type: percent
-        name: luck
-        displayName: Удача
-        description: Шанс получить более редкий или сильный результат при проке эволюции
-        textureDisplay:
-          path: simulator:textures/stat/luck.png
-      - type: percent
-        name: event-chance
-        displayName: Шанс события
-        description: Вероятность триггернуть случайное событие
-        textureDisplay:
-          path: simulator:textures/stat/event-chance.png
-      - type: flat
-        name: egg-price
-        displayName: Цена яйца
-        description: Базовая стоимость покупки яйца у NPC
-        textureDisplay:
-          path: simulator:textures/stat/egg-price.png
-      - type: flat
-        name: sell-price
-        displayName: Цена продажи
-        description: Цена продажи инопланетянина
-        textureDisplay:
-          path: simulator:textures/stat/sell-price.png
-      - type: flat
-        name: max-evolutions
-        displayName: Максимум эволюций
-        description: Максимальное количество эволюций, доступное по редкости яйца
-        textureDisplay:
-          path: simulator:textures/stat/max-evolutions.png
-      - type: flat
-        name: tier
-        displayName: Тир
-        description: Тир инопланетянина от 1 до 20
-        textureDisplay:
-          path: simulator:textures/stat/tier.png
-      - type: percent
-        name: income-multiplier
-        displayName: Множитель дохода
-        description: Процентный модификатор дохода
-        textureDisplay:
-          path: simulator:textures/stat/income-multiplier.png
-      - type: percent
-        name: recycler-speed
-        displayName: Скорость переработки
-        description: Скорость переработки
-        textureDisplay:
-          path: simulator:textures/stat/recycler-speed.png
-      - type: percent
-        name: recycler-efficiency
-        displayName: Эффективность переработки
-        description: Эффективность переработки минералов
-        textureDisplay:
-          path: simulator:textures/stat/recycler-efficiency.png
-      - type: flat
-        name: recycler-capacity
-        displayName: Вместимость переработчика
-        description: Вместимость материала в переработчике
-        textureDisplay:
-          path: simulator:textures/stat/recycler-capacity.png
-      - type: percent
-        name: skip-production-tick-chance
-        displayName: Шанс пропуска тика
-        description: Шанс пропустить тик производства
-        textureDisplay:
-          path: simulator:textures/stat/skip-production-tick-chance.png
-      - type: percent
-        name: material-production-speed
-        displayName: Скорость производства материала
-        description: Процентный модификатор скорости производства материала
-        textureDisplay:
-          path: simulator:textures/stat/material-production-speed.png
-      - type: percent
-        name: double-mineral-drop-chance
-        displayName: Шанс x2 минерала
-        description: Шанс получить x2 минерала при добыче
-        textureDisplay:
-          path: simulator:textures/stat/double-mineral-drop-chance.png
+        displayName: 'i18n.simulator.alien.stat.stats.double_chance.display_name'
+        description: 'i18n.simulator.alien.stat.stats.double_chance.description'
+        textDisplay:
+          text: 
+        defaultValue: 0
+        minValue: 0
+        maxValue: 0.35
       - type: percent
         name: mineral-amount
-        displayName: Количество минерала
-        description: Количество добываемого минерала
-        textureDisplay:
-          path: simulator:textures/stat/mineral-amount.png
+        displayName: 'i18n.simulator.alien.stat.stats.mineral_amount.display_name'
+        description: 'i18n.simulator.alien.stat.stats.mineral_amount.description'
+        textDisplay:
+          text: 
+        softCap: 1
+        defaultValue: 0
+        minValue: 0
       - type: percent
-        name: random-event-negative-effect-reduction
-        displayName: Снижение негатива событий
-        description: Снижение негативных эффектов случайных событий
-        textureDisplay:
-          path: simulator:textures/stat/random-event-negative-effect-reduction.png
-      - type: percent
-        name: random-event-reward-multiplier
-        displayName: Награды событий
-        description: Множитель наград со случайных событий
-        textureDisplay:
-          path: simulator:textures/stat/random-event-reward-multiplier.png
-      - type: percent
-        name: random-event-negative-effect-multiplier
-        displayName: Усиление негатива событий
-        description: Усиление негативных случайных событий
-        textureDisplay:
-          path: simulator:textures/stat/random-event-negative-effect-multiplier.png
-      - type: percent
-        name: random-event-positive-reward-multiplier
-        displayName: Награды положительных событий
-        description: Множитель наград с положительных событий
-        textureDisplay:
-          path: simulator:textures/stat/random-event-positive-reward-multiplier.png
-      - type: percent
-        name: alien-all-income-multiplier
-        displayName: Все доходы инопланетянина
-        description: Множитель всех доходов инопланетянина
-        textureDisplay:
-          path: simulator:textures/stat/alien-all-income-multiplier.png
-      - type: percent
-        name: alien-base-stats
-        displayName: Базовые статы инопланетянина
-        description: Множитель базовых статов инопланетянина
-        textureDisplay:
-          path: simulator:textures/stat/alien-base-stats.png
-      - type: percent
-        name: merge-bonus
-        displayName: Бонус мерджа
-        description: Бонус при мердже
-        textureDisplay:
-          path: simulator:textures/stat/merge-bonus.png
-    defaultStats:
-      - type: percent
-        name: production-amount
-        value: 1
+        name: ore-respawn-speed
+        displayName: 'i18n.simulator.alien.stat.stats.ore_respawn_speed.display_name'
+        description: 'i18n.simulator.alien.stat.stats.ore_respawn_speed.description'
+        textDisplay:
+          text: 
+        softCap: 0.5
+        defaultValue: 0
+        minValue: 0
+    defaultStats: []

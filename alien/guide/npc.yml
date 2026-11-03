@@ -1,0 +1,58 @@
+wada:
+  npc:
+    npcs:
+      - &npc-guide
+        location: guide-0-npc0
+        key: guide-0
+        modelResourcePath: bedrock/npc/npc_guide.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.orbitalguide.idle
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title|!|i18n.simulator.alien.npc.roles.guide'
+        hitboxWidth: 1.2
+        hitboxHeight: 2.2
+        metadata:
+          worldEntity: guide-npc
+          guideMenu: true
+      - &npc-guide-stage
+        <<: *npc-guide
+        location: guide-1-npc0
+        key: guide-1
+        visibleWhenEmpty: false
+        metadata:
+          worldEntity: guide-npc
+      - <<: *npc-guide-stage
+        location: guide-2-npc0
+        key: guide-2
+      - <<: *npc-guide-stage
+        location: guide-3-npc0
+        key: guide-3
+      - <<: *npc-guide-stage
+        location: guide-4-npc0
+        key: guide-4
+      - <<: *npc-guide-stage
+        location: guide-5-npc0
+        key: guide-5
+      - <<: *npc-guide-stage
+        location: guide-6-npc0
+        key: guide-6
+      - <<: *npc-guide-stage
+        location: guide-7-npc0
+        key: guide-7
+      - <<: *npc-guide-stage
+        location: guide-8-npc0
+        key: guide-8
+      - <<: *npc-guide-stage
+        location: guide-9-npc0
+        key: guide-9
+      - <<: *npc-guide-stage
+        location: guide-10-npc0
+        key: guide-10
+      - <<: *npc-guide-stage
+        location: guide-11-npc0
+        key: guide-11
+      - <<: *npc-guide-stage
+        location: guide-12-npc0
+        key: guide-12
+      - <<: *npc-guide-stage
+        location: guide-13-npc0
+        key: guide-13

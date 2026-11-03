@@ -3,13 +3,12 @@ wada:
     npcs:
       - &shop-event-shop
         location: event-shop-npc0
+        hitboxWidth: 1.1
+        hitboxHeight: 1.7
         modelResourcePath: bedrock/npc/npc_event.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
-        customName: >-
-          ¨4ccfb0R2D2
-
-          §9<Магазин событий>
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.shop_event|!|i18n.simulator.alien.shop.event.shops.event_shop.display_name'
         metadata:
           shop: event-shop
           worldEntity: event-shop-npc
@@ -33,21 +32,21 @@ simulator:
   shop:
     shops:
       - id: event-shop
-        displayName: Магазин событий
+        displayName: 'i18n.simulator.alien.shop.event.shops.event_shop.display_name'
         paymentResources:
           - event-points
         categories:
-          - displayName: Предметы
+          - displayName: 'i18n.simulator.alien.shop.event.shops.event_shop.categories.0.display_name'
             products:
               - name: rezonit
                 price:
-                  event-points: 5
+                  event-points: 40
               - name: evolution-cleanser
                 price:
-                  event-points: 10
+                  event-points: 40
               - name: evolution-selector
                 price:
-                  event-points: 20
-              - name: pet-protection-catalyst
+                  event-points: 80
+              - name: awakening-protection-catalyst
                 price:
-                  event-points: 15
+                  event-points: 120

@@ -1,0 +1,14 @@
+simulator:
+  beeswarm:
+    hive:
+      slots:
+        - id: default
+          displayName: 'Слот улья #%index%'
+          modelDisplay:
+            path: bedrock/beeswarm/hive-slot.model
+            texturePath: texture
+      initialSlotsCount: 5
+      initBeeName: basic-bee
+      # Zone names must exist on the map, e.g. - hive
+      conversionZones:
+        - conv-1

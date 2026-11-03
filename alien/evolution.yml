@@ -1,382 +1,428 @@
 simulator:
   alien:
     evolutions:
-      - name: greed
-        displayName: Жадность
-        rarity: COMMON
-        probability: 0.069
+      - name: extraction
+        displayName: 'i18n.simulator.alien.evolution.evolutions.extraction.display_name'
+        rarity: RARE
+        probability: 1
         stats:
           count:
-            min: 0
-            max: 0
-          stats:
-            - type: percent
-              name: income-multiplier
-              value: &evo-value-005-02
-                min: 0.05
-                max: 0.2
-      - name: extraction
-        displayName: Экстракция
-        rarity: RARE
-        probability: 0.057
-        stats:
-          count: &evo-count-1-1
             min: 1
             max: 1
           stats:
             - type: percent
               name: double-chance
               value:
-                min: 0.03
-                max: 0.12
-      - name: vessel
-        displayName: Вместилище
-        rarity: COMMON
-        probability: 0.057
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: storage-capacity
-              value:
-                min: 0.1
-                max: 0.35
-      - name: depleted
-        displayName: Истощённый
-        rarity: COMMON
-        probability: 0.049
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: production-speed
-              value:
-                min: -0.2
-                max: -0.05
-      - name: unstable-matrix
-        displayName: Нестабильная матрица
-        rarity: COMMON
-        probability: 0.042
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: skip-production-tick-chance
-              value:
-                min: 0.04
-                max: 0.14
-      - name: resonance
-        displayName: Резонанс
-        rarity: RARE
-        probability: 0.057
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: material-production-speed
-              value: *evo-value-005-02
-      - name: crystalline
-        displayName: Кристальный
-        rarity: RARE
-        probability: 0.049
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: double-mineral-drop-chance
-              value:
-                min: 0.03
-                max: 0.12
-      - name: impulsive
-        displayName: Импульсивный
-        rarity: EPIC
-        probability: 0.046
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.15
-                max: 0.4
+                min: 0.0032
+                max: 0.0032
       - name: fragile
-        displayName: Хрупкий
+        displayName: 'i18n.simulator.alien.evolution.evolutions.fragile.display_name'
         rarity: COMMON
-        probability: 0.042
+        probability: 1
         stats:
-          count: *evo-count-1-1
+          count:
+            min: 1
+            max: 1
           stats:
             - type: percent
               name: mineral-amount
               value:
-                min: -0.25
-                max: -0.08
-      - name: clogged
-        displayName: Засорённый
-        rarity: COMMON
-        probability: 0.034
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: recycler-efficiency
-              value:
-                min: -0.25
-                max: -0.08
-      - name: adaptive
-        displayName: Адаптивный
-        rarity: RARE
-        probability: 0.046
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: random-event-negative-effect-reduction
-              value: &evo-value-01-03
-                min: 0.1
-                max: 0.3
-      - name: fortune
-        displayName: Фортуна
-        rarity: EPIC
-        probability: 0.042
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: random-event-reward-multiplier
-              value: *evo-value-01-03
-      - name: catalyst
-        displayName: Катализатор
-        rarity: EPIC
-        probability: 0.038
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: event-chance
-              value: *evo-value-005-02
-      - name: event-curse
-        displayName: Проклятие события
-        rarity: COMMON
-        probability: 0.031
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: random-event-negative-effect-multiplier
-              value: *evo-value-01-03
-      - name: turbulence
-        displayName: Турбулентность
-        rarity: COMMON
-        probability: 0.026
-        stats:
-          count: *evo-count-1-1
-          stats:
-            - type: percent
-              name: random-event-positive-reward-multiplier
-              value:
-                min: -0.3
-                max: -0.1
-      - name: quasar
-        displayName: Квазарный
+                min: 0.008
+                max: 0.008
+      - name: eclipse
+        displayName: 'i18n.simulator.alien.evolution.evolutions.eclipse.display_name'
         rarity: LEGENDARY
-        probability: 0.042
+        probability: 1
         stats:
-          count: *evo-count-1-1
+          count:
+            min: 1
+            max: 1
           stats:
             - type: percent
-              name: alien-all-income-multiplier
+              name: double-chance
               value:
-                min: 0.1
-                max: 0.35
-      - name: genetic
-        displayName: Генетический
+                min: 0.0088
+                max: 0.0088
+      - name: genesis
+        displayName: 'i18n.simulator.alien.evolution.evolutions.genesis.display_name'
         rarity: MYTHIC
-        probability: 0.034
+        probability: 1
         stats:
-          count: &evo-count-2-2
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: luck
+              value:
+                min: 0.032
+                max: 0.032
+      - name: aurora
+        displayName: 'i18n.simulator.alien.evolution.evolutions.aurora.display_name'
+        rarity: EPIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: luck
+              value:
+                min: 0.014
+                max: 0.014
+      - name: plasmoid
+        displayName: 'i18n.simulator.alien.evolution.evolutions.plasmoid.display_name'
+        rarity: EPIC
+        probability: 1
+        stats:
+          count:
             min: 2
             max: 2
           stats:
             - type: percent
-              name: alien-base-stats
-              value: *evo-value-005-02
-            - type: percent
-              name: merge-bonus
-              value:
-                min: 0.05
-                max: 0.15
-      - name: singularity
-        displayName: Сингулярность
-        rarity: LEGENDARY
-        probability: 0.026
-        stats:
-          count: *evo-count-2-2
-          stats:
-            - type: percent
-              name: alien-all-income-multiplier
-              value:
-                min: 0.15
-                max: 0.4
-            - type: percent
-              name: income-multiplier
-              value: *evo-value-01-03
-      - name: eclipse
-        displayName: Затмение
-        rarity: LEGENDARY
-        probability: 0.022
-        stats:
-          count: *evo-count-2-2
-          stats:
-            - type: percent
               name: double-chance
               value:
-                min: 0.08
-                max: 0.2
-            - type: percent
-              name: double-mineral-drop-chance
-              value:
-                min: 0.08
-                max: 0.2
-      - name: titan-core
-        displayName: Титановое ядро
-        rarity: LEGENDARY
-        probability: 0.022
-        stats:
-          count: *evo-count-2-2
-          stats:
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.2
-                max: 0.5
-            - type: percent
-              name: storage-capacity
-              value:
-                min: 0.3
-                max: 0.6
-      - name: absolute-zero
-        displayName: Абсолют
-        rarity: MYTHIC
-        probability: 0.018
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.15
-                max: 0.35
-            - type: percent
-              name: material-production-speed
-              value:
-                min: 0.15
-                max: 0.35
-            - type: percent
-              name: recycler-speed
-              value: &evo-value-01-025
-                min: 0.1
-                max: 0.25
-      - name: genesis
-        displayName: Генезис
-        rarity: MYTHIC
-        probability: 0.018
-        stats:
-          count:
-            min: 3
-            max: 3
-          stats:
-            - type: percent
-              name: alien-base-stats
-              value: *evo-value-01-025
-            - type: percent
-              name: luck
-              value: *evo-value-01-03
-            - type: percent
-              name: evolution-chance
-              value: *evo-value-01-025
-      - name: oblivion
-        displayName: Забвение
-        rarity: MYTHIC
-        probability: 0.013
-        stats:
-          count: *evo-count-2-2
-          stats:
-            - type: percent
-              name: alien-all-income-multiplier
-              value:
-                min: 0.25
-                max: 0.55
-            - type: percent
-              name: merge-bonus
-              value:
-                min: 0.12
-                max: 0.28
-      - name: overclock
-        displayName: Перегрузка
-        rarity: EPIC
-        probability: 0.035
-        stats:
-          count: *evo-count-2-2
-          stats:
-            - type: percent
-              name: production-speed
-              value:
-                min: 0.15
-                max: 0.38
-            - type: percent
-              name: material-production-speed
-              value: *evo-value-01-025
-      - name: aurora
-        displayName: Аврора
-        rarity: EPIC
-        probability: 0.03
-        stats:
-          count: *evo-count-2-2
-          stats:
-            - type: percent
-              name: random-event-reward-multiplier
-              value:
-                min: 0.12
-                max: 0.32
-            - type: percent
-              name: luck
-              value:
-                min: 0.08
-                max: 0.22
-      - name: monolith
-        displayName: Монолит
-        rarity: EPIC
-        probability: 0.03
-        stats:
-          count: *evo-count-2-2
-          stats:
-            - type: percent
-              name: income-multiplier
-              value:
-                min: 0.08
-                max: 0.22
-            - type: percent
-              name: storage-capacity
-              value:
-                min: 0.18
-                max: 0.42
-      - name: plasmoid
-        displayName: Плазмоид
-        rarity: EPIC
-        probability: 0.025
-        stats:
-          count: *evo-count-2-2
-          stats:
-            - type: percent
-              name: double-chance
-              value:
-                min: 0.05
-                max: 0.14
+                min: 0.0056
+                max: 0.0056
             - type: percent
               name: mineral-amount
               value:
-                min: 0.08
-                max: 0.2
+                min: 0.028
+                max: 0.028
+      - name: greed
+        displayName: 'i18n.simulator.alien.evolution.evolutions.greed.display_name'
+        rarity: COMMON
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.02
+                max: 0.02
+      - name: common-extraction
+        displayName: 'i18n.simulator.alien.evolution.evolutions.common_extraction.display_name'
+        rarity: COMMON
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0016
+                max: 0.0016
+      - name: fortune
+        displayName: 'i18n.simulator.alien.evolution.evolutions.fortune.display_name'
+        rarity: COMMON
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: luck
+              value:
+                min: 0.004
+                max: 0.004
+      - name: impulse
+        displayName: 'i18n.simulator.alien.evolution.evolutions.impulse.display_name'
+        rarity: COMMON
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: speed
+              value:
+                min: 0.003
+                max: 0.003
+      - name: recovery
+        displayName: 'i18n.simulator.alien.evolution.evolutions.recovery.display_name'
+        rarity: COMMON
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.004
+                max: 0.004
+      - name: accumulation
+        displayName: 'i18n.simulator.alien.evolution.evolutions.accumulation.display_name'
+        rarity: RARE
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.04
+                max: 0.04
+      - name: lucky-orbit
+        displayName: 'i18n.simulator.alien.evolution.evolutions.lucky_orbit.display_name'
+        rarity: RARE
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: luck
+              value:
+                min: 0.008
+                max: 0.008
+      - name: momentum
+        displayName: 'i18n.simulator.alien.evolution.evolutions.momentum.display_name'
+        rarity: RARE
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: speed
+              value:
+                min: 0.006
+                max: 0.006
+      - name: enrichment
+        displayName: 'i18n.simulator.alien.evolution.evolutions.enrichment.display_name'
+        rarity: RARE
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.016
+                max: 0.016
+      - name: reactivation
+        displayName: 'i18n.simulator.alien.evolution.evolutions.reactivation.display_name'
+        rarity: RARE
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.008
+                max: 0.008
+      - name: monolith
+        displayName: 'i18n.simulator.alien.evolution.evolutions.monolith.display_name'
+        rarity: EPIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.07
+                max: 0.07
+      - name: acceleration
+        displayName: 'i18n.simulator.alien.evolution.evolutions.acceleration.display_name'
+        rarity: EPIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: speed
+              value:
+                min: 0.0105
+                max: 0.0105
+      - name: crystallization
+        displayName: 'i18n.simulator.alien.evolution.evolutions.crystallization.display_name'
+        rarity: EPIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.028
+                max: 0.028
+      - name: resurgence
+        displayName: 'i18n.simulator.alien.evolution.evolutions.resurgence.display_name'
+        rarity: EPIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.014
+                max: 0.014
+      - name: singularity
+        displayName: 'i18n.simulator.alien.evolution.evolutions.singularity.display_name'
+        rarity: LEGENDARY
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.11
+                max: 0.11
+      - name: stellar-fortune
+        displayName: 'i18n.simulator.alien.evolution.evolutions.stellar_fortune.display_name'
+        rarity: LEGENDARY
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: luck
+              value:
+                min: 0.022
+                max: 0.022
+      - name: warp
+        displayName: 'i18n.simulator.alien.evolution.evolutions.warp.display_name'
+        rarity: LEGENDARY
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: speed
+              value:
+                min: 0.0165
+                max: 0.0165
+      - name: prism
+        displayName: 'i18n.simulator.alien.evolution.evolutions.prism.display_name'
+        rarity: LEGENDARY
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.044
+                max: 0.044
+      - name: pulsar
+        displayName: 'i18n.simulator.alien.evolution.evolutions.pulsar.display_name'
+        rarity: LEGENDARY
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.022
+                max: 0.022
+      - name: absolute-zero
+        displayName: 'i18n.simulator.alien.evolution.evolutions.absolute_zero.display_name'
+        rarity: MYTHIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.032
+                max: 0.032
+      - name: quasar
+        displayName: 'i18n.simulator.alien.evolution.evolutions.quasar.display_name'
+        rarity: MYTHIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.16
+                max: 0.16
+      - name: recursion
+        displayName: 'i18n.simulator.alien.evolution.evolutions.recursion.display_name'
+        rarity: MYTHIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0128
+                max: 0.0128
+      - name: hyperspace
+        displayName: 'i18n.simulator.alien.evolution.evolutions.hyperspace.display_name'
+        rarity: MYTHIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: speed
+              value:
+                min: 0.024
+                max: 0.024
+      - name: transmutation
+        displayName: 'i18n.simulator.alien.evolution.evolutions.transmutation.display_name'
+        rarity: MYTHIC
+        probability: 1
+        stats:
+          count:
+            min: 1
+            max: 1
+          stats:
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.064
+                max: 0.064

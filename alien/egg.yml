@@ -1,11 +1,10 @@
 simulator:
   egg:
+    offlineGrowPercent: 0.5
     eggs:
       - name: base-egg-0
-        displayName: Обычное яйцо
-        description: >-
-          Яйцо из локации «Лунный аванпост». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|I'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
         modelDisplay:
           path: bedrock/egg/egg1.model
           texturePath: texture1
@@ -15,489 +14,596 @@ simulator:
             - 6.5
             - 0
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT10S
         alienId: common-alien-0
-        skipGrowPrice: &egg-skipGrowPrice-10-100
-          min: 10
-          max: 100
-        evolutions: &egg-evolutions
-          - greed
-          - vessel
-          - depleted
-          - unstable-matrix
-          - fragile
-          - clogged
-          - event-curse
-          - turbulence
+        placementAllowedWorlds: &egg-placementAllowedWorlds-1
+          - '1'
+        skipGrowPrice:
+          min: 1
+          max: 10
       - name: rare-egg-0
-        displayName: Редкое яйцо
-        description: >-
-          Яйцо из локации «Лунный аванпост». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|I'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
         modelDisplay: &egg-modelDisplay-texture2-11
           path: bedrock/egg/egg1.model
           texturePath: texture2
           baseSize: 11
           pos: *egg-pos
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT20S
         alienId: rare-alien-0
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-1
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: &egg-evolutions-2
           - extraction
-          - resonance
-          - crystalline
-          - adaptive
+          - accumulation
+          - lucky-orbit
+          - momentum
+          - enrichment
+          - reactivation
       - name: epic-egg-0
-        displayName: Эпическое яйцо
-        description: >-
-          Яйцо из локации «Лунный аванпост». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|I'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
         modelDisplay: &egg-modelDisplay-texture3-11
           path: bedrock/egg/egg1.model
           texturePath: texture3
           baseSize: 11
           pos: *egg-pos
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT40S
         alienId: epic-alien-0
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-1
+        skipGrowPrice:
+          min: 1
+          max: 20
         evolutions: &egg-evolutions-3
-          - impulsive
-          - fortune
-          - catalyst
+          - aurora
+          - plasmoid
+          - monolith
+          - acceleration
+          - crystallization
+          - resurgence
       - name: legendary-egg-0
-        displayName: Легендарное яйцо
-        description: >-
-          Яйцо из локации «Лунный аванпост». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|I'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
         modelDisplay: &egg-modelDisplay-texture1-11
           path: bedrock/egg/egg2.model
           texturePath: texture1
           baseSize: 11
           pos: *egg-pos
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT60S
         alienId: legendary-alien-0
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - quasar
+        placementAllowedWorlds: *egg-placementAllowedWorlds-1
+        skipGrowPrice:
+          min: 1
+          max: 25
+        evolutions: &egg-evolutions-4
+          - eclipse
+          - singularity
+          - stellar-fortune
+          - warp
+          - prism
+          - pulsar
       - name: mythic-egg-0
-        displayName: Мифическое яйцо
-        description: >-
-          Яйцо из локации «Лунный аванпост». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|I'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
         modelDisplay: &egg-modelDisplay-texture2-11-2
           path: bedrock/egg/egg2.model
           texturePath: texture2
           baseSize: 11
           pos: *egg-pos
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT80S
         alienId: mythic-alien-0
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genetic
+        placementAllowedWorlds: *egg-placementAllowedWorlds-1
+        skipGrowPrice:
+          min: 1
+          max: 29
+        evolutions: &egg-evolutions-5
+          - genesis
+          - absolute-zero
+          - quasar
+          - recursion
+          - hyperspace
+          - transmutation
       - name: base-egg-1
-        displayName: Обычное яйцо
-        description: >-
-          Яйцо из локации «Планета брейнротов». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|II'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.brainrot_planet.display_name'
         modelDisplay: &egg-modelDisplay-texture1-11-2
           path: bedrock/egg/egg1.model
           texturePath: texture1
           baseSize: 11
           pos: *egg-pos
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT80S
         alienId: common-alien-1
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions: *egg-evolutions
+        placementAllowedWorlds: &egg-placementAllowedWorlds-2
+          - '2'
+        skipGrowPrice:
+          min: 1
+          max: 10
+        evolutions: &egg-evolutions
+          - fragile
+          - greed
+          - common-extraction
+          - fortune
+          - impulse
+          - recovery
       - name: rare-egg-1
-        displayName: Редкое яйцо
-        description: >-
-          Яйцо из локации «Планета брейнротов». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|II'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.brainrot_planet.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT140S
         alienId: rare-alien-1
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-2
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-1
-        displayName: Эпическое яйцо
-        description: >-
-          Яйцо из локации «Планета брейнротов». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|II'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.brainrot_planet.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT245S
         alienId: epic-alien-1
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-2
+        skipGrowPrice:
+          min: 1
+          max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-1
-        displayName: Легендарное яйцо
-        description: >-
-          Яйцо из локации «Планета брейнротов». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|II'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.brainrot_planet.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT325S
         alienId: legendary-alien-1
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - quasar
+        placementAllowedWorlds: *egg-placementAllowedWorlds-2
+        skipGrowPrice:
+          min: 1
+          max: 25
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-1
-        displayName: Мифическое яйцо
-        description: >-
-          Яйцо из локации «Планета брейнротов». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|II'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.brainrot_planet.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT405S
         alienId: mythic-alien-1
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genetic
+        placementAllowedWorlds: *egg-placementAllowedWorlds-2
+        skipGrowPrice:
+          min: 1
+          max: 29
+        evolutions: *egg-evolutions-5
       - name: base-egg-2
-        displayName: Обычное яйцо
-        description: >-
-          Яйцо из локации «Планета SCP». Используется в инкубаторе для
-          выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|III'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.scp_planet.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT110S
         alienId: common-alien-2
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: &egg-placementAllowedWorlds-3
+          - '3'
+        skipGrowPrice:
+          min: 1
+          max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-2
-        displayName: Редкое яйцо
-        description: >-
-          Яйцо из локации «Планета SCP». Используется в инкубаторе для
-          выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|III'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.scp_planet.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT190S
         alienId: rare-alien-2
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-3
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-2
-        displayName: Эпическое яйцо
-        description: >-
-          Яйцо из локации «Планета SCP». Используется в инкубаторе для
-          выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|III'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.scp_planet.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT330S
         alienId: epic-alien-2
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-3
+        skipGrowPrice:
+          min: 1
+          max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-2
-        displayName: Легендарное яйцо
-        description: >-
-          Яйцо из локации «Планета SCP». Используется в инкубаторе для
-          выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|III'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.scp_planet.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT435S
         alienId: legendary-alien-2
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - quasar
+        placementAllowedWorlds: *egg-placementAllowedWorlds-3
+        skipGrowPrice:
+          min: 1
+          max: 25
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-2
-        displayName: Мифическое яйцо
-        description: >-
-          Яйцо из локации «Планета SCP». Используется в инкубаторе для
-          выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|III'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.scp_planet.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT545S
         alienId: mythic-alien-2
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genetic
+        placementAllowedWorlds: *egg-placementAllowedWorlds-3
+        skipGrowPrice:
+          min: 1
+          max: 29
+        evolutions: *egg-evolutions-5
       - name: base-egg-3
-        displayName: Обычное яйцо
-        description: >-
-          Яйцо из локации «Кислотные болота». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|IV'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT150S
         alienId: common-alien-3
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: &egg-placementAllowedWorlds-4
+          - '4'
+        skipGrowPrice:
+          min: 1
+          max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-3
-        displayName: Редкое яйцо
-        description: >-
-          Яйцо из локации «Кислотные болота». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|IV'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT260S
         alienId: rare-alien-3
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-4
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-3
-        displayName: Эпическое яйцо
-        description: >-
-          Яйцо из локации «Кислотные болота». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|IV'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT445S
         alienId: epic-alien-3
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-4
+        skipGrowPrice:
+          min: 1
+          max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-3
-        displayName: Легендарное яйцо
-        description: >-
-          Яйцо из локации «Кислотные болота». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|IV'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT590S
         alienId: legendary-alien-3
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - quasar
+        placementAllowedWorlds: *egg-placementAllowedWorlds-4
+        skipGrowPrice:
+          min: 1
+          max: 25
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-3
-        displayName: Мифическое яйцо
-        description: >-
-          Яйцо из локации «Кислотные болота». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|IV'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT740S
         alienId: mythic-alien-3
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genetic
+        placementAllowedWorlds: *egg-placementAllowedWorlds-4
+        skipGrowPrice:
+          min: 1
+          max: 29
+        evolutions: *egg-evolutions-5
       - name: base-egg-4
-        displayName: Обычное яйцо
-        description: >-
-          Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|V'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT200S
         alienId: common-alien-4
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: &egg-placementAllowedWorlds-5
+          - '5'
+        skipGrowPrice:
+          min: 1
+          max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-4
-        displayName: Редкое яйцо
-        description: >-
-          Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|V'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT350S
         alienId: rare-alien-4
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-5
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-4
-        displayName: Эпическое яйцо
-        description: >-
-          Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|V'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT600S
         alienId: epic-alien-4
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-5
+        skipGrowPrice:
+          min: 1
+          max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-4
-        displayName: Легендарное яйцо
-        description: >-
-          Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|V'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT795S
         alienId: legendary-alien-4
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - quasar
+        placementAllowedWorlds: *egg-placementAllowedWorlds-5
+        skipGrowPrice:
+          min: 1
+          max: 25
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-4
-        displayName: Мифическое яйцо
-        description: >-
-          Яйцо из локации «Заброшенный корабль». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|V'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT995S
         alienId: mythic-alien-4
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genetic
+        placementAllowedWorlds: *egg-placementAllowedWorlds-5
+        skipGrowPrice:
+          min: 1
+          max: 29
+        evolutions: *egg-evolutions-5
       - name: base-egg-5
-        displayName: Обычное яйцо
-        description: >-
-          Яйцо из локации «Ледяная станция». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|VI'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT270S
         alienId: common-alien-5
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: &egg-placementAllowedWorlds-6
+          - '6'
+        skipGrowPrice:
+          min: 1
+          max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-5
-        displayName: Редкое яйцо
-        description: >-
-          Яйцо из локации «Ледяная станция». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|VI'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT470S
         alienId: rare-alien-5
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-6
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-5
-        displayName: Эпическое яйцо
-        description: >-
-          Яйцо из локации «Ледяная станция». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|VI'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT805S
         alienId: epic-alien-5
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-6
+        skipGrowPrice:
+          min: 1
+          max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-5
-        displayName: Легендарное яйцо
-        description: >-
-          Яйцо из локации «Ледяная станция». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|VI'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT1075S
         alienId: legendary-alien-5
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - quasar
+        placementAllowedWorlds: *egg-placementAllowedWorlds-6
+        skipGrowPrice:
+          min: 1
+          max: 25
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-5
-        displayName: Мифическое яйцо
-        description: >-
-          Яйцо из локации «Ледяная станция». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|VI'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT1345S
         alienId: mythic-alien-5
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genetic
+        placementAllowedWorlds: *egg-placementAllowedWorlds-6
+        skipGrowPrice:
+          min: 1
+          max: 29
+        evolutions: *egg-evolutions-5
       - name: base-egg-6
-        displayName: Обычное яйцо
-        description: >-
-          Яйцо из локации «Марсианские руины». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|VII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT365S
         alienId: common-alien-6
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: &egg-placementAllowedWorlds-7
+          - '7'
+        skipGrowPrice:
+          min: 1
+          max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-6
-        displayName: Редкое яйцо
-        description: >-
-          Яйцо из локации «Марсианские руины». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|VII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT635S
         alienId: rare-alien-6
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-7
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-6
-        displayName: Эпическое яйцо
-        description: >-
-          Яйцо из локации «Марсианские руины». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|VII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT1090S
         alienId: epic-alien-6
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-7
+        skipGrowPrice:
+          min: 1
+          max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-6
-        displayName: Легендарное яйцо
-        description: >-
-          Яйцо из локации «Марсианские руины». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|VII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT1455S
         alienId: legendary-alien-6
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - quasar
+        placementAllowedWorlds: *egg-placementAllowedWorlds-7
+        skipGrowPrice:
+          min: 1
+          max: 25
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-6
-        displayName: Мифическое яйцо
-        description: >-
-          Яйцо из локации «Марсианские руины». Используется в инкубаторе
-          для выращивания пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|VII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT1815S
         alienId: mythic-alien-6
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genetic
+        placementAllowedWorlds: *egg-placementAllowedWorlds-7
+        skipGrowPrice:
+          min: 1
+          max: 29
+        evolutions: *egg-evolutions-5
       - name: base-egg-7
-        displayName: Обычное яйцо
-        description: >-
-          Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
-          пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|VIII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.supernova.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11-2
         rarity: COMMON
-        growDuration: pt15s
+        growDuration: PT490S
         alienId: common-alien-7
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: &egg-placementAllowedWorlds-8
+          - '8'
+        skipGrowPrice:
+          min: 1
+          max: 10
         evolutions: *egg-evolutions
       - name: rare-egg-7
-        displayName: Редкое яйцо
-        description: >-
-          Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
-          пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|VIII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.supernova.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11
         rarity: RARE
-        growDuration: pt5s
+        growDuration: PT860S
         alienId: rare-alien-7
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-8
+        skipGrowPrice:
+          min: 1
+          max: 15
         evolutions: *egg-evolutions-2
       - name: epic-egg-7
-        displayName: Эпическое яйцо
-        description: >-
-          Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
-          пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|VIII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.supernova.display_name'
         modelDisplay: *egg-modelDisplay-texture3-11
         rarity: EPIC
-        growDuration: pt5s
+        growDuration: PT1470S
         alienId: epic-alien-7
-        skipGrowPrice: *egg-skipGrowPrice-10-100
+        placementAllowedWorlds: *egg-placementAllowedWorlds-8
+        skipGrowPrice:
+          min: 1
+          max: 20
         evolutions: *egg-evolutions-3
       - name: legendary-egg-7
-        displayName: Легендарное яйцо
-        description: >-
-          Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
-          пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|VIII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.supernova.display_name'
         modelDisplay: *egg-modelDisplay-texture1-11
         rarity: LEGENDARY
-        growDuration: pt5s
+        growDuration: PT1960S
         alienId: legendary-alien-7
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - quasar
+        placementAllowedWorlds: *egg-placementAllowedWorlds-8
+        skipGrowPrice:
+          min: 1
+          max: 25
+        evolutions: *egg-evolutions-4
       - name: mythic-egg-7
-        displayName: Мифическое яйцо
-        description: >-
-          Яйцо из локации «Супернова». Используется в инкубаторе для выращивания
-          пришельца
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|VIII'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.supernova.display_name'
         modelDisplay: *egg-modelDisplay-texture2-11-2
         rarity: MYTHIC
-        growDuration: pt5s
+        growDuration: PT2450S
         alienId: mythic-alien-7
-        skipGrowPrice: *egg-skipGrowPrice-10-100
-        evolutions:
-          - genetic
+        placementAllowedWorlds: *egg-placementAllowedWorlds-8
+        skipGrowPrice:
+          min: 1
+          max: 29
+        evolutions: *egg-evolutions-5
+      - name: base-egg-8
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.common|!|IX'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay: *egg-modelDisplay-texture1-11-2
+        rarity: COMMON
+        growDuration: PT660S
+        alienId: common-alien-8
+        placementAllowedWorlds: &egg-placementAllowedWorlds-9
+          - '9'
+        skipGrowPrice:
+          min: 1
+          max: 10
+        evolutions: *egg-evolutions
+      - name: rare-egg-8
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.rare|!|IX'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay: *egg-modelDisplay-texture2-11
+        rarity: RARE
+        growDuration: PT1160S
+        alienId: rare-alien-8
+        placementAllowedWorlds: *egg-placementAllowedWorlds-9
+        skipGrowPrice:
+          min: 1
+          max: 15
+        evolutions: *egg-evolutions-2
+      - name: epic-egg-8
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.epic|!|IX'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay: *egg-modelDisplay-texture3-11
+        rarity: EPIC
+        growDuration: PT1985S
+        alienId: epic-alien-8
+        placementAllowedWorlds: *egg-placementAllowedWorlds-9
+        skipGrowPrice:
+          min: 1
+          max: 20
+        evolutions: *egg-evolutions-3
+      - name: legendary-egg-8
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.legendary|!|IX'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay: *egg-modelDisplay-texture1-11
+        rarity: LEGENDARY
+        growDuration: PT2650S
+        alienId: legendary-alien-8
+        placementAllowedWorlds: *egg-placementAllowedWorlds-9
+        skipGrowPrice:
+          min: 1
+          max: 25
+        evolutions: *egg-evolutions-4
+      - name: mythic-egg-8
+        displayName: 'i18n.simulator.alien.egg.name_with_tier|!|i18n.simulator.alien.egg.name_rarity.mythic|!|IX'
+        description: 'i18n.simulator.alien.egg.from_location|!|i18n.simulator.alien.egg.name|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay: *egg-modelDisplay-texture2-11-2
+        rarity: MYTHIC
+        growDuration: PT3310S
+        alienId: mythic-alien-8
+        placementAllowedWorlds: *egg-placementAllowedWorlds-9
+        skipGrowPrice:
+          min: 1
+          max: 29
+        evolutions: *egg-evolutions-5

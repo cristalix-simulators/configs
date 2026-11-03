@@ -1,0 +1,19 @@
+simulator:
+  resource:
+    resources:
+      - name: pollen
+        displayName: 'Пыльцы'
+        description: 'перерабатывается в мед'
+        textureDisplay:
+          path: ${simulator.storage}/beeswarm/resource/pollen.png
+        textDisplay:
+          text: '$'
+      - name: honey
+        displayName: 'Мед'
+        description: 'Основная валюта'
+        textureDisplay:
+          path: ${simulator.storage}/beeswarm/resource/honey.png
+        textDisplay:
+          text: '$'
+    initialResources:
+      honey: 0

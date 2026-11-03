@@ -1,0 +1,64 @@
+wada:
+  npc:
+    npcs:
+      - &npc-quest
+        location: quest-npc0
+        hitboxWidth: 1.2
+        hitboxHeight: 1.85
+        modelResourcePath: bedrock/npc/npc_quest.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.grievous.idle
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.quest|!|i18n.simulator.alien.npc.roles.quest'
+        metadata:
+          worldEntity: quest-npc
+          questMenu: true
+          questBranch: location-0
+          hint: quest
+      - <<: *npc-quest
+        location: quest-npc1
+        metadata:
+          worldEntity: quest-npc
+          questMenu: true
+          questBranch: location-1
+      - <<: *npc-quest
+        location: quest-npc2
+        metadata:
+          worldEntity: quest-npc
+          questMenu: true
+          questBranch: location-2
+      - <<: *npc-quest
+        location: quest-npc3
+        metadata:
+          worldEntity: quest-npc
+          questMenu: true
+          questBranch: location-3
+      - <<: *npc-quest
+        location: quest-npc4
+        metadata:
+          worldEntity: quest-npc
+          questMenu: true
+          questBranch: location-4
+      - <<: *npc-quest
+        location: quest-npc5
+        metadata:
+          worldEntity: quest-npc
+          questMenu: true
+          questBranch: location-5
+      - <<: *npc-quest
+        location: quest-npc6
+        metadata:
+          worldEntity: quest-npc
+          questMenu: true
+          questBranch: location-6
+      - <<: *npc-quest
+        location: quest-npc7
+        metadata:
+          worldEntity: quest-npc
+          questMenu: true
+          questBranch: location-7
+      - <<: *npc-quest
+        location: quest-npc8
+        metadata:
+          worldEntity: quest-npc
+          questMenu: true
+          questBranch: location-8

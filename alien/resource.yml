@@ -2,48 +2,40 @@ simulator:
   resource:
     resources:
       - name: donate
-        displayName: Донат-валюта
-        description: Донат-валюта
+        displayName: 'i18n.simulator.alien.resource.resources.donate.display_name'
+        description: 'i18n.simulator.alien.resource.resources.donate.display_name'
         textureDisplay:
           path: simulator:textures/resource/money.png
         textDisplay:
           text: 
         shortFormat: false
       - name: money
-        displayName: Деньги
-        description: >-
-          Основная валюта. Используется для покупки яиц, кирок и открытия
-          лутбоксов.
+        displayName: 'i18n.simulator.alien.hud.money'
+        description: 'i18n.simulator.alien.resource.resources.money.description'
         textureDisplay:
           path: simulator:textures/resource/money.png
         textDisplay:
           text: 
       - name: ethereum
-        displayName: Эфир
-        description: >-
-          Редкий инопланетный ресурс, насыщенный космической энергией.
-          (эфир не криптовалютный)
+        displayName: 'i18n.simulator.alien.resource.resources.ethereum.display_name'
+        description: 'i18n.simulator.alien.resource.resources.ethereum.description'
         textureDisplay:
           path: simulator:textures/resource/ethereum.png
         textDisplay:
           text: 
       - name: rezonit
-        displayName: Резонит
-        description: >-
-          Редкий инопланетный минерал, способный пробудить скрытый потенциал
-          питомца
+        displayName: 'i18n.simulator.alien.resource.resources.rezonit.display_name'
+        description: 'i18n.simulator.alien.resource.resources.rezonit.description'
         textureDisplay:
           path: simulator:textures/resource/rezonit.png
         textDisplay:
           text: 
       - name: event-points
-        displayName: Ивентовая монета
-        description: >-
-          Выдаётся за участие в глобальных событиях и высокие места в рейтинге.
-          Используется для покупок в магазине событий
+        displayName: 'i18n.simulator.alien.resource.resources.event_points.display_name'
+        description: 'i18n.simulator.alien.resource.resources.event_points.description'
         textureDisplay:
           path: simulator:textures/resource/event-points.png
         textDisplay:
-          text: 
+          text: 
     initialResources:
-      money: 100000
+      money: 1000

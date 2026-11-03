@@ -1,0 +1,42 @@
+simulator:
+  battlePass:
+    bundleLevels: 1
+    questCategories:
+      - id: daily
+        displayName: 'Ежедневные'
+        updateInterval: PT24H
+        quests:
+          - xpReward: 100
+            requirement:
+              type: resource
+              id: bp-daily-honey
+              resourceName: honey
+              value: 1000
+    levels:
+      - requiredXp: 100
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-01-01
+              name: honey
+              quantity: 100
+            icon:
+              type: textured
+              texture: ${simulator.storage}/beeswarm/resource/honey.png
+              scale: 1.0
+            quality:
+              id: common
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-01-01
+              name: honey
+              quantity: 500
+            icon:
+              type: textured
+              texture: ${simulator.storage}/beeswarm/resource/honey.png
+              scale: 1.0
+            quality:
+              id: common

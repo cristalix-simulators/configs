@@ -1,5 +1,27 @@
 simulator:
   lootBox:
+    dropSounds:
+      common: &loot-box-drop-sound
+        url: minecraft:opencase_common
+        volume: 100.0
+        pitch: 1.0
+        attenuation: NONE
+        skipIfAlreadyPlaying: true
+      rare:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_rare
+      epic:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_epic
+      legendary:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_legendary
+      mythic:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_mythic
+      secret:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_secret
     settings:
       enableBan: true
       options:
@@ -20,9 +42,7 @@ simulator:
         - type: multiple-open
           id: loot-box-x3-open
           modalType: ERROR
-          unavailableText: >-
-            §cОткрытие трёх кейсов разблокируется после выполнения
-            специального задания! #TODO: add more information about this quest
+          unavailableText: 'i18n.simulator.alien.lootbox.settings.options.loot_box_x3_open.unavailable_text'
           count: 3
         - type: multiple-open
           id: loot-box-x5-open
@@ -37,11 +57,8 @@ simulator:
         - 3
         - 5
     pet:
-      text: >-
-        Кейс с питомцами
-
-        %price%
-      title: Питомцы
+      text: 'i18n.simulator.alien.lootbox.label|!|i18n.simulator.alien.lootbox.contents_instrumental.pet'
+      title: 'i18n.simulator.alien.guide.stages.spin_pet.display_name'
       itemDisplay:
         itemStack:
           material: CLAY_BALL
@@ -54,11 +71,8 @@ simulator:
           nbt:
             aliensimulator: chest_dpet
     aura:
-      text: >-
-        Кейс с аурами
-
-        %price%
-      title: Ауры
+      text: 'i18n.simulator.alien.lootbox.label|!|i18n.simulator.alien.lootbox.contents_instrumental.aura'
+      title: 'i18n.simulator.alien.lootbox.aura.title'
       itemDisplay:
         itemStack:
           material: CLAY_BALL

@@ -3,15 +3,15 @@ wada:
     npcs:
       - &npc-rebirth
         location: rebirth-npc0
+        hitboxWidth: 1.4
+        hitboxHeight: 1.6
         modelResourcePath: bedrock/npc/npc_rebirth.model
         modelVersion: bedrockModel2
-        customName: >-
-          ¨4ccfb0Азума
-
-          §9<Перерождение>
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.rebirth|!|i18n.simulator.alien.guide.stages.rebirth.display_name'
         metadata:
           rebirth-menu: true
           worldEntity: rebirth-npc
+          hint: rebirth
       - <<: *npc-rebirth
         location: rebirth-npc1
       - <<: *npc-rebirth
@@ -30,79 +30,851 @@ wada:
         location: rebirth-npc8
 simulator:
   rebirth:
+    onRebornSound:
+      url: minecraft:rebirth
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    # A zero stat reward satisfies core validation; rebirth growth is applied to base production.
     levels:
       - rebirth: 1
         mainRequirement:
           type: resource
           resourceName: money
-          value: 10000
+          value: 230000
         requirements: []
-        upgrades: &rebirth-upgrades-percent-money
+        rewards:
           - type: stat
             stat:
               type: percent
-              name: money
-              value: 100
+              name: production-amount
+              value: 0.0
       - rebirth: 2
         mainRequirement:
           type: resource
           resourceName: money
-          value: 25000
+          value: 650000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
       - rebirth: 3
         mainRequirement:
           type: resource
           resourceName: money
-          value: 60000
+          value: 1550000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
       - rebirth: 4
         mainRequirement:
           type: resource
           resourceName: money
-          value: 150000
+          value: 8859000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
       - rebirth: 5
         mainRequirement:
           type: resource
           resourceName: money
-          value: 400000
+          value: 50222000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
       - rebirth: 6
         mainRequirement:
           type: resource
           resourceName: money
-          value: 1000000
+          value: 262446000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
       - rebirth: 7
         mainRequirement:
           type: resource
           resourceName: money
-          value: 2500000
+          value: 1258008000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
       - rebirth: 8
         mainRequirement:
           type: resource
           resourceName: money
-          value: 6000000
+          value: 5479682000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
       - rebirth: 9
         mainRequirement:
           type: resource
           resourceName: money
-          value: 15000000
+          value: 21406756000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
       - rebirth: 10
         mainRequirement:
           type: resource
           resourceName: money
-          value: 40000000
+          value: 73785712000
         requirements: []
-        upgrades: *rebirth-upgrades-percent-money
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 11
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 220160533000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 12
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 556627815000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 13
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 1164928828000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 14
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 1968122670000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 15
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 2894561071000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 16
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 4085323811000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 17
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 5567088706000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 18
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 7362771560000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 19
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 9492628079000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 20
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 11975676036000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 21
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 14831209244000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 22
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 18080247143000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 23
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 21746835373000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 24
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 25859169787000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 25
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 30450555010000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 26
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 35560230576000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 27
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 41234107085000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 28
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 47525456100000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 29
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 54495594243000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 30
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 62214596894000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 31
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 70762071487000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 32
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 80228015753000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 33
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 90713782623000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 34
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 102333171025000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 35
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 115213660443000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 36
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 129497806704000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 37
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 145344816807000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 38
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 162932321738000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 39
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 182458367784000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 40
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 204143649021000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 41
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 228234006179000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 42
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 255003220038000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 43
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 284756130904000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 44
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 317832119409000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 45
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 354608988158000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 46
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 395507288339000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 47
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 440995140637000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 48
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 491593605509000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 49
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 547882664266000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 50
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 610507879474000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 51
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 680187811055000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 52
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 757722273178000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 53
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 844001526767000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 54
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 940016513211000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 55
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 1046870246877000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 56
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 1165790497380000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 57
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 1298143907401000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 58
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 1445451708389000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 59
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 1609407214858000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 60
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 1791895298464000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 61
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 1995014065842000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 62
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 2221098989503000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 63
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 2472749769362000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 64
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 2752860233841000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 65
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 3064651624467000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 66
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 3411709646846000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 67
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 3798025714148000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 68
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 4228042857540000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 69
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 4706706831641000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0
+      - rebirth: 70
+        mainRequirement:
+          type: resource
+          resourceName: money
+          value: 5239523002850000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.0

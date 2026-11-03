@@ -1,0 +1,51 @@
+simulator:
+  quest:
+    nodeSettings:
+      size: [128, 128]
+      locked: ${simulator.storage}/upgrade/frames/normal-locked.png
+      excluded: ${simulator.storage}/upgrade/frames/normal-excluded.png
+      available: ${simulator.storage}/upgrade/frames/normal-available.png
+      affordable: ${simulator.storage}/upgrade/frames/normal-affordable.png
+      unlocked: ${simulator.storage}/upgrade/frames/normal-unlocked.png
+
+    menuSettings:
+      backgroundTexture: ${simulator.storage}/upgrade/quest/background.png
+      backgroundMode: FILL
+      backgroundParallax: 0.25
+      backgroundWidth: 2048
+      backgroundHeight: 576
+      decorDisplays:
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_01.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_02.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_03.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_04.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_05.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_06.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_07.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_08.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_09.png
+        - type: texture
+          path: ${simulator.storage}/upgrade/decor/planet_10.png
+      decorCount: 10
+      decorFrames: 120
+      dottedBackground: false
+      linkColors:
+        lockedFill: '#18232D'
+        lockedStroke: '#334A5E'
+        availableFill: '#245366'
+        availableStroke: '#42D9FF'
+        unlockedFill: '#42D9FF'
+        unlockedStroke: '#B5F2FF'
+        excludedFill: '#202328'
+        excludedStroke: '#454A52'
+      minScale: 0.35
+      maxScale: 1.35

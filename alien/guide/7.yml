@@ -1,0 +1,51 @@
+simulator:
+  guide:
+    stages:
+      - id: buy-pickaxe
+        relativeTutorials:
+          - mine
+        displayName: 'i18n.simulator.alien.guide.stages.buy_pickaxe.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-4
+              npcKey: guide-4
+              dialog:
+                title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
+                dialogLines:
+                  - &guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.buy_pickaxe.requirements.0.dialog.dialog_lines.0.text'
+                    dialogIcon: ${simulator.guide.dialogLine.dialogIcon}
+                    iconValue: ${simulator.guide.dialogLine.iconValue}
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.buy_pickaxe.requirements.0.dialog.post_click_dialog_lines.0.text'
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.buy_pickaxe.requirements.0.dialog.post_click_dialog_lines.1.text'
+                answerOptions:
+                  - text: 'i18n.simulator.alien.guide.answer_options.understood'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
+                objectKey: guide-4
+            explanation: 'i18n.simulator.alien.guide.stages.buy_pickaxe.requirements.0.explanation'
+          - requirement:
+              type: buy-shop-product
+              id: buy-pickaxe
+              shopName: pickaxe-shop
+              productId: default-pickaxe
+              quantity: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.open_shop'
+                metadataValue: pickaxe-shop
+              - type: element
+                handlerId: shop-menu
+                sequenceId: shop-menu
+            explanation: 'i18n.simulator.alien.guide.stages.buy_pickaxe.requirements.1.explanation'
+        next:
+          - stage: mine-ore

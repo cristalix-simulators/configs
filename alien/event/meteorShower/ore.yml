@@ -2,23 +2,22 @@ simulator:
   event:
     meteorShower:
       ore:
-        orePoint: ore
+        defaultPickaxe: bad-pickaxe
         ores:
           - id: iron_ore
             materials:
-              - IRON_ORE
-              - DEEPSLATE_IRON_ORE
+              - GREEN_CRYSTAL_BLOCK
+              - PURPLE_CRYSTAL_BLOCK
             respawnInterval: PT15S
             points: 5
           - id: gold_ore
             materials:
-              - GOLD_ORE
-              - DEEPSLATE_GOLD_ORE
+              - RED_CRYSTAL_BLOCK
+              - WHITE_CRYSTAL_BLOCK
             respawnInterval: PT30S
             points: 15
           - id: diamond_ore
             materials:
-              - DIAMOND_ORE
-              - DEEPSLATE_DIAMOND_ORE
+              - YELLOW_CRYSTAL_BLOCK
             respawnInterval: PT1M
             points: 50

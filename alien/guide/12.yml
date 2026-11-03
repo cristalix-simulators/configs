@@ -1,0 +1,45 @@
+simulator:
+  guide:
+    stages:
+      - id: rebirth
+        displayName: 'i18n.simulator.alien.guide.stages.rebirth.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-rebirth
+              npcKey: guide-8
+              dialog:
+                title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
+                dialogLines:
+                  - &guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.rebirth.requirements.0.dialog.dialog_lines.0.text'
+                    dialogIcon: ${simulator.guide.dialogLine.dialogIcon}
+                    iconValue: ${simulator.guide.dialogLine.iconValue}
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.rebirth.requirements.0.dialog.post_click_dialog_lines.0.text'
+                answerOptions:
+                  - text: 'i18n.simulator.alien.guide.answer_options.understood'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
+                objectKey: guide-8
+            explanation: 'i18n.simulator.alien.guide.stages.rebirth.requirements.0.explanation'
+          - requirement:
+              type: reborn
+              id: reborn
+              times: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.open_rebirth'
+                metadataValue: rebirth
+              - type: element
+                handlerId: rebirth-menu
+                sequenceId: rebirth-menu
+            explanation: 'i18n.simulator.alien.guide.stages.rebirth.requirements.1.explanation'
+        next:
+          - stage: spin-pet

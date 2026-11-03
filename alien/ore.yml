@@ -2,30 +2,36 @@ wada:
   tycoonPlate:
     tycoonPlates:
       - &plate-1
+        key: ore-in-plate-0
         location: ore-in-plate0
-        label: Сдать руду
+        label: 'i18n.simulator.alien.ore.tycoon_plates.ore_in_plate0.label'
         hitboxHeight: 2
-        size:
-          - 2
-          - 2
-          - 2
+        size: [2, 2, 2]
         metadata:
           ore-input-zone: true
       - <<: *plate-1
+        key: ore-in-plate-1
         location: ore-in-plate1
       - <<: *plate-1
+        key: ore-in-plate-2
         location: ore-in-plate2
       - <<: *plate-1
+        key: ore-in-plate-3
         location: ore-in-plate3
       - <<: *plate-1
+        key: ore-in-plate-4
         location: ore-in-plate4
       - <<: *plate-1
+        key: ore-in-plate-5
         location: ore-in-plate5
       - <<: *plate-1
+        key: ore-in-plate-6
         location: ore-in-plate6
       - <<: *plate-1
+        key: ore-in-plate-7
         location: ore-in-plate7
       - <<: *plate-1
+        key: ore-in-plate-8
         location: ore-in-plate8
   zone:
     zones:
@@ -55,50 +61,23 @@ wada:
   worldText:
     worldTexts:
       - location: r-afk-text-0
-        text: |-
-          §6§lAFK ЗОНА
-          §fВстаньте, чтобы 
-          ускорить процесс переработчика
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
       - location: r-afk-text-1
-        text: |-
-          §6§lAFK ЗОНА
-          §fВстаньте, чтобы 
-          ускорить процесс переработчика
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
       - location: r-afk-text-2
-        text: |-
-          §6§lAFK ЗОНА
-          §fВстаньте, чтобы 
-          ускорить процесс переработчика
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
       - location: r-afk-text-3
-        text: |-
-          §6§lAFK ЗОНА
-          §fВстаньте, чтобы 
-          ускорить процесс переработчика
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
       - location: r-afk-text-4
-        text: |-
-          §6§lAFK ЗОНА
-          §fВстаньте, чтобы 
-          ускорить процесс переработчика
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
       - location: r-afk-text-5
-        text: |-
-          §6§lAFK ЗОНА
-          §fВстаньте, чтобы 
-          ускорить процесс переработчика
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
       - location: r-afk-text-6
-        text: |-
-          §6§lAFK ЗОНА
-          §fВстаньте, чтобы 
-          ускорить процесс переработчика
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
       - location: r-afk-text-7
-        text: |-
-          §6§lAFK ЗОНА
-          §fВстаньте, чтобы 
-          ускорить процесс переработчика
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
       - location: r-afk-text-8
-        text: |-
-          §6§lAFK ЗОНА
-          §fВстаньте, чтобы 
-          ускорить процесс переработчика
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
 simulator:
   ore:
     offlineRecyclingPercent: 0.6
@@ -107,7 +86,7 @@ simulator:
       - name: green-crystal
         materials:
           - GREEN_CRYSTAL_BLOCK
-        displayName: Астралит
+        displayName: 'i18n.simulator.alien.ore.ores.green_crystal.display_name'
         respawnInterval: pt5m
         hardness: 0.25
         loot:
@@ -115,7 +94,7 @@ simulator:
       - name: purple-crystal
         materials:
           - PURPLE_CRYSTAL_BLOCK
-        displayName: Плазмит
+        displayName: 'i18n.simulator.alien.ore.ores.purple_crystal.display_name'
         respawnInterval: pt5m
         hardness: 0.4
         loot:
@@ -123,7 +102,7 @@ simulator:
       - name: red-crystal
         materials:
           - RED_CRYSTAL_BLOCK
-        displayName: Ураний
+        displayName: 'i18n.simulator.alien.ore.ores.red_crystal.display_name'
         respawnInterval: pt5m
         hardness: 0.6
         loot:
@@ -131,7 +110,7 @@ simulator:
       - name: white-crystal
         materials:
           - WHITE_CRYSTAL_BLOCK
-        displayName: Аномалит
+        displayName: 'i18n.simulator.alien.ore.ores.white_crystal.display_name'
         respawnInterval: pt5m
         hardness: 0.8
         loot:
@@ -139,15 +118,16 @@ simulator:
       - name: yellow-crystal
         materials:
           - YELLOW_CRYSTAL_BLOCK
-        displayName: Нейтрониум
+        displayName: 'i18n.simulator.alien.ore.ores.yellow_crystal.display_name'
         respawnInterval: pt5m
         hardness: 1.0
         loot:
           mysterious-yellow-crystal: 1
     rawOres:
       - name: mysterious-green-crystal
-        displayName: Астралит
-        description: Перерабатывается в Эволит
+        displayName: 'i18n.simulator.alien.ore.ores.green_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
         modelDisplay:
           path: bedrock/crystals/mysterious_crystal.model
           pos:
@@ -161,8 +141,9 @@ simulator:
             - 0
           texturePath: texture
       - name: mysterious-purple-crystal
-        displayName: Плазмит
-        description: Перерабатывается в Эволит
+        displayName: 'i18n.simulator.alien.ore.ores.purple_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
         modelDisplay:
           path: bedrock/crystals/mysterious_crystal.model
           pos:
@@ -176,8 +157,9 @@ simulator:
             - 0
           texturePath: texture_2
       - name: mysterious-red-crystal
-        displayName: Ураний
-        description: Перерабатывается в Эволит
+        displayName: 'i18n.simulator.alien.ore.ores.red_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
         modelDisplay:
           path: bedrock/crystals/mysterious_crystal.model
           pos:
@@ -191,8 +173,9 @@ simulator:
             - 0
           texturePath: texture_3
       - name: mysterious-white-crystal
-        displayName: Аномалит
-        description: Перерабатывается в Эволит
+        displayName: 'i18n.simulator.alien.ore.ores.white_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
         modelDisplay:
           path: bedrock/crystals/mysterious_crystal.model
           pos:
@@ -206,8 +189,9 @@ simulator:
             - 0
           texturePath: texture_4
       - name: mysterious-yellow-crystal
-        displayName: Нейтрониум
-        description: Перерабатывается в Эволит
+        displayName: 'i18n.simulator.alien.ore.ores.yellow_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
         modelDisplay:
           path: bedrock/crystals/mysterious_crystal.model
           pos:
@@ -221,12 +205,32 @@ simulator:
             - 0
           texturePath: texture_5
     pickaxes:
-      - name: default-pickaxe
-        displayName: Космическая кирка
-        description: Кирка для добычи руды в шахте
+      - name: bad-pickaxe
+        displayName: 'i18n.simulator.alien.ore.pickaxes.bad_pickaxe.display_name'
+        description: 'i18n.simulator.alien.ore.pickaxes.bad_pickaxe.description'
         itemDisplay:
           type: bukkit-item
           itemStack:
+            displayName: 'i18n.simulator.alien.common.colored_name|!|§7|!|i18n.simulator.alien.ore.pickaxes.bad_pickaxe.display_name'
+            material: IRON_PICKAXE
+            nbt:
+              sim_pickaxe: bad_pickaxe
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 0
+      - name: default-pickaxe
+        displayName: 'i18n.simulator.alien.ore.pickaxes.default_pickaxe.display_name'
+        description: 'i18n.simulator.alien.ore.pickaxes.bad_pickaxe.description'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            displayName: 'i18n.simulator.alien.common.colored_name|!|§b|!|i18n.simulator.alien.ore.pickaxes.default_pickaxe.display_name'
             material: IRON_PICKAXE
             nbt:
               sim_pickaxe: pickaxe
@@ -240,10 +244,11 @@ simulator:
             unbreakable: true
         radius: 0
       - name: donate-pickaxe
-        displayName: Квантовая кирка
+        displayName: 'i18n.simulator.alien.ore.pickaxes.donate_pickaxe.display_name'
         itemDisplay:
           type: bukkit-item
           itemStack:
+            displayName: 'i18n.simulator.alien.common.colored_name|!|§e|!|i18n.simulator.alien.ore.pickaxes.donate_pickaxe.display_name'
             material: DIAMOND_PICKAXE
             nbt:
               sim_pickaxe: donate_pickaxe
@@ -258,7 +263,7 @@ simulator:
         radius: 1
     ufos:
       - name: ufo
-        displayName: НЛО
+        displayName: 'i18n.simulator.alien.ore.ufos.ufo.display_name'
         modelDisplay:
           path: bedrock/ufo/ufo.model
         bagCapacity: 6
@@ -268,77 +273,68 @@ simulator:
         height: 1.5
     evolites:
       - name: common-evolite
-        displayName: Эволит
-        description: >-
-          Используется для наложения случайной обычной эволюции на пришельца
-
-          Получается при переработке руды, добытой в шахте
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.common'
         rarity: COMMON
-        probability: 0.09
         evolutions:
           - greed
-          - vessel
-          - depleted
-          - unstable-matrix
           - fragile
-          - clogged
-          - event-curse
-          - turbulence
+          - common-extraction
+          - fortune
+          - impulse
+          - recovery
         textureDisplay:
           path: simulator:textures/menu/evolite.png
       - name: rare-evolite
-        displayName: Эволит
-        description: >-
-          Используется для наложения случайной редкой эволюции на пришельца
-
-          Получается при переработке руды, добытой в шахте
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.rare'
         rarity: RARE
-        probability: 0.075
         evolutions:
           - extraction
-          - resonance
-          - crystalline
-          - adaptive
+          - accumulation
+          - lucky-orbit
+          - momentum
+          - enrichment
+          - reactivation
         textureDisplay:
           path: simulator:textures/menu/evolite_rare.png
       - name: epic-evolite
-        displayName: Эволит
-        description: >-
-          Используется для наложения случайной эпической эволюции на пришельца
-
-          Получается при переработке руды, добытой в шахте
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.epic'
         rarity: EPIC
-        probability: 0.06
         evolutions:
-          - impulsive
-          - fortune
-          - catalyst
+          - aurora
+          - monolith
+          - plasmoid
+          - acceleration
+          - crystallization
+          - resurgence
         textureDisplay:
           path: simulator:textures/menu/evolite_epic.png
       - name: legendary-evolite
-        displayName: Эволит
-        description: >-
-          Используется для наложения случайной легендарной эволюции на
-          пришельца
-
-          Получается при переработке руды, добытой в шахте
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.legendary'
         rarity: LEGENDARY
-        probability: 0.055
         evolutions:
-          - quasar
+          - singularity
+          - eclipse
+          - stellar-fortune
+          - warp
+          - prism
+          - pulsar
         textureDisplay:
           path: simulator:textures/menu/evolite_legendary.png
       - name: mythic-evolite
-        displayName: Эволит
-        description: >-
-          Используется для наложения случайной мифической эволюции на
-          пришельца
-
-          Получается при переработке руды, добытой в шахте
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.mythic'
         rarity: MYTHIC
-        probability: 0.045
         evolutions:
-          - genetic
+          - absolute-zero
+          - genesis
+          - quasar
+          - recursion
+          - hyperspace
+          - transmutation
         textureDisplay:
           path: simulator:textures/menu/evolite_mythic.png
     recycler:
@@ -397,13 +393,8 @@ simulator:
             - 0.5
           location: recycler-bar-8
     mineRefreshers:
-      - name: ore-refresh-charge
-        displayName: Восстановление шахты
-        description: >-
-          §d• §fМгновенно восстанавливает всю добытую руду в шахте
-
-          §d• §fРаботает на всех шахтах
-
-          §d• §fРасходуется после применения
+      - name: mine-refresher
+        displayName: 'i18n.simulator.alien.ore.mine_refreshers.mine_refresher.display_name'
+        description: 'i18n.simulator.alien.ore.mine_refreshers.mine_refresher.description'
         textureDisplay:
-          path: ${simulator.donate.displays.ore-refresh-charge.path}
+          path: ${simulator.donate.displays.mine-refresher.path}

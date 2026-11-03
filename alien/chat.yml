@@ -1,0 +1,80 @@
+simulator:
+  chat:
+    joinMessage:
+      type: chat
+      id: join-message
+      text:
+        - text: "\n"
+        - text: "\n     §7Старт сезона §a06.07.2067 16:00 МСК"
+        - text: "\n     §7Конец сезона §a23.12.2026"
+        - text: "\n"
+        - text: "\n     §7Гайд на форуме §bforum.cristalix.gg/threads/306630/"
+          hoverEvent:
+            action: SHOW_TEXT
+            value: 'i18n.simulator.alien.common.open_link_hint'
+          clickEvent:
+            action: OPEN_URL
+            value: "https://forum.cristalix.gg/threads/306630/"
+        - text: "\n     §7Discord §bdiscord.gg/9sQ4Xfczz"
+          hoverEvent:
+            action: SHOW_TEXT
+            value: 'i18n.simulator.alien.common.open_link_hint'
+          clickEvent:
+            action: OPEN_URL
+            value: "https://discord.gg/9sQ4Xfczz"
+        - text: "\n     §7Telegram §bt.me/cristalix_simulators"
+          hoverEvent:
+            action: SHOW_TEXT
+            value: 'i18n.simulator.alien.common.open_link_hint'
+          clickEvent:
+            action: OPEN_URL
+            value: "https://t.me/cristalix_simulators"
+        - text: "\n"
+    randomMessages:
+#      - type: chat
+#        id: feedback
+#        text:
+#          - text: "\n"
+#          - text: "\n    §7Хотите повлиять на развитие режима?"
+#          - text: "\n    §6§l[ОСТАВИТЬ ОТЗЫВ]"
+#            hoverEvent:
+#              action: SHOW_TEXT
+#              value: " Открыть"
+#            clickEvent:
+#              action: RUN_COMMAND
+#              value: "/fb-review-open" # TODO: set game name later
+#          - text: "\n"
+      - type: chat
+        id: telegram
+        text:
+          - text: "\n"
+          - text: "\n    §7Следите за обновлениями, конкурсами и спойлерами в наших соц. сетях!"
+          - text: "\n     §7Discord §bdiscord.gg/9sQ4Xfczz"
+            hoverEvent:
+              action: SHOW_TEXT
+              value: 'i18n.simulator.alien.common.open_link_hint'
+            clickEvent:
+              action: OPEN_URL
+              value: "https://discord.gg/9sQ4Xfczz"
+          - text: "\n     §7Telegram §bt.me/cristalix_simulators"
+            hoverEvent:
+              action: SHOW_TEXT
+              value: 'i18n.simulator.alien.common.open_link_hint'
+            clickEvent:
+              action: OPEN_URL
+              value: "https://t.me/cristalix_simulators"
+          - text: "\n"
+      - type: chat
+        id: bug-bot
+        text:
+          - text: "\n"
+          - text: "\n     §7Нашел баг? Пиши в §aБаг-Бота§7!"
+          - text: "\n     §ahttps://t.me/c7xbugs_bot"
+            hoverEvent:
+              action: SHOW_TEXT
+              value: 'i18n.simulator.alien.common.open_link_hint'
+            clickEvent:
+              action: OPEN_URL
+              value: "https://t.me/c7xbugs_bot"
+          - text: "\n"
+    randomMessageInterval: PT5M

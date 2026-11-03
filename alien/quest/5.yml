@@ -1,0 +1,584 @@
+simulator:
+  quest:
+    nodeSettings: &nodeSettings
+      size: ${simulator.quest.nodeSettings.size}
+      locked: ${simulator.quest.nodeSettings.locked}
+      excluded: ${simulator.quest.nodeSettings.excluded}
+      available: ${simulator.quest.nodeSettings.available}
+      affordable: ${simulator.quest.nodeSettings.affordable}
+      unlocked: ${simulator.quest.nodeSettings.unlocked}
+
+    branches:
+      - id: location-4
+        displayName: 'i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        requirements:
+          - id: quest-location-4-branch-requirement-1
+            type: world
+            worldId: '5'
+        quests:
+          - id: location-4-egg-supply
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_0|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_1|!|60'
+            requirements:
+              - id: quest-location-4-egg-supply-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-4
+                productId: base-egg-4
+                quantity: 60
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-egg-supply-reward-1
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-288, 336]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/egg-price.png
+
+          - id: location-4-egg-supply-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_0|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_1|!|240'
+            requirements:
+              - id: quest-location-4-egg-supply-stage-2-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-4
+                productId: base-egg-4
+                quantity: 240
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-egg-supply-stage-2-reward-1
+            parents:
+              - location-4-egg-supply
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-512, 368]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/egg-price.png
+
+          - id: location-4-incubation
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_1|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.grow_aliens|!|60'
+            requirements:
+              - id: quest-location-4-incubation-requirement-1
+                type: grow-alien
+                quantity: 60
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-incubation-reward-1
+            parents:
+              - location-4-egg-supply
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, 656]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/alien-base-stats.png
+
+          - id: location-4-incubation-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_1|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.grow_aliens|!|240'
+            requirements:
+              - id: quest-location-4-incubation-stage-2-requirement-1
+                type: grow-alien
+                quantity: 240
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-incubation-stage-2-reward-1
+            parents:
+              - location-4-incubation
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-32, 1008]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/alien-base-stats.png
+
+          - id: location-4-alien-merge
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_2|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.merge_aliens|!|20'
+            requirements:
+              - id: quest-location-4-alien-merge-requirement-1
+                type: merge-alien
+                quantity: 20
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-alien-merge-reward-1
+            parents:
+              - location-4-incubation
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [288, 656]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/merge-bonus.png
+
+          - id: location-4-alien-merge-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_2|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.merge_aliens|!|80'
+            requirements:
+              - id: quest-location-4-alien-merge-stage-2-requirement-1
+                type: merge-alien
+                quantity: 80
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-alien-merge-stage-2-reward-1
+            parents:
+              - location-4-alien-merge
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [544, 656]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/merge-bonus.png
+
+          - id: location-4-ore-stock
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_3|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.mine_ore|!|180'
+            requirements:
+              - id: quest-location-4-ore-stock-requirement-1
+                type: mine-ore
+                quantity: 180
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-ore-stock-reward-1
+            parents:
+              - location-4-egg-supply
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, 112]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/mineral-amount.png
+
+          - id: location-4-ore-stock-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_3|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.mine_ore|!|720'
+            requirements:
+              - id: quest-location-4-ore-stock-stage-2-requirement-1
+                type: mine-ore
+                quantity: 720
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-ore-stock-stage-2-reward-1
+            parents:
+              - location-4-ore-stock
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, -144]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/mineral-amount.png
+
+          - id: location-4-recycling
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_4|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.recycle_ore|!|135'
+            requirements:
+              - id: quest-location-4-recycling-requirement-1
+                type: recycle-ore
+                quantity: 135
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-recycling-reward-1
+            parents:
+              - location-4-ore-stock
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [288, 112]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/recycler-speed.png
+
+          - id: location-4-recycling-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_4|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.recycle_ore|!|540'
+            requirements:
+              - id: quest-location-4-recycling-stage-2-requirement-1
+                type: recycle-ore
+                quantity: 540
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-recycling-stage-2-reward-1
+              - type: game-object
+                name: evolution-cleanser
+                quantity: 1
+                id: quest-location-4-recycling-stage-2-reward-2
+            parents:
+              - location-4-recycling
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [608, 80]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/recycler-speed.png
+
+          - id: location-4-evolution
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_5|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.apply_evolites|!|5'
+            requirements:
+              - id: quest-location-4-evolution-requirement-1
+                type: apply-evolite
+                quantity: 5
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-evolution-reward-1
+            parents:
+              - location-4-incubation
+              - location-4-recycling
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [544, 336]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/evolution-chance.png
+
+          - id: location-4-evolution-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_5|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.apply_evolites|!|15'
+            requirements:
+              - id: quest-location-4-evolution-stage-2-requirement-1
+                type: apply-evolite
+                quantity: 15
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-evolution-stage-2-reward-1
+              - type: game-object
+                name: evolution-selector
+                quantity: 1
+                id: quest-location-4-evolution-stage-2-reward-2
+            parents:
+              - location-4-evolution
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [864, 336]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/evolution-chance.png
+
+          - id: location-4-pet-case
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_6|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_0|!|2'
+            requirements:
+              - id: quest-location-4-pet-case-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - pet4
+                  - donate-pet4
+                lootBoxId: pet4
+                count: 2
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-pet-case-reward-1
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-512, -528]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-4-pet-case-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_6|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_0|!|6'
+            requirements:
+              - id: quest-location-4-pet-case-stage-2-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - pet4
+                  - donate-pet4
+                lootBoxId: pet4
+                count: 6
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-pet-case-stage-2-reward-1
+            parents:
+              - location-4-pet-case
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-864, -464]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-4-ship-restoration
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_19|!|I'
+            description: 'i18n.simulator.alien.quest.objectives_2|!|i18n.simulator.alien.quest.actions.action_1|!|60|!|i18n.simulator.alien.quest.actions.action_0|!|2'
+            requirements:
+              - id: quest-location-4-ship-restoration-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-4
+                productId: base-egg-4
+                quantity: 60
+              - id: quest-location-4-ship-restoration-requirement-2
+                type: open-loot-box
+                lootBoxIds:
+                  - pet4
+                  - donate-pet4
+                lootBoxId: pet4
+                count: 2
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-ship-restoration-reward-1
+            parents:
+              - location-4-egg-supply
+              - location-4-pet-case
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-288, -528]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/egg-price.png
+
+          - id: location-4-ship-restoration-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_19|!|II'
+            description: 'i18n.simulator.alien.quest.objectives_2|!|i18n.simulator.alien.quest.actions.action_1|!|240|!|i18n.simulator.alien.quest.actions.action_0|!|6'
+            requirements:
+              - id: quest-location-4-ship-restoration-stage-2-requirement-1
+                type: buy-shop-product
+                shopName: egg-shop-4
+                productId: base-egg-4
+                quantity: 240
+              - id: quest-location-4-ship-restoration-stage-2-requirement-2
+                type: open-loot-box
+                lootBoxIds:
+                  - pet4
+                  - donate-pet4
+                lootBoxId: pet4
+                count: 6
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-ship-restoration-stage-2-reward-1
+            parents:
+              - location-4-ship-restoration
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [-256, -816]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/egg-price.png
+
+          - id: location-4-pet-awakening
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_20|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_2|!|1'
+            requirements:
+              - id: quest-location-4-pet-awakening-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 1
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-pet-awakening-reward-1
+            parents:
+              - location-4-ship-restoration
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, -528]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-4-pet-awakening-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_20|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_2|!|2'
+            requirements:
+              - id: quest-location-4-pet-awakening-stage-2-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 2
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-pet-awakening-stage-2-reward-1
+            parents:
+              - location-4-pet-awakening
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [352, -464]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+
+          - id: location-4-event-participation
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_21|!|I'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_3|!|1'
+            requirements:
+              - id: quest-location-4-event-participation-requirement-1
+                type: join-event
+                times: 1
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-event-participation-reward-1
+            parents:
+              - location-4-ship-restoration
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [0, -1008]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/event-chance.png
+
+          - id: location-4-event-participation-stage-2
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_21|!|II'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_3|!|2'
+            requirements:
+              - id: quest-location-4-event-participation-stage-2-requirement-1
+                type: join-event
+                times: 2
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 1
+                id: quest-location-4-event-participation-stage-2-reward-1
+            parents:
+              - location-4-event-participation
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [320, -1008]
+              texture:
+                type: texture
+                path: ${simulator.storage}/upgrade/icons/event-chance.png
+
+#          - id: location-4-growing-base
+#            displayName: Пополнение базы
+#            description: Вырастите §e20 пришельцев§r
+#            requirements:
+#              - id: quest-location-4-growing-base-requirement-1
+#                type: grow-alien
+#                quantity: 20
+#            rewards:
+#              - id: quest-location-4-growing-base-reward-1
+#                type: game-object
+#                name: epic-egg-4
+#                quantity: 1
+#                display:
+#                  type: model
+#                  path: bedrock/egg/egg1.model
+#                  texturePath: texture3
+#                  baseSize: 11
+#                  pos: [0, 6.5, 0]
+#            parents:
+#              - location-4-incubation
+#
+#          - id: location-4-merge-expert
+#            displayName: Мастер объединения
+#            description: Выполните §e10 объединений§r пришельцев
+#            requirements:
+#              - id: quest-location-4-merge-expert-requirement-1
+#                type: merge-alien
+#                quantity: 10
+#            rewards:
+#              - id: quest-location-4-merge-expert-reward-1
+#                type: game-object
+#                name: epic-egg-4
+#                quantity: 2
+#                display:
+#                  type: model
+#                  path: bedrock/egg/egg1.model
+#                  texturePath: texture3
+#                  baseSize: 11
+#                  pos: [0, 6.5, 0]
+#            parents:
+#              - location-4-alien-merge
+
+#          - id: location-4-mining-shift
+#            displayName: Шахтерская смена
+#            description: Добудьте §e50 блоков руды§r и переработайте §e30 единиц§r
+#            requirements:
+#              - id: quest-location-4-mining-shift-requirement-1
+#                type: mine-ore
+#                quantity: 50
+#              - id: quest-location-4-mining-shift-requirement-2
+#                type: recycle-ore
+#                quantity: 30
+#            rewards:
+#              - id: quest-location-4-mining-shift-reward-1
+#                type: game-object
+#                name: money
+#                quantity: 2500
+#                display:
+#                  type: texture
+#                  path: simulator:textures/resource/money.png
+#              - id: quest-location-4-mining-shift-reward-2
+#                type: game-object
+#                name: rezonit
+#                quantity: 1
+#                display:
+#                  type: texture
+#                  path: simulator:textures/resource/rezonit.png
+#
+#          - id: location-4-pet-collection
+#            displayName: Коллекция спутников
+#            description: Откройте §e3 кейса с питомцами§r в локации §b«Заброшенный корабль»§r
+#            requirements:
+#              - id: quest-location-4-pet-collection-requirement-1
+#                type: open-loot-box
+#                lootBoxIds:
+#                  - pet4
+#                  - donate-pet4
+#                lootBoxId: pet4
+#                count: 3
+#            rewards:
+#              - id: quest-location-4-pet-collection-reward-1
+#                type: game-object
+#                name: rezonit
+#                quantity: 2
+#                display:
+#                  type: texture
+#                  path: simulator:textures/resource/rezonit.png
+#
+#          - id: location-4-rare-egg-supply
+#            displayName: Редкая партия
+#            description: Купите §e10 редких яиц§r в магазине локации §b«Заброшенный корабль»§r
+#            requirements:
+#              - id: quest-location-4-rare-egg-supply-requirement-1
+#                type: buy-shop-product
+#                shopName: egg-shop-4
+#                productId: rare-egg-4
+#                quantity: 10
+#            rewards:
+#              - id: quest-location-4-rare-egg-supply-reward-1
+#                type: game-object
+#                name: epic-egg-4
+#                quantity: 2
+#                display:
+#                  type: model
+#                  path: bedrock/egg/egg1.model
+#                  texturePath: texture3
+#                  baseSize: 11
+#                  pos: [0, 6.5, 0]

@@ -1,0 +1,29 @@
+wada:
+  npc:
+    npcs:
+      - &npc-tutorial
+        location: tutorial-npc0
+        hitboxWidth: 1.3
+        hitboxHeight: 1.65
+        modelResourcePath: bedrock/npc/npc_tutorial.model
+        modelVersion: bedrockModel2
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.menu_tutorial|!|i18n.simulator.alien.npc.roles.menu_tutorial'
+        metadata:
+          tutorial-menu: true
+          worldEntity: tutorial-npc
+      - <<: *npc-tutorial
+        location: tutorial-npc1
+      - <<: *npc-tutorial
+        location: tutorial-npc2
+      - <<: *npc-tutorial
+        location: tutorial-npc3
+      - <<: *npc-tutorial
+        location: tutorial-npc4
+      - <<: *npc-tutorial
+        location: tutorial-npc5
+      - <<: *npc-tutorial
+        location: tutorial-npc6
+      - <<: *npc-tutorial
+        location: tutorial-npc7
+      - <<: *npc-tutorial
+        location: tutorial-npc8

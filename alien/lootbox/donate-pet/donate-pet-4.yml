@@ -13,34 +13,46 @@ simulator:
         textKey: loot-box-donate-pet4
         currency: donate
         price:
-          '1': 189
-          '3': 567
-          '5': 945
+          '1': ${simulator.donate.prices.donate-pet-loot-box-4.1}
+          '3': ${simulator.donate.prices.donate-pet-loot-box-4.3}
+          '5': ${simulator.donate.prices.donate-pet-loot-box-4.5}
         rewards:
           - gameObjectId: prismarine-slime
-            probability: 0.1
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: twin-shard
-            probability: 0.1
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: citrine-chick
-            probability: 0.1
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: aquamarine-sprite
-            probability: 0.1
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: amethyst-specter
-            probability: 0.1
+            probability: 0.09
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: quartz-hound
-            probability: 0.1
+            probability: 0.09
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: spectrum-shard
-            probability: 0.1
+            probability: 0.09
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: diamond-sentinel
-            probability: 0.08
+            probability: 0.07
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: prism-crown
-            probability: 0.08
+            probability: 0.07
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: cosmic-quartz
             probability: 0.06
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: geode-core
-            probability: 0.05
+            probability: 0.04
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: golden-geode
-            probability: 0.03
+            probability: 0.01
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}

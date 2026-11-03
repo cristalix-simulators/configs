@@ -3,16 +3,16 @@ wada:
     npcs:
       - &npc-awakening-npc
         location: awakening-npc0
+        hitboxWidth: 1.1
+        hitboxHeight: 2.05
         modelResourcePath: bedrock/npc/npc_upgrade.model
         modelVersion: bedrockModel2
         currentModelAnimationId: idle
-        customName: >-
-          ¨4ccfb0Сэйран
-
-          §9<Пробудитель>
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.awakening|!|i18n.simulator.alien.npc.roles.awakening'
         metadata:
           awakening-machine: '0'
           worldEntity: awakening-npc
+          hint: awakening
       - <<: *npc-awakening-npc
         location: awakening-npc1
       - <<: *npc-awakening-npc
@@ -131,6 +131,24 @@ simulator:
         size:
           - 1
           - 1
+    onStartSound:
+      url: minecraft:awakening_beam
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    onSuccessSound:
+      url: minecraft:am6_laser_beam_sfx_1
+      volume: 0.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    onFailedSound:
+      url: minecraft:am6_laser_beam_wind_sfx_1
+      volume: 0.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
     firstPhaseDuration: pt1.5s
     secondPhaseDuration: pt4.75s
     successAnimation: success
@@ -148,7 +166,20 @@ simulator:
           LEGENDARY: 0.5
           MYTHIC: 0.5
           SECRET: 0.5
-        paymentResources:
-          rezonit: 1
-          donate: 0
-        donateId: pet-awakening
+        upgradePercents:
+          COMMON: 1.0
+          RARE: 1.0
+          EPIC: 1.0
+          LEGENDARY: 1.0
+          MYTHIC: 1.0
+          SECRET: 1.0
+        successProbabilityReductionPerLevel: 0.1
+        minProbability: 0.01
+        rezonitPrice: 1
+    statUpgradePercent: 1.0
+    protectionCatalyst:
+      name: ${simulator.perk.awakening-protection-catalyst.name}
+      displayName: ${simulator.perk.awakening-protection-catalyst.displayName}
+      description: ${simulator.perk.awakening-protection-catalyst.description}
+      textureDisplay:
+        path: ${simulator.donate.displays.awakening-protection-catalyst.path}

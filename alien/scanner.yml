@@ -3,17 +3,16 @@ wada:
     npcs:
       - &npc-scanner
         location: scanner1-npc0
+        hitboxWidth: 1.2
+        hitboxHeight: 1.9
         modelResourcePath: bedrock/npc/npc_scanner.model
         modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: >-
-          ¨4ccfb0Никсос
-
-          §9<Панель управления>
+        currentModelAnimationId: idle2
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.scanner|!|i18n.simulator.alien.control_panel.header'
         metadata:
           worldEntity: scanner-npc
-          alien-info-menu: true
-          category: incubator
+          controlPanelMenu: true
+          controlPanelCategory: incubator
       - <<: *npc-scanner
         location: scanner1-npc1
       - <<: *npc-scanner
@@ -32,16 +31,15 @@ wada:
         location: scanner1-npc8
       - &npc-scanner-2
         location: scanner2-npc0
+        hitboxWidth: 1.2
+        hitboxHeight: 1.9
         modelResourcePath: bedrock/npc/npc_scanner.model
         modelVersion: bedrockModel2
-        currentModelAnimationId: idle
-        customName: >-
-          ¨4ccfb0Никсос
-
-          §9<Панель управления>
+        currentModelAnimationId: idle2
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.scanner|!|i18n.simulator.alien.control_panel.header'
         metadata:
-          alien-info-menu: true
-          category: factory
+          controlPanelMenu: true
+          controlPanelCategory: factory
       - <<: *npc-scanner-2
         location: scanner2-npc1
       - <<: *npc-scanner-2

@@ -1,0 +1,15 @@
+simulator:
+  booster:
+    boosters:
+      - type: stat-booster
+        name: global-pollen-booster
+        displayName: 'Бустер пыльцы'
+        description: 'Увеличивает сбор пыльцы для всех игроков'
+        textureDisplay:
+          path: ${simulator.storage}/beeswarm/booster/pollen-booster.png
+        boosterType: GLOBAL
+        stat:
+          type: percent
+          name: pollen
+          value: 0.25
+        duration: PT30M

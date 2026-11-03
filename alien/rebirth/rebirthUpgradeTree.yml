@@ -2,15 +2,12 @@ wada:
   talent:
     talentTrees:
       - key: rebirth_tree
-        title: Дерево улучшений
-        description: Улучшения перерождения
         rules:
           requireConnectionToStart: true
           resetAllowed: true
-          refundAllowed: true
+          refundAllowed: false
           upgradeTimeoutMillis: 10000
-          usePoints: false
-          schemeVersion: 1
+          usePoints: true
         style:
           backgroundTexture: ${simulator.storage}/upgrade/background/skillbackground_scene_16.png
           backgroundParallax: 0.16
@@ -50,6 +47,31 @@ wada:
             - ${simulator.storage}/upgrade/decor/planet_30.png
           decorCount: 10
           decorFrames: 120
+          frames:
+            START: &start-frames
+              locked: ${simulator.storage}/upgrade/frames/start-locked.png
+              excluded: ${simulator.storage}/upgrade/frames/start-excluded.png
+              available: ${simulator.storage}/upgrade/frames/start-available.png
+              affordable: ${simulator.storage}/upgrade/frames/start-affordable.png
+              unlocked: ${simulator.storage}/upgrade/frames/start-unlocked.png
+            NORMAL: &normal-frames
+              locked: ${simulator.storage}/upgrade/frames/normal-locked.png
+              excluded: ${simulator.storage}/upgrade/frames/normal-excluded.png
+              available: ${simulator.storage}/upgrade/frames/normal-available.png
+              affordable: ${simulator.storage}/upgrade/frames/normal-affordable.png
+              unlocked: ${simulator.storage}/upgrade/frames/normal-unlocked.png
+            NOTABLE: *normal-frames
+            KEYSTONE: *start-frames
+            DECORATION: *normal-frames
+          linkColors:
+            lockedFill: '#18232D'
+            lockedStroke: '#334A5E'
+            availableFill: '#245366'
+            availableStroke: '#42D9FF'
+            unlockedFill: '#42D9FF'
+            unlockedStroke: '#B5F2FF'
+            excludedFill: '#202328'
+            excludedStroke: '#454A52'
           coloredLinks: true
           animatedLinks: true
           dottedBackground: false
@@ -58,579 +80,922 @@ wada:
           linkColor: '#334A5E'
           activeLinkColor: '#42D9FF'
         texts:
-          points: 'Очки: %a'
-          progress: 'Прогресс: %a/%b'
-          pathCost: 'Стоимость пути: %a'
-          rank: Уровень %a/%b
-          cost: 'Стоимость: %a'
+          points: 'Доступно очков: %a'
+          progress: 'Изучено улучшений: %a/%b'
+          pathCost: 'Стоимость всех улучшений на пути: %a'
+          rank: 'Уровень улучшения: %a/%b'
+          cost: 'Стоимость улучшения: %a'
         nodes:
           - nodeId: '1'
+            title: 'Первые шаги'
+            rankCosts: [1]
             kind: START
             pos:
               - 0
               - 0
             size: 104
             maxRank: 1
-            title: Ядро перерождения
-            description: Повышает общий доход после перерождения
             iconTexture: ${simulator.storage}/upgrade/icons/income-multiplier.png
             iconScale: 1
           - nodeId: '101'
+            title: 'Шахтерская хватка'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
               - 0
-              - -136
+              - -150
             size: 80
             maxRank: 1
             parents:
               - '1'
-            title: Переработка I
-            description: Повышает скорость переработки руды
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-speed.png
+            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
             iconScale: 1
           - nodeId: '102'
+            title: 'Богатая жила'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - -104
-              - -232
+              - -110
+              - -270
             size: 64
             maxRank: 1
             parents:
               - '101'
-            title: Накопитель I
-            description: Увеличивает вместимость переработчика
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-capacity.png
+            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
             iconScale: 1
           - nodeId: '103'
+            title: 'Ценная находка'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - -168
-              - -344
+              - 110
+              - -270
+            size: 64
+            maxRank: 1
+            parents:
+              - '101'
+            iconTexture: ${simulator.storage}/upgrade/icons/double-mineral-drop-chance.png
+            iconScale: 1
+          - nodeId: '104'
+            title: 'Глубокий забой'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -190
+              - -390
             size: 64
             maxRank: 1
             parents:
               - '102'
-            title: Чистая переработка I
-            description: Повышает эффективность переработки руды
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-efficiency.png
+            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
             iconScale: 1
-          - nodeId: '104'
+          - nodeId: '105'
+            title: 'Рабочий ритм'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - -104
-              - -464
+              - -60
+              - -400
+            size: 64
+            maxRank: 1
+            parents:
+              - '102'
+            iconTexture: ${simulator.storage}/upgrade/icons/recycler-speed.png
+            iconScale: 1
+          - nodeId: '106'
+            title: 'Чистый минерал'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 60
+              - -400
             size: 64
             maxRank: 1
             parents:
               - '103'
-            title: Богатая добыча I
-            description: Увеличивает количество добываемых минералов
-            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
-            iconScale: 1
-          - nodeId: '105'
-            kind: NORMAL
-            pos:
-              - 0
-              - -248
-            size: 64
-            maxRank: 1
-            parents:
-              - '101'
-            title: Кристальный резонанс I
-            description: Повышает шанс получить двойной минерал
-            iconTexture: ${simulator.storage}/upgrade/icons/double-mineral-drop-chance.png
-            iconScale: 1
-          - nodeId: '106'
-            kind: NORMAL
-            pos:
-              - 0
-              - -376
-            size: 64
-            maxRank: 1
-            parents:
-              - '105'
-            title: Поток материала I
-            description: Повышает скорость производства материала
-            iconTexture: ${simulator.storage}/upgrade/icons/material-production-speed.png
-            iconScale: 1
-          - nodeId: '107'
-            kind: NORMAL
-            pos:
-              - 0
-              - -504
-            size: 64
-            maxRank: 1
-            parents:
-              - '106'
-            title: Переработка II
-            description: Дополнительно повышает скорость переработки руды
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-speed.png
-            iconScale: 1
-          - nodeId: '108'
-            kind: NORMAL
-            pos:
-              - 104
-              - -232
-            size: 64
-            maxRank: 1
-            parents:
-              - '101'
-            title: Чистая переработка II
-            description: Дополнительно повышает эффективность переработки руды
             iconTexture: ${simulator.storage}/upgrade/icons/recycler-efficiency.png
             iconScale: 1
-          - nodeId: '109'
+          - nodeId: '107'
+            title: 'Подземный клад'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - 168
-              - -344
+              - 190
+              - -390
             size: 64
             maxRank: 1
             parents:
-              - '108'
-            title: Накопитель II
-            description: Дополнительно увеличивает вместимость переработчика
-            iconTexture: ${simulator.storage}/upgrade/icons/recycler-capacity.png
+              - '103'
+            iconTexture: ${simulator.storage}/upgrade/icons/double-mineral-drop-chance.png
             iconScale: 1
-          - nodeId: '110'
+          - nodeId: '108'
+            title: 'Недра планеты'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - 104
-              - -464
-            size: 64
-            maxRank: 1
-            parents:
-              - '109'
-            title: Богатая добыча II
-            description: Дополнительно увеличивает количество добываемых минералов
-            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
-            iconScale: 1
-          - nodeId: '111'
-            kind: NORMAL
-            pos:
-              - -56
-              - -608
+              - -210
+              - -525
             size: 64
             maxRank: 1
             parents:
               - '104'
-              - '107'
-            title: Кристальный резонанс II
-            description: Дополнительно повышает шанс получить двойной минерал
-            iconTexture: ${simulator.storage}/upgrade/icons/double-mineral-drop-chance.png
+            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
             iconScale: 1
-          - nodeId: '112'
+          - nodeId: '109'
+            title: 'Запас ресурсов'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - 56
-              - -608
+              - -70
+              - -535
+            size: 64
+            maxRank: 1
+            parents:
+              - '105'
+            iconTexture: ${simulator.storage}/upgrade/icons/recycler-capacity.png
+            iconScale: 1
+          - nodeId: '110'
+            title: 'Тонкая обработка'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 70
+              - -535
+            size: 64
+            maxRank: 1
+            parents:
+              - '106'
+            iconTexture: ${simulator.storage}/upgrade/icons/recycler-efficiency.png
+            iconScale: 1
+          - nodeId: '111'
+            title: 'Поток материалов'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 210
+              - -525
             size: 64
             maxRank: 1
             parents:
               - '107'
+            iconTexture: ${simulator.storage}/upgrade/icons/material-production-speed.png
+            iconScale: 1
+          - nodeId: '112'
+            title: 'Горное дело'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -110
+              - -675
+            size: 64
+            maxRank: 1
+            parents:
+              - '108'
+              - '109'
+            iconTexture: ${simulator.storage}/upgrade/icons/recycler-speed.png
+            iconScale: 1
+          - nodeId: '113'
+            title: 'Ресурсный резерв'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 110
+              - -675
+            size: 64
+            maxRank: 1
+            parents:
               - '110'
-            title: Поток материала II
-            description: Дополнительно повышает скорость производства материала
+              - '111'
+            iconTexture: ${simulator.storage}/upgrade/icons/recycler-capacity.png
+            iconScale: 1
+          - nodeId: '114'
+            title: 'Промышленный размах'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 0
+              - -810
+            size: 80
+            maxRank: 1
+            parents:
+              - '112'
+              - '113'
             iconTexture: ${simulator.storage}/upgrade/icons/material-production-speed.png
             iconScale: 1
           - nodeId: '118'
+            title: 'Хозяин недр'
+            rankCosts: [6]
             kind: KEYSTONE
             pos:
               - 0
-              - -736
+              - -970
             size: 96
             maxRank: 1
             parents:
-              - '111'
-              - '112'
-            title: Ядро шахты
-            description: Повышает скорость производства материалов
-            iconTexture: ${simulator.storage}/upgrade/icons/material-production-speed.png
+              - '114'
+            iconTexture: ${simulator.storage}/upgrade/icons/mineral-amount.png
             iconScale: 1
           - nodeId: '201'
+            title: 'Развитие колонии'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
-              - -128
-              - 96
+              - -150
+              - 0
             size: 80
             maxRank: 1
             parents:
               - '1'
-            title: Производство I
-            description: Увеличивает доход пришельцев за тик
             iconTexture: ${simulator.storage}/upgrade/icons/production-amount.png
             iconScale: 1
           - nodeId: '202'
+            title: 'Первые плоды'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - -240
-              - 160
+              - -270
+              - -110
             size: 64
             maxRank: 1
             parents:
               - '201'
-            title: Темп производства I
-            description: Повышает скорость производства пришельцев
-            iconTexture: ${simulator.storage}/upgrade/icons/production-speed.png
+            iconTexture: ${simulator.storage}/upgrade/icons/production-amount.png
             iconScale: 1
           - nodeId: '203'
+            title: 'Новое поколение'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - -336
-              - 80
+              - -270
+              - 110
+            size: 64
+            maxRank: 1
+            parents:
+              - '201'
+            iconTexture: ${simulator.storage}/upgrade/icons/egg-price.png
+            iconScale: 1
+          - nodeId: '204'
+            title: 'Жизненный цикл'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -400
+              - -190
             size: 64
             maxRank: 1
             parents:
               - '202'
-            title: Расширенное хранилище I
-            description: Увеличивает вместимость материалов пришельцев
-            iconTexture: ${simulator.storage}/upgrade/icons/storage-capacity.png
+            iconTexture: ${simulator.storage}/upgrade/icons/production-speed.png
             iconScale: 1
-          - nodeId: '204'
+          - nodeId: '205'
+            title: 'Двойной успех'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - -456
-              - 96
+              - -410
+              - -60
+            size: 64
+            maxRank: 1
+            parents:
+              - '202'
+            iconTexture: ${simulator.storage}/upgrade/icons/double-chance.png
+            iconScale: 1
+          - nodeId: '206'
+            title: 'Счастливый случай'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -410
+              - 60
             size: 64
             maxRank: 1
             parents:
               - '203'
-            title: Двойная выработка I
-            description: Повышает шанс удвоить доход за тик
-            iconTexture: ${simulator.storage}/upgrade/icons/double-chance.png
+            iconTexture: ${simulator.storage}/upgrade/icons/luck.png
             iconScale: 1
-          - nodeId: '205'
+          - nodeId: '207'
+            title: 'Шаг эволюции'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - -552
-              - 160
+              - -400
+              - 190
+            size: 64
+            maxRank: 1
+            parents:
+              - '203'
+            iconTexture: ${simulator.storage}/upgrade/icons/evolution-chance.png
+            iconScale: 1
+          - nodeId: '208'
+            title: 'Запасы колонии'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -535
+              - -210
             size: 64
             maxRank: 1
             parents:
               - '204'
-            title: Эволюционный импульс I
-            description: Повышает шанс эволюции при выращивании яйца
-            iconTexture: ${simulator.storage}/upgrade/icons/evolution-chance.png
-            iconScale: 1
-          - nodeId: '206'
-            kind: NORMAL
-            pos:
-              - -352
-              - 176
-            size: 64
-            maxRank: 1
-            parents:
-              - '202'
-            title: Генетическая удача I
-            description: Повышает удачу при получении эволюции
-            iconTexture: ${simulator.storage}/upgrade/icons/luck.png
-            iconScale: 1
-          - nodeId: '207'
-            kind: NORMAL
-            pos:
-              - -464
-              - 240
-            size: 64
-            maxRank: 1
-            parents:
-              - '206'
-            title: Выгодная закупка I
-            description: Снижает стоимость покупки яиц
-            iconTexture: ${simulator.storage}/upgrade/icons/egg-price.png
-            iconScale: 1
-          - nodeId: '208'
-            kind: NORMAL
-            pos:
-              - -576
-              - 288
-            size: 64
-            maxRank: 1
-            parents:
-              - '207'
-            title: Выгодная продажа I
-            description: Повышает стоимость продажи пришельцев
-            iconTexture: ${simulator.storage}/upgrade/icons/sell-price.png
-            iconScale: 1
-          - nodeId: '209'
-            kind: NORMAL
-            pos:
-              - -304
-              - 272
-            size: 64
-            maxRank: 1
-            parents:
-              - '202'
-            title: Производство II
-            description: Дополнительно увеличивает доход пришельцев за тик
-            iconTexture: ${simulator.storage}/upgrade/icons/production-amount.png
-            iconScale: 1
-          - nodeId: '210'
-            kind: NORMAL
-            pos:
-              - -400
-              - 368
-            size: 64
-            maxRank: 1
-            parents:
-              - '209'
-            title: Темп производства II
-            description: Дополнительно повышает скорость производства пришельцев
-            iconTexture: ${simulator.storage}/upgrade/icons/production-speed.png
-            iconScale: 1
-          - nodeId: '211'
-            kind: NORMAL
-            pos:
-              - -512
-              - 400
-            size: 64
-            maxRank: 1
-            parents:
-              - '210'
-            title: Расширенное хранилище II
-            description: Дополнительно увеличивает вместимость материалов пришельцев
             iconTexture: ${simulator.storage}/upgrade/icons/storage-capacity.png
             iconScale: 1
-          - nodeId: '212'
+          - nodeId: '209'
+            title: 'Ритм колонии'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - -680
-              - 320
+              - -545
+              - -70
             size: 64
             maxRank: 1
             parents:
               - '205'
-              - '208'
+            iconTexture: ${simulator.storage}/upgrade/icons/production-speed.png
+            iconScale: 1
+          - nodeId: '210'
+            title: 'Колыбель жизни'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -545
+              - 70
+            size: 64
+            maxRank: 1
+            parents:
+              - '206'
+            iconTexture: ${simulator.storage}/upgrade/icons/egg-price.png
+            iconScale: 1
+          - nodeId: '211'
+            title: 'Новая форма'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -535
+              - 210
+            size: 64
+            maxRank: 1
+            parents:
+              - '207'
+            iconTexture: ${simulator.storage}/upgrade/icons/evolution-chance.png
+            iconScale: 1
+          - nodeId: '213'
+            title: 'Сила единства'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -685
+              - 110
+            size: 64
+            maxRank: 1
+            parents:
+              - '210'
               - '211'
-            title: Двойная выработка II
-            description: Дополнительно повышает шанс удвоить доход за тик
-            iconTexture: ${simulator.storage}/upgrade/icons/double-chance.png
+            iconTexture: ${simulator.storage}/upgrade/icons/merge-bonus.png
+            iconScale: 1
+          - nodeId: '214'
+            title: 'Расцвет колонии'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - -820
+              - 0
+            size: 80
+            maxRank: 1
+            parents:
+              - '213'
+            iconTexture: ${simulator.storage}/upgrade/icons/alien-base-stats.png
             iconScale: 1
           - nodeId: '218'
+            title: 'Межзвездная империя'
+            rankCosts: [5]
             kind: KEYSTONE
             pos:
-              - -816
-              - 384
+              - -980
+              - 0
             size: 96
             maxRank: 1
             parents:
-              - '212'
-            title: Ядро колонии
-            description: Повышает бонус при объединении пришельцев
-            iconTexture: ${simulator.storage}/upgrade/icons/merge-bonus.png
+              - '214'
+            iconTexture: ${simulator.storage}/upgrade/icons/alien-all-income-multiplier.png
             iconScale: 1
           - nodeId: '301'
+            title: 'Космический сигнал'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
-              - 128
-              - 96
+              - 150
+              - 0
             size: 80
             maxRank: 1
             parents:
               - '1'
-            title: Частота событий I
-            description: Повышает шанс появления случайного события
-            iconTexture: ${simulator.storage}/upgrade/icons/event-chance.png
+            iconTexture: ${simulator.storage}/upgrade/icons/random-event-reward-multiplier.png
             iconScale: 1
           - nodeId: '302'
+            title: 'Далекий отклик'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - 240
-              - 160
+              - 270
+              - -110
             size: 64
             maxRank: 1
             parents:
               - '301'
-            title: Фортуна событий I
-            description: Увеличивает награды случайных событий
             iconTexture: ${simulator.storage}/upgrade/icons/random-event-reward-multiplier.png
             iconScale: 1
           - nodeId: '303'
+            title: 'Добрый знак'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - 336
-              - 80
+              - 270
+              - 110
+            size: 64
+            maxRank: 1
+            parents:
+              - '301'
+            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
+            iconScale: 1
+          - nodeId: '304'
+            title: 'Звездная находка'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 400
+              - -190
             size: 64
             maxRank: 1
             parents:
               - '302'
-            title: Адаптация I
-            description: Снижает негативные эффекты случайных событий
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-negative-effect-reduction.png
+            iconTexture: ${simulator.storage}/upgrade/icons/random-event-reward-multiplier.png
             iconScale: 1
-          - nodeId: '304'
+          - nodeId: '305'
+            title: 'Попутный ветер'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - 456
-              - 96
+              - 410
+              - -60
+            size: 64
+            maxRank: 1
+            parents:
+              - '302'
+            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
+            iconScale: 1
+          - nodeId: '306'
+            title: 'Горизонт событий'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 410
+              - 60
             size: 64
             maxRank: 1
             parents:
               - '303'
-            title: Положительный резонанс I
-            description: Увеличивает награды положительных событий
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
+            iconTexture: ${simulator.storage}/upgrade/icons/event-chance.png
             iconScale: 1
-          - nodeId: '305'
+          - nodeId: '307'
+            title: 'Космический импульс'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - 552
-              - 160
+              - 400
+              - 190
+            size: 64
+            maxRank: 1
+            parents:
+              - '303'
+            iconTexture: ${simulator.storage}/upgrade/icons/event-chance.png
+            iconScale: 1
+          - nodeId: '308'
+            title: 'Дар галактики'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 535
+              - -210
             size: 64
             maxRank: 1
             parents:
               - '304'
-            title: Стабилизация I
-            description: Ослабляет негативные случайные события
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-negative-effect-multiplier.png
-            iconScale: 1
-          - nodeId: '306'
-            kind: NORMAL
-            pos:
-              - 304
-              - 272
-            size: 64
-            maxRank: 1
-            parents:
-              - '302'
-            title: Частота событий II
-            description: Дополнительно повышает шанс случайного события
-            iconTexture: ${simulator.storage}/upgrade/icons/event-chance.png
-            iconScale: 1
-          - nodeId: '307'
-            kind: NORMAL
-            pos:
-              - 400
-              - 368
-            size: 64
-            maxRank: 1
-            parents:
-              - '306'
-            title: Фортуна событий II
-            description: Дополнительно увеличивает награды событий
             iconTexture: ${simulator.storage}/upgrade/icons/random-event-reward-multiplier.png
             iconScale: 1
-          - nodeId: '308'
-            kind: NORMAL
-            pos:
-              - 512
-              - 400
-            size: 64
-            maxRank: 1
-            parents:
-              - '307'
-            title: Адаптация II
-            description: Дополнительно снижает негативные эффекты событий
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-negative-effect-reduction.png
-            iconScale: 1
           - nodeId: '309'
+            title: 'Счастливая звезда'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - 352
-              - 176
-            size: 64
-            maxRank: 1
-            parents:
-              - '302'
-            title: Положительный резонанс II
-            description: Дополнительно увеличивает награды положительных событий
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
-            iconScale: 1
-          - nodeId: '310'
-            kind: NORMAL
-            pos:
-              - 464
-              - 240
-            size: 64
-            maxRank: 1
-            parents:
-              - '309'
-            title: Стабилизация II
-            description: Дополнительно ослабляет негативные случайные события
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-negative-effect-multiplier.png
-            iconScale: 1
-          - nodeId: '311'
-            kind: NORMAL
-            pos:
-              - 640
-              - 288
+              - 545
+              - -70
             size: 64
             maxRank: 1
             parents:
               - '305'
-              - '308'
-              - '310'
-            title: Частота событий III
-            description: Ещё сильнее повышает шанс случайного события
-            iconTexture: ${simulator.storage}/upgrade/icons/event-chance.png
+            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
             iconScale: 1
-          - nodeId: '312'
+          - nodeId: '310'
+            title: 'Звездный маршрут'
+            rankCosts: [1]
             kind: NORMAL
             pos:
-              - 720
-              - 336
-            size: 64
-            maxRank: 1
-            parents:
-              - '311'
-            title: Фортуна событий III
-            description: Ещё сильнее увеличивает награды случайных событий
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-reward-multiplier.png
-            iconScale: 1
-          - nodeId: '313'
-            kind: NORMAL
-            pos:
-              - 208
-              - 416
+              - 545
+              - 70
             size: 64
             maxRank: 1
             parents:
               - '306'
-            title: Синхронизация событий
-            description: Увеличивает награды положительных случайных событий
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
+            iconTexture: ${simulator.storage}/upgrade/icons/event-chance.png
             iconScale: 1
-          - nodeId: '318'
-            kind: KEYSTONE
+          - nodeId: '311'
+            title: 'Сокровища космоса'
+            rankCosts: [1]
+            kind: NORMAL
             pos:
-              - 832
-              - 400
-            size: 96
+              - 535
+              - 210
+            size: 64
             maxRank: 1
             parents:
-              - '312'
-            title: Ядро событий
-            description: Снижает негативные эффекты случайных событий
-            iconTexture: ${simulator.storage}/upgrade/icons/random-event-negative-effect-reduction.png
+              - '307'
+            iconTexture: ${simulator.storage}/upgrade/icons/random-event-reward-multiplier.png
             iconScale: 1
-          - nodeId: '403'
+          - nodeId: '312'
+            title: 'Новые горизонты'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 685
+              - -110
+            size: 64
+            maxRank: 1
+            parents:
+              - '308'
+              - '309'
+            iconTexture: ${simulator.storage}/upgrade/icons/random-event-reward-multiplier.png
+            iconScale: 1
+          - nodeId: '313'
+            title: 'Созвездие удачи'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 685
+              - 110
+            size: 64
+            maxRank: 1
+            parents:
+              - '310'
+              - '311'
+            iconTexture: ${simulator.storage}/upgrade/icons/random-event-positive-reward-multiplier.png
+            iconScale: 1
+          - nodeId: '314'
+            title: 'В центре событий'
+            rankCosts: [3]
             kind: NOTABLE
             pos:
+              - 820
               - 0
-              - 272
             size: 80
             maxRank: 1
             parents:
-              - '202'
-              - '302'
-            title: Адаптивная генетика
-            description: Повышает базовые статы пришельцев
-            iconTexture: ${simulator.storage}/upgrade/icons/alien-base-stats.png
+              - '312'
+              - '313'
+            iconTexture: ${simulator.storage}/upgrade/icons/event-chance.png
             iconScale: 1
-          - nodeId: '405'
+          - nodeId: '318'
+            title: 'Покоритель галактики'
+            rankCosts: [5]
             kind: KEYSTONE
             pos:
+              - 980
               - 0
-              - 432
-            size: 112
+            size: 96
             maxRank: 1
             parents:
-              - '403'
-              - '313'
-            title: Космическое превосходство
-            description: Повышает все доходы пришельцев
-            iconTexture: ${simulator.storage}/upgrade/icons/alien-all-income-multiplier.png
+              - '314'
+            iconTexture: ${simulator.storage}/upgrade/icons/random-event-reward-multiplier.png
             iconScale: 1
         buttons:
           - buttonId: reset
-            label: Сбросить улучшения
-            colorName: RED
+            label: 'i18n.simulator.alien.rebirth.rebirth_upgrade_tree.talent.talent_trees.rebirth_tree.buttons.reset.label'
+            color: RED
+
+simulator:
+  rebirth:
+    talentNodes:
+      '1':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '101':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.012
+      '102':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '103':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '104':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '105':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '106':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '107':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '108':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '109':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '110':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '111':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '112':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '113':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '114':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.012
+      '118':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.024
+      '201':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.012
+      '202':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '203':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '204':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '205':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '206':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '207':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '208':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '209':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '210':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '211':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '213':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '214':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.012
+      '218':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.02
+      '301':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.012
+      '302':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '303':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '304':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '305':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '306':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '307':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '308':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '309':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '310':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '311':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '312':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '313':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.004
+      '314':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.012
+      '318':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: production-amount
+              value: 0.02

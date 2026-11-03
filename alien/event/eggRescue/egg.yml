@@ -27,12 +27,11 @@ simulator:
             itemStack:
               material: CLAY_BALL
               amount: 1
-              displayName: Обычное яйцо
+              displayName: 'i18n.simulator.alien.egg.name_with_rarity|!|i18n.simulator.alien.egg.name_rarity.common'
               lore:
-                - Обычное яйцо. Даёт 10 поинтов
+                - 'i18n.simulator.alien.event.egg_rescue.points_description|!|10'
               nbt:
-                bedrockModel: bedrock/egg/egg1.model
-                texture: texture1
+                aliensimulator: egg_common
           - id: rare_egg
             points: 50
             probability: 0.3
@@ -48,12 +47,11 @@ simulator:
             itemStack:
               material: CLAY_BALL
               amount: 1
-              displayName: Редкое яйцо
+              displayName: 'i18n.simulator.alien.egg.name_with_rarity|!|i18n.simulator.alien.egg.name_rarity.rare'
               lore:
-                - Редкое яйцо. Даёт 50 поинтов
+                - 'i18n.simulator.alien.event.egg_rescue.points_description|!|50'
               nbt:
-                bedrockModel: bedrock/egg/egg1.model
-                texture: texture2
+                aliensimulator: egg_rare
           - id: legendary_egg
             points: 100
             probability: 0.1
@@ -69,14 +67,9 @@ simulator:
             itemStack:
               material: CLAY_BALL
               amount: 1
-              displayName: Легендарное яйцо
+              displayName: 'i18n.simulator.alien.egg.name_with_rarity|!|i18n.simulator.alien.egg.name_rarity.legendary'
               lore:
-                - Легендарное яйцо. Даёт 100 поинтов
-                - Очень редкое!
+                - 'i18n.simulator.alien.event.egg_rescue.points_description|!|100'
               nbt:
                 bedrockModel: bedrock/egg/egg2.model
-                texture: texture1
-              enchantments:
-                - name: DURABILITY
-                  level: 1
-                  force: true
+                bedrockTexture: texture1

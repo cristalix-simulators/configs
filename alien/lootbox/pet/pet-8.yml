@@ -13,34 +13,46 @@ simulator:
         textKey: loot-box-pet8
         currency: money
         price:
-          '1': 1000
-          '3': 3000
-          '5': 5000
+          '1': 32805000000
+          '3': 98415000000
+          '5': 164025000000
         rewards:
           - gameObjectId: ancient-pebble
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: rune-skull
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: stone-idol
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: ash-watcher
             probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
           - gameObjectId: obsidian-seer
-            probability: 0.08
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: ruin-acolyte
-            probability: 0.08
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: obsidian-mask
-            probability: 0.08
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
           - gameObjectId: void-lynx
-            probability: 0.05
+            probability: 0.055
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: pale-oracle
-            probability: 0.05
+            probability: 0.055
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
           - gameObjectId: rift-bat
-            probability: 0.03
+            probability: 0.032
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
           - gameObjectId: core-devourer
-            probability: 0.02
+            probability: 0.007
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
           - gameObjectId: core-keeper
-            probability: 0.01
+            probability: 0.001
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
         settings:
           title: ${simulator.lootBox.pet.title}
           enableBan: ${simulator.lootBox.settings.enableBan}
