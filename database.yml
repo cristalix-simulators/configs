@@ -7,4 +7,4 @@ simulator:
       playerCollection: ${MONGO_PLAYER_COLLECTION}
       hosts:
         - ${MONGO_HOSTS}
-      replicaSet: cri0
+      replicaSet: ${MONGO_REPLICA:cri0}
