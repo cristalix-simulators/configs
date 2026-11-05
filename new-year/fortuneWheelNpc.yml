@@ -1,7 +1,27 @@
 wada:
   npc:
     npcs:
-      - location: reward-npc
+      - location: rewards-nps-1
+        shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 16
+        modelResourcePath: bedrock/npcs/npc_rebirth.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: "§aКолесо фортуны"
+        metadata:
+          fortune-wheel: "true"
+
+      - location: rewards-nps-2
+        shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 16
+        modelResourcePath: bedrock/npcs/npc_rebirth.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: "§aКолесо фортуны"
+        metadata:
+          fortune-wheel: "true"
+
+      - location: rewards-nps-3
         shouldLookAtPlayer: true
         lookAtPlayerDistanceLimit: 16
         modelResourcePath: bedrock/npcs/npc_rebirth.model
