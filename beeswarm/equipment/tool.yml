@@ -3,7 +3,6 @@ simulator:
     equipment:
       initialEquipment:
         - scooper
-        - basic-backpack
       equipment:
         - type: tool
           name: scooper
@@ -28,22 +27,26 @@ simulator:
             type: static
             pattern:
               - '+'
-        - type: apparel
-          name: basic-backpack
-          displayName: 'Рюкзак'
-          description: 'Стартовый рюкзак'
-          equipmentType: BAG
+        - type: tool
+          name: rake
+          displayName: 'Грабли'
+          description: 'Собирают пыльцу с ряда цветов'
           itemDisplay:
             type: bukkit-item
             itemStack:
-              material: LEATHER_CHESTPLATE
+              material: IRON_HOE
           stats:
             count:
               min: 1
               max: 1
             stats:
-              - type: flat
-                name: capacity
+              - type: percent
+                name: pollen
                 value:
-                  min: 100000
-                  max: 100000
+                  min: 0.1
+                  max: 0.1
+          cooldown: PT0.6S
+          digPattern:
+            type: static
+            pattern:
+              - '+++'

@@ -1,14 +1,45 @@
 simulator:
   shop:
     shops:
-      - id: tool-shop
-        displayName: 'Магазин инструментов'
+      - id: shop-0
+        displayName: 'Магазин снаряжения'
         paymentResources:
           - honey
         categories:
           - displayName: 'Инструменты'
             products:
-              - name: scooper
+              - name: rake
                 price:
-                  honey: 0
+                  honey: 1000
                 limit: 1
+          - displayName: 'Одежда'
+            products:
+              - name: helmet
+                price:
+                  honey: 1500
+                limit: 1
+      - id: bee-shop-0
+        displayName: 'Магазин пчел'
+        paymentResources:
+          - honey
+        categories:
+          - displayName: 'Яйца'
+            products:
+              - name: basic-egg
+                price:
+                  honey: 500
+              - name: random-egg
+                price:
+                  honey: 2000
+
+wada:
+  npc:
+    npcs:
+      - location: eq-shop-0-npc
+        customName: 'Магазин снаряжения'
+        metadata:
+          shop: shop-0
+      - location: bee-shop-0-npc
+        customName: 'Магазин пчел'
+        metadata:
+          shop: bee-shop-0
