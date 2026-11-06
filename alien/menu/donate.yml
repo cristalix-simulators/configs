@@ -96,34 +96,6 @@ wada:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.mineral-box.1}
-                      '5': ${simulator.donate.prices.mineral-box.5}
-                      '10': ${simulator.donate.prices.mineral-box.10}
-                display: ${simulator.donate.displays.mineral-box}
-                amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.mine.items.mineral_box.description'
-                name: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.mine.items.mineral_box.name'
-                key: mineral-box
-                rarityColor:
-                  - 120
-                  - 150
-                  - 185
-                  - 255
-              - price:
-                  type: dynamic
-                  price:
-                    donate:
-                      '1': ${simulator.donate.prices.control-panel-menu.1}
-                display: ${simulator.donate.displays.control-panel-menu}
-                amount: *donate-amount-dropDown-2
-                description: ${simulator.perk.control-panel-menu.description}
-                name: ${simulator.perk.control-panel-menu.displayName}
-                key: ${simulator.perk.control-panel-menu.name}
-                rarityColor: *donate-rarityColor
-              - price:
-                  type: dynamic
-                  price:
-                    donate:
                       '1': ${simulator.donate.prices.miner-pack.1}
                 display: ${simulator.donate.displays.miner-pack}
                 amount: *donate-amount-dropDown-2
