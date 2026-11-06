@@ -1,0 +1,23 @@
+simulator:
+  beeswarm:
+    equipment:
+      equipment:
+        - type: apparel
+          name: helmet
+          displayName: 'Шлем'
+          description: 'Повышает шанс критического сбора пыльцы'
+          equipmentType: HAT
+          itemDisplay:
+            type: bukkit-item
+            itemStack:
+              material: LEATHER_HELMET
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: percent
+                name: critical-chance
+                value:
+                  min: 0.05
+                  max: 0.05
