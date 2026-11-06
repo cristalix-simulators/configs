@@ -216,6 +216,19 @@ wada:
                   type: dynamic
                   price:
                     donate:
+                      '1': ${simulator.donate.prices.global-booster-pack.1}
+                      '5': ${simulator.donate.prices.global-booster-pack.5}
+                      '10': ${simulator.donate.prices.global-booster-pack.10}
+                display: ${simulator.donate.displays.global-booster-pack}
+                amount: *donate-amount-dropDown
+                description: 'i18n.simulator.alien.menu.donate.booster_bundle_description|!|${simulator.donate.prices.global-profit-booster.1}|!|${simulator.donate.prices.global-luck-booster.1}|!|${simulator.donate.prices.global-mineral-booster.1}|!|${simulator.donate.prices.global-ore-respawn-booster.1}|!|i18n.simulator.alien.menu.donate.booster_bundle_scope.global'
+                name: 'i18n.simulator.alien.menu.donate.booster_bundle_name|!|i18n.simulator.alien.booster.scope_genitive_plural.global'
+                key: global-booster-pack
+                rarityColor: *donate-rarityColor-3
+              - price:
+                  type: dynamic
+                  price:
+                    donate:
                       '1': ${simulator.donate.prices.global-profit-booster.1}
                       '5': ${simulator.donate.prices.global-profit-booster.5}
                       '10': ${simulator.donate.prices.global-profit-booster.10}
@@ -268,16 +281,15 @@ wada:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.global-booster-pack.1}
-                      '5': ${simulator.donate.prices.global-booster-pack.5}
-                      '10': ${simulator.donate.prices.global-booster-pack.10}
-                display: ${simulator.donate.displays.global-booster-pack}
+                      '1': ${simulator.donate.prices.local-booster-pack.1}
+                      '5': ${simulator.donate.prices.local-booster-pack.5}
+                      '10': ${simulator.donate.prices.local-booster-pack.10}
+                display: ${simulator.donate.displays.local-booster-pack}
                 amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.booster_bundle_description|!|${simulator.donate.prices.global-profit-booster.1}|!|${simulator.donate.prices.global-luck-booster.1}|!|${simulator.donate.prices.global-mineral-booster.1}|!|${simulator.donate.prices.global-ore-respawn-booster.1}|!|i18n.simulator.alien.menu.donate.booster_bundle_scope.global'
-                name: 'i18n.simulator.alien.menu.donate.booster_bundle_name|!|i18n.simulator.alien.booster.scope_genitive_plural.global'
-                key: global-booster-pack
-                rarityColor: *donate-rarityColor-3
-              - price:
+                description: 'i18n.simulator.alien.menu.donate.booster_bundle_description|!|${simulator.donate.prices.local-profit-booster.1}|!|${simulator.donate.prices.local-luck-booster.1}|!|${simulator.donate.prices.local-mineral-booster.1}|!|${simulator.donate.prices.local-ore-respawn-booster.1}|!|i18n.simulator.alien.menu.donate.booster_bundle_scope.local'
+                name: 'i18n.simulator.alien.menu.donate.booster_bundle_name|!|i18n.simulator.alien.booster.scope_genitive_plural.local'
+                key: local-booster-pack
+                rarityColor: *donate-rarityColor              - price:
                   type: dynamic
                   price:
                     donate:
@@ -329,19 +341,7 @@ wada:
                 name: 'i18n.simulator.alien.booster.name|!|i18n.simulator.alien.booster.scope_name.local|!|i18n.simulator.alien.booster.effect_name.respawn'
                 key: local-ore-respawn-booster
                 rarityColor: *donate-rarityColor-2
-              - price:
-                  type: dynamic
-                  price:
-                    donate:
-                      '1': ${simulator.donate.prices.local-booster-pack.1}
-                      '5': ${simulator.donate.prices.local-booster-pack.5}
-                      '10': ${simulator.donate.prices.local-booster-pack.10}
-                display: ${simulator.donate.displays.local-booster-pack}
-                amount: *donate-amount-dropDown
-                description: 'i18n.simulator.alien.menu.donate.booster_bundle_description|!|${simulator.donate.prices.local-profit-booster.1}|!|${simulator.donate.prices.local-luck-booster.1}|!|${simulator.donate.prices.local-mineral-booster.1}|!|${simulator.donate.prices.local-ore-respawn-booster.1}|!|i18n.simulator.alien.menu.donate.booster_bundle_scope.local'
-                name: 'i18n.simulator.alien.menu.donate.booster_bundle_name|!|i18n.simulator.alien.booster.scope_genitive_plural.local'
-                key: local-booster-pack
-                rarityColor: *donate-rarityColor
+
           - name: 'i18n.simulator.alien.guide.stages.spin_pet.display_name'
             items:
               - price:
