@@ -96,7 +96,12 @@ publish-i18n:
 
       mkdir -p "dest-repo/$DEST_DIR"
       find "dest-repo/$DEST_DIR" -mindepth 1 -delete
-      cp -a i18n/. "dest-repo/$DEST_DIR/"
+      DEST_ABS="$(pwd)/dest-repo/$DEST_DIR"
+      (
+        cd i18n
+        find . -mindepth 1 -type d -name '__pycache__' -prune -o -type d -exec mkdir -p "$DEST_ABS/{}" \;
+        find . -type d -name '__pycache__' -prune -o -type f \( -name '*.json' -o -name '*.lang' \) -exec cp -a --parents {} "$DEST_ABS/" \;
+      )
 
       cd dest-repo
       git config user.name "configs i18n publisher"
