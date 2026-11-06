@@ -210,6 +210,13 @@ simulator:
                 answerOptions:
                   - text: "В лес"
             explanation: "Поговори с Рейн о добыче древесины. Ели рубят топором, а полученную древесину перерабатывают в бумагу. Для первой упаковки подготовь 5 единиц"
+          - requirement:
+              type: nye-have-guide-item
+              id: nye-have-first-wood
+              itemName: wood
+              displayName: "Добудь 5 единиц древесины"
+              value: 5
+            explanation: "Руби ель топором и собери 5 единиц древесины. После этого отнеси ее к переработчику"
         next:
           - stage: wood-recycling
 
@@ -273,12 +280,22 @@ simulator:
                   - text: "Она появится в инвентаре. Наведи на игрушку, чтобы посмотреть ее §aредкость, состояние и вес§r"
                     dialogIcon: TEXT
                     iconValue: ' '
+                  - text: "Первая игрушка будет §aобычной§r, чтобы подойти к обычной упаковке. Деньги на одну учебную покупку выдаются один раз"
+                    dialogIcon: TEXT
+                    iconValue: ' '
                   - text: "Автоматом можно пользоваться повторно. Между попытками нужно подождать §a30 секунд§r"
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
                   - text: "К автомату"
             explanation: "Поговори с Рейн об автоматах игрушек. Нажатие ПКМ по изумрудному автомату выдает игрушку в инвентарь. Следующая попытка доступна через 30 секунд"
+          - requirement:
+              type: nye-guide-action
+              id: nye-use-first-toy-machine
+              statistic: nye:toy-machine-uses
+              displayName: "Получи игрушку из автомата"
+              value: 1
+            explanation: "Купи игрушку в изумрудном автомате. Первая игрушка гарантированно обычная и подходит для первого подарка"
         next:
           - stage: wrapping-paper
 
@@ -348,6 +365,13 @@ simulator:
                 answerOptions:
                   - text: "К упаковке"
             explanation: "Поговори с Рейн о сборке подарка. На упаковочном столе выбирают игрушку и упаковочную бумагу, складывают коробку по подсказкам и получают готовый подарок сразу в инвентарь"
+          - requirement:
+              type: nye-guide-action
+              id: nye-craft-first-gift
+              statistic: nye:gifts-crafted
+              displayName: "Собери первый подарок"
+              value: 1
+            explanation: "На упаковочном столе выбери обычную игрушку и обычную упаковку, выполни сборку до конца и забери готовый подарок в инвентарь"
         next:
           - stage: gift-delivery
 
