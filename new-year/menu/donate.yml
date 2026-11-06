@@ -21,11 +21,15 @@ wada:
             limit: 1
             name: Легендарный топор
             description: |-
-              §b• §fТопор для рубки деревьев
+              §b• §fРубит деревья в §e2 раза быстрее§f обычного топора
+
+              §b• §fДобывает в §e2 раза больше древесины§f за удар
+
+              §b• §fДает в §e1,5 раза больше снежинок
 
               §b• §fИмеет §eотдельные улучшения
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display:
@@ -57,11 +61,15 @@ wada:
             limit: 1
             name: Легендарные ножницы
             description: |-
-              §b• §fНожницы для сбора цветов
+              §b• §fНаносят в §e2 раза больше урона§f цветам, чем обычные ножницы
+
+              §b• §fДают в §e1,5 раза больше снежинок
+
+              §b• §fШанс двойной добычи цветов - §e10%
 
               §b• §fИмеют §eотдельные улучшения
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.legendary-shears}
@@ -85,7 +93,7 @@ wada:
 
               §b• §fЛегендарные ножницы
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.value}
             rarityColor:
@@ -107,7 +115,7 @@ wada:
             description: |-
               §b• §fОткрывает по §e5§f кейсов одновременно
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.loot-box-x5-open}
@@ -148,7 +156,7 @@ wada:
             description: |-
               §b• §fУскоряет прокрутку и получение награды из кейса
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.loot-box-fast-open}
@@ -164,7 +172,7 @@ wada:
             description: |-
               §b• §fАвтоматически открывает выбранные кейсы без повторного запуска
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.loot-box-auto-open}
@@ -183,7 +191,7 @@ wada:
               §b• §fПозволяет использовать еще одного покровителя
               §b• §fСам покровитель в покупку не входит
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags: []
             display: ${simulator.donate.displays.patron-slot}
             price:
@@ -200,7 +208,7 @@ wada:
               §b• §fОткрывает первый дополнительный активный слот
               §b• §fПозволяет одновременно использовать еще одного питомца
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags: []
             display: ${simulator.donate.displays.pet-slot-1}
             price:
@@ -217,7 +225,7 @@ wada:
               §b• §fОткрывает второй дополнительный активный слот
               §b• §fПозволяет одновременно использовать еще одного питомца
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags: []
             display: ${simulator.donate.displays.pet-slot-2}
             price:
@@ -528,7 +536,7 @@ wada:
               §b• §fСортировка питомцев по редкости
               §b• §fВыбор характеристик и их приоритета при сортировке
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.game-object-sorter}
@@ -546,7 +554,7 @@ wada:
             description: |-
               §b• §fЭльфы работают и восстанавливают энергию вне игры с половиной обычной скорости
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.offline}
             display: ${simulator.donate.displays.offline-elf-income}
@@ -565,7 +573,7 @@ wada:
             description: |-
               Перерабатывает загруженную древесину и цветы вне игры с половиной обычной скорости
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.offline}
             display: ${simulator.donate.displays.offline-processing}
@@ -584,7 +592,7 @@ wada:
             description: |-
               Удваивает скорость переработки древесины и цветов с учетом улучшений персонажа
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
               - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.recycler-speed-x2}
@@ -602,7 +610,7 @@ wada:
             description: |-
               §b• §fЭльфы добывают материалы для мастерской
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.auto-grower}
@@ -622,7 +630,7 @@ wada:
 
               §b• §fНе требует переносить подарки вручную
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.auto-gift-delivery}
@@ -647,7 +655,7 @@ wada:
 
               §b• §fПодбор каждого подарка вручную не требуется
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.auto-event-gift-collection}
@@ -665,7 +673,7 @@ wada:
 
               §b• §fПри заполненном хранилище помощники все равно остановятся
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.tireless-elves}
@@ -682,7 +690,7 @@ wada:
             description: |-
               Удваивает максимальный запас энергии эльфов с учетом обычных улучшений
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.extra-energy}
@@ -699,7 +707,7 @@ wada:
             description: |-
               Удваивает скорость восстановления энергии эльфов с учетом обычных улучшений
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.fast-energy-recovery}
@@ -716,7 +724,7 @@ wada:
             description: |-
               Добавляет одно рабочее место в каждой секции каждой локации. Эльф приобретается отдельно
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.extra-elf-slot}
@@ -736,7 +744,7 @@ wada:
 
               §b• §fНе влияет на скорость и объем добычи
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.elf-skin}
@@ -754,7 +762,7 @@ wada:
 
               §b• §fПозволяет подготовить больше подарков к ночной доставке
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.gift-storage-expansion}
@@ -772,7 +780,7 @@ wada:
 
               §b• §fЭльфы и переработчики реже останавливаются из-за заполнения
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.material-storage-expansion}
@@ -790,7 +798,7 @@ wada:
 
               §b• §fПозволяет быстрее подобрать подходящий заказ
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.fast-order-refresh}
@@ -810,7 +818,7 @@ wada:
 
               §b• §fПомогают добираться до крыш для доставки
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.angel-wings}
@@ -832,7 +840,7 @@ wada:
 
               §b• §fУскоряет восстановление срубленных деревьев
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.fast-nature-respawn}
@@ -854,7 +862,7 @@ wada:
 
               §b• §fДействует при каждом восстановлении цветков
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.rare-flower-luck}
@@ -876,7 +884,7 @@ wada:
 
               §b• §fПозволяет открывать их из любой точки мира
 
-              §c• §fДействует до конца сезона
+              §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.winter-workshop-key}
@@ -899,7 +907,7 @@ wada:
               description: |-
                 Добавляет 100 слотов в хранилище подарков
 
-                §c• §fДействует до конца сезона
+                §cДействует до конца сезона
               display: ${simulator.donate.displays.gift-storage-donate-slots}
               price:
                 type: dynamic
@@ -916,7 +924,7 @@ wada:
               description: |-
                 Добавляет по 100 слотов для игрушек, питомцев и аур
 
-                §c• §fДействует до конца сезона
+                §cДействует до конца сезона
               display: ${simulator.donate.displays.inventory-donate-slots}
               price:
                 type: dynamic
@@ -933,7 +941,7 @@ wada:
               description: |-
                 Удваивает количество слотов для переноса подарков с учетом улучшений персонажа
 
-                §c• §fДействует до конца сезона
+                §cДействует до конца сезона
               display: ${simulator.donate.displays.gift-inventory-donate-slots}
               price:
                 type: dynamic
