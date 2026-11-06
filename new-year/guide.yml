@@ -68,6 +68,9 @@ wada:
       - <<: *nye-guide-stage
         location: guide-15-npc1
         key: guide-15
+      - <<: *nye-guide-stage
+        location: guide-16-npc1
+        key: guide-16
 
 simulator:
   guide:
@@ -302,7 +305,7 @@ simulator:
                   - text: "Подойди к §aизумрудному автомату§r и нажми §aПКМ§r, чтобы получить игрушку"
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Она появится в инвентаре. Открой карточку, чтобы посмотреть §aредкость, состояние и вес§r полученной игрушки"
+                  - text: "Она появится в инвентаре. Наведи на игрушку, чтобы посмотреть её §aредкость, состояние и вес§r"
                     dialogIcon: TEXT
                     iconValue: ' '
                   - text: "Автоматом можно пользоваться повторно. Между попытками нужно подождать §a30 секунд§r"
@@ -448,52 +451,6 @@ simulator:
               worldId: '1'
               chimneyId: house-1
             explanation: "Выбери учебный подарок в инвентаре. Поднимись к отмеченному дымоходу, зажми ПКМ для прицеливания и отпусти кнопку. Доставить этот подарок можно днем и ночью"
-        next:
-          - stage: important-npcs
-
-      - id: important-npcs
-        displayName: Полезные NPC
-        relativeTutorials:
-          - daily-rewards
-          - cats
-          - gift-upgrade
-        requirements:
-          - requirement:
-              type: talk-with-npc
-              id: talk-nye-important-npcs
-              npcKey: guide-10
-              dialog:
-                title: Рейн
-                dialogLines:
-                  - text: "На площади есть §aполезные NPC§r. Через них открываются колесо фортуны, котики и апгрейдер подарков"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                postClickDialogLines:
-                  - text: "У NPC §a«Колесо фортуны»§r можно бесплатно крутить часовое и ежедневное колеса. Награда случайная, а время до следующего вращения показано в меню"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "§aСнежок§r открывает коллекцию котиков. Это украшение над хотбаром: котик не занимает слот питомца и не дает бонусов к характеристикам"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "NPC §a«Апгрейдер подарков»§r позволяет рискнуть подарком ради повышения его стоимости. Перед попыткой проверь шанс и результат: при неудаче подарок теряется"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "У NPC §aулучшения инструментов§r усиливай ножницы и топор. Проверяй стоимость и требования перед покупкой"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "За объяснениями механик обращайся к §aТикеру§r. Дальше познакомлю тебя с покровителями, питомцами и другими возможностями"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                answerOptions:
-                  - text: "Понятно"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-10
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
-            explanation: "Узнай у Рейн о важных NPC: колесо фортуны дает случайные награды, Снежок открывает котиков, а апгрейдер позволяет рискнуть подарком ради повышения стоимости. Меню открываются через NPC в мире"
         next:
           - stage: patrons
 
@@ -684,6 +641,52 @@ simulator:
                 showMarker: false
             explanation: "Поговори с Рейн об общем мешке Санты. Игроки сдают в него подарки и вместе запускают событие. После заполнения Санта разбрасывает подарки с наградами, которые подбирают нажатием ПКМ"
         next:
+          - stage: important-npcs
+
+      - id: important-npcs
+        displayName: Полезные NPC
+        relativeTutorials:
+          - daily-rewards
+          - cats
+          - gift-upgrade
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-important-npcs
+              npcKey: guide-15
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "На площади есть §aполезные NPC§r. Через них открываются колесо фортуны, котики и апгрейдер подарков"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "У NPC §a«Колесо фортуны»§r можно бесплатно крутить часовое и ежедневное колеса. Награда случайная, а время до следующего вращения показано в меню"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "§aСнежок§r открывает коллекцию котиков. Это украшение над хотбаром: котик не занимает слот питомца и не дает бонусов к характеристикам"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "NPC §a«Апгрейдер подарков»§r позволяет рискнуть подарком ради повышения его стоимости. Перед попыткой проверь шанс и результат: при неудаче подарок теряется"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "У NPC §aулучшения инструментов§r усиливай ножницы и топор. Проверяй стоимость и требования перед покупкой"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "За объяснениями механик обращайся к §aТикеру§r. Дальше познакомлю тебя с покровителями, питомцами и другими возможностями"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "Понятно"
+            hints:
+              - type: entity
+                handlerId: entity
+                objectKey: guide-15
+                showPathArrow: true
+                showWaypointArrow: false
+                showMarker: false
+            explanation: "Узнай у Рейн о важных NPC: колесо фортуны дает случайные награды, Снежок открывает котиков, а апгрейдер позволяет рискнуть подарком ради повышения стоимости. Меню открываются через NPC в мире"
+        next:
           - stage: finale
 
       - id: finale
@@ -692,7 +695,7 @@ simulator:
           - requirement:
               type: talk-with-npc
               id: talk-nye-finale
-              npcKey: guide-15
+              npcKey: guide-16
               dialog:
                 title: Рейн
                 dialogLines:
@@ -714,7 +717,7 @@ simulator:
             hints:
               - type: entity
                 handlerId: entity
-                objectKey: guide-15
+                objectKey: guide-16
                 showPathArrow: true
                 showWaypointArrow: false
                 showMarker: false
