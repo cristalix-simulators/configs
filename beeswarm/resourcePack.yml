@@ -2,4 +2,8 @@ profiles:
   dev:
     simulator:
       resourcePack:
-        url: ${simulator.storage}/rp/beeswarm/68339a2e31289d4fc5b717db59200b9995460dc5.zip
+        assetsGitUrl: https://gitlab.com/matswuuu_cristalix/simulators/assets.git
+        assetsGitBranch: dev
+        assetsGitUsername: ${ASSETS_GIT_USERNAME}
+        assetsGitPassword: ${ASSETS_GIT_TOKEN}
+        autoRpUrl: ${simulator.storage}/rp/beeswarm/%commit%.zip
