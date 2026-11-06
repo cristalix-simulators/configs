@@ -9,10 +9,366 @@ simulator:
             texturePath: texture
           rarity: COMMON
           color: COLORLESS
-          gatherAmount: 5
-          conversionAmount: 10
+          gatherAmount: 2
+          conversionAmount: 20
           damage: 1
-          abilities:
-            - name: pollen-bomb
-              probability: 1
-              spawnCooldown: PT10S
+        - name: bomber-bee
+          displayName: 'Пчела-бомбардир'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 30
+          damage: 2
+        - name: brave-bee
+          displayName: 'Храбрая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 50
+          damage: 5
+        - name: bumble-bee
+          displayName: 'Пчела-шмель'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: RARE
+          color: BLUE
+          gatherAmount: 4
+          conversionAmount: 25
+          damage: 1
+        - name: cool-bee
+          displayName: 'Крутая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: RARE
+          color: BLUE
+          gatherAmount: 3
+          conversionAmount: 30
+          damage: 2
+        - name: hasty-bee
+          displayName: 'Торопливая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 3
+          conversionAmount: 25
+          damage: 1
+        - name: looker-bee
+          displayName: 'Зоркая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 3
+          conversionAmount: 40
+          damage: 1
+        - name: red-bee
+          displayName: 'Красная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: RARE
+          color: RED
+          gatherAmount: 3
+          conversionAmount: 25
+          damage: 1
+        - name: rascal-bee
+          displayName: 'Пчела-проказница'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: RARE
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 3
+        - name: stubborn-bee
+          displayName: 'Упрямая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 25
+          damage: 2
+        - name: bubble-bee
+          displayName: 'Пузырьковая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: BLUE
+          gatherAmount: 2
+          conversionAmount: 40
+          damage: 3
+        - name: bucko-bee
+          displayName: 'Пчела-бакко'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: BLUE
+          gatherAmount: 4
+          conversionAmount: 25
+          damage: 5
+        - name: commander-bee
+          displayName: 'Пчела-командир'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 4
+          conversionAmount: 20
+          damage: 4
+        - name: demo-bee
+          displayName: 'Пчела-подрывник'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 50
+          damage: 3
+        - name: exhausted-bee
+          displayName: 'Уставшая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 60
+          damage: 1
+        - name: fire-bee
+          displayName: 'Огненная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 4
+        - name: frosty-bee
+          displayName: 'Морозная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: BLUE
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 1
+        - name: honey-bee
+          displayName: 'Медовая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 140
+          damage: 1
+        - name: rage-bee
+          displayName: 'Яростная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 4
+        - name: riley-bee
+          displayName: 'Пчела-райли'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 35
+          damage: 5
+        - name: shocked-bee
+          displayName: 'Шокированная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 40
+          damage: 2
+        - name: baby-bee
+          displayName: 'Пчела-малыш'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: LEGENDARY
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 16
+          damage: 0
+        - name: carpenter-bee
+          displayName: 'Пчела-плотник'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: LEGENDARY
+          color: COLORLESS
+          gatherAmount: 3
+          conversionAmount: 30
+          damage: 5
+        - name: demon-bee
+          displayName: 'Пчела-демон'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: LEGENDARY
+          color: RED
+          gatherAmount: 9
+          conversionAmount: 15
+          damage: 8
+        - name: diamond-bee
+          displayName: 'Алмазная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: LEGENDARY
+          color: BLUE
+          gatherAmount: 2
+          conversionAmount: 250
+          damage: 1
+        - name: lion-bee
+          displayName: 'Пчела-лев'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: LEGENDARY
+          color: COLORLESS
+          gatherAmount: 5
+          conversionAmount: 80
+          damage: 8
+        - name: music-bee
+          displayName: 'Музыкальная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: LEGENDARY
+          color: COLORLESS
+          gatherAmount: 4
+          conversionAmount: 60
+          damage: 1
+        - name: ninja-bee
+          displayName: 'Пчела-ниндзя'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: LEGENDARY
+          color: BLUE
+          gatherAmount: 5
+          conversionAmount: 40
+          damage: 4
+        - name: shy-bee
+          displayName: 'Застенчивая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: LEGENDARY
+          color: RED
+          gatherAmount: 5
+          conversionAmount: 60
+          damage: 2
+        - name: vector-bee
+          displayName: 'Пчела-вектор'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: MYTHIC
+          color: COLORLESS
+          gatherAmount: 3
+          conversionAmount: 52
+          damage: 5
+        - name: bear-bee
+          displayName: 'Пчела-медведь'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EVENT
+          color: COLORLESS
+          gatherAmount: 10
+          conversionAmount: 100
+          damage: 5
+        - name: gummy-bee
+          displayName: 'Мармеладная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EVENT
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 200
+          damage: 3
+        - name: photon-bee
+          displayName: 'Фотонная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EVENT
+          color: COLORLESS
+          gatherAmount: 10
+          conversionAmount: 120
+          damage: 3
+        - name: vicious-bee
+          displayName: 'Злобная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EVENT
+          color: BLUE
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 8
+        - name: flower-bee
+          displayName: 'Цветочная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: EVENT
+          color: COLORLESS
+          gatherAmount: 8
+          conversionAmount: 40
+          damage: 3
+        - name: love-bee
+          displayName: 'Влюблённая пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: SECRET
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 30
+          damage: 2
+        - name: easter-bee
+          displayName: 'Пасхальная пчела'
+          modelDisplay:
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture
+          rarity: SECRET
+          color: COLORLESS
+          gatherAmount: 5
+          conversionAmount: 30
+          damage: 3
