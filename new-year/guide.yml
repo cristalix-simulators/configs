@@ -68,9 +68,6 @@ wada:
       - <<: *nye-guide-stage
         location: guide-15-npc1
         key: guide-15
-      - <<: *nye-guide-stage
-        location: guide-16-npc1
-        key: guide-16
 
 simulator:
   guide:
@@ -102,13 +99,6 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "Сделать первый подарок"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-1
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн и узнай, как создать первый подарок"
         next:
           - stage: flowers
@@ -140,13 +130,6 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "К цветам"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-2
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о сборе цветов для первой краски"
           - requirement:
               type: nye-have-guide-item
@@ -185,13 +168,6 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "К переработчику"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-3
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о переработке цветов. Плита «Сдать все цветы» передает их переработчику, который делает краску. Для первой упаковки нужна 1 обычная краска"
           - requirement:
               type: nye-have-guide-item
@@ -230,13 +206,6 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "В лес"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-4
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о добыче древесины. Ели рубят топором, а полученную древесину перерабатывают в бумагу. Для первой упаковки подготовь 5 единиц"
         next:
           - stage: wood-recycling
@@ -268,13 +237,6 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "К переработчику"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-5
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о получении бумаги. Передай древесину через плиту «Сдать все бревна» и дождись переработки. Для обычной упаковки нужны 5 единиц бумаги"
           - requirement:
               type: nye-have-guide-item
@@ -305,7 +267,7 @@ simulator:
                   - text: "Подойди к §aизумрудному автомату§r и нажми §aПКМ§r, чтобы получить игрушку"
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Она появится в инвентаре. Наведи на игрушку, чтобы посмотреть ее §aредкость, состояние и вес§r"
+                  - text: "Она появится в инвентаре. Открой карточку, чтобы посмотреть §aредкость, состояние и вес§r полученной игрушки"
                     dialogIcon: TEXT
                     iconValue: ' '
                   - text: "Автоматом можно пользоваться повторно. Между попытками нужно подождать §a30 секунд§r"
@@ -313,13 +275,6 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "К автомату"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-6
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн об автоматах игрушек. Нажатие ПКМ по изумрудному автомату выдает игрушку в инвентарь. Следующая попытка доступна через 30 секунд"
         next:
           - stage: wrapping-paper
@@ -351,13 +306,6 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "К станку"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-7
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о создании упаковочной бумаги. Обычный рецепт расходует 5 единиц бумаги и 1 обычную краску. Полученную упаковку используют вместе с игрушкой при сборке подарка"
           - requirement:
               type: nye-have-guide-item
@@ -391,18 +339,11 @@ simulator:
                   - text: "Следуй подсказкам на столе и складывай коробку. §aКаждый подарок§r нужно упаковать вручную"
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "После сборки готовый подарок сразу попадет в §aинвентарь§r. Там его можно выбрать для доставки"
+                  - text: "После сборки готовый подарок сразу попадёт в §aинвентарь§r. Там его можно выбрать для доставки"
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
                   - text: "К упаковке"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-8
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о сборке подарка. На упаковочном столе выбирают игрушку и упаковочную бумагу, складывают коробку по подсказкам и получают готовый подарок сразу в инвентарь"
         next:
           - stage: gift-delivery
@@ -437,13 +378,6 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "К доставке"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-9
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Открой инвентарь и выбери первый подарок для доставки. Найди отмеченный дымоход, зажми ПКМ для прицеливания и отпусти кнопку для броска. Первая учебная доставка доступна днем и ночью"
           - requirement:
               type: nye-deliver-guide-gift
@@ -451,6 +385,45 @@ simulator:
               worldId: '1'
               chimneyId: house-1
             explanation: "Выбери учебный подарок в инвентаре. Поднимись к отмеченному дымоходу, зажми ПКМ для прицеливания и отпусти кнопку. Доставить этот подарок можно днем и ночью"
+        next:
+          - stage: important-npcs
+
+      - id: important-npcs
+        displayName: Полезные NPC
+        relativeTutorials:
+          - daily-rewards
+          - cats
+          - gift-upgrade
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-important-npcs
+              npcKey: guide-10
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "На площади есть §aполезные NPC§r. Через них открываются колесо фортуны, котики и апгрейдер подарков"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "У NPC §a«Колесо фортуны»§r можно бесплатно крутить часовое и ежедневное колёса. Награда случайная, а время до следующего вращения показано в меню"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "§aСнежок§r открывает коллекцию котиков. Это украшение над хотбаром: котик не занимает слот питомца и не даёт бонусов к характеристикам"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "NPC §a«Апгрейдер подарков»§r позволяет рискнуть подарком ради повышения его стоимости. Перед попыткой проверь шанс и результат: при неудаче подарок теряется"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "У NPC §aулучшения инструментов§r усиливай ножницы и топор. Проверяй стоимость и требования перед покупкой"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "За объяснениями механик обращайся к §aТикеру§r. Дальше познакомлю тебя с покровителями, питомцами и другими возможностями"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "Понятно"
+            explanation: "Узнай у Рейн о важных NPC: колесо фортуны даёт случайные награды, Снежок открывает котиков, а апгрейдер позволяет рискнуть подарком ради повышения стоимости. Меню открываются через NPC в мире"
         next:
           - stage: patrons
 
@@ -476,19 +449,19 @@ simulator:
                   - text: "Для получения случайного покровителя нужен §aключ§r. Один ключ собирается из §a10 осколков§r"
                     dialogIcon: TEXT
                     iconValue: ' '
+                  - text: "Для обучения я выдам тебе §aодин ключ§r. Открой коллекцию у Велеса и получи своего первого покровителя"
+                    dialogIcon: TEXT
+                    iconValue: ' '
                   - text: "Полученного покровителя помести в §aактивный слот§r. Пока он просто лежит в коллекции, его бонусы не работают"
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
                   - text: "К покровителям"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-10
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о покровителях. Коллекция открывается у Велеса, а для получения случайного покровителя нужен ключ из 10 осколков. Бонусы работают только в активном слоте"
+          - requirement:
+              type: nye-roll-patron
+              id: nye-roll-first-patron
+            explanation: "Получи покровителя у Велеса. Один учебный ключ выдается бесплатно и только один раз, затем выбери полученного покровителя для активного слота"
         next:
           - stage: pet-case
 
@@ -519,14 +492,14 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "К кейсу"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-11
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о питомцах. Первый обычный кейс стоит 100 денег и выдает случайного питомца. Чтобы получать его бонусы, помести питомца в активный слот"
+          - requirement:
+              type: open-loot-box
+              id: nye-open-first-pet-case
+              lootBoxIds:
+                - lb-pet1
+              count: 1
+            explanation: "Открой обычный кейс питомцев на первой локации. Деньги на одно открытие выдаются для обучения один раз. Сохрани питомца: дальше попробуем его пробудить"
         next:
           - stage: awakening
 
@@ -555,16 +528,19 @@ simulator:
                   - text: "Чтобы сохранить питомца при неудаче, используй §aКатализатор защиты§r. Защиту нужно включить до запуска пробуждения"
                     dialogIcon: TEXT
                     iconValue: ' '
+                  - text: "Я выдам §aкристалл пробуждения и катализатор защиты§r для одной учебной попытки. Включи защиту перед запуском. Для прохождения обучения достаточно попытки, даже если она окажется неудачной"
+                    dialogIcon: TEXT
+                    iconValue: ' '
                 answerOptions:
                   - text: "Понятно"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-12
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о пробуждении у Инота. Оно усиливает питомца при успехе, но при неудаче питомец исчезает. Катализатор защиты позволяет сохранить его, если включить защиту перед попыткой"
+          - requirement:
+              type: awake-object
+              id: nye-awake-first-pet
+              objectType: pet
+              count: 1
+              countFailures: true
+            explanation: "У Инота выбери питомца из кейса, включи катализатор защиты и выполни одну попытку пробуждения. Кристалл и катализатор выдаются один раз. Учебная попытка засчитывается при любом результате"
         next:
           - stage: quests
 
@@ -593,14 +569,12 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "К заданиям"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-13
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн о заданиях Снеговичка. У него можно выбрать задание, посмотреть условия и награды, а после принятия следить за выполнением в меню"
+          - requirement:
+              type: complete-quest
+              id: nye-complete-first-quest
+              quantity: 1
+            explanation: "Обратись к Снеговичку, выбери доступное задание и выполни его условия. Если условия уже выполнены, заверши задание в меню. Для обучения достаточно завершить любой один квест"
         next:
           - stage: event-gifts
 
@@ -621,10 +595,13 @@ simulator:
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Открой меню мешка и сдай подарки. Все игроки наполняют §aодин общий мешок§r, поэтому каждый вклад приближает запуск"
+                  - text: "Подойди к §aмешку Санты своей локации§r и открой его меню. Выбери готовые подарки из инвентаря и сдай их в мешок. Вклад всех игроков этой локации складывается"
                     dialogIcon: TEXT
                     iconValue: ' '
                   - text: "Когда мешок наполнится, над картой пролетит §aСанта§r и разбросает подарки с наградами"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Прогресс до запуска показан на мешке и в его меню. В каждой локации свой мешок: наполнение на одной локации не заполняет остальные"
                     dialogIcon: TEXT
                     iconValue: ' '
                   - text: "Нажимай §aПКМ§r по упавшим подаркам, чтобы получать случайные награды. Не оставляй их надолго, со временем они исчезают"
@@ -632,60 +609,7 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "Понятно"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-14
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
-            explanation: "Поговори с Рейн об общем мешке Санты. Игроки сдают в него подарки и вместе запускают событие. После заполнения Санта разбрасывает подарки с наградами, которые подбирают нажатием ПКМ"
-        next:
-          - stage: important-npcs
-
-      - id: important-npcs
-        displayName: Полезные NPC
-        relativeTutorials:
-          - daily-rewards
-          - cats
-          - gift-upgrade
-        requirements:
-          - requirement:
-              type: talk-with-npc
-              id: talk-nye-important-npcs
-              npcKey: guide-15
-              dialog:
-                title: Рейн
-                dialogLines:
-                  - text: "На площади есть §aполезные NPC§r. Через них открываются колесо фортуны, котики и апгрейдер подарков"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                postClickDialogLines:
-                  - text: "У NPC §a«Колесо фортуны»§r можно бесплатно крутить часовое и ежедневное колеса. Награда случайная, а время до следующего вращения показано в меню"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "§aСнежок§r открывает коллекцию котиков. Это украшение над хотбаром: котик не занимает слот питомца и не дает бонусов к характеристикам"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "NPC §a«Апгрейдер подарков»§r позволяет рискнуть подарком ради повышения его стоимости. Перед попыткой проверь шанс и результат: при неудаче подарок теряется"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "У NPC §aулучшения инструментов§r усиливай ножницы и топор. Проверяй стоимость и требования перед покупкой"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "За объяснениями механик обращайся к §aТикеру§r. Дальше познакомлю тебя с покровителями, питомцами и другими возможностями"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                answerOptions:
-                  - text: "Понятно"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-15
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
-            explanation: "Узнай у Рейн о важных NPC: колесо фортуны дает случайные награды, Снежок открывает котиков, а апгрейдер позволяет рискнуть подарком ради повышения стоимости. Меню открываются через NPC в мире"
+            explanation: "Узнай у Рейн о событии Санты. Открой мешок своей локации и сдай готовые подарки из инвентаря. Общий прогресс игроков этой локации запускает полет Санты, а упавшие подарки с наградами подбираются нажатием ПКМ"
         next:
           - stage: finale
 
@@ -695,7 +619,7 @@ simulator:
           - requirement:
               type: talk-with-npc
               id: talk-nye-finale
-              npcKey: guide-16
+              npcKey: guide-15
               dialog:
                 title: Рейн
                 dialogLines:
@@ -714,12 +638,5 @@ simulator:
                     iconValue: ' '
                 answerOptions:
                   - text: "Готово"
-            hints:
-              - type: entity
-                handlerId: entity
-                objectKey: guide-16
-                showPathArrow: true
-                showWaypointArrow: false
-                showMarker: false
             explanation: "Поговори с Рейн в конце обучения. Дальше развивай добычу, создавай и доставляй подарки, усиливай помощников и участвуй в событии Санты. Объяснения механик доступны у Тикера"
         next: []
