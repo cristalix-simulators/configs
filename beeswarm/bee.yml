@@ -4,9 +4,12 @@ simulator:
       bees:
         - name: basic-bee
           displayName: 'Обычная пчела'
-          modelDisplay:
+          modelDisplay: &model-display
             path: bedrock/beeswarm/bee.model
             texturePath: texture
+            baseSize: 18
+            pos: [0, 9, 0]
+            rotation: [0, 225, 0]
           rarity: COMMON
           color: COLORLESS
           gatherAmount: 2
@@ -15,7 +18,7 @@ simulator:
         - name: bomber-bee
           displayName: 'Пчела-бомбардир'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: RARE
           color: COLORLESS
@@ -25,7 +28,7 @@ simulator:
         - name: brave-bee
           displayName: 'Храбрая пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: RARE
           color: COLORLESS
@@ -35,7 +38,7 @@ simulator:
         - name: bumble-bee
           displayName: 'Пчела-шмель'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: RARE
           color: BLUE
@@ -45,7 +48,7 @@ simulator:
         - name: cool-bee
           displayName: 'Крутая пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: RARE
           color: BLUE
@@ -55,7 +58,7 @@ simulator:
         - name: hasty-bee
           displayName: 'Торопливая пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: RARE
           color: COLORLESS
@@ -65,7 +68,7 @@ simulator:
         - name: looker-bee
           displayName: 'Зоркая пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: RARE
           color: COLORLESS
@@ -75,7 +78,7 @@ simulator:
         - name: red-bee
           displayName: 'Красная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: RARE
           color: RED
@@ -85,7 +88,7 @@ simulator:
         - name: rascal-bee
           displayName: 'Пчела-проказница'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: RARE
           color: RED
@@ -95,7 +98,7 @@ simulator:
         - name: stubborn-bee
           displayName: 'Упрямая пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: RARE
           color: COLORLESS
@@ -105,7 +108,7 @@ simulator:
         - name: bubble-bee
           displayName: 'Пузырьковая пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: BLUE
@@ -115,7 +118,7 @@ simulator:
         - name: bucko-bee
           displayName: 'Пчела-бакко'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: BLUE
@@ -125,7 +128,7 @@ simulator:
         - name: commander-bee
           displayName: 'Пчела-командир'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: COLORLESS
@@ -135,7 +138,7 @@ simulator:
         - name: demo-bee
           displayName: 'Пчела-подрывник'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: COLORLESS
@@ -145,7 +148,7 @@ simulator:
         - name: exhausted-bee
           displayName: 'Уставшая пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: COLORLESS
@@ -155,7 +158,7 @@ simulator:
         - name: fire-bee
           displayName: 'Огненная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: RED
@@ -165,7 +168,7 @@ simulator:
         - name: frosty-bee
           displayName: 'Морозная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: BLUE
@@ -175,7 +178,7 @@ simulator:
         - name: honey-bee
           displayName: 'Медовая пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: COLORLESS
@@ -185,7 +188,7 @@ simulator:
         - name: rage-bee
           displayName: 'Яростная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: RED
@@ -195,7 +198,7 @@ simulator:
         - name: riley-bee
           displayName: 'Пчела-райли'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: RED
@@ -205,7 +208,7 @@ simulator:
         - name: shocked-bee
           displayName: 'Шокированная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: EPIC
           color: COLORLESS
@@ -215,7 +218,7 @@ simulator:
         - name: baby-bee
           displayName: 'Пчела-малыш'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: LEGENDARY
           color: COLORLESS
@@ -225,7 +228,7 @@ simulator:
         - name: carpenter-bee
           displayName: 'Пчела-плотник'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: LEGENDARY
           color: COLORLESS
@@ -235,7 +238,7 @@ simulator:
         - name: demon-bee
           displayName: 'Пчела-демон'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: LEGENDARY
           color: RED
@@ -245,7 +248,7 @@ simulator:
         - name: diamond-bee
           displayName: 'Алмазная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: LEGENDARY
           color: BLUE
@@ -255,7 +258,7 @@ simulator:
         - name: lion-bee
           displayName: 'Пчела-лев'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: LEGENDARY
           color: COLORLESS
@@ -265,7 +268,7 @@ simulator:
         - name: music-bee
           displayName: 'Музыкальная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: LEGENDARY
           color: COLORLESS
@@ -275,7 +278,7 @@ simulator:
         - name: ninja-bee
           displayName: 'Пчела-ниндзя'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: LEGENDARY
           color: BLUE
@@ -285,7 +288,7 @@ simulator:
         - name: shy-bee
           displayName: 'Застенчивая пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: LEGENDARY
           color: RED
@@ -295,7 +298,7 @@ simulator:
         - name: vector-bee
           displayName: 'Пчела-вектор'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: MYTHIC
           color: COLORLESS
@@ -305,7 +308,7 @@ simulator:
         - name: bear-bee
           displayName: 'Пчела-медведь'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: SECRET
           color: COLORLESS
@@ -315,7 +318,7 @@ simulator:
         - name: gummy-bee
           displayName: 'Мармеладная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: SECRET
           color: COLORLESS
@@ -325,7 +328,7 @@ simulator:
         - name: photon-bee
           displayName: 'Фотонная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: SECRET
           color: COLORLESS
@@ -335,7 +338,7 @@ simulator:
         - name: vicious-bee
           displayName: 'Злобная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: SECRET
           color: BLUE
@@ -345,7 +348,7 @@ simulator:
         - name: flower-bee
           displayName: 'Цветочная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: SECRET
           color: COLORLESS
@@ -355,7 +358,7 @@ simulator:
         - name: love-bee
           displayName: 'Влюбленная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: SECRET
           color: RED
@@ -365,7 +368,7 @@ simulator:
         - name: easter-bee
           displayName: 'Пасхальная пчела'
           modelDisplay:
-            path: bedrock/beeswarm/bee.model
+            <<: *model-display
             texturePath: texture
           rarity: SECRET
           color: COLORLESS
