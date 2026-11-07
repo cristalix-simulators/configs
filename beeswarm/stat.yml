@@ -51,6 +51,15 @@ simulator:
           text: '+'
         defaultValue: 0
       - type: percent
+        name: capacity-multiplier
+        displayName: 'Множитель вместимости'
+        description: 'Увеличивает вместимость рюкзака для пыльцы в процентах от текущей'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+        maxValue: 1
+      - type: percent
         name: white-pollen
         displayName: 'Белая пыльца'
         description: 'Увеличивает количество пыльцы, собираемой с белых цветов'
