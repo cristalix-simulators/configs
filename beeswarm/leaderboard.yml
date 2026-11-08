@@ -77,10 +77,7 @@ wada:
 simulator:
   leaderboard:
     leaderboards:
-      - hiddenPlayers:
-          - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
-          - d5813b28-4d3b-11ed-843e-9abfc2f17b80 # cattocry
-          - 6949a97e-1341-11ea-8b8a-1cb72caa35fd # Xloroplast
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKeys:
@@ -91,7 +88,8 @@ simulator:
             resource: honey
             format: SHORT_NUMBER
             rank: true
-      - entriesLimit: 10
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 10
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKeys:
           - board-daily-honey
@@ -102,7 +100,8 @@ simulator:
             period: DAY
             format: SHORT_NUMBER
             rank: true
-      - entriesLimit: 100
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKeys:
           - board-playtime
@@ -114,10 +113,7 @@ simulator:
             period: ALL
             rank: true
             bigNumber: true
-      - hiddenPlayers:
-          - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
-          - d5813b28-4d3b-11ed-843e-9abfc2f17b80 # cattocry
-          - 6949a97e-1341-11ea-8b8a-1cb72caa35fd # Xloroplast
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKeys:
@@ -129,10 +125,7 @@ simulator:
             period: ALL
             format: SHORT_NUMBER
             rank: true
-      - hiddenPlayers:
-          - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
-          - d5813b28-4d3b-11ed-843e-9abfc2f17b80 # cattocry
-          - 6949a97e-1341-11ea-8b8a-1cb72caa35fd # Xloroplast
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKeys:
@@ -144,10 +137,7 @@ simulator:
             period: ALL
             format: SHORT_NUMBER
             rank: true
-      - hiddenPlayers:
-          - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
-          - d5813b28-4d3b-11ed-843e-9abfc2f17b80 # cattocry
-          - 6949a97e-1341-11ea-8b8a-1cb72caa35fd # Xloroplast
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKeys:
@@ -159,10 +149,7 @@ simulator:
             period: ALL
             format: SHORT_NUMBER
             rank: true
-      - hiddenPlayers:
-          - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
-          - d5813b28-4d3b-11ed-843e-9abfc2f17b80 # cattocry
-          - 6949a97e-1341-11ea-8b8a-1cb72caa35fd # Xloroplast
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKeys:
@@ -174,10 +161,7 @@ simulator:
             period: ALL
             format: SHORT_NUMBER
             rank: true
-      - hiddenPlayers:
-          - b05e4b16-2b9c-11ee-8a22-a620890c036c # matswuuu
-          - d5813b28-4d3b-11ed-843e-9abfc2f17b80 # cattocry
-          - 6949a97e-1341-11ea-8b8a-1cb72caa35fd # Xloroplast
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
         entriesLimit: 100
         updateInterval: ${simulator.leaderboard.updateInterval}
         boardKeys:
