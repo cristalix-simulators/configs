@@ -295,6 +295,17 @@ simulator:
               statistic: nye:toy-machine-uses
               displayName: "Получи игрушку из автомата"
               value: 1
+            hints:
+              - type: location
+                handlerId: location
+                point: toy1-machine-1
+                text: "Изумрудный автомат игрушек"
+                size: [1.25, 2.5, 1.25]
+                showPathArrow: true
+              - type: element
+                handlerId: main-hud
+                sequenceId: nye.main-hud
+                showHintKey: money
             explanation: "Купи игрушку в изумрудном автомате. Первая игрушка гарантированно обычная и подходит для первого подарка"
         next:
           - stage: wrapping-paper
@@ -411,6 +422,11 @@ simulator:
               id: nye-deliver-first-gift
               worldId: '1'
               chimneyId: house-1
+            hints:
+              - type: element
+                handlerId: main-hud
+                sequenceId: nye.main-hud
+                showHintKey: inventory-bind
             explanation: "Выбери учебный подарок в инвентаре. Поднимись к отмеченному дымоходу, зажми ПКМ для прицеливания и отпусти кнопку. Доставить этот подарок можно днем и ночью"
         next:
           - stage: patrons
