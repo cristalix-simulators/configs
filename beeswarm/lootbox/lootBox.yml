@@ -6,6 +6,70 @@ wada:
         text: 'Яйцо питомца'
 simulator:
   lootBox:
+    dropSounds:
+      common: &loot-box-drop-sound
+        url: minecraft:opencase_common
+        volume: 100.0
+        pitch: 1.0
+        attenuation: NONE
+        skipIfAlreadyPlaying: true
+      rare:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_rare
+      epic:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_epic
+      legendary:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_legendary
+      mythic:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_mythic
+      secret:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_secret
+    settings:
+      enableBan: true
+      options:
+        - type: speed-roll
+          id: loot-box-default-open
+          speed: DEFAULT
+        - type: speed-roll
+          id: loot-box-fast-open
+          modalType: DONATE
+          speed: FAST
+        - type: speed-roll
+          id: loot-box-auto-open
+          modalType: DONATE
+          speed: AUTO
+        - type: multiple-open
+          id: loot-box-x1-open
+          count: 1
+        - type: multiple-open
+          id: loot-box-x3-open
+          modalType: ERROR
+          unavailableText: Недоступно
+          count: 3
+        - type: multiple-open
+          id: loot-box-x5-open
+          modalType: DONATE
+          count: 5
+      rollSpeeds:
+        - DEFAULT
+        - FAST
+        - AUTO
+      counts:
+        - 1
+        - 3
+        - 5
+    aura:
+      text: Кейс с аурами\n%price%
+      title: Ауры
+      itemDisplay:
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: chest_pet
     lootBoxes:
       - id: aura0
         itemDisplay:
@@ -14,18 +78,13 @@ simulator:
             material: CHEST
         location: lb-aura0
         textKey: loot-box-aura0
-        currency: honey
+        currency: donate
         price:
           '1': 1000
         rewards:
           - gameObjectId: bumblebee
             probability: 1.0
         settings:
-          title: 'Ауры'
-          options:
-            - type: speed-roll
-              id: loot-box-default-open
-              speed: DEFAULT
-            - type: multiple-open
-              id: loot-box-x1-open
-              count: 1
+          title: ${simulator.lootBox.aura.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          options: ${simulator.lootBox.settings.options}
