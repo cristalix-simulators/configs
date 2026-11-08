@@ -1,13 +1,67 @@
 simulator:
   world:
-    startingWorldId: '1'
+    startingWorldId: 'start-1'
     worlds:
-      - id: '1'
+      - id: 'start-1'
         teleportY: 0
         displayName: 'Луг'
         description: 'Стартовая локация'
         previewTexture:
-          path: ${simulator.storage}/beeswarm/locations/1.png
+          path: simulator:textures/location/start-1.png
         map:
           group: beeswarm
-          name: '1'
+          name: 'start-1'
+      - id: 'gate_5'
+        teleportY: 0
+        displayName: 'Ворота: 5 пчёл'
+        description: 'Требуется 5 пчёл'
+        previewTexture:
+          path: simulator:textures/location/gate_5.png
+        map:
+          group: beeswarm
+          name: 'gate_5'
+      - id: 'gate_10'
+        teleportY: 0
+        displayName: 'Ворота: 10 пчёл'
+        description: 'Требуется 10 пчёл'
+        previewTexture:
+          path: simulator:textures/location/gate_10.png
+        map:
+          group: beeswarm
+          name: 'gate_10'
+      - id: 'gate_15'
+        teleportY: 0
+        displayName: 'Ворота: 15 пчёл'
+        description: 'Требуется 15 пчёл'
+        previewTexture:
+          path: simulator:textures/location/gate_15.png
+        map:
+          group: beeswarm
+          name: 'gate_15'
+      - id: 'gate_20'
+        teleportY: 0
+        displayName: 'Ворота: 20 пчёл'
+        description: 'Требуется 20 пчёл'
+        previewTexture:
+          path: simulator:textures/location/gate_20.png
+        map:
+          group: beeswarm
+          name: 'gate_20'
+      - id: 'gate_25'
+        teleportY: 0
+        displayName: 'Ворота: 25 пчёл'
+        description: 'Требуется 25 пчёл'
+        previewTexture:
+          path: simulator:textures/location/gate_25.png
+        map:
+          group: beeswarm
+          name: 'gate_25'
+      - id: 'gate_30'
+        teleportY: 0
+        displayName: 'Ворота: 30 пчёл'
+        description: 'Требуется 30 пчёл'
+        previewTexture:
+          path: simulator:textures/location/gate_30.png
+        map:
+          group: beeswarm
+          name: 'gate_30'
