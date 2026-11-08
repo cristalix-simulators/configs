@@ -2,24 +2,51 @@ simulator:
   beeswarm:
     egg:
       eggs:
-        - type: specific-bee-egg
-          name: basic-egg
+        - type: random-bee-egg
+          name: common-egg
           displayName: 'Обычное яйцо'
           description: 'Из него вылупится обычная пчела'
-          itemDisplay:
-            type: bukkit-item
-            itemStack:
-              material: EGG
-          beeName: basic-bee
-        - type: random-bee-egg
-          name: random-egg
-          displayName: 'Случайное яйцо'
-          description: 'Из него вылупится случайная пчела'
-          itemDisplay:
-            type: bukkit-item
-            itemStack:
-              material: EGG
+          textureDisplay:
+            path: simulator:textures/item/egg/common-egg.png
           beeProbabilities:
-            COMMON: 0.7
-            RARE: 0.25
-            EPIC: 0.05
+            COMMON: 1.0
+        - type: random-bee-egg
+          name: rare-egg
+          displayName: 'Редкое яйцо'
+          description: 'Из него вылупится редкая пчела'
+          textureDisplay:
+            path: simulator:textures/item/egg/rare-egg.png
+          beeProbabilities:
+            RARE: 1.0
+        - type: random-bee-egg
+          name: epic-egg
+          displayName: 'Эпическое яйцо'
+          description: 'Из него вылупится эпическая пчела'
+          textureDisplay:
+            path: simulator:textures/item/egg/epic-egg.png
+          beeProbabilities:
+            EPIC: 1.0
+        - type: random-bee-egg
+          name: legendary-egg
+          displayName: 'Легендарное яйцо'
+          description: 'Из него вылупится легендарная пчела'
+          textureDisplay:
+            path: simulator:textures/item/egg/legendary-egg.png
+          beeProbabilities:
+            LEGENDARY: 1.0
+        - type: random-bee-egg
+          name: mythic-egg
+          displayName: 'Мифическое яйцо'
+          description: 'Из него вылупится мифическая пчела'
+          textureDisplay:
+            path: simulator:textures/item/egg/mythic-egg.png
+          beeProbabilities:
+            MYTHIC: 1.0
+        - type: random-bee-egg
+          name: secret-egg
+          displayName: 'Секретное яйцо'
+          description: 'Из него вылупится секретная пчела'
+          textureDisplay:
+            path: simulator:textures/item/egg/secret-egg.png
+          beeProbabilities:
+            SECRET: 1.0
