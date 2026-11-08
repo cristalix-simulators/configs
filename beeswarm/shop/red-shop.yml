@@ -1,0 +1,43 @@
+wada:
+  npc:
+    npcs:
+      - location: red-shop
+        customName: Красный магазин
+        metadata:
+          shop: red-shop
+
+simulator:
+  shop:
+    shops:
+      - id: red-shop
+        displayName: 'Красный магазин'
+        paymentResources: [honey, red-extract, oil, glitter, strawberry, enzyme, glue, stinger]
+        categories:
+          - displayName: 'Товары'
+            products:
+              - name: scythe
+                price:
+                  honey: 5500000
+              - name: plasma-scythe
+                price:
+                  honey: 750000000
+                  red-extract: 20
+                  oil: 10
+                  glitter: 5
+              - name: fire-mask
+                price:
+                  honey: 100000000
+                  strawberry: 500
+                  red-extract: 50
+                  enzyme: 25
+                  glue: 15
+              - name: demon-mask
+                price:
+                  honey: 5000000000
+                  red-extract: 250
+                  stinger: 150
+                  enzyme: 150
+                  glue: 100
+              - name: red-port-o-hive
+                price:
+                  honey: 12500000

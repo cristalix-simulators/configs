@@ -1,0 +1,40 @@
+wada:
+  npc:
+    npcs:
+      - location: gummy-shop
+        customName: Желейный магазин
+        metadata:
+          shop: gummy-shop
+
+simulator:
+  shop:
+    shops:
+      - id: gummy-shop
+        displayName: 'Желейный магазин'
+        paymentResources: [honey, glue, enzyme, glitter, oil, red-extract, blue-extract, gumdrops]
+        categories:
+          - displayName: 'Товары'
+            products:
+              - name: cosmic-clipper
+                price:
+                  honey: 750000000
+                  glue: 200
+                  enzyme: 10
+                  glitter: 5
+              - name: gummy-mask
+                price:
+                  honey: 5000000000
+                  glue: 350
+                  enzyme: 130
+                  oil: 120
+                  glitter: 110
+              - name: certain-egg-gummy
+                price:
+                  gumdrops: 2700
+              - name: gummy-boots
+                price:
+                  honey: 100000000000
+                  glue: 500
+                  glitter: 250
+                  red-extract: 250
+                  blue-extract: 250

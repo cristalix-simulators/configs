@@ -1,0 +1,20 @@
+wada:
+  npc:
+    npcs:
+      - location: stinger-shop
+        customName: Магазин жал
+        metadata:
+          shop: stinger-shop
+
+simulator:
+  shop:
+    shops:
+      - id: stinger-shop
+        displayName: Магазин жал
+        paymentResources: [ticket]
+        categories:
+          - displayName: 'Товары'
+            products:
+              - name: stinger
+                price:
+                  ticket: 6

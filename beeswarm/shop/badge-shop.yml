@@ -1,0 +1,35 @@
+wada:
+  npc:
+    npcs:
+      - location: badge-shop
+        customName: Магазин значков
+        metadata:
+          shop: badge-shop
+
+simulator:
+  shop:
+    shops:
+      - id: badge-shop
+        displayName: 'Магазин значков'
+        paymentResources: [honey, treat, oil, enzyme, gold-egg, red-extract, blue-extract, glue]
+        categories:
+          - displayName: 'Товары'
+            products:
+              - name: honey-mask
+                price:
+                  honey: 100000000
+                  treat: 9999
+                  oil: 50
+                  enzyme: 25
+                  gold-egg: 1
+              - name: quantum-collector
+                price:
+                  honey: 25000000000
+                  red-extract: 300
+                  blue-extract: 300
+              - name: honey-combelt
+                price:
+                  honey: 75000000
+                  oil: 25
+                  enzyme: 50
+                  glue: 50

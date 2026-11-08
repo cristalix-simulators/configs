@@ -1,0 +1,92 @@
+wada:
+  npc:
+    npcs:
+      - location: noob-shop
+        customName: Магазин новичка
+        metadata:
+          shop: noob-shop
+
+simulator:
+  shop:
+    shops:
+      - id: noob-shop
+        displayName: 'Магазин новичка'
+        paymentResources: [honey, pineapple, moon-charm, sunflower-seed, blueberry, ticket]
+        categories:
+          - displayName: 'Инструменты'
+            products:
+              - name: scooper
+                price:
+                  honey: 1
+              - name: noob-scooper
+                price:
+                  honey: 50
+              - name: rake
+                price:
+                  honey: 800
+              - name: magnet
+                price:
+                  honey: 2500
+              - name: vacuum
+                price:
+                  honey: 9000
+          - displayName: 'Шляпы'
+            products:
+              - name: helmet
+                price:
+                  honey: 30000
+                  pineapple: 5
+                  moon-charm: 1
+          - displayName: 'Рюкзаки'
+            products:
+              - name: pouch
+                price:
+                  honey: 1
+              - name: jar
+                price:
+                  honey: 650
+              - name: backpack
+                price:
+                  honey: 5500
+              - name: canister
+                price:
+                  honey: 12000
+          - displayName: 'Пояса'
+            products:
+              - name: belt-pocket
+                price:
+                  honey: 14000
+                  sunflower-seed: 10
+          - displayName: 'Ботинки'
+            products:
+              - name: basic-boots
+                price:
+                  honey: 4400
+                  sunflower-seed: 3
+                  blueberry: 3
+          - displayName: 'Модификаторы и прочее'
+            products:
+              - name: yellow-modifier-common-lootbox
+                price:
+                  honey: 1000
+              - name: yellow-modifier-uncommon-lootbox
+                price:
+                  honey: 25000
+              - name: orange-modifier-common-lootbox
+                price:
+                  honey: 1000
+              - name: orange-modifier-uncommon-lootbox
+                price:
+                  honey: 25000
+              - name: gold-egg
+                price:
+                  ticket: 50
+              - name: star-treat
+                price:
+                  ticket: 1000
+              - name: certain-egg-photon
+                price:
+                  ticket: 650
+              - name: certain-egg-flower
+                price:
+                  ticket: 450

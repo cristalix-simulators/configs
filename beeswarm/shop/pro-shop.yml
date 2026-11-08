@@ -1,0 +1,80 @@
+wada:
+  npc:
+    npcs:
+      - location: pro-shop
+        customName: Магазин профи
+        metadata:
+          shop: pro-shop
+
+simulator:
+  shop:
+    shops:
+      - id: pro-shop
+        displayName: 'Магазин профи'
+        paymentResources: [honey, gumdrops, pineapple, moon-charm, sunflower-seed, stinger, blueberry, strawberry]
+        categories:
+          - displayName: 'Инструменты'
+            products:
+              - name: super-scooper
+                price:
+                  honey: 25000
+              - name: pulsar
+                price:
+                  honey: 85000
+              - name: electromagnet
+                price:
+                  honey: 150000
+              - name: honey-dipper
+                price:
+                  honey: 1600000
+          - displayName: 'Шляпы'
+            products:
+              - name: ocelot-hat
+                price:
+                  honey: 2100000
+                  gumdrops: 25
+                  pineapple: 100
+                  moon-charm: 5
+          - displayName: 'Рюкзаки'
+            products:
+              - name: mega-jug
+                price:
+                  honey: 35000
+              - name: compressor
+                price:
+                  honey: 160000
+              - name: elite-barrel
+                price:
+                  honey: 650000
+              - name: port-o-hive
+                price:
+                  honey: 1250000
+          - displayName: 'Пояса'
+            products:
+              - name: belt-bag
+                price:
+                  honey: 440000
+                  sunflower-seed: 50
+                  pineapple: 50
+                  stinger: 3
+          - displayName: 'Ботинки'
+            products:
+              - name: hiking-boots
+                price:
+                  honey: 2200000
+                  blueberry: 50
+                  strawberry: 50
+          - displayName: 'Модификаторы'
+            products:
+              - name: yellow-modifier-rare-lootbox
+                price:
+                  honey: 100000
+              - name: yellow-modifier-epic-lootbox
+                price:
+                  honey: 5000000
+              - name: orange-modifier-rare-lootbox
+                price:
+                  honey: 100000
+              - name: orange-modifier-epic-lootbox
+                price:
+                  honey: 5000000
