@@ -623,9 +623,9 @@ simulator:
                   max: 0
           cooldown: PT0.5S
           digPattern:
-            type: static
-            pattern:
-              - '+'
+            type: random
+            count: 9
+            range: 6
         - type: tool
           name: tool-25
           displayName: 'Атомный рыхлитель'
