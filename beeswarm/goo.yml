@@ -1,0 +1,34 @@
+simulator:
+  beeswarm:
+    goo:
+      blockTypes:
+        - material: WOOL
+          data: 2
+        - material: WOOL
+          data: 5
+        - material: WOOL
+          data: 10
+      baseGooConversion: 0.4
+      gumdrops:
+        - name: gumdrops
+          displayName: 'Липкая слизь'
+          description: >-
+            Используется на цветочном поле: с неба падают мармеладки
+            и покрывают цветы вокруг себя липкой слизью
+            Пыльца с цветов, покрытых липкой слизью, сразу частично превращается в мёд
+          textureDisplay:
+            path: simulator:textures/item/gumdrops.png
+          count: 5
+          spreadRadius: 6
+          blobRadius: 2.5
+          gooDuration: PT30S
+          fallHeight: 12
+          fallTime: PT0.8S
+          dropInterval: PT0.15S
+          textures:
+            - MEDIUM_SLIME_BLOB_0
+            - MEDIUM_SLIME_BLOB_1
+            - MEDIUM_SLIME_BLOB_2
+            - MEDIUM_SLIME_BLOB_3
+          size: 0.6
+          splashParticle: SLIME
