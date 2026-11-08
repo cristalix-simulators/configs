@@ -159,6 +159,10 @@ simulator:
           gatherAmount: 2
           conversionAmount: 60
           damage: 1
+          abilities:
+            - name: token-link
+              probability: 0.6
+              spawnCooldown: pt30s
         - name: fire-bee
           displayName: 'Огненная пчела'
           modelDisplay:
@@ -203,6 +207,10 @@ simulator:
           gatherAmount: 2
           conversionAmount: 20
           damage: 4
+          abilities:
+            - name: token-link
+              probability: 1
+              spawnCooldown: pt30s
         - name: riley-bee
           displayName: 'Райли-пчела'
           modelDisplay:
@@ -223,6 +231,10 @@ simulator:
           gatherAmount: 2
           conversionAmount: 40
           damage: 2
+          abilities:
+            - name: token-link
+              probability: 0.7
+              spawnCooldown: pt30s
         - name: baby-bee
           displayName: 'Маленькая пчела'
           modelDisplay:
@@ -287,6 +299,10 @@ simulator:
           gatherAmount: 4
           conversionAmount: 60
           damage: 1
+          abilities:
+            - name: token-link
+              probability: 0.15
+              spawnCooldown: pt30s
         - name: ninja-bee
           displayName: 'Пчела-ниндзя'
           modelDisplay:
