@@ -1,0 +1,58 @@
+simulator:
+  beeswarm:
+    mob:
+      mobs:
+        - id: spider-1
+          displayName: 'Паук'
+          entityTypeId: 52
+          level: 4
+          maxHealth: 60
+          damage: 20
+          speed: 13
+          width: 0.6
+          height: 2.8
+          modelDisplay:
+            texturePath: simulator:textures/entity/mob/spider.png
+          respawnInterval: PT10M
+          spawnZone: spider
+          spawnPoint: spider-1
+          rewards:
+            - type: game-object
+              name: treat
+              quantity:
+                min: 1
+                max: 5
+            - type: game-object
+              name: sunflower-seed
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.6
+            - type: game-object
+              name: pineapple
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.6
+            - type: game-object
+              name: royal-jelly
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.3
+            - type: game-object
+              name: sprout-bean
+              quantity: 1
+              probability: 0.1
+            - type: game-object
+              name: ticket
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.1
+            - type: game-object
+              name: stinger
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.05

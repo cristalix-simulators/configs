@@ -1,0 +1,58 @@
+simulator:
+  beeswarm:
+    mob:
+      mobs:
+        - id: king-beetle
+          displayName: 'Королевский жук-носорог'
+          entityTypeId: 30
+          level: 10
+          maxHealth: 600
+          damage: 40
+          speed: 15.1
+          width: 0.7
+          height: 2.2
+          modelDisplay:
+            path: bedrock/beeswarm/mob/king-beetle.model
+            texturePath: texture
+            scale: 1.4
+          respawnInterval: PT6H
+          spawnZone: kingbeetle
+          spawnPoint: king-beetle
+          rewards:
+            - type: game-object
+              name: moon-charm
+              quantity:
+                min: 1
+                max: 3
+            - type: game-object
+              name: red-extract
+              quantity:
+                min: 1
+                max: 3
+            - type: game-object
+              name: blue-extract
+              quantity:
+                min: 1
+                max: 3
+            - type: game-object
+              name: enzyme
+              quantity:
+                min: 1
+                max: 2
+              probability: 0.5
+            - type: game-object
+              name: oil
+              quantity:
+                min: 1
+                max: 2
+              probability: 0.5
+            - type: game-object
+              name: glue
+              quantity: 1
+              probability: 0.3
+            - type: game-object
+              name: ticket
+              quantity:
+                min: 1
+                max: 10
+              probability: 0.3
