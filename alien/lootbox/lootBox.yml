@@ -59,13 +59,15 @@ simulator:
     pet:
       text: 'i18n.simulator.alien.lootbox.label|!|i18n.simulator.alien.lootbox.contents_instrumental.pet'
       title: 'i18n.simulator.alien.guide.stages.spin_pet.display_name'
-      itemDisplay:
+      display:
+        type: bukkit-item
         itemStack:
           material: CLAY_BALL
           nbt:
             aliensimulator: chest_aura
     donatePet:
-      itemDisplay:
+      display:
+        type: bukkit-item
         itemStack:
           material: CLAY_BALL
           nbt:
@@ -73,7 +75,8 @@ simulator:
     aura:
       text: 'i18n.simulator.alien.lootbox.label|!|i18n.simulator.alien.lootbox.contents_instrumental.aura'
       title: 'i18n.simulator.alien.lootbox.aura.title'
-      itemDisplay:
+      display:
+        type: bukkit-item
         itemStack:
           material: CLAY_BALL
           nbt:
