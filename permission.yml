@@ -7,6 +7,26 @@ simulator:
         - "*"
       0c121da0-38fb-11ee-9a84-a620890c036c:
         - "*"
+    customGroups:
+      - name: LOCAL_STAFF
+        fullName: Local Staff
+        prefix: LS
+        tabPrefix: LS
+        nameColor: §c
+        prefixColor: §c
+        chatMessageColor: §a
+        priority: 2850
+      - name: GAME_DEVELOPER
+        fullName: Game Developer
+        prefix: Dev
+        tabPrefix: Dev
+        nameColor: §c
+        prefixColor: §c
+        chatMessageColor: §a
+        priority: 2999
+    playerGroups:
+      b05e4b16-2b9c-11ee-8a22-a620890c036c: GAME_DEVELOPER # matswuuu
+
 profiles:
   dev:
     simulator:
@@ -21,8 +41,8 @@ profiles:
     simulator:
       permission:
         globalPermissions:
-#          - simulator.start-event
+          - simulator.start-event
           - simulator.fake
-#          - simulator.add-resource
-#          - simulator.clear-data
+          - simulator.add-resource
+          - simulator.clear-data
           - simulator.donate.free-donate
