@@ -5,9 +5,6 @@ metrics:
     alien-simulator.aliens.merged:
         minValue: 0
         maxValue: 10000
-    alien-simulator.aliens.max-tier:
-        minValue: 0
-        maxValue: 15
     alien-simulator.ores.mined:
         minValue: 0
         maxValue: 500000
@@ -27,7 +24,7 @@ achievements:
         metrics:
           - alien-simulator.aliens.grown
         metricsToTrigger: 10
-        rewardPoints: 5
+        rewardPoints: 10
     alien-simulator.aliens.grow100:
         nextLevelOf: alien-simulator.aliens.grow10
         metrics:
@@ -39,26 +36,26 @@ achievements:
         metrics:
           - alien-simulator.aliens.grown
         metricsToTrigger: 1000
-        rewardPoints: 15
+        rewardPoints: 10
     alien-simulator.aliens.grow10000:
         nextLevelOf: alien-simulator.aliens.grow1000
         metrics:
           - alien-simulator.aliens.grown
         metricsToTrigger: 10000
-        rewardPoints: 20
+        rewardPoints: 10
     alien-simulator.aliens.grow50000:
         nextLevelOf: alien-simulator.aliens.grow10000
         metrics:
           - alien-simulator.aliens.grown
         metricsToTrigger: 50000
-        rewardPoints: 25
+        rewardPoints: 10
 
     # Селекционер - Выполнить скрещивания пришельцев
     alien-simulator.aliens.merge10:
         metrics:
           - alien-simulator.aliens.merged
         metricsToTrigger: 10
-        rewardPoints: 5
+        rewardPoints: 10
     alien-simulator.aliens.merge100:
         nextLevelOf: alien-simulator.aliens.merge10
         metrics:
@@ -70,57 +67,26 @@ achievements:
         metrics:
           - alien-simulator.aliens.merged
         metricsToTrigger: 500
-        rewardPoints: 15
+        rewardPoints: 10
     alien-simulator.aliens.merge2500:
         nextLevelOf: alien-simulator.aliens.merge500
         metrics:
           - alien-simulator.aliens.merged
         metricsToTrigger: 2500
-        rewardPoints: 20
+        rewardPoints: 10
     alien-simulator.aliens.merge10000:
         nextLevelOf: alien-simulator.aliens.merge2500
         metrics:
           - alien-simulator.aliens.merged
         metricsToTrigger: 10000
-        rewardPoints: 25
-
-    # Высшая форма жизни - Получить пришельца указанного тира
-    alien-simulator.aliens.tier3:
-        metrics:
-          - alien-simulator.aliens.max-tier
-        metricsToTrigger: 3
-        rewardPoints: 5
-    alien-simulator.aliens.tier6:
-        nextLevelOf: alien-simulator.aliens.tier3
-        metrics:
-          - alien-simulator.aliens.max-tier
-        metricsToTrigger: 6
         rewardPoints: 10
-    alien-simulator.aliens.tier9:
-        nextLevelOf: alien-simulator.aliens.tier6
-        metrics:
-          - alien-simulator.aliens.max-tier
-        metricsToTrigger: 9
-        rewardPoints: 15
-    alien-simulator.aliens.tier12:
-        nextLevelOf: alien-simulator.aliens.tier9
-        metrics:
-          - alien-simulator.aliens.max-tier
-        metricsToTrigger: 12
-        rewardPoints: 20
-    alien-simulator.aliens.tier15:
-        nextLevelOf: alien-simulator.aliens.tier12
-        metrics:
-          - alien-simulator.aliens.max-tier
-        metricsToTrigger: 15
-        rewardPoints: 25
 
-    # Космический шахтер - Добыть блоки руды лично киркой
+    # Космический шахтер - Добыть блоки руды
     alien-simulator.ores.mine100:
         metrics:
           - alien-simulator.ores.mined
         metricsToTrigger: 100
-        rewardPoints: 5
+        rewardPoints: 10
     alien-simulator.ores.mine1000:
         nextLevelOf: alien-simulator.ores.mine100
         metrics:
@@ -132,26 +98,26 @@ achievements:
         metrics:
           - alien-simulator.ores.mined
         metricsToTrigger: 10000
-        rewardPoints: 15
+        rewardPoints: 10
     alien-simulator.ores.mine100000:
         nextLevelOf: alien-simulator.ores.mine10000
         metrics:
           - alien-simulator.ores.mined
         metricsToTrigger: 100000
-        rewardPoints: 20
+        rewardPoints: 10
     alien-simulator.ores.mine500000:
         nextLevelOf: alien-simulator.ores.mine100000
         metrics:
           - alien-simulator.ores.mined
         metricsToTrigger: 500000
-        rewardPoints: 25
+        rewardPoints: 10
 
     # Прикладная генетика - Применить эволюции к пришельцам
     alien-simulator.evolutions.apply1:
         metrics:
           - alien-simulator.evolutions.applied
         metricsToTrigger: 1
-        rewardPoints: 5
+        rewardPoints: 10
     alien-simulator.evolutions.apply10:
         nextLevelOf: alien-simulator.evolutions.apply1
         metrics:
@@ -163,26 +129,26 @@ achievements:
         metrics:
           - alien-simulator.evolutions.applied
         metricsToTrigger: 50
-        rewardPoints: 15
+        rewardPoints: 10
     alien-simulator.evolutions.apply250:
         nextLevelOf: alien-simulator.evolutions.apply50
         metrics:
           - alien-simulator.evolutions.applied
         metricsToTrigger: 250
-        rewardPoints: 20
+        rewardPoints: 10
     alien-simulator.evolutions.apply1000:
         nextLevelOf: alien-simulator.evolutions.apply250
         metrics:
           - alien-simulator.evolutions.applied
         metricsToTrigger: 1000
-        rewardPoints: 25
+        rewardPoints: 10
 
     # Новая жизнь - Достичь количества перерождений
     alien-simulator.rebirth.reach1:
         metrics:
           - alien-simulator.rebirth.level
         metricsToTrigger: 1
-        rewardPoints: 5
+        rewardPoints: 10
     alien-simulator.rebirth.reach5:
         nextLevelOf: alien-simulator.rebirth.reach1
         metrics:
@@ -194,26 +160,26 @@ achievements:
         metrics:
           - alien-simulator.rebirth.level
         metricsToTrigger: 15
-        rewardPoints: 15
+        rewardPoints: 10
     alien-simulator.rebirth.reach35:
         nextLevelOf: alien-simulator.rebirth.reach15
         metrics:
           - alien-simulator.rebirth.level
         metricsToTrigger: 35
-        rewardPoints: 20
+        rewardPoints: 10
     alien-simulator.rebirth.reach70:
         nextLevelOf: alien-simulator.rebirth.reach35
         metrics:
           - alien-simulator.rebirth.level
         metricsToTrigger: 70
-        rewardPoints: 25
+        rewardPoints: 10
 
     # Чужая ДНК - Получить разные виды эволюций
     alien-simulator.evolutions.collect3:
         metrics:
           - alien-simulator.evolutions.unique
         metricsToTrigger: 3
-        rewardPoints: 5
+        rewardPoints: 10
     alien-simulator.evolutions.collect6:
         nextLevelOf: alien-simulator.evolutions.collect3
         metrics:
@@ -225,16 +191,16 @@ achievements:
         metrics:
           - alien-simulator.evolutions.unique
         metricsToTrigger: 12
-        rewardPoints: 15
+        rewardPoints: 10
     alien-simulator.evolutions.collect20:
         nextLevelOf: alien-simulator.evolutions.collect12
         metrics:
           - alien-simulator.evolutions.unique
         metricsToTrigger: 20
-        rewardPoints: 20
+        rewardPoints: 10
     alien-simulator.evolutions.collect30:
         nextLevelOf: alien-simulator.evolutions.collect20
         metrics:
           - alien-simulator.evolutions.unique
         metricsToTrigger: 30
-        rewardPoints: 25
+        rewardPoints: 10
