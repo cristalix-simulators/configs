@@ -66,11 +66,8 @@ simulator:
       text: Кейс с аурами\n%price%
       title: Ауры
       display:
-        type: bukkit-item
-        itemStack:
-          material: CLAY_BALL
-          nbt:
-            bedrockModel: bedrock/chests/bee_chest.model
+        type: model
+        path: bedrock/chests/bee_chest.model
     lootBoxes:
       - id: aura0
         display:
