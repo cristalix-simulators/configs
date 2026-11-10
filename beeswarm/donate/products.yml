@@ -187,14 +187,6 @@ simulator:
           '5': ${simulator.donate.prices.instant-conversion-global-booster.5}
         category: BOOSTER
         humanDescription: 'Глобальный бустер конвертации'
-      - id: quest-progress-global-booster
-        display: ${simulator.donate.displays.quest-progress-global-booster}
-        price:
-          '1': ${simulator.donate.prices.quest-progress-global-booster.1}
-          '3': ${simulator.donate.prices.quest-progress-global-booster.3}
-          '5': ${simulator.donate.prices.quest-progress-global-booster.5}
-        category: BOOSTER
-        humanDescription: 'Глобальный бустер заданий'
       - id: booster-local-pack
         display: ${simulator.donate.displays.booster-local-pack}
         price:
@@ -243,11 +235,39 @@ simulator:
           '5': ${simulator.donate.prices.instant-conversion-local-booster.5}
         category: BOOSTER
         humanDescription: 'Локальный бустер конвертации'
-      - id: quest-progress-local-booster
-        display: ${simulator.donate.displays.quest-progress-local-booster}
+      - id: loot-box-fast-open
+        display: ${simulator.donate.displays.loot-box-fast-open}
         price:
-          '1': ${simulator.donate.prices.quest-progress-local-booster.1}
-          '3': ${simulator.donate.prices.quest-progress-local-booster.3}
-          '5': ${simulator.donate.prices.quest-progress-local-booster.5}
-        category: BOOSTER
-        humanDescription: 'Локальный бустер заданий'
+          '1': ${simulator.donate.prices.loot-box-fast-open.1}
+        category: GAME_ITEM
+        humanDescription: 'Быстрое открытие кейсов'
+      - id: loot-box-auto-open
+        display: ${simulator.donate.displays.loot-box-auto-open}
+        price:
+          '1': ${simulator.donate.prices.loot-box-auto-open.1}
+        category: GAME_ITEM
+        humanDescription: 'Автоматическое открытие кейсов'
+      - id: loot-box-x5-open
+        display: ${simulator.donate.displays.loot-box-x5-open}
+        price:
+          '1': ${simulator.donate.prices.loot-box-x5-open.1}
+        category: GAME_ITEM
+        humanDescription: 'Открытие 5 кейсов одновременно'
+      - id: premium-battle-pass
+        display: ${simulator.donate.displays.premium-battle-pass}
+        price:
+          '1': ${simulator.donate.prices.premium-battle-pass.1}
+        category: BATTLE_PASS
+        humanDescription: 'Премиальный Боевой пропуск'
+      - id: special-battle-pass
+        display: ${simulator.donate.displays.premium-battle-pass}
+        price:
+          '1': ${simulator.donate.prices.special-battle-pass.1}
+        category: BATTLE_PASS
+        humanDescription: 'Премиальный Боевой пропуск и 20 уровней'
+      - id: gift-battle-pass
+        display: ${simulator.donate.displays.premium-battle-pass}
+        price:
+          '1': ${simulator.donate.prices.gift-battle-pass.1}
+        category: BATTLE_PASS
+        humanDescription: 'Боевой пропуск в подарок'

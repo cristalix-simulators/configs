@@ -1,0 +1,42 @@
+simulator:
+  battlePass:
+    questCategories:
+      - id: daily
+        displayName: 'Ежедневные'
+        updateInterval: PT24H
+        quests:
+          - xpReward: 150
+            requirement:
+              type: use-item
+              id: bp-daily-use-red-extract
+              itemName: red-extract
+              quantity: 3
+          - xpReward: 150
+            requirement:
+              type: use-item
+              id: bp-daily-use-blue-extract
+              itemName: blue-extract
+              quantity: 3
+          - xpReward: 150
+            requirement:
+              type: kill-mob
+              id: bp-daily-kill-spider-1
+              mobName: spider-1
+              quantity: 5
+          - xpReward: 150
+            requirement:
+              type: kill-mob
+              id: bp-daily-kill-spider-2
+              mobName: spider-1
+              quantity: 5
+          - xpReward: 150
+            requirement:
+              type: destroy-sprout
+              id: bp-daily-destroy-sprout
+              quantity: 5
+          - xpReward: 500
+            requirement:
+              type: kill-mob
+              id: bp-daily-kill-king-beetle
+              mobName: king-beetle
+              quantity: 1

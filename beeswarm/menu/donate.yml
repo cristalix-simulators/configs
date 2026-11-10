@@ -315,7 +315,7 @@ wada:
             items:
               - key: booster-global-pack
                 name: 'Пак глобальных бустеров'
-                description: "Включает в себя:\n- Глобальный бустер белой пыльцы\n- Глобальный бустер красной пыльцы\n- Глобальный бустер синей пыльцы\n- Глобальный бустер удачи\n- Глобальный бустер моментальной конвертации\n- Глобальный бустер заданий"
+                description: "Включает в себя:\n- Глобальный бустер белой пыльцы\n- Глобальный бустер красной пыльцы\n- Глобальный бустер синей пыльцы\n- Глобальный бустер удачи\n- Глобальный бустер моментальной конвертации"
                 display: ${simulator.donate.displays.booster-global-pack}
                 price:
                   type: dynamic
@@ -415,26 +415,9 @@ wada:
                     - 1
                     - 3
                     - 5
-              - key: quest-progress-global-booster
-                name: 'Глоб. бустер заданий'
-                description: "Бустер, повышающий дополнительный процент к выполнению всех заданий квестовиков. Действует на всех игроков\nКогда другие игроки благодарят (/thx), пчелы того, кто запустил бустер, получают опыт в зависимости от суммарного опыта всех пчел в улье"
-                display: ${simulator.donate.displays.quest-progress-global-booster}
-                price:
-                  type: dynamic
-                  price:
-                    donate:
-                      '1': ${simulator.donate.prices.quest-progress-global-booster.1}
-                      '3': ${simulator.donate.prices.quest-progress-global-booster.3}
-                      '5': ${simulator.donate.prices.quest-progress-global-booster.5}
-                amount:
-                  type: dropDown
-                  amounts:
-                    - 1
-                    - 3
-                    - 5
               - key: booster-local-pack
                 name: 'Пак локальных бустеров'
-                description: "Включает в себя:\n- Локальный бустер белой пыльцы\n- Локальный бустер красной пыльцы\n- Локальный бустер синей пыльцы\n- Локальный бустер удачи\n- Локальный бустер моментальной конвертации\n- Локальный бустер заданий"
+                description: "Включает в себя:\n- Локальный бустер белой пыльцы\n- Локальный бустер красной пыльцы\n- Локальный бустер синей пыльцы\n- Локальный бустер удачи\n- Локальный бустер моментальной конвертации"
                 display: ${simulator.donate.displays.booster-local-pack}
                 price:
                   type: dynamic
@@ -534,20 +517,44 @@ wada:
                     - 1
                     - 3
                     - 5
-              - key: quest-progress-local-booster
-                name: 'Лок. бустер заданий'
-                description: 'Бустер, повышающий дополнительный процент к выполнению всех заданий квестовиков. Действует только на применившего'
-                display: ${simulator.donate.displays.quest-progress-local-booster}
+          - name: 'Кейсы'
+            items:
+              - key: ${simulator.perk.loot-box-x5-open.name}
+                name: ${simulator.perk.loot-box-x5-open.displayName}
+                description: ${simulator.perk.loot-box-x5-open.description}
+                display: ${simulator.donate.displays.loot-box-x5-open}
                 price:
                   type: dynamic
                   price:
                     donate:
-                      '1': ${simulator.donate.prices.quest-progress-local-booster.1}
-                      '3': ${simulator.donate.prices.quest-progress-local-booster.3}
-                      '5': ${simulator.donate.prices.quest-progress-local-booster.5}
+                      '1': ${simulator.donate.prices.loot-box-x5-open.1}
                 amount:
                   type: dropDown
                   amounts:
                     - 1
-                    - 3
-                    - 5
+              - key: ${simulator.perk.loot-box-fast-open.name}
+                name: ${simulator.perk.loot-box-fast-open.displayName}
+                description: ${simulator.perk.loot-box-fast-open.description}
+                display: ${simulator.donate.displays.loot-box-fast-open}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.loot-box-fast-open.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: ${simulator.perk.loot-box-auto-open.name}
+                name: ${simulator.perk.loot-box-auto-open.displayName}
+                description: ${simulator.perk.loot-box-auto-open.description}
+                display: ${simulator.donate.displays.loot-box-auto-open}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.loot-box-auto-open.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1

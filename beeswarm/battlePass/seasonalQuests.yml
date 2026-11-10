@@ -1,0 +1,17 @@
+simulator:
+  battlePass:
+    questCategories:
+      - id: seasonal
+        displayName: 'Сезонные'
+        quests:
+          - xpReward: 3000
+            requirement:
+              type: collect-pollen
+              id: bp-seasonal-collect-pollen
+              quantity: 3000000000
+          - xpReward: 4500
+            requirement:
+              type: kill-mob
+              id: bp-seasonal-kill-stump-snail
+              mobName: stump-snail
+              quantity: 35

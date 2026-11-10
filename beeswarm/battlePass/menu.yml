@@ -1,0 +1,32 @@
+simulator:
+  battlePass:
+    menu:
+      startTime: 2026-11-01 00:00:00 Europe/Moscow
+      endTime: 2026-12-31 23:59:59 Europe/Moscow
+      settings:
+        levelBroadcastButtonEnabled: false
+        claimAllRewardsButtonEnabled: true
+        shouldGroupRewardsByQuality: false
+        pinnedPreviewLevel: 1
+        battlePassResetButtonEnabled: false
+        battlePassResetLevel: 0
+        shouldAdaptQuestContainerHeightToY: true
+        questRefreshButtonEnabled: false
+      economy:
+        stackableDiscount: false
+        levelSkips: []
+        purchase:
+          basePrice: ${simulator.donate.prices.premium-battle-pass.1}
+        gift:
+          basePrice: ${simulator.donate.prices.gift-battle-pass.1}
+        special:
+          basePrice: ${simulator.donate.prices.special-battle-pass.1}
+
+      purchaseModalSettings:
+        description: 'Получайте §dпремиальные награды§r за уровни пропуска или выберите набор с §a20 уровнями сразу§r'
+        regularOffer:
+          title: 'Премиум'
+          benefits: 'Доступ к §dпремиальным наградам§r на всех уровнях пропуска - повышайте уровень и забирайте награды'
+        specialOffer:
+          title: 'Премиум + 20ур'
+          benefits: 'Все преимущества §dПремиума§r и §a+20 уровней§r пропуска сразу после покупки'
