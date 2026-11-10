@@ -1,6 +1,12 @@
 simulator:
   donate:
     products:
+      - id: auto-quest
+        display: ${simulator.donate.displays.auto-quest}
+        price:
+          '1': ${simulator.donate.prices.auto-quest.1}
+        category: GAME_ITEM
+        humanDescription: 'Автоматическая сдача и получение заданий'
       - id: additional-slots
         display: ${simulator.donate.displays.additional-slots}
         price:

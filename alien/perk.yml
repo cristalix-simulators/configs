@@ -1,5 +1,10 @@
 simulator:
   perk:
+    auto-quest:
+      name: auto-quest
+      displayName: 'i18n.simulator.alien.perk.auto_quest.display_name'
+      description: 'i18n.simulator.alien.perk.auto_quest.description'
+      display: ${simulator.donate.displays.auto-quest}
     vip:
       description: 'i18n.simulator.alien.perk.vip.description|!|${method:dev.matswuuu.simulator.util.NumberUtils.formatPercent(${simulator.donate.vip.battlePassXpBonusMultiplier}):-1}'
     offline-recycler:
