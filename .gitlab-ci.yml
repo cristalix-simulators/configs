@@ -130,7 +130,7 @@ sync-achievement:
     # One mapping per line: "<source file> <destination dir> [uploaded file name]".
     # Without a file name the source name is kept. Lines starting with # are ignored.
     ACHIEVEMENT_FILES: |
-      alien/achievement/.c7x-achievement.yml alien-simulator alien-simulator
+      alien/achievement/.c7x-achievement.yml alien-simulator alien-simulator.yml
     ACHIEVEMENT_REPO_URL: https://git.c7x.dev/sandbox/global-achievement.git
     ACHIEVEMENT_DEST_BRANCH: staging
   rules:
@@ -200,5 +200,5 @@ sync-achievement:
         exit 0
       fi
 
-      git commit -m "${GITLAB_USER_NAME:-unknown} sync achievements from ${CI_PROJECT_PATH}@${CI_COMMIT_BRANCH} (${CI_COMMIT_SHORT_SHA})"
+      git commit -m "${GITLAB_USER_NAME:-unknown} sync achievements  (${CI_COMMIT_SHORT_SHA})"
       git push origin "HEAD:${ACHIEVEMENT_DEST_BRANCH}"
