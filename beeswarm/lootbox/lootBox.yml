@@ -70,10 +70,7 @@ simulator:
         path: bedrock/chests/bee_chest.model
     lootBoxes:
       - id: aura0
-        display:
-          type: bukkit-item
-          itemStack:
-            material: CHEST
+        display: ${simulator.lootBox.aura.display}
         location: lb-aura0
         textKey: loot-box-aura0
         currency: donate
