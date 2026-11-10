@@ -353,6 +353,13 @@ simulator:
           gatherAmount: 2
           conversionAmount: 200
           damage: 3
+          abilities:
+            - name: glob
+              probability: 0.6
+              spawnCooldown: pt10s
+            - name: gumdrop-barrage
+              probability: 0.4
+              spawnCooldown: pt10s
         - name: photon-bee
           displayName: 'Фотонная пчела'
           modelDisplay:
