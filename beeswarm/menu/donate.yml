@@ -1,0 +1,553 @@
+wada:
+  addons:
+    donateMenu:
+      settings:
+        currencies:
+          - key: donate
+            emoji: ''
+            tooltip: 'Донат-валюта'
+        categories:
+          - name: 'Перки'
+            items:
+              - key: honey-speed
+                name: 'Двойная конвертация'
+                description: "Ускоряет конвертацию меда в улье каждой пчелы в 2 раза\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.honey-speed}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.honey-speed.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: double-pollen
+                name: 'Двойная пыльца'
+                description: "Удваивает всю пыльцу, которая добыта с помощью пчел. Действует на все способности пчел\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.double-pollen}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.double-pollen.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: fast-mob-respawn-perk
+                name: 'Ускоренное возрождение'
+                description: "Ускоряет возрождение всех враждебных мобов на 15%\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.fast-mob-respawn-perk}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.fast-mob-respawn-perk.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: speed-walk
+                name: 'Быстрая ходьба'
+                description: "Увеличивает скорость ходьбы на 15%. Переумножается на характеристику \"Скорость\"\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.speed-walk}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.speed-walk.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: auto-quest
+                name: 'Авто-сдача/получение заданий'
+                description: "Автоматически сдает все выполненные задания и получает новые. Работает со всеми квестовиками\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.auto-quest}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.auto-quest.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: amulet-storage
+                name: 'Хранилище амулетов'
+                description: "Добавляет дополнительные 50 слотов к максимальному количеству амулетов в инвентаре\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.amulet-storage}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.amulet-storage.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+          - name: 'Пчелы'
+            items:
+              - key: certain-egg-bear
+                name: 'Яйцо медвежьей пчелы'
+                description: "Яйцо ивентовой пчелы, которое можно получить только через донат. Обладает способностью, которая превращает Вас в различных медведей и дает дополнительные эффекты на определенное время\nПодробно о способностях можно почитать в глоссарии\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.certain-egg-bear}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.certain-egg-bear.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: certain-egg-love
+                name: 'Яйцо любовной пчелы'
+                description: "Яйцо секретной пчелы. Обладает способностью, которая собирает пыльцу и повышает уровень Ваших пчел\nПодробно о способностях можно почитать в глоссарии\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.certain-egg-love}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.certain-egg-love.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: certain-egg-easter
+                name: 'Яйцо пасхальной пчелы'
+                description: "Яйцо секретной пчелы. Обладает способностью, которая призывает кроликов на поле. При нахождении возле кроликов, Вы получаете различные эффекты\nПодробно о способностях можно почитать в глоссарии\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.certain-egg-easter}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.certain-egg-easter.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+          - name: 'VIP'
+            items:
+              - key: vip-p1d
+                name: 'VIP на день'
+                description: "Возможности VIP-привилегированных: \n- Быстрый заход из очереди \n- Стильный тег в чате и табе \n+10% к опыту за выполнение заданий Боевого пропуска \n - Команда /hive для быстрого просмотра информации об улье \n- Отсутствие перезарядки у команды /realm \n- Информация о том, сколько собрал конкретный токен пыльцы и меда\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.vip-p1d}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.vip-p1d.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: vip-p7d
+                name: 'VIP на неделю'
+                description: "Возможности VIP-привилегированных: \n- Быстрый заход из очереди \n- Стильный тег в чате и табе \n+10% к опыту за выполнение заданий Боевого пропуска \n - Команда /hive для быстрого просмотра информации об улье \n- Отсутствие перезарядки у команды /realm \n- Информация о том, сколько собрал конкретный токен пыльцы и меда\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.vip-p7d}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.vip-p7d.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+              - key: vip-p30d
+                name: 'VIP на месяц'
+                description: "Возможности VIP-привилегированных: \n- Быстрый заход из очереди \n- Стильный тег в чате и табе \n+10% к опыту за выполнение заданий Боевого пропуска \n - Команда /hive для быстрого просмотра информации об улье \n- Отсутствие перезарядки у команды /realm \n- Информация о том, сколько собрал конкретный токен пыльцы и меда\n\n§cДействует до конца текущего сезона"
+                display: ${simulator.donate.displays.vip-p30d}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.vip-p30d.1}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+          - name: 'Предметы'
+            items:
+              - key: honey
+                name: 'Мед'
+                description: 'Главная валюта данной игры. Используется для покупки различных предметов: экипировки, пчелиных яиц, угощений и т.д'
+                display: ${simulator.donate.displays.honey}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '10000': ${simulator.donate.prices.honey.10000}
+                      '50000': ${simulator.donate.prices.honey.50000}
+                      '250000': ${simulator.donate.prices.honey.250000}
+                      '500000': ${simulator.donate.prices.honey.500000}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 10000
+                    - 50000
+                    - 250000
+                    - 500000
+              - key: royal-jelly
+                name: 'Королевское желе'
+                description: 'Предмет, который используется для смены типа пчелы на случайный. Сбрасывает одаренность текущей пчелы'
+                display: ${simulator.donate.displays.royal-jelly}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.royal-jelly.1}
+                      '10': ${simulator.donate.prices.royal-jelly.10}
+                      '100': ${simulator.donate.prices.royal-jelly.100}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 10
+                    - 100
+              - key: ticket
+                name: 'Билет'
+                description: 'Одна из валют, за которую можно приобрести различные яйца ивентовых пчел, магические ростки, шипы и т.д'
+                display: ${simulator.donate.displays.ticket}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.ticket.1}
+                      '100': ${simulator.donate.prices.ticket.100}
+                      '500': ${simulator.donate.prices.ticket.500}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 100
+                    - 500
+              - key: magic-bean
+                name: 'Магический боб'
+                description: 'При применении призывает магический росток на поле. Его здоровье зависит от поля, где он был призван. Чем больше пчел требуется для доступа к полю, тем выше здоровье. Урон наносится при добывании пыльцы на этом же поле. Игроки, нанесшие наибольший урон, получают награду в виде предметов, которую можно предварительно посмотреть, нажав ПКМ по ростку'
+                display: ${simulator.donate.displays.magic-bean}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.magic-bean.1}
+                      '10': ${simulator.donate.prices.magic-bean.10}
+                      '100': ${simulator.donate.prices.magic-bean.100}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 10
+                    - 100
+              - key: night-bell
+                name: 'Ночной колокол'
+                description: 'Мгновенно меняет время суток на ночь'
+                display: ${simulator.donate.displays.night-bell}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.night-bell.1}
+                      '3': ${simulator.donate.prices.night-bell.3}
+                      '5': ${simulator.donate.prices.night-bell.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: micro-converter
+                name: 'Микро-конвертер'
+                description: 'Конвертирует всю пыльцу в мед без надобности ходить в улей. Имеет возможность включить авто-применение и настроить временной промежуток его срабатывания'
+                display: ${simulator.donate.displays.micro-converter}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.micro-converter.1}
+                      '10': ${simulator.donate.prices.micro-converter.10}
+                      '100': ${simulator.donate.prices.micro-converter.100}
+                      '500': ${simulator.donate.prices.micro-converter.500}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 10
+                    - 100
+                    - 500
+              - key: loaded-dice
+                name: 'Нечестные кости'
+                description: 'При применении случайным образом дает бафф в виде 300% к пыльце на доступных полях на 15 минут'
+                display: ${simulator.donate.displays.loaded-dice}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.loaded-dice.1}
+                      '5': ${simulator.donate.prices.loaded-dice.5}
+                      '10': ${simulator.donate.prices.loaded-dice.10}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 5
+                    - 10
+              - key: super-smoothie
+                name: 'Супер-смузи'
+                description: "При применении дает эффекты: \n-Супер критический шанс +1%\n-Скорость +7%\n-Синяя пыльца +60%\n-Пыльца с инструментов +40%\n-Критический шанс +6%\n-Белая пыльца +60%\n-Пыльца с пчел +40%\n-Моментальная конвертация +12%\n-Множитель емкости +50%\n-Конвертация +50%\n-Красная пыльца +60%\n-Длительность 20мин"
+                display: ${simulator.donate.displays.super-smoothie}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.super-smoothie.1}
+                      '3': ${simulator.donate.prices.super-smoothie.3}
+                      '5': ${simulator.donate.prices.super-smoothie.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+          - name: 'Бустеры'
+            items:
+              - key: booster-global-pack
+                name: 'Пак глобальных бустеров'
+                description: "Включает в себя:\n- Глобальный бустер белой пыльцы\n- Глобальный бустер красной пыльцы\n- Глобальный бустер синей пыльцы\n- Глобальный бустер удачи\n- Глобальный бустер моментальной конвертации\n- Глобальный бустер заданий"
+                display: ${simulator.donate.displays.booster-global-pack}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.booster-global-pack.1}
+                      '3': ${simulator.donate.prices.booster-global-pack.3}
+                      '5': ${simulator.donate.prices.booster-global-pack.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: white-global-booster
+                name: 'Глоб. бустер белой пыльцы'
+                description: "Бустер, повышающий добываемую белую пыльцу и с копания, и с пчел. Действует на всех игроков\nКогда другие игроки благодарят (/thx), пчелы того, кто запустил бустер, получают опыт в зависимости от суммарного опыта всех пчел в улье"
+                display: ${simulator.donate.displays.white-global-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.white-global-booster.1}
+                      '3': ${simulator.donate.prices.white-global-booster.3}
+                      '5': ${simulator.donate.prices.white-global-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: red-global-booster
+                name: 'Глоб. бустер красной пыльцы'
+                description: "Бустер, повышающий добываемую красную пыльцу и с копания, и с пчел. Действует на всех игроков\nКогда другие игроки благодарят (/thx), пчелы того, кто запустил бустер, получают опыт в зависимости от суммарного опыта всех пчел в улье"
+                display: ${simulator.donate.displays.red-global-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.red-global-booster.1}
+                      '3': ${simulator.donate.prices.red-global-booster.3}
+                      '5': ${simulator.donate.prices.red-global-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: blue-global-booster
+                name: 'Глоб. бустер синей пыльцы'
+                description: "Бустер, повышающий добываемую синюю пыльцу и с копания, и с пчел. Действует на всех игроков\nКогда другие игроки благодарят (/thx), пчелы того, кто запустил бустер, получают опыт в зависимости от суммарного опыта всех пчел в улье"
+                display: ${simulator.donate.displays.blue-global-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.blue-global-booster.1}
+                      '3': ${simulator.donate.prices.blue-global-booster.3}
+                      '5': ${simulator.donate.prices.blue-global-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: luck-global-booster
+                name: 'Глоб. бустер удачи'
+                description: "Бустер, повышающий удачу, которая влияет на лут с мобов и ростков. Действует на всех игроков\nКогда другие игроки благодарят (/thx), пчелы того, кто запустил бустер, получают опыт в зависимости от суммарного опыта всех пчел в улье"
+                display: ${simulator.donate.displays.luck-global-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.luck-global-booster.1}
+                      '3': ${simulator.donate.prices.luck-global-booster.3}
+                      '5': ${simulator.donate.prices.luck-global-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: instant-conversion-global-booster
+                name: 'Глоб. бустер конвертации'
+                description: "Бустер, повышающий моментальную конвертацию. Действует на всех игроков\nКогда другие игроки благодарят (/thx), пчелы того, кто запустил бустер, получают опыт в зависимости от суммарного опыта всех пчел в улье"
+                display: ${simulator.donate.displays.instant-conversion-global-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.instant-conversion-global-booster.1}
+                      '3': ${simulator.donate.prices.instant-conversion-global-booster.3}
+                      '5': ${simulator.donate.prices.instant-conversion-global-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: quest-progress-global-booster
+                name: 'Глоб. бустер заданий'
+                description: "Бустер, повышающий дополнительный процент к выполнению всех заданий квестовиков. Действует на всех игроков\nКогда другие игроки благодарят (/thx), пчелы того, кто запустил бустер, получают опыт в зависимости от суммарного опыта всех пчел в улье"
+                display: ${simulator.donate.displays.quest-progress-global-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.quest-progress-global-booster.1}
+                      '3': ${simulator.donate.prices.quest-progress-global-booster.3}
+                      '5': ${simulator.donate.prices.quest-progress-global-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: booster-local-pack
+                name: 'Пак локальных бустеров'
+                description: "Включает в себя:\n- Локальный бустер белой пыльцы\n- Локальный бустер красной пыльцы\n- Локальный бустер синей пыльцы\n- Локальный бустер удачи\n- Локальный бустер моментальной конвертации\n- Локальный бустер заданий"
+                display: ${simulator.donate.displays.booster-local-pack}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.booster-local-pack.1}
+                      '3': ${simulator.donate.prices.booster-local-pack.3}
+                      '5': ${simulator.donate.prices.booster-local-pack.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: white-local-booster
+                name: 'Лок. бустер белой пыльцы'
+                description: 'Бустер, повышающий добываемую белую пыльцу и с копания, и с пчел. Действует только на применившего'
+                display: ${simulator.donate.displays.white-local-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.white-local-booster.1}
+                      '3': ${simulator.donate.prices.white-local-booster.3}
+                      '5': ${simulator.donate.prices.white-local-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: red-local-booster
+                name: 'Лок. бустер красной пыльцы'
+                description: 'Бустер, повышающий добываемую красную пыльцу и с копания, и с пчел. Действует только на применившего'
+                display: ${simulator.donate.displays.red-local-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.red-local-booster.1}
+                      '3': ${simulator.donate.prices.red-local-booster.3}
+                      '5': ${simulator.donate.prices.red-local-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: blue-local-booster
+                name: 'Лок. бустер синей пыльцы'
+                description: 'Бустер, повышающий добываемую синюю пыльцу и с копания, и с пчел. Действует только на применившего'
+                display: ${simulator.donate.displays.blue-local-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.blue-local-booster.1}
+                      '3': ${simulator.donate.prices.blue-local-booster.3}
+                      '5': ${simulator.donate.prices.blue-local-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: luck-local-booster
+                name: 'Лок. бустер удачи'
+                description: 'Бустер, повышающий удачу, которая влияет на лут с мобов и ростков. Действует только на применившего'
+                display: ${simulator.donate.displays.luck-local-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.luck-local-booster.1}
+                      '3': ${simulator.donate.prices.luck-local-booster.3}
+                      '5': ${simulator.donate.prices.luck-local-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: instant-conversion-local-booster
+                name: 'Лок. бустер конвертации'
+                description: 'Бустер, повышающий моментальную конвертацию. Действует только на применившего'
+                display: ${simulator.donate.displays.instant-conversion-local-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.instant-conversion-local-booster.1}
+                      '3': ${simulator.donate.prices.instant-conversion-local-booster.3}
+                      '5': ${simulator.donate.prices.instant-conversion-local-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5
+              - key: quest-progress-local-booster
+                name: 'Лок. бустер заданий'
+                description: 'Бустер, повышающий дополнительный процент к выполнению всех заданий квестовиков. Действует только на применившего'
+                display: ${simulator.donate.displays.quest-progress-local-booster}
+                price:
+                  type: dynamic
+                  price:
+                    donate:
+                      '1': ${simulator.donate.prices.quest-progress-local-booster.1}
+                      '3': ${simulator.donate.prices.quest-progress-local-booster.3}
+                      '5': ${simulator.donate.prices.quest-progress-local-booster.5}
+                amount:
+                  type: dropDown
+                  amounts:
+                    - 1
+                    - 3
+                    - 5

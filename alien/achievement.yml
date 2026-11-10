@@ -1,0 +1,64 @@
+simulator:
+  achievement:
+    # PRODUCTION | STAGING. Unset falls back to the ACHIEVEMENTS_ENV environment variable.
+    # environment: STAGING
+    achievements:
+      # METRIC: accumulated requirement progress is sent as the metric total.
+      # The requirement target should equal the metric maxValue in the catalog.
+      - key: simulator.alien.eggs.placed
+        type: METRIC
+        requirement:
+          type: place-egg
+          id: achievement-eggs-placed
+          quantity: 100000
+      - key: simulator.alien.aliens.grown
+        type: METRIC
+        requirement:
+          type: grow-alien
+          id: achievement-aliens-grown
+          quantity: 100000
+      - key: simulator.alien.aliens.merged
+        type: METRIC
+        requirement:
+          type: merge-alien
+          id: achievement-aliens-merged
+          quantity: 50000
+      - key: simulator.alien.ores.mined
+        type: METRIC
+        requirement:
+          type: mine-ore
+          id: achievement-ores-mined
+          quantity: 1000000
+      - key: simulator.alien.ores.recycled
+        type: METRIC
+        requirement:
+          type: recycle-ore
+          id: achievement-ores-recycled
+          quantity: 1000000
+      - key: simulator.alien.evolites.applied
+        type: METRIC
+        requirement:
+          type: apply-evolite
+          id: achievement-evolites-applied
+          quantity: 10000
+      # State-derived: read from the player's current rebirth, no crediting needed.
+      - key: simulator.alien.rebirth.level
+        type: METRIC
+        requirement:
+          type: rebirth
+          id: achievement-rebirth-level
+          value: 100
+      # ACHIEVEMENT: granted with completeAchievement once the requirement is completed.
+      - key: simulator.root.first-lootbox
+        type: ACHIEVEMENT
+        requirement:
+          type: open-loot-box
+          id: achievement-first-lootbox
+          lootBoxIds:
+            - pet0
+            - donate-pet0
+profiles:
+  prod:
+    simulator:
+      achievement:
+        environment: PRODUCTION
