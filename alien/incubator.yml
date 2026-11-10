@@ -35,6 +35,24 @@ wada:
         location: sell-zone8
 simulator:
   incubator:
+    placeOccupantSound:
+      url: minecraft:alien_slot_place
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    removeOccupantSound:
+      url: minecraft:alien_slot_remove
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    alienMergeSound:
+      url: minecraft:alien_merge_success
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
     autoGrower:
       inputEggsLimit: 100
     autoIncubatorSlots:

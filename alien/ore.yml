@@ -80,6 +80,24 @@ wada:
         text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
 simulator:
   ore:
+    oreMineSound:
+      url: minecraft:alien_mining_hit
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    addInputOresSound:
+      url: minecraft:alien_ore_load
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    successRecycleSound:
+      url: minecraft:alien_recycler_success
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
     offlineRecyclingPercent: 0.6
     mineralDoublerChance: 0.5
     ores:
