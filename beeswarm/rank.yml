@@ -1,0 +1,1107 @@
+simulator:
+  rank:
+    conditions:
+      - id: make-honey
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.make_honey'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.make_honey'
+        unit: 'i18n.simulator.beeswarm.rank.units.make_honey'
+        statistic: 'honey-made'
+        ranks:
+          - rank: 1
+            required: 1000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/honey-mark.png
+          - rank: 2
+            required: 10000000
+            bonus: 60
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/honey-mark.png
+          - rank: 3
+            required: 100000000
+            bonus: 90
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/honey-mark.png
+          - rank: 4
+            required: 1000000000
+            bonus: 120
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/honey-mark.png
+          - rank: 5
+            required: 20000000000
+            bonus: 150
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/honey-mark.png
+          - rank: 6
+            required: 100000000000
+            bonus: 170
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/honey-mark.png
+          - rank: 7
+            required: 1000000000000
+            bonus: 200
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/honey-mark.png
+      - id: complete-quest
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.complete_quest'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.complete_quest'
+        unit: 'i18n.simulator.beeswarm.rank.units.complete_quest'
+        statistic: 'quests-completed'
+        ranks:
+          - rank: 1
+            required: 10
+            bonus: 25
+            display:
+              type: texture
+              path: simulator:textures/item/ticket.png
+          - rank: 2
+            required: 50
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/item/ticket.png
+          - rank: 3
+            required: 150
+            bonus: 75
+            display:
+              type: texture
+              path: simulator:textures/item/ticket.png
+          - rank: 4
+            required: 250
+            bonus: 100
+            display:
+              type: texture
+              path: simulator:textures/item/ticket.png
+          - rank: 5
+            required: 500
+            bonus: 125
+            display:
+              type: texture
+              path: simulator:textures/item/ticket.png
+          - rank: 6
+            required: 850
+            bonus: 150
+            display:
+              type: texture
+              path: simulator:textures/item/ticket.png
+          - rank: 7
+            required: 1100
+            bonus: 200
+            display:
+              type: texture
+              path: simulator:textures/item/ticket.png
+      - id: defeat-bosses
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.defeat_bosses'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.defeat_bosses'
+        unit: 'i18n.simulator.beeswarm.rank.units.defeat_bosses'
+        statistic: 'bosses-defeated'
+        ranks:
+          - rank: 1
+            required: 5
+            bonus: 2
+            display:
+              type: texture
+              path: simulator:textures/item/stinger.png
+          - rank: 2
+            required: 10
+            bonus: 4
+            display:
+              type: texture
+              path: simulator:textures/item/stinger.png
+          - rank: 3
+            required: 20
+            bonus: 6
+            display:
+              type: texture
+              path: simulator:textures/item/stinger.png
+          - rank: 4
+            required: 50
+            bonus: 8
+            display:
+              type: texture
+              path: simulator:textures/item/stinger.png
+          - rank: 5
+            required: 100
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/item/stinger.png
+          - rank: 6
+            required: 300
+            bonus: 12
+            display:
+              type: texture
+              path: simulator:textures/item/stinger.png
+          - rank: 7
+            required: 600
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/item/stinger.png
+      - id: battle-points
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.battle_points'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.battle_points'
+        unit: 'i18n.simulator.beeswarm.rank.units.battle_points'
+        statistic: 'battle-points'
+        ranks:
+          - rank: 1
+            required: 100
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/menu/battlepass.png
+          - rank: 2
+            required: 1000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/menu/battlepass.png
+          - rank: 3
+            required: 10000
+            bonus: 40
+            display:
+              type: texture
+              path: simulator:textures/menu/battlepass.png
+          - rank: 4
+            required: 50000
+            bonus: 70
+            display:
+              type: texture
+              path: simulator:textures/menu/battlepass.png
+          - rank: 5
+            required: 100000
+            bonus: 100
+            display:
+              type: texture
+              path: simulator:textures/menu/battlepass.png
+          - rank: 6
+            required: 250000
+            bonus: 130
+            display:
+              type: texture
+              path: simulator:textures/menu/battlepass.png
+          - rank: 7
+            required: 500000
+            bonus: 200
+            display:
+              type: texture
+              path: simulator:textures/menu/battlepass.png
+      - id: collect-ability
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.collect_ability'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.collect_ability'
+        unit: 'i18n.simulator.beeswarm.rank.units.collect_ability'
+        statistic: 'abilities-collected'
+        ranks:
+          - rank: 1
+            required: 2500
+            bonus: 25
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/inspire.png
+          - rank: 2
+            required: 25000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/inspire.png
+          - rank: 3
+            required: 50000
+            bonus: 75
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/inspire.png
+          - rank: 4
+            required: 100000
+            bonus: 100
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/inspire.png
+          - rank: 5
+            required: 500000
+            bonus: 125
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/inspire.png
+          - rank: 6
+            required: 1000000
+            bonus: 150
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/inspire.png
+          - rank: 7
+            required: 2000000
+            bonus: 200
+            display:
+              type: texture
+              path: simulator:textures/buff/ability/inspire.png
+      - id: collect-goo
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.collect_goo'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.collect_goo'
+        unit: 'i18n.simulator.beeswarm.rank.units.collect_goo'
+        statistic: 'goo-collected'
+        ranks:
+          - rank: 1
+            required: 500000
+            bonus: 2
+            display:
+              type: texture
+              path: simulator:textures/item/buff-item/glue.png
+          - rank: 2
+            required: 5000000
+            bonus: 4
+            display:
+              type: texture
+              path: simulator:textures/item/buff-item/glue.png
+          - rank: 3
+            required: 50000000
+            bonus: 6
+            display:
+              type: texture
+              path: simulator:textures/item/buff-item/glue.png
+          - rank: 4
+            required: 500000000
+            bonus: 8
+            display:
+              type: texture
+              path: simulator:textures/item/buff-item/glue.png
+          - rank: 5
+            required: 1000000000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/item/buff-item/glue.png
+          - rank: 6
+            required: 10000000000
+            bonus: 12
+            display:
+              type: texture
+              path: simulator:textures/item/buff-item/glue.png
+          - rank: 7
+            required: 100000000000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/item/buff-item/glue.png
+      - id: playtime
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.playtime'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.playtime'
+        unit: 'i18n.simulator.beeswarm.rank.units.playtime'
+        statistic: 'playtime-hours'
+        ranks:
+          - rank: 1
+            required: 4
+            bonus: 3
+            display:
+              type: texture
+              path: simulator:textures/item/night-bell.png
+          - rank: 2
+            required: 24
+            bonus: 8
+            display:
+              type: texture
+              path: simulator:textures/item/night-bell.png
+          - rank: 3
+            required: 36
+            bonus: 13
+            display:
+              type: texture
+              path: simulator:textures/item/night-bell.png
+          - rank: 4
+            required: 72
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/item/night-bell.png
+          - rank: 5
+            required: 144
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/item/night-bell.png
+          - rank: 6
+            required: 292
+            bonus: 40
+            display:
+              type: texture
+              path: simulator:textures/item/night-bell.png
+          - rank: 7
+            required: 360
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/item/night-bell.png
+      - id: destroy-sprout
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.destroy_sprout'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.destroy_sprout'
+        unit: 'i18n.simulator.beeswarm.rank.units.destroy_sprout'
+        statistic: 'sprouts-destroyed'
+        ranks:
+          - rank: 1
+            required: 5
+            bonus: 5
+            display:
+              type: texture
+              path: simulator:textures/item/magic-bean.png
+          - rank: 2
+            required: 20
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/item/magic-bean.png
+          - rank: 3
+            required: 50
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/item/magic-bean.png
+          - rank: 4
+            required: 100
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/item/magic-bean.png
+          - rank: 5
+            required: 500
+            bonus: 75
+            display:
+              type: texture
+              path: simulator:textures/item/magic-bean.png
+          - rank: 6
+            required: 1000
+            bonus: 105
+            display:
+              type: texture
+              path: simulator:textures/item/magic-bean.png
+          - rank: 7
+            required: 5000
+            bonus: 150
+            display:
+              type: texture
+              path: simulator:textures/item/magic-bean.png
+      - id: field-sunflower
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_sunflower'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_sunflower'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_sunflower'
+        statistic: 'pollen-sunflower'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/sunflower.png
+          - rank: 2
+            required: 2500000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/sunflower.png
+          - rank: 3
+            required: 25000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/field/sunflower.png
+          - rank: 4
+            required: 250000000
+            bonus: 40
+            display:
+              type: texture
+              path: simulator:textures/field/sunflower.png
+          - rank: 5
+            required: 5000000000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/field/sunflower.png
+          - rank: 6
+            required: 50000000000
+            bonus: 60
+            display:
+              type: texture
+              path: simulator:textures/field/sunflower.png
+          - rank: 7
+            required: 500000000000
+            bonus: 100
+            display:
+              type: texture
+              path: simulator:textures/field/sunflower.png
+      - id: field-dandelion
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_dandelion'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_dandelion'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_dandelion'
+        statistic: 'pollen-dandelion'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 1
+            display:
+              type: texture
+              path: simulator:textures/field/dandelion.png
+          - rank: 2
+            required: 2500000
+            bonus: 2
+            display:
+              type: texture
+              path: simulator:textures/field/dandelion.png
+          - rank: 3
+            required: 25000000
+            bonus: 3
+            display:
+              type: texture
+              path: simulator:textures/field/dandelion.png
+          - rank: 4
+            required: 250000000
+            bonus: 4
+            display:
+              type: texture
+              path: simulator:textures/field/dandelion.png
+          - rank: 5
+            required: 5000000000
+            bonus: 5
+            display:
+              type: texture
+              path: simulator:textures/field/dandelion.png
+          - rank: 6
+            required: 50000000000
+            bonus: 6
+            display:
+              type: texture
+              path: simulator:textures/field/dandelion.png
+          - rank: 7
+            required: 500000000000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/dandelion.png
+      - id: field-mushroom
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_mushroom'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_mushroom'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_mushroom'
+        statistic: 'pollen-mushroom'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 2
+            display:
+              type: texture
+              path: simulator:textures/field/mushroom.png
+          - rank: 2
+            required: 2500000
+            bonus: 4
+            display:
+              type: texture
+              path: simulator:textures/field/mushroom.png
+          - rank: 3
+            required: 25000000
+            bonus: 6
+            display:
+              type: texture
+              path: simulator:textures/field/mushroom.png
+          - rank: 4
+            required: 250000000
+            bonus: 8
+            display:
+              type: texture
+              path: simulator:textures/field/mushroom.png
+          - rank: 5
+            required: 5000000000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/mushroom.png
+          - rank: 6
+            required: 50000000000
+            bonus: 12
+            display:
+              type: texture
+              path: simulator:textures/field/mushroom.png
+          - rank: 7
+            required: 500000000000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/mushroom.png
+      - id: field-blueflower
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_blueflower'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_blueflower'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_blueflower'
+        statistic: 'pollen-blueflower'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 2
+            display:
+              type: texture
+              path: simulator:textures/field/blueflower.png
+          - rank: 2
+            required: 2500000
+            bonus: 4
+            display:
+              type: texture
+              path: simulator:textures/field/blueflower.png
+          - rank: 3
+            required: 25000000
+            bonus: 6
+            display:
+              type: texture
+              path: simulator:textures/field/blueflower.png
+          - rank: 4
+            required: 250000000
+            bonus: 8
+            display:
+              type: texture
+              path: simulator:textures/field/blueflower.png
+          - rank: 5
+            required: 5000000000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/blueflower.png
+          - rank: 6
+            required: 50000000000
+            bonus: 12
+            display:
+              type: texture
+              path: simulator:textures/field/blueflower.png
+          - rank: 7
+            required: 500000000000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/blueflower.png
+      - id: field-clover
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_clover'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_clover'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_clover'
+        statistic: 'pollen-clover'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/clover.png
+          - rank: 2
+            required: 2500000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/clover.png
+          - rank: 3
+            required: 25000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/field/clover.png
+          - rank: 4
+            required: 250000000
+            bonus: 40
+            display:
+              type: texture
+              path: simulator:textures/field/clover.png
+          - rank: 5
+            required: 5000000000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/field/clover.png
+          - rank: 6
+            required: 50000000000
+            bonus: 60
+            display:
+              type: texture
+              path: simulator:textures/field/clover.png
+          - rank: 7
+            required: 500000000000
+            bonus: 100
+            display:
+              type: texture
+              path: simulator:textures/field/clover.png
+      - id: field-spider
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_spider'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_spider'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_spider'
+        statistic: 'pollen-spider'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/spider.png
+          - rank: 2
+            required: 2500000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/spider.png
+          - rank: 3
+            required: 25000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/field/spider.png
+          - rank: 4
+            required: 250000000
+            bonus: 40
+            display:
+              type: texture
+              path: simulator:textures/field/spider.png
+          - rank: 5
+            required: 5000000000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/field/spider.png
+          - rank: 6
+            required: 50000000000
+            bonus: 60
+            display:
+              type: texture
+              path: simulator:textures/field/spider.png
+          - rank: 7
+            required: 500000000000
+            bonus: 100
+            display:
+              type: texture
+              path: simulator:textures/field/spider.png
+      - id: field-strawberry
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_strawberry'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_strawberry'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_strawberry'
+        statistic: 'pollen-strawberry'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 5
+            display:
+              type: texture
+              path: simulator:textures/field/strawberry.png
+          - rank: 2
+            required: 2500000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/strawberry.png
+          - rank: 3
+            required: 25000000
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/field/strawberry.png
+          - rank: 4
+            required: 250000000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/strawberry.png
+          - rank: 5
+            required: 5000000000
+            bonus: 25
+            display:
+              type: texture
+              path: simulator:textures/field/strawberry.png
+          - rank: 6
+            required: 50000000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/field/strawberry.png
+          - rank: 7
+            required: 500000000000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/field/strawberry.png
+      - id: field-bamboo
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_bamboo'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_bamboo'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_bamboo'
+        statistic: 'pollen-bamboo'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 5
+            display:
+              type: texture
+              path: simulator:textures/field/bamboo.png
+          - rank: 2
+            required: 2500000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/bamboo.png
+          - rank: 3
+            required: 25000000
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/field/bamboo.png
+          - rank: 4
+            required: 250000000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/bamboo.png
+          - rank: 5
+            required: 5000000000
+            bonus: 25
+            display:
+              type: texture
+              path: simulator:textures/field/bamboo.png
+          - rank: 6
+            required: 50000000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/field/bamboo.png
+          - rank: 7
+            required: 500000000000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/field/bamboo.png
+      - id: field-pineapple
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pineapple'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_pineapple'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_pineapple'
+        statistic: 'pollen-pineapple'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 3
+            display:
+              type: texture
+              path: simulator:textures/field/pineapple.png
+          - rank: 2
+            required: 2500000
+            bonus: 6
+            display:
+              type: texture
+              path: simulator:textures/field/pineapple.png
+          - rank: 3
+            required: 25000000
+            bonus: 9
+            display:
+              type: texture
+              path: simulator:textures/field/pineapple.png
+          - rank: 4
+            required: 250000000
+            bonus: 12
+            display:
+              type: texture
+              path: simulator:textures/field/pineapple.png
+          - rank: 5
+            required: 5000000000
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/field/pineapple.png
+          - rank: 6
+            required: 50000000000
+            bonus: 18
+            display:
+              type: texture
+              path: simulator:textures/field/pineapple.png
+          - rank: 7
+            required: 500000000000
+            bonus: 25
+            display:
+              type: texture
+              path: simulator:textures/field/pineapple.png
+      - id: field-stump
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_stump'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_stump'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_stump'
+        statistic: 'pollen-stump'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 5
+            display:
+              type: texture
+              path: simulator:textures/field/stump.png
+          - rank: 2
+            required: 2500000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/stump.png
+          - rank: 3
+            required: 25000000
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/field/stump.png
+          - rank: 4
+            required: 250000000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/stump.png
+          - rank: 5
+            required: 5000000000
+            bonus: 25
+            display:
+              type: texture
+              path: simulator:textures/field/stump.png
+          - rank: 6
+            required: 50000000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/field/stump.png
+          - rank: 7
+            required: 500000000000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/field/stump.png
+      - id: field-pumpkin
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pumpkin'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_pumpkin'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_pumpkin'
+        statistic: 'pollen-pumpkin'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/pumpkin.png
+          - rank: 2
+            required: 2500000
+            bonus: 40
+            display:
+              type: texture
+              path: simulator:textures/field/pumpkin.png
+          - rank: 3
+            required: 25000000
+            bonus: 60
+            display:
+              type: texture
+              path: simulator:textures/field/pumpkin.png
+          - rank: 4
+            required: 250000000
+            bonus: 80
+            display:
+              type: texture
+              path: simulator:textures/field/pumpkin.png
+          - rank: 5
+            required: 5000000000
+            bonus: 100
+            display:
+              type: texture
+              path: simulator:textures/field/pumpkin.png
+          - rank: 6
+            required: 50000000000
+            bonus: 120
+            display:
+              type: texture
+              path: simulator:textures/field/pumpkin.png
+          - rank: 7
+            required: 500000000000
+            bonus: 150
+            display:
+              type: texture
+              path: simulator:textures/field/pumpkin.png
+      - id: field-cactus
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_cactus'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_cactus'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_cactus'
+        statistic: 'pollen-cactus'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 5
+            display:
+              type: texture
+              path: simulator:textures/field/cactus.png
+          - rank: 2
+            required: 2500000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/cactus.png
+          - rank: 3
+            required: 25000000
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/field/cactus.png
+          - rank: 4
+            required: 250000000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/cactus.png
+          - rank: 5
+            required: 5000000000
+            bonus: 25
+            display:
+              type: texture
+              path: simulator:textures/field/cactus.png
+          - rank: 6
+            required: 50000000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/field/cactus.png
+          - rank: 7
+            required: 500000000000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/field/cactus.png
+      - id: field-rose
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_rose'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_rose'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_rose'
+        statistic: 'pollen-rose'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 5
+            display:
+              type: texture
+              path: simulator:textures/field/rose.png
+          - rank: 2
+            required: 2500000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/rose.png
+          - rank: 3
+            required: 25000000
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/field/rose.png
+          - rank: 4
+            required: 250000000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/rose.png
+          - rank: 5
+            required: 5000000000
+            bonus: 25
+            display:
+              type: texture
+              path: simulator:textures/field/rose.png
+          - rank: 6
+            required: 50000000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/field/rose.png
+          - rank: 7
+            required: 500000000000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/field/rose.png
+      - id: field-pinetree
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pinetree'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_pinetree'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_pinetree'
+        statistic: 'pollen-pinetree'
+        ranks:
+          - rank: 1
+            required: 250000
+            bonus: 5
+            display:
+              type: texture
+              path: simulator:textures/field/pinetree.png
+          - rank: 2
+            required: 2500000
+            bonus: 10
+            display:
+              type: texture
+              path: simulator:textures/field/pinetree.png
+          - rank: 3
+            required: 25000000
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/field/pinetree.png
+          - rank: 4
+            required: 250000000
+            bonus: 20
+            display:
+              type: texture
+              path: simulator:textures/field/pinetree.png
+          - rank: 5
+            required: 5000000000
+            bonus: 25
+            display:
+              type: texture
+              path: simulator:textures/field/pinetree.png
+          - rank: 6
+            required: 50000000000
+            bonus: 30
+            display:
+              type: texture
+              path: simulator:textures/field/pinetree.png
+          - rank: 7
+            required: 500000000000
+            bonus: 50
+            display:
+              type: texture
+              path: simulator:textures/field/pinetree.png
+      - id: field-mountain
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_mountain'
+        metric: 'i18n.simulator.beeswarm.rank.metrics.field_mountain'
+        unit: 'i18n.simulator.beeswarm.rank.units.field_mountain'
+        statistic: 'pollen-mountain'
+        ranks:
+          - rank: 1
+            required: 2500000
+            bonus: 1
+            display:
+              type: texture
+              path: simulator:textures/field/mountain.png
+          - rank: 2
+            required: 25000000
+            bonus: 2
+            display:
+              type: texture
+              path: simulator:textures/field/mountain.png
+          - rank: 3
+            required: 250000000
+            bonus: 3
+            display:
+              type: texture
+              path: simulator:textures/field/mountain.png
+          - rank: 4
+            required: 2500000000
+            bonus: 4
+            display:
+              type: texture
+              path: simulator:textures/field/mountain.png
+          - rank: 5
+            required: 50000000000
+            bonus: 5
+            display:
+              type: texture
+              path: simulator:textures/field/mountain.png
+          - rank: 6
+            required: 500000000000
+            bonus: 6
+            display:
+              type: texture
+              path: simulator:textures/field/mountain.png
+          - rank: 7
+            required: 5000000000000
+            bonus: 15
+            display:
+              type: texture
+              path: simulator:textures/field/mountain.png
