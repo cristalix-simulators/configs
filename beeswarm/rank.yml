@@ -6,7 +6,10 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.make_honey'
         metric: 'i18n.simulator.beeswarm.rank.metrics.make_honey'
         unit: 'i18n.simulator.beeswarm.rank.units.make_honey'
-        statistic: 'honey-made'
+        requirement:
+          type: make-honey
+          id: rank-make-honey
+          quantity: 1000000000000
         display:
           type: texture
           path: simulator:textures/badge/honey.png
@@ -65,7 +68,10 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.complete_quest'
         metric: 'i18n.simulator.beeswarm.rank.metrics.complete_quest'
         unit: 'i18n.simulator.beeswarm.rank.units.complete_quest'
-        statistic: 'quests-completed'
+        requirement:
+          type: complete-quest
+          id: rank-complete-quest
+          quantity: 1100
         display:
           type: texture
           path: simulator:textures/badge/quests.png
@@ -124,7 +130,6 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.defeat_bosses'
         metric: 'i18n.simulator.beeswarm.rank.metrics.defeat_bosses'
         unit: 'i18n.simulator.beeswarm.rank.units.defeat_bosses'
-        statistic: 'bosses-defeated'
         display:
           type: texture
           path: simulator:textures/badge/defeat-bosses.png
@@ -183,7 +188,6 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.battle_points'
         metric: 'i18n.simulator.beeswarm.rank.metrics.battle_points'
         unit: 'i18n.simulator.beeswarm.rank.units.battle_points'
-        statistic: 'battle-points'
         display:
           type: texture
           path: simulator:textures/badge/battlepoints.png
@@ -242,7 +246,10 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.collect_ability'
         metric: 'i18n.simulator.beeswarm.rank.metrics.collect_ability'
         unit: 'i18n.simulator.beeswarm.rank.units.collect_ability'
-        statistic: 'abilities-collected'
+        requirement:
+          type: collect-bee-ability
+          id: rank-collect-ability
+          quantity: 2000000
         display:
           type: texture
           path: simulator:textures/badge/abilities.png
@@ -301,7 +308,6 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.collect_goo'
         metric: 'i18n.simulator.beeswarm.rank.metrics.collect_goo'
         unit: 'i18n.simulator.beeswarm.rank.units.collect_goo'
-        statistic: 'goo-collected'
         display:
           type: texture
           path: simulator:textures/badge/goo.png
@@ -360,7 +366,6 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.playtime'
         metric: 'i18n.simulator.beeswarm.rank.metrics.playtime'
         unit: 'i18n.simulator.beeswarm.rank.units.playtime'
-        statistic: 'playtime-hours'
         display:
           type: texture
           path: simulator:textures/badge/playtime.png
@@ -419,7 +424,10 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.destroy_sprout'
         metric: 'i18n.simulator.beeswarm.rank.metrics.destroy_sprout'
         unit: 'i18n.simulator.beeswarm.rank.units.destroy_sprout'
-        statistic: 'sprouts-destroyed'
+        requirement:
+          type: destroy-sprout
+          id: rank-destroy-sprout
+          quantity: 5000
         display:
           type: texture
           path: simulator:textures/item/magic-bean.png
@@ -478,7 +486,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_sunflower'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_sunflower'
         unit: 'i18n.simulator.beeswarm.rank.units.field_sunflower'
-        statistic: 'pollen-sunflower'
+        requirement:
+          type: collect-pollen
+          id: rank-field-sunflower
+          fieldName: sunflower-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/sunflower.png
@@ -537,7 +549,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_dandelion'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_dandelion'
         unit: 'i18n.simulator.beeswarm.rank.units.field_dandelion'
-        statistic: 'pollen-dandelion'
+        requirement:
+          type: collect-pollen
+          id: rank-field-dandelion
+          fieldName: dandelion-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/dandelion.png
@@ -596,7 +612,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_mushroom'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_mushroom'
         unit: 'i18n.simulator.beeswarm.rank.units.field_mushroom'
-        statistic: 'pollen-mushroom'
+        requirement:
+          type: collect-pollen
+          id: rank-field-mushroom
+          fieldName: mushroom-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/mushroom.png
@@ -655,7 +675,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_blueflower'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_blueflower'
         unit: 'i18n.simulator.beeswarm.rank.units.field_blueflower'
-        statistic: 'pollen-blueflower'
+        requirement:
+          type: collect-pollen
+          id: rank-field-blueflower
+          fieldName: blueflower-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/blueflower.png
@@ -714,7 +738,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_clover'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_clover'
         unit: 'i18n.simulator.beeswarm.rank.units.field_clover'
-        statistic: 'pollen-clover'
+        requirement:
+          type: collect-pollen
+          id: rank-field-clover
+          fieldName: clover-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/clover.png
@@ -773,7 +801,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_spider'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_spider'
         unit: 'i18n.simulator.beeswarm.rank.units.field_spider'
-        statistic: 'pollen-spider'
+        requirement:
+          type: collect-pollen
+          id: rank-field-spider
+          fieldName: spider-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/spider.png
@@ -832,7 +864,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_strawberry'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_strawberry'
         unit: 'i18n.simulator.beeswarm.rank.units.field_strawberry'
-        statistic: 'pollen-strawberry'
+        requirement:
+          type: collect-pollen
+          id: rank-field-strawberry
+          fieldName: strawberry-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/strawberry.png
@@ -891,7 +927,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_bamboo'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_bamboo'
         unit: 'i18n.simulator.beeswarm.rank.units.field_bamboo'
-        statistic: 'pollen-bamboo'
+        requirement:
+          type: collect-pollen
+          id: rank-field-bamboo
+          fieldName: bamboo-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/bamboo.png
@@ -950,7 +990,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pineapple'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_pineapple'
         unit: 'i18n.simulator.beeswarm.rank.units.field_pineapple'
-        statistic: 'pollen-pineapple'
+        requirement:
+          type: collect-pollen
+          id: rank-field-pineapple
+          fieldName: pineapple-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/pineapple.png
@@ -1009,7 +1053,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_stump'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_stump'
         unit: 'i18n.simulator.beeswarm.rank.units.field_stump'
-        statistic: 'pollen-stump'
+        requirement:
+          type: collect-pollen
+          id: rank-field-stump
+          fieldName: stump-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/stump.png
@@ -1068,7 +1116,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pumpkin'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_pumpkin'
         unit: 'i18n.simulator.beeswarm.rank.units.field_pumpkin'
-        statistic: 'pollen-pumpkin'
+        requirement:
+          type: collect-pollen
+          id: rank-field-pumpkin
+          fieldName: pumpkin-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/pumpkin.png
@@ -1127,7 +1179,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_cactus'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_cactus'
         unit: 'i18n.simulator.beeswarm.rank.units.field_cactus'
-        statistic: 'pollen-cactus'
+        requirement:
+          type: collect-pollen
+          id: rank-field-cactus
+          fieldName: cactus-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/cactus.png
@@ -1186,7 +1242,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_rose'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_rose'
         unit: 'i18n.simulator.beeswarm.rank.units.field_rose'
-        statistic: 'pollen-rose'
+        requirement:
+          type: collect-pollen
+          id: rank-field-rose
+          fieldName: rose-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/rose.png
@@ -1245,7 +1305,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pinetree'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_pinetree'
         unit: 'i18n.simulator.beeswarm.rank.units.field_pinetree'
-        statistic: 'pollen-pinetree'
+        requirement:
+          type: collect-pollen
+          id: rank-field-pinetree
+          fieldName: pinetree-field
+          quantity: 500000000000
         display:
           type: texture
           path: simulator:textures/field/pinetree.png
@@ -1304,7 +1368,11 @@ simulator:
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_mountain'
         metric: 'i18n.simulator.beeswarm.rank.metrics.field_mountain'
         unit: 'i18n.simulator.beeswarm.rank.units.field_mountain'
-        statistic: 'pollen-mountain'
+        requirement:
+          type: collect-pollen
+          id: rank-field-mountain
+          fieldName: mountain-field
+          quantity: 5000000000000
         display:
           type: texture
           path: simulator:textures/field/mountain.png
