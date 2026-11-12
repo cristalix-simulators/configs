@@ -605,24 +605,6 @@ wada:
               type: dropDown
               amounts: [ 1 ]
             rarityColor: [ 210, 154, 55, 255 ]
-          - key: auto-grower
-            name: Бригада эльфов
-            description: |-
-              §b• §fЭльфы добывают материалы для мастерской
-
-              §cДействует до конца сезона
-            tags:
-            - ${simulator.donate.tags.automation}
-            display: ${simulator.donate.displays.auto-grower}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.auto-grower.1}
-            amount:
-              type: dropDown
-              amounts: [1]
-            rarityColor: *id007
           - key: auto-gift-delivery
             name: Почта Деда Мороза
             description: |-
