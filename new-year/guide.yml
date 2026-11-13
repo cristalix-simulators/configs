@@ -192,6 +192,13 @@ simulator:
               itemName: common-paint
               displayName: "Получи обычную краску"
               value: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: "@color@Встаньте в зону, чтобы сдать все цветы в переработчик"
+                point: fl-rec-plate-1
+                size: [2.0, 3.0, 2.0]
+                showPathArrow: true
             explanation: "Переработав цветы, ты получишь краску для упаковки. Цветы сдаются на плите «Сдать все цветы» у переработчика, а из Снежного первоцвета получается обычная краска - для первого подарка хватит одной"
         next:
           - stage: wood
@@ -271,6 +278,13 @@ simulator:
               itemName: paper
               displayName: "Подготовь 5 единиц бумаги"
               value: 5
+            hints:
+              - type: location
+                handlerId: location
+                text: "@color@Встаньте в зону, чтобы сдать все бревна в переработчик"
+                point: wd-rec-plate-1
+                size: [2.0, 3.0, 2.0]
+                showPathArrow: true
             explanation: "Переработав древесину, ты получишь бумагу для упаковки. Древесина сдается на плите «Сдать все бревна», а для первой упаковки нужно 5 единиц бумаги - вместе с обычной краской этого хватит на один рецепт"
         next:
           - stage: toy-machines
@@ -316,7 +330,7 @@ simulator:
               - type: location
                 handlerId: location
                 point: toy1-machine-1
-                text: "Изумрудный автомат игрушек"
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы получить игрушку"
                 size: [1.25, 2.5, 1.25]
                 showPathArrow: true
               - type: element
@@ -361,6 +375,13 @@ simulator:
               itemName: common-wrapping-paper
               displayName: "Создай обычную упаковочную бумагу"
               value: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть станцию упаковочной бумаги"
+                point: wrap-craft-l1
+                size: [2, 2, 2]
+                showPathArrow: true
             explanation: "Создав упаковочную бумагу, ты подготовишь все для сборки подарка. На станции выбирается обычный рецепт, который тратит 5 единиц бумаги и 1 обычную краску - готовую упаковку останется соединить с игрушкой"
         next:
           - stage: gift-crafting
@@ -402,6 +423,13 @@ simulator:
               statistic: nye:gifts-crafted
               displayName: "Собери первый подарок"
               value: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть станцию упаковки подарков"
+                point: gift-craft-l1
+                size: [2, 2, 2]
+                showPathArrow: true
             explanation: "Собрав первый подарок, ты сможешь отправить его на доставку. На станции «Упаковать подарок» выбираются игрушка и упаковка, а коробка складывается по подсказкам - готовый подарок сразу попадет в инвентарь"
         next:
           - stage: gift-delivery
@@ -485,6 +513,12 @@ simulator:
           - requirement:
               type: nye-roll-patron
               id: nye-roll-first-patron
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть коллекцию покровителей"
+                metadataValue: patron
             explanation: "Получив покровителя, ты сможешь усилить доход и добычу. Коллекция открывается у Велеса, а случайный покровитель выдается за ключ из 10 осколков - для обучения Рейн выдаст тебе один ключ"
         next:
           - stage: pet-case
@@ -523,6 +557,13 @@ simulator:
               lootBoxIds:
                 - lb-pet1
               count: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть меню кейса"
+                point: lb-pet1
+                size: [1.5, 1.5, 1.5]
+                showPathArrow: true
             explanation: "Открыв кейс с питомцами, ты получишь своего первого питомца. Какой именно выпадет, решает случай, а чем выше редкость питомца, тем сильнее его бонусы - не забудь поставить его в активный слот через коллекцию"
         next:
           - stage: awakening
@@ -564,6 +605,12 @@ simulator:
               objectType: pet
               count: 1
               countFailures: true
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть меню пробуждения"
+                metadataValue: awakening
             explanation: "Пробудив питомца у Инота, ты сможешь усилить его бонусы. Каждое пробуждение стоит резонит и удается не всегда - зато для этого этапа засчитается любая попытка, даже неудачная"
         next:
           - stage: quests
@@ -599,6 +646,12 @@ simulator:
               id: nye-complete-first-quest
               branchId: location-1
               quantity: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть меню заданий"
+                metadataValue: quest
             explanation: "Выполнив задание Снеговичка, ты получишь дополнительную награду. Сначала задание нужно взять в его меню, а прогресс по нему засчитывается автоматически, пока ты играешь - условия и награда видны в меню заданий"
         next:
           - stage: event-gifts
@@ -641,6 +694,13 @@ simulator:
               statistic: nye:santa-bag-gifts
               displayName: "Положи 1 подарок в мешок Санты"
               value: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть мешок Санты"
+                point: santa-bag-1
+                size: [1.5, 2, 1.5]
+                showPathArrow: true
             explanation: "Положив подарок в мешок Санты, ты приблизишь его полет над локацией. Мешок наполняют все игроки локации, и у каждой локации он свой - когда он заполнится, Санта разбросает подарки, которые подбираются нажатием  ПКМ"
         next:
           - stage: important-npcs
@@ -683,6 +743,12 @@ simulator:
               statistic: nye:fortune-wheel-spins
               displayName: "Крути колесо фортуны"
               value: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть колесо фортуны"
+                metadataValue: fortune-wheel
             explanation: "Прокрутив колесо фортуны, ты получишь случайную награду. В меню есть часовое и ежедневное колесо, и у каждого свой таймер бесплатной попытки - заглядывай к нему, как только таймер обнулится"
         next:
           - stage: gift-upgrade
@@ -721,6 +787,12 @@ simulator:
               statistic: nye:gift-upgrade-attempts
               displayName: "Попробуй улучшить подарок в апгрейдере"
               value: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть апгрейдер подарков"
+                metadataValue: gift-upgrade
             explanation: "Попробовав улучшить подарок, ты сможешь повысить его стоимость. Перед попыткой видны шанс успеха и стоимость при успехе, а при неудаче подарок пропадет - для этого этапа засчитается любая попытка, даже неудачная"
         next:
           - stage: finale
