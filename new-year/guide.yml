@@ -71,6 +71,9 @@ wada:
       - <<: *nye-guide-stage
         location: guide-16-npc1
         key: guide-16
+      - <<: *nye-guide-stage
+        location: guide-17-npc1
+        key: guide-17
 
 simulator:
   guide:
@@ -626,9 +629,10 @@ simulator:
           - stage: important-npcs
 
       - id: important-npcs
-        displayName: Эльфы
+        displayName: Котики и колесо фортуны
         relativeTutorials:
-          - elf-hiring
+          - cats
+          - daily-rewards
         requirements:
           - requirement:
               type: talk-with-npc
@@ -637,34 +641,22 @@ simulator:
               dialog:
                 title: Рейн
                 dialogLines:
-                  - text: "§aЭльфы§r помогут тебе добывать материалы. Лесорубы приносят древесину, а сборщики - цветы"
+                  - text: "Хочешь украсить свой интерфейс? У §aСнежка§r можно выбрать котика, который появится над панелью быстрого доступа"
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Подойди к рабочему месту и найми §aэльфа§r за снежинки. В каждой секции есть два обычных места"
+                  - text: "§aКотики§r не усиливают персонажа и не занимают слоты питомцев. Способ получения каждого котика указан в коллекции"
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Улучшай §aэффективность, скорость, вместительность и логистику§r, чтобы помощники приносили больше материалов"
+                  - text: "А у §aКолеса фортуны§r можно получать случайные награды. В меню есть часовое и ежедневное колеса, у каждого свой таймер бесплатной попытки"
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Во время работы эльф расходует §aэнергию§r. Следи за ее запасом и восстановлением в меню"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "Если §aхранилище заполнено§r, эльф остановится. Освобождай место и перерабатывай накопленные материалы"
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: "Продолжай развивать мастерскую. Улучшай добычу и помощников, чтобы готовить больше подарков"
+                  - text: "Подойди к §aКолесу фортуны§r и запусти одну прокрутку. После этого покажу, как улучшать подарки"
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "Понятно"
-            explanation: "Наняв эльфов, ты получишь помощников для добычи материалов. Лесорубы приносят древесину, а сборщики добывают цветы. Найм и улучшения оплачиваются снежинками, которые ты получаешь за собственную добычу"
-        next:
-          - stage: fortune-wheel
-
-      - id: fortune-wheel
-        displayName: Колесо фортуны
-        requirements:
+                  - text: "К колесу"
+            explanation: "Поговорив с Рейн, ты узнаешь про коллекцию котиков и награды колеса фортуны"
           - requirement:
               type: nye-guide-action
               id: nye-spin-first-wheel
@@ -677,7 +669,29 @@ simulator:
 
       - id: gift-upgrade
         displayName: Апгрейдер подарков
+        relativeTutorials:
+          - gift-upgrade
         requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-gift-upgrade
+              npcKey: guide-16
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "У §aАпгрейдера подарков§r можно повысить стоимость готового подарка. Но попытка может закончиться неудачей"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Выбери подарок и настрой попытку. Перед запуском проверь §aшанс успеха и стоимость подарка при успехе§r"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "При неудаче §cподарок потеряется§r. Возьми подарок, которым готов рискнуть, и попробуй его улучшить. Для обучения засчитается и неудачная попытка"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "К апгрейдеру"
+            explanation: "Поговорив с Рейн, ты узнаешь, как повысить стоимость подарка у апгрейдера и чем рискуешь при неудаче"
           - requirement:
               type: nye-guide-action
               id: nye-try-first-gift-upgrade
@@ -694,7 +708,7 @@ simulator:
           - requirement:
               type: talk-with-npc
               id: talk-nye-finale
-              npcKey: guide-16
+              npcKey: guide-17
               dialog:
                 title: Рейн
                 dialogLines:
