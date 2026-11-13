@@ -81,8 +81,8 @@ wada:
           - key: legendary-tool-pack
             name: Набор легендарных инструментов
             description: |-
-              §b• §fЛегендарный топор
-              §b• §fЛегендарные ножницы
+              §b• §fЛегендарный топор §7- §f ${simulator.donate.prices.legendary-axe.1}
+              §b• §fЛегендарные ножницы §7- §f ${simulator.donate.prices.legendary-shears.1}
 
               §cДействует до конца сезона
             tags:
@@ -226,7 +226,7 @@ wada:
             amount: *id003
             rarityColor: *id004
           - key: awakening-crystal
-            name: Кристалл пробуждения
+            name: "Резонит"
             description: |-
               §b• §fМатериал для пробуждения питомцев
               §b• §fИспользуется у Пробудителя
@@ -270,10 +270,10 @@ wada:
             limit: -1
             name: Набор глобальных бустеров
             description: |-
-              §b• §fГлобальный бустер дохода
-              §b• §fГлобальный бустер добычи
-              §b• §fГлобальный бустер скорости добычи
-              §b• §fГлобальный бустер снежинок
+              §b• §fГлобальный бустер дохода §7- §f ${simulator.donate.prices.global-profit-booster.1}
+              §b• §fГлобальный бустер добычи §7- §f ${simulator.donate.prices.global-production-booster.1}
+              §b• §fГлобальный бустер скорости добычи §7- §f ${simulator.donate.prices.global-ore-respawn-booster.1}
+              §b• §fГлобальный бустер снежинок §7- §f ${simulator.donate.prices.global-snowflake-booster.1}
 
               §c• §fПрименяется в инвентаре
             tags:
@@ -386,10 +386,10 @@ wada:
             limit: -1
             name: "Набор личных бустеров"
             description: |-
-              §b• §fЛичный бустер дохода
-              §b• §fЛичный бустер добычи
-              §b• §fЛичный бустер скорости добычи
-              §b• §fЛичный бустер снежинок
+              §b• §fЛичный бустер дохода §7- §f ${simulator.donate.prices.local-profit-booster.1}
+              §b• §fЛичный бустер добычи §7- §f ${simulator.donate.prices.local-production-booster.1}
+              §b• §fЛичный бустер скорости добычи §7- §f ${simulator.donate.prices.local-ore-respawn-booster.1}
+              §b• §fЛичный бустер снежинок §7- §f ${simulator.donate.prices.local-snowflake-booster.1}
 
               §c• §fПрименяется в инвентаре
             tags:
@@ -560,7 +560,8 @@ wada:
             limit: 1
             name: Офлайн переработка
             description: |-
-              Перерабатывает загруженную древесину и цветы вне игры с половиной обычной скорости
+              §b• §fПерерабатывает загруженную древесину и цветы §eвне игры
+              §b• §fСкорость переработки вне игры — §e50%§f от обычной
 
               §cДействует до конца сезона
             tags:
@@ -579,7 +580,8 @@ wada:
             limit: 1
             name: Быстрая переработка
             description: |-
-              Удваивает скорость переработки древесины и цветов с учетом улучшений персонажа
+              §b• §fУвеличивает скорость переработки древесины и цветов §eв 2 раза
+              §b• §fУчитывает улучшения персонажа
 
               §cДействует до конца сезона
             tags:
@@ -656,7 +658,8 @@ wada:
             limit: 1
             name: Больше энергии
             description: |-
-              Удваивает максимальный запас энергии эльфов с учетом обычных улучшений
+              §b• §fУвеличивает максимальный запас энергии эльфов §eв 2 раза
+              §b• §fУчитывает обычные улучшения запаса энергии
 
               §cДействует до конца сезона
             tags:
@@ -673,7 +676,8 @@ wada:
             limit: 1
             name: Быстрое восстановление энергии
             description: |-
-              Удваивает скорость восстановления энергии эльфов с учетом обычных улучшений
+              §b• §fУвеличивает скорость восстановления энергии эльфов §eв 2 раза
+              §b• §fУчитывает обычные улучшения восстановления энергии
 
               §cДействует до конца сезона
             tags:
@@ -690,7 +694,8 @@ wada:
             limit: 1
             name: Дополнительное место для эльфов
             description: |-
-              Добавляет одно рабочее место в каждой секции каждой локации. Эльф приобретается отдельно
+              §b• §fДобавляет §eодно рабочее место§f в каждой секции каждой локации
+              §b• §fЭльф для дополнительного места §eприобретается отдельно
 
               §cДействует до конца сезона
             tags:
@@ -706,7 +711,9 @@ wada:
           - key: material-storage-expansion
             name: Большое хранилище
             description: |-
-              §b• §fДобавляет места для сырья и компонентов
+              §b• §fУвеличивает вместимость хранилища §eсырья и компонентов
+              §b• §fНапример, позволяет хранить больше §eдревесины§f для производства бумаги
+              §b• §fПозволяет хранить больше §eцветов§f для производства краски
               §b• §fЭльфы и переработчики реже останавливаются из-за заполнения
 
               §cДействует до конца сезона
@@ -723,8 +730,8 @@ wada:
           - key: fast-order-refresh
             name: Постоянный заказчик
             description: |-
-              §b• §fСокращает ожидание нового предложения
-              §b• §fПозволяет быстрее подобрать подходящий заказ
+              §b• §fСокращает §eожидание нового предложения§f заказчика
+              §b• §fНовое предложение появляется раньше — можно быстрее перейти к следующему заказу
 
               §cДействует до конца сезона
             tags:
@@ -740,10 +747,10 @@ wada:
         - name: Перки
           items:
           - key: angel-wings
-            name: Донатные сани
+            name: "Сани"
             description: |-
               §b• §fСани с §eбесконечным топливом
-              §fДоступны только ночью
+              §b• §fДоступны §eтолько ночью
 
               §cДействует до конца сезона
             tags:
@@ -802,34 +809,15 @@ wada:
             - 154
             - 55
             - 255
-          - key: winter-workshop-key
-            name: Зимний ключ
-            description: |-
-              §b• §fОткрывает доступ к меню новогоднего режима
-              §b• §fПозволяет открывать их из любой точки мира
-
-              §cДействует до конца сезона
-            tags:
-            - ${simulator.donate.tags.exclusive}
-            display: ${simulator.donate.displays.winter-workshop-key}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.winter-workshop-key.1}
-            amount: *id001
-            rarityColor:
-            - 210
-            - 154
-            - 55
-            - 255
         - name: Вместимость
           items:
             - key: inventory-donate-slots
               limit: 1
               name: Расширение инвентаря
               description: |-
-                Добавляет по 100 слотов для игрушек, питомцев и аур
+                §b• §fДобавляет §e100 слотов§f для игрушек
+                §b• §fДобавляет §e100 слотов§f для питомцев
+                §b• §fДобавляет §e100 слотов§f для аур
 
                 §cДействует до конца сезона
               display: ${simulator.donate.displays.inventory-donate-slots}
@@ -849,24 +837,24 @@ wada:
           type: Питомцы и кейсы
           title: Быстрое открытие
           description: "Ускоряет открытие новогодних кейсов"
-          clickAction: OPEN_CATEGORY
-          clickValue: 0
+          clickAction: OPEN_ITEM
+          clickValue: loot-box-fast-open
         - tags:
           - ${simulator.donate.tags.exclusive}
           image: ${simulator.storage}/new-year/locations/2.png
           type: Питомцы и кейсы
           title: Дополнительные слоты
           description: "Увеличивает число активных питомцев"
-          clickAction: OPEN_CATEGORY
-          clickValue: 0
+          clickAction: OPEN_ITEM
+          clickValue: pet-slot-1
         - tags:
           - ${simulator.donate.tags.new}
           image: ${simulator.storage}/new-year/locations/3.png
           type: Питомцы и кейсы
           title: Открытие сразу пяти кейсов
           description: "Открывает пять кейсов одновременно"
-          clickAction: OPEN_CATEGORY
-          clickValue: 0
+          clickAction: OPEN_ITEM
+          clickValue: loot-box-x5-open
         palette:
           menuScrollHandleColor:
           - 238
@@ -1143,9 +1131,9 @@ wada:
           key: starter-pack
           name: Набор для эльфов
           description: |-
-            §b• §fБольше энергии
-            §b• §fБыстрое восстановление энергии
-            §b• §fДополнительное место для эльфов
+            §b• §fБольше энергии §7- §f ${simulator.donate.prices.extra-energy.1}
+            §b• §fБыстрое восстановление энергии §7- §f ${simulator.donate.prices.fast-energy-recovery.1}
+            §b• §fДополнительное место для эльфов §7- §f ${simulator.donate.prices.extra-elf-slot.1}
 
             §cДействует до конца сезона
           bannerImage: ${simulator.storage}/new-year/locations/2.png
@@ -1170,9 +1158,9 @@ wada:
           key: advanced-pack
           name: Набор для открытия кейсов
           description: |-
-            §b• §fОткрытие кейсов §bx5§f
-            §b• §fБыстрое открытие кейсов
-            §b• §fАвтооткрытие кейсов
+            §b• §fОткрытие кейсов §bx5§f §7- §f ${simulator.donate.prices.loot-box-x5-open.1}
+            §b• §fБыстрое открытие кейсов §7- §f ${simulator.donate.prices.loot-box-fast-open.1}
+            §b• §fАвтооткрытие кейсов §7- §f ${simulator.donate.prices.loot-box-auto-open.1}
 
             §cДействует до конца сезона
           bannerImage: ${simulator.storage}/new-year/locations/3.png

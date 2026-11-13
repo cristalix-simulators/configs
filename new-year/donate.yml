@@ -57,8 +57,6 @@ simulator:
         '1': 399
       gift-sack:
         '1': 99
-      winter-workshop-key:
-        '1': 499
       legendary-shears:
         '1': 399
       legendary-axe:
@@ -221,9 +219,6 @@ simulator:
       gift-sack:
         type: texture
         path: ${simulator.storage}/new-year/donate/cases/gift-sack.png
-      winter-workshop-key:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/perks/winter-workshop-key.png
       local-profit-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png?t=1
@@ -428,12 +423,6 @@ simulator:
         '1': ${simulator.donate.prices.gift-sack.1}
       category: GAME_ITEM
       humanDescription: Подарочный мешок с пятью случайными подарками
-    - id: winter-workshop-key
-      display: ${simulator.donate.displays.winter-workshop-key}
-      price:
-        '1': ${simulator.donate.prices.winter-workshop-key.1}
-      category: GAME_ITEM
-      humanDescription: "Открывает доступ к меню новогоднего режима"
     - id: legendary-shears
       display: ${simulator.donate.displays.legendary-shears}
       price:
@@ -677,7 +666,7 @@ simulator:
         '5': ${simulator.donate.prices.awakening-crystal.5}
         '10': ${simulator.donate.prices.awakening-crystal.10}
       category: GAME_ITEM
-      humanDescription: Кристалл для пробуждения питомцев
+      humanDescription: "Резонит для пробуждения питомцев"
     - id: pet-protection-catalyst
       display: ${simulator.donate.displays.pet-protection-catalyst}
       price:
