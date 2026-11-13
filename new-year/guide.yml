@@ -615,6 +615,13 @@ simulator:
                 answerOptions:
                   - text: "Понятно"
             explanation: "Наполняя общий мешок подарками, ты приближаешь полет Санты. Когда мешок заполнится, Санта пролетит над локацией и разбросает награды. Подбирай упавшие подарки нажатием  ПКМ"
+          - requirement:
+              type: nye-guide-action
+              id: nye-add-first-bag-gift
+              statistic: nye:santa-bag-gifts
+              displayName: "Положи 1 подарок в мешок Санты"
+              value: 1
+            explanation: "Открой мешок Санты и положи в него один подарок"
         next:
           - stage: important-npcs
 
@@ -652,6 +659,32 @@ simulator:
                 answerOptions:
                   - text: "Понятно"
             explanation: "Наняв эльфов, ты получишь помощников для добычи материалов. Лесорубы приносят древесину, а сборщики добывают цветы. Найм и улучшения оплачиваются снежинками, которые ты получаешь за собственную добычу"
+        next:
+          - stage: fortune-wheel
+
+      - id: fortune-wheel
+        displayName: Колесо фортуны
+        requirements:
+          - requirement:
+              type: nye-guide-action
+              id: nye-spin-first-wheel
+              statistic: nye:fortune-wheel-spins
+              displayName: "Крути колесо фортуны"
+              value: 1
+            explanation: "Подойди к колесу фортуны и запусти одну прокрутку"
+        next:
+          - stage: gift-upgrade
+
+      - id: gift-upgrade
+        displayName: Апгрейдер подарков
+        requirements:
+          - requirement:
+              type: nye-guide-action
+              id: nye-try-first-gift-upgrade
+              statistic: nye:gift-upgrade-attempts
+              displayName: "Попробуй улучшить подарок в апгрейдере"
+              value: 1
+            explanation: "Подготовь подарок и попробуй улучшить его в апгрейдере. Засчитывается и неудачная попытка"
         next:
           - stage: finale
 
