@@ -14,55 +14,46 @@ simulator:
           type: texture
           path: simulator:textures/badge/honey.png
         ranks:
-          - rank: 1
+          - &rank-1
+            rank: 1
             displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
             required: 1000000
             bonus: 30
             display:
               type: texture
-              path: simulator:textures/buff/ability/honey-mark.png
-          - rank: 2
+              path: ${simulator.storage}/shared/ranks/1.png
+          - &rank-2
+            rank: 2
             displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
             required: 10000000
             bonus: 60
             display:
               type: texture
-              path: simulator:textures/buff/ability/honey-mark.png
-          - rank: 3
+              path: ${simulator.storage}/shared/ranks/2.png
+          - &rank-3
+            rank: 3
             displayName: 'i18n.simulator.beeswarm.rank.names.archon'
             required: 100000000
             bonus: 90
             display:
               type: texture
-              path: simulator:textures/buff/ability/honey-mark.png
-          - rank: 4
+              path: ${simulator.storage}/shared/ranks/3.png
+          - &rank-4
+            rank: 4
             displayName: 'i18n.simulator.beeswarm.rank.names.legend'
             required: 1000000000
             bonus: 120
             display:
               type: texture
-              path: simulator:textures/buff/ability/honey-mark.png
-          - rank: 5
+              path: ${simulator.storage}/shared/ranks/4.png
+          - &rank-5
+            rank: 5
             displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
             required: 20000000000
             bonus: 150
             display:
               type: texture
-              path: simulator:textures/buff/ability/honey-mark.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 100000000000
-            bonus: 170
-            display:
-              type: texture
-              path: simulator:textures/buff/ability/honey-mark.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 1000000000000
-            bonus: 200
-            display:
-              type: texture
-              path: simulator:textures/buff/ability/honey-mark.png
+              path: ${simulator.storage}/shared/ranks/5.png
       - id: complete-quest
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.complete_quest'
@@ -76,171 +67,21 @@ simulator:
           type: texture
           path: simulator:textures/badge/quests.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 10
             bonus: 25
-            display:
-              type: texture
-              path: simulator:textures/item/ticket.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 50
             bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/item/ticket.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 150
             bonus: 75
-            display:
-              type: texture
-              path: simulator:textures/item/ticket.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250
             bonus: 100
-            display:
-              type: texture
-              path: simulator:textures/item/ticket.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 500
             bonus: 125
-            display:
-              type: texture
-              path: simulator:textures/item/ticket.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 850
-            bonus: 150
-            display:
-              type: texture
-              path: simulator:textures/item/ticket.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 1100
-            bonus: 200
-            display:
-              type: texture
-              path: simulator:textures/item/ticket.png
-      - id: defeat-bosses
-        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
-        displayName: 'i18n.simulator.beeswarm.rank.conditions.defeat_bosses'
-        metric: 'i18n.simulator.beeswarm.rank.metrics.defeat_bosses'
-        unit: 'i18n.simulator.beeswarm.rank.units.defeat_bosses'
-        display:
-          type: texture
-          path: simulator:textures/badge/defeat-bosses.png
-        ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
-            required: 5
-            bonus: 2
-            display:
-              type: texture
-              path: simulator:textures/item/stinger.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
-            required: 10
-            bonus: 4
-            display:
-              type: texture
-              path: simulator:textures/item/stinger.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
-            required: 20
-            bonus: 6
-            display:
-              type: texture
-              path: simulator:textures/item/stinger.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
-            required: 50
-            bonus: 8
-            display:
-              type: texture
-              path: simulator:textures/item/stinger.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
-            required: 100
-            bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/item/stinger.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 300
-            bonus: 12
-            display:
-              type: texture
-              path: simulator:textures/item/stinger.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 600
-            bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/item/stinger.png
-      - id: battle-points
-        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
-        displayName: 'i18n.simulator.beeswarm.rank.conditions.battle_points'
-        metric: 'i18n.simulator.beeswarm.rank.metrics.battle_points'
-        unit: 'i18n.simulator.beeswarm.rank.units.battle_points'
-        display:
-          type: texture
-          path: simulator:textures/badge/battlepoints.png
-        ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
-            required: 100
-            bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/menu/battlepass.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
-            required: 1000
-            bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/menu/battlepass.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
-            required: 10000
-            bonus: 40
-            display:
-              type: texture
-              path: simulator:textures/menu/battlepass.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
-            required: 50000
-            bonus: 70
-            display:
-              type: texture
-              path: simulator:textures/menu/battlepass.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
-            required: 100000
-            bonus: 100
-            display:
-              type: texture
-              path: simulator:textures/menu/battlepass.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 250000
-            bonus: 130
-            display:
-              type: texture
-              path: simulator:textures/menu/battlepass.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000
-            bonus: 200
-            display:
-              type: texture
-              path: simulator:textures/menu/battlepass.png
       - id: collect-ability
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.collect_ability'
@@ -254,171 +95,49 @@ simulator:
           type: texture
           path: simulator:textures/badge/abilities.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 2500
             bonus: 25
-            display:
-              type: texture
-              path: simulator:textures/buff/ability/inspire.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 25000
             bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/buff/ability/inspire.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 50000
             bonus: 75
-            display:
-              type: texture
-              path: simulator:textures/buff/ability/inspire.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 100000
             bonus: 100
-            display:
-              type: texture
-              path: simulator:textures/buff/ability/inspire.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 500000
             bonus: 125
-            display:
-              type: texture
-              path: simulator:textures/buff/ability/inspire.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 1000000
-            bonus: 150
-            display:
-              type: texture
-              path: simulator:textures/buff/ability/inspire.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 2000000
-            bonus: 200
-            display:
-              type: texture
-              path: simulator:textures/buff/ability/inspire.png
-      - id: collect-goo
-        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
-        displayName: 'i18n.simulator.beeswarm.rank.conditions.collect_goo'
-        metric: 'i18n.simulator.beeswarm.rank.metrics.collect_goo'
-        unit: 'i18n.simulator.beeswarm.rank.units.collect_goo'
-        display:
-          type: texture
-          path: simulator:textures/badge/goo.png
-        ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
-            required: 500000
-            bonus: 2
-            display:
-              type: texture
-              path: simulator:textures/item/buff-item/glue.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
-            required: 5000000
-            bonus: 4
-            display:
-              type: texture
-              path: simulator:textures/item/buff-item/glue.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
-            required: 50000000
-            bonus: 6
-            display:
-              type: texture
-              path: simulator:textures/item/buff-item/glue.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
-            required: 500000000
-            bonus: 8
-            display:
-              type: texture
-              path: simulator:textures/item/buff-item/glue.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
-            required: 1000000000
-            bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/item/buff-item/glue.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 10000000000
-            bonus: 12
-            display:
-              type: texture
-              path: simulator:textures/item/buff-item/glue.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 100000000000
-            bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/item/buff-item/glue.png
       - id: playtime
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.playtime'
         metric: 'i18n.simulator.beeswarm.rank.metrics.playtime'
         unit: 'i18n.simulator.beeswarm.rank.units.playtime'
+        requirement:
+          type: play-time
+          id: rank-playtime
+          minutes: 8640
         display:
           type: texture
           path: simulator:textures/badge/playtime.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
-            required: 4
+          - <<: *rank-1
+            required: 240
             bonus: 3
-            display:
-              type: texture
-              path: simulator:textures/item/night-bell.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
-            required: 24
+          - <<: *rank-2
+            required: 1440
             bonus: 8
-            display:
-              type: texture
-              path: simulator:textures/item/night-bell.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
-            required: 36
+          - <<: *rank-3
+            required: 2160
             bonus: 13
-            display:
-              type: texture
-              path: simulator:textures/item/night-bell.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
-            required: 72
+          - <<: *rank-4
+            required: 4320
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/item/night-bell.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
-            required: 144
+          - <<: *rank-5
+            required: 8640
             bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/item/night-bell.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 292
-            bonus: 40
-            display:
-              type: texture
-              path: simulator:textures/item/night-bell.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 360
-            bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/item/night-bell.png
       - id: destroy-sprout
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.destroy_sprout'
@@ -432,55 +151,21 @@ simulator:
           type: texture
           path: simulator:textures/item/magic-bean.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 5
             bonus: 5
-            display:
-              type: texture
-              path: simulator:textures/item/magic-bean.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 20
             bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/item/magic-bean.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 50
             bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/item/magic-bean.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 100
             bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/item/magic-bean.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 500
             bonus: 75
-            display:
-              type: texture
-              path: simulator:textures/item/magic-bean.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 1000
-            bonus: 105
-            display:
-              type: texture
-              path: simulator:textures/item/magic-bean.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 5000
-            bonus: 150
-            display:
-              type: texture
-              path: simulator:textures/item/magic-bean.png
       - id: field-sunflower
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_sunflower'
@@ -495,55 +180,21 @@ simulator:
           type: texture
           path: simulator:textures/field/sunflower.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/sunflower.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/sunflower.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/field/sunflower.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 40
-            display:
-              type: texture
-              path: simulator:textures/field/sunflower.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/field/sunflower.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 60
-            display:
-              type: texture
-              path: simulator:textures/field/sunflower.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 100
-            display:
-              type: texture
-              path: simulator:textures/field/sunflower.png
       - id: field-dandelion
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_dandelion'
@@ -558,55 +209,21 @@ simulator:
           type: texture
           path: simulator:textures/field/dandelion.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 1
-            display:
-              type: texture
-              path: simulator:textures/field/dandelion.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 2
-            display:
-              type: texture
-              path: simulator:textures/field/dandelion.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 3
-            display:
-              type: texture
-              path: simulator:textures/field/dandelion.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 4
-            display:
-              type: texture
-              path: simulator:textures/field/dandelion.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 5
-            display:
-              type: texture
-              path: simulator:textures/field/dandelion.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 6
-            display:
-              type: texture
-              path: simulator:textures/field/dandelion.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/dandelion.png
       - id: field-mushroom
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_mushroom'
@@ -621,55 +238,21 @@ simulator:
           type: texture
           path: simulator:textures/field/mushroom.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 2
-            display:
-              type: texture
-              path: simulator:textures/field/mushroom.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 4
-            display:
-              type: texture
-              path: simulator:textures/field/mushroom.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 6
-            display:
-              type: texture
-              path: simulator:textures/field/mushroom.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 8
-            display:
-              type: texture
-              path: simulator:textures/field/mushroom.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/mushroom.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 12
-            display:
-              type: texture
-              path: simulator:textures/field/mushroom.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/mushroom.png
       - id: field-blueflower
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_blueflower'
@@ -684,55 +267,21 @@ simulator:
           type: texture
           path: simulator:textures/field/blueflower.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 2
-            display:
-              type: texture
-              path: simulator:textures/field/blueflower.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 4
-            display:
-              type: texture
-              path: simulator:textures/field/blueflower.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 6
-            display:
-              type: texture
-              path: simulator:textures/field/blueflower.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 8
-            display:
-              type: texture
-              path: simulator:textures/field/blueflower.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/blueflower.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 12
-            display:
-              type: texture
-              path: simulator:textures/field/blueflower.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/blueflower.png
       - id: field-clover
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_clover'
@@ -747,55 +296,21 @@ simulator:
           type: texture
           path: simulator:textures/field/clover.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/clover.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/clover.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/field/clover.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 40
-            display:
-              type: texture
-              path: simulator:textures/field/clover.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/field/clover.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 60
-            display:
-              type: texture
-              path: simulator:textures/field/clover.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 100
-            display:
-              type: texture
-              path: simulator:textures/field/clover.png
       - id: field-spider
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_spider'
@@ -810,55 +325,21 @@ simulator:
           type: texture
           path: simulator:textures/field/spider.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/spider.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/spider.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/field/spider.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 40
-            display:
-              type: texture
-              path: simulator:textures/field/spider.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/field/spider.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 60
-            display:
-              type: texture
-              path: simulator:textures/field/spider.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 100
-            display:
-              type: texture
-              path: simulator:textures/field/spider.png
       - id: field-strawberry
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_strawberry'
@@ -873,55 +354,21 @@ simulator:
           type: texture
           path: simulator:textures/field/strawberry.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 5
-            display:
-              type: texture
-              path: simulator:textures/field/strawberry.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/strawberry.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/field/strawberry.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/strawberry.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 25
-            display:
-              type: texture
-              path: simulator:textures/field/strawberry.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/field/strawberry.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/field/strawberry.png
       - id: field-bamboo
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_bamboo'
@@ -936,55 +383,21 @@ simulator:
           type: texture
           path: simulator:textures/field/bamboo.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 5
-            display:
-              type: texture
-              path: simulator:textures/field/bamboo.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/bamboo.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/field/bamboo.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/bamboo.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 25
-            display:
-              type: texture
-              path: simulator:textures/field/bamboo.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/field/bamboo.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/field/bamboo.png
       - id: field-pineapple
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pineapple'
@@ -999,55 +412,21 @@ simulator:
           type: texture
           path: simulator:textures/field/pineapple.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 3
-            display:
-              type: texture
-              path: simulator:textures/field/pineapple.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 6
-            display:
-              type: texture
-              path: simulator:textures/field/pineapple.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 9
-            display:
-              type: texture
-              path: simulator:textures/field/pineapple.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 12
-            display:
-              type: texture
-              path: simulator:textures/field/pineapple.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/field/pineapple.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 18
-            display:
-              type: texture
-              path: simulator:textures/field/pineapple.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 25
-            display:
-              type: texture
-              path: simulator:textures/field/pineapple.png
       - id: field-stump
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_stump'
@@ -1062,55 +441,21 @@ simulator:
           type: texture
           path: simulator:textures/field/stump.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 5
-            display:
-              type: texture
-              path: simulator:textures/field/stump.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/stump.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/field/stump.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/stump.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 25
-            display:
-              type: texture
-              path: simulator:textures/field/stump.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/field/stump.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/field/stump.png
       - id: field-pumpkin
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pumpkin'
@@ -1125,55 +470,21 @@ simulator:
           type: texture
           path: simulator:textures/field/pumpkin.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/pumpkin.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 40
-            display:
-              type: texture
-              path: simulator:textures/field/pumpkin.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 60
-            display:
-              type: texture
-              path: simulator:textures/field/pumpkin.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 80
-            display:
-              type: texture
-              path: simulator:textures/field/pumpkin.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 100
-            display:
-              type: texture
-              path: simulator:textures/field/pumpkin.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 120
-            display:
-              type: texture
-              path: simulator:textures/field/pumpkin.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 150
-            display:
-              type: texture
-              path: simulator:textures/field/pumpkin.png
       - id: field-cactus
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_cactus'
@@ -1188,55 +499,21 @@ simulator:
           type: texture
           path: simulator:textures/field/cactus.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 5
-            display:
-              type: texture
-              path: simulator:textures/field/cactus.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/cactus.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/field/cactus.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/cactus.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 25
-            display:
-              type: texture
-              path: simulator:textures/field/cactus.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/field/cactus.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/field/cactus.png
       - id: field-rose
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_rose'
@@ -1251,55 +528,21 @@ simulator:
           type: texture
           path: simulator:textures/field/rose.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 5
-            display:
-              type: texture
-              path: simulator:textures/field/rose.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/rose.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/field/rose.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/rose.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 25
-            display:
-              type: texture
-              path: simulator:textures/field/rose.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/field/rose.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/field/rose.png
       - id: field-pinetree
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pinetree'
@@ -1314,55 +557,21 @@ simulator:
           type: texture
           path: simulator:textures/field/pinetree.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 250000
             bonus: 5
-            display:
-              type: texture
-              path: simulator:textures/field/pinetree.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 2500000
             bonus: 10
-            display:
-              type: texture
-              path: simulator:textures/field/pinetree.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 25000000
             bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/field/pinetree.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 250000000
             bonus: 20
-            display:
-              type: texture
-              path: simulator:textures/field/pinetree.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 5000000000
             bonus: 25
-            display:
-              type: texture
-              path: simulator:textures/field/pinetree.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 50000000000
-            bonus: 30
-            display:
-              type: texture
-              path: simulator:textures/field/pinetree.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 500000000000
-            bonus: 50
-            display:
-              type: texture
-              path: simulator:textures/field/pinetree.png
       - id: field-mountain
         unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
         displayName: 'i18n.simulator.beeswarm.rank.conditions.field_mountain'
@@ -1377,52 +586,18 @@ simulator:
           type: texture
           path: simulator:textures/field/mountain.png
         ranks:
-          - rank: 1
-            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+          - <<: *rank-1
             required: 2500000
             bonus: 1
-            display:
-              type: texture
-              path: simulator:textures/field/mountain.png
-          - rank: 2
-            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+          - <<: *rank-2
             required: 25000000
             bonus: 2
-            display:
-              type: texture
-              path: simulator:textures/field/mountain.png
-          - rank: 3
-            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+          - <<: *rank-3
             required: 250000000
             bonus: 3
-            display:
-              type: texture
-              path: simulator:textures/field/mountain.png
-          - rank: 4
-            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+          - <<: *rank-4
             required: 2500000000
             bonus: 4
-            display:
-              type: texture
-              path: simulator:textures/field/mountain.png
-          - rank: 5
-            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+          - <<: *rank-5
             required: 50000000000
             bonus: 5
-            display:
-              type: texture
-              path: simulator:textures/field/mountain.png
-          - rank: 6
-            displayName: 'i18n.simulator.beeswarm.rank.names.divine'
-            required: 500000000000
-            bonus: 6
-            display:
-              type: texture
-              path: simulator:textures/field/mountain.png
-          - rank: 7
-            displayName: 'i18n.simulator.beeswarm.rank.names.immortal'
-            required: 5000000000000
-            bonus: 15
-            display:
-              type: texture
-              path: simulator:textures/field/mountain.png
