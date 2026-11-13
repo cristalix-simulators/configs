@@ -14,7 +14,7 @@ simulator:
         tooltip: Новый товар новогоднего сезона
       booster:
         emoji: ✦
-        color: '#3b84a6ff'
+        color: '#8ed8f0ff'
         text: Бустер
         tooltip: "Временно усиливает характеристики"
       exclusive:
@@ -36,33 +36,33 @@ simulator:
       patron-key:
         '1': 149
       patron-slot:
-        '1': 199
+        '1': 499
       upgrade-tree-reset:
         '1': 149
       pet-slot-1:
-        '1': 199
+        '1': 499
       pet-slot-2:
-        '1': 299
+        '1': 599
       gift-storage-donate-slots:
         '1': 249
       inventory-donate-slots:
-        '1': 249
+        '1': 349
       gift-inventory-donate-slots:
         '1': 299
       loot-box-fast-open:
-        '1': 199
-      loot-box-auto-open:
-        '1': 299
-      loot-box-x5-open:
-        '1': 249
-      gift-sack:
-        '1': 149
-      winter-workshop-key:
         '1': 499
+      loot-box-auto-open:
+        '1': 499
+      loot-box-x5-open:
+        '1': 399
+      gift-sack:
+        '1': 99
+      winter-workshop-key:
+        '1': 399
       legendary-shears:
-        '1': 349
+        '1': 399
       legendary-axe:
-        '1': 349
+        '1': 399
       toy-machine-l1:
         '1': 199
       toy-machine-l2:
@@ -73,66 +73,66 @@ simulator:
 
       local-profit-booster:
         '1': 129
-        '5': 645
-        '10': 1290
+        '5': 625
+        '10': 1225
       local-production-booster:
         '1': 129
-        '5': 645
-        '10': 1290
+        '5': 625
+        '10': 1225
       local-ore-respawn-booster:
         '1': 129
-        '5': 645
-        '10': 1290
+        '5': 625
+        '10': 1225
       local-snowflake-booster:
         '1': 129
-        '5': 645
-        '10': 1290
+        '5': 625
+        '10': 1225
       local-booster-pack:
-        '1': 399
-        '5': 1899
-        '10': 3499
+        '1': 599
+        '5': 2905
+        '10': 5690
       global-booster-pack:
-        '1': 699
-        '5': 3299
-        '10': 6399
+        '1': 999
+        '5': 4845
+        '10': 9490
       game-object-sorter:
         '1': 349
       offline-elf-income:
-        '1': 599
+        '1': 499
       cargo-module:
         '1': 299
       auto-gift-delivery:
-        '1': 399
+        '1': 199
       auto-event-gift-collection:
-        '1': 499
+        '1': 249
       global-profit-booster:
         '1': 199
-        '5': 995
-        '10': 1990
+        '5': 965
+        '10': 1890
       global-production-booster:
         '1': 199
-        '5': 995
-        '10': 1990
+        '5': 965
+        '10': 1890
       global-ore-respawn-booster:
         '1': 199
-        '5': 995
-        '10': 1990
+        '5': 965
+        '10': 1890
       global-snowflake-booster:
         '1': 199
-        '5': 995
-        '10': 1990
+        '5': 965
+        '10': 1890
       legendary-tool-pack:
-        '1': 599
+        '1': 699
       starter-pack:
-        '1': 399
+        '1': 748
       advanced-pack:
-        '1': 799
+        '1': 1048
       angel-wings:
-        '1': 999
+        '1': 249
       fast-nature-respawn:
-        '1': 399
+        '1': 499
       rare-flower-luck:
-        '1': 399
+        '1': 249
       awakening-crystal:
         '1': 49
         '5': 238
@@ -142,31 +142,29 @@ simulator:
         '5': 383
         '10': 750
       tireless-elves:
-        '1': 799
+        '1': 699
       extra-energy:
-        '1': 399
+        '1': 349
       fast-energy-recovery:
-        '1': 399
+        '1': 249
       extra-elf-slot:
-        '1': 499
-      elf-skin:
         '1': 399
-      gift-storage-expansion:
+      elf-skin:
         '1': 399
       material-storage-expansion:
         '1': 399
       fast-order-refresh:
-        '1': 249
+        '1': 199
       offline-processing:
-        '1': 499
+        '1': 299
       recycler-speed-x2:
-        '1': 499
+        '1': 399
       premium-battle-pass:
-        '1': 1
+        '1': 399
       gift-battle-pass:
-        '1': 1
+        '1': 349
       special-battle-pass:
-        '1': 2
+        '1': 899
       battle-pass-skip-level:
         '1': 1
     displays:
@@ -318,9 +316,6 @@ simulator:
           - 0
           - 200
           - 0
-      gift-storage-expansion:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/workshop/gift-storage-expansion.png
       material-storage-expansion:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/material-storage-expansion.png
@@ -650,19 +645,19 @@ simulator:
       price:
         '1': ${simulator.donate.prices.starter-pack.1}
       category: GAME_ITEM
-      humanDescription: Стартовый набор новогоднего режима
+      humanDescription: Набор энергии, восстановления и рабочих мест для эльфов
     - id: advanced-pack
       display: ${simulator.donate.displays.advanced-pack}
       price:
         '1': ${simulator.donate.prices.advanced-pack.1}
       category: GAME_ITEM
-      humanDescription: Продвинутый набор новогоднего режима
+      humanDescription: Набор открытия кейсов x5, быстрого и автоматического открытия
     - id: angel-wings
       display: ${simulator.donate.displays.angel-wings}
       price:
         '1': ${simulator.donate.prices.angel-wings.1}
       category: GAME_ITEM
-      humanDescription: "Крылья ангела с возможностью полета"
+      humanDescription: "Сани с бесконечным топливом для ночных полетов до конца сезона"
     - id: fast-nature-respawn
       display: ${simulator.donate.displays.fast-nature-respawn}
       price:
@@ -716,12 +711,6 @@ simulator:
       category: GAME_ITEM
       humanDescription: Дополнительное рабочее место для эльфа в каждой секции каждой локации
       limit: 1
-    - id: gift-storage-expansion
-      display: ${simulator.donate.displays.gift-storage-expansion}
-      price:
-        '1': ${simulator.donate.prices.gift-storage-expansion.1}
-      category: GAME_ITEM
-      humanDescription: Дополнительные места на складе готовых подарков
     - id: material-storage-expansion
       display: ${simulator.donate.displays.material-storage-expansion}
       price:
@@ -783,6 +772,18 @@ simulator:
       category: GAME_ITEM
       humanDescription: "Добавляет один уровень боевого пропуска"
   bundles:
+    - id: starter-pack
+      products:
+        extra-energy: 1
+        fast-energy-recovery: 1
+        extra-elf-slot: 1
+
+    - id: advanced-pack
+      products:
+        loot-box-x5-open: 1
+        loot-box-fast-open: 1
+        loot-box-auto-open: 1
+
     - id: local-booster-pack
       products:
         local-profit-booster: 1

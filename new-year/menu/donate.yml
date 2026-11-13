@@ -62,14 +62,10 @@ wada:
             name: Легендарные ножницы
             description: |-
               §b• §fНаносят в §e2 раза больше урона§f цветам, чем обычные ножницы
-
               §b• §fДают в §e1,5 раза больше снежинок
-
               §b• §fШанс двойной добычи цветов - §e10%
-
               §b• §fИмеют §eотдельные улучшения
-
-              §cДействует до конца сезона
+              §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.legendary-shears}
@@ -275,102 +271,33 @@ wada:
             rarityColor: *id004
         - name: Бустеры
           items:
-          - key: local-profit-booster
+          - key: global-booster-pack
             limit: -1
-            name: "Личный бустер дохода"
+            name: Набор глобальных бустеров
             description: |-
-              §b• §fУвеличивает деньги за доставку подарков
+              §fВключает четыре глобальных бустера:
 
-              §b• §fДействует 30 минут только на вас
+              §b• §fДоход, количество ресурсов, скорость добычи и снежинки
 
               §c• §fПрименяется в инвентаре
             tags:
-            - ${simulator.donate.tags.booster}
-            display: ${simulator.donate.displays.local-profit-booster}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.local-profit-booster.1}
-                  '5': ${simulator.donate.prices.local-profit-booster.5}
-                  '10': ${simulator.donate.prices.local-profit-booster.10}
-            amount:
-              type: dropDown
-              amounts: [1, 5, 10]
-            rarityColor: &id007
+            - ${simulator.donate.tags.exclusive}
+            rarityColor:
             - 72
             - 156
             - 194
             - 255
-          - key: local-production-booster
-            limit: -1
-            name: "Личный бустер добычи"
-            description: |-
-              §b• §fУвеличивает количество добываемой древесины и цветов
-
-              §b• §fДействует 30 минут только на вас
-
-              §c• §fПрименяется в инвентаре
-            tags:
-            - ${simulator.donate.tags.booster}
-            display: ${simulator.donate.displays.local-production-booster}
+            display: ${simulator.donate.displays.global-booster-pack}
             price:
               type: dynamic
               price:
                 donate:
-                  '1': ${simulator.donate.prices.local-production-booster.1}
-                  '5': ${simulator.donate.prices.local-production-booster.5}
-                  '10': ${simulator.donate.prices.local-production-booster.10}
+                  '1': ${simulator.donate.prices.global-booster-pack.1}
+                  '5': ${simulator.donate.prices.global-booster-pack.5}
+                  '10': ${simulator.donate.prices.global-booster-pack.10}
             amount:
               type: dropDown
               amounts: [1, 5, 10]
-            rarityColor: *id007
-          - key: local-ore-respawn-booster
-            limit: -1
-            name: "Личный бустер скорости добычи"
-            description: |-
-              §b• §fУвеличивает частоту ударов по цветам и деревьям
-
-              §b• §fДействует 30 минут только на вас
-
-              §c• §fПрименяется в инвентаре
-            tags:
-            - ${simulator.donate.tags.booster}
-            display: ${simulator.donate.displays.local-ore-respawn-booster}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
-                  '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
-                  '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
-            amount:
-              type: dropDown
-              amounts: [1, 5, 10]
-            rarityColor: *id007
-          - key: local-snowflake-booster
-            limit: -1
-            name: "Личный бустер снежинок"
-            description: |-
-              §b• §fУвеличивает количество снежинок за добычу
-
-              §b• §fДействует 30 минут только на вас
-
-              §c• §fПрименяется в инвентаре
-            tags:
-            - ${simulator.donate.tags.booster}
-            display: ${simulator.donate.displays.local-snowflake-booster}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.local-snowflake-booster.1}
-                  '5': ${simulator.donate.prices.local-snowflake-booster.5}
-                  '10': ${simulator.donate.prices.local-snowflake-booster.10}
-            amount:
-              type: dropDown
-              amounts: [1, 5, 10]
-            rarityColor: *id007
           - key: global-profit-booster
             limit: -1
             name: Глобальный бустер дохода
@@ -481,34 +408,103 @@ wada:
             amount:
               type: dropDown
               amounts: [1, 5, 10]
-            rarityColor: *id007
-          - key: global-booster-pack
-            limit: -1
-            name: Набор глобальных бустеров
-            description: |-
-              §fВключает четыре глобальных бустера:
-
-              §b• §fДоход, количество ресурсов, скорость добычи и снежинки
-
-              §c• §fПрименяется в инвентаре
-            tags:
-            - ${simulator.donate.tags.exclusive}
-            rarityColor:
+            rarityColor: &id007
             - 72
             - 156
             - 194
             - 255
-            display: ${simulator.donate.displays.global-booster-pack}
+          - key: local-profit-booster
+            limit: -1
+            name: "Личный бустер дохода"
+            description: |-
+              §b• §fУвеличивает деньги за доставку подарков
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.local-profit-booster}
             price:
               type: dynamic
               price:
                 donate:
-                  '1': ${simulator.donate.prices.global-booster-pack.1}
-                  '5': ${simulator.donate.prices.global-booster-pack.5}
-                  '10': ${simulator.donate.prices.global-booster-pack.10}
+                  '1': ${simulator.donate.prices.local-profit-booster.1}
+                  '5': ${simulator.donate.prices.local-profit-booster.5}
+                  '10': ${simulator.donate.prices.local-profit-booster.10}
             amount:
               type: dropDown
               amounts: [1, 5, 10]
+            rarityColor: *id007
+          - key: local-production-booster
+            limit: -1
+            name: "Личный бустер добычи"
+            description: |-
+              §b• §fУвеличивает количество добываемой древесины и цветов
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.local-production-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.local-production-booster.1}
+                  '5': ${simulator.donate.prices.local-production-booster.5}
+                  '10': ${simulator.donate.prices.local-production-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id007
+          - key: local-ore-respawn-booster
+            limit: -1
+            name: "Личный бустер скорости добычи"
+            description: |-
+              §b• §fУвеличивает частоту ударов по цветам и деревьям
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.local-ore-respawn-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
+                  '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
+                  '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id007
+          - key: local-snowflake-booster
+            limit: -1
+            name: "Личный бустер снежинок"
+            description: |-
+              §b• §fУвеличивает количество снежинок за добычу
+
+              §b• §fДействует 30 минут только на вас
+
+              §c• §fПрименяется в инвентаре
+            tags:
+            - ${simulator.donate.tags.booster}
+            display: ${simulator.donate.displays.local-snowflake-booster}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.local-snowflake-booster.1}
+                  '5': ${simulator.donate.prices.local-snowflake-booster.5}
+                  '10': ${simulator.donate.prices.local-snowflake-booster.10}
+            amount:
+              type: dropDown
+              amounts: [1, 5, 10]
+            rarityColor: *id007
         - name: Мастерская
           items:
           - key: upgrade-tree-reset
@@ -717,24 +713,6 @@ wada:
                   '1': ${simulator.donate.prices.extra-elf-slot.1}
             amount: *id010
             rarityColor: *id011
-          - key: gift-storage-expansion
-            name: Большой склад
-            description: |-
-              §b• §fДобавляет места на складе готовых подарков
-
-              §b• §fПозволяет подготовить больше подарков к ночной доставке
-
-              §cДействует до конца сезона
-            tags:
-            - ${simulator.donate.tags.value}
-            display: ${simulator.donate.displays.gift-storage-expansion}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.gift-storage-expansion.1}
-            amount: *id010
-            rarityColor: *id011
           - key: material-storage-expansion
             name: Большое хранилище
             description: |-
@@ -774,13 +752,11 @@ wada:
         - name: Перки
           items:
           - key: angel-wings
-            name: Крылья ангела
+            name: Донатные сани
             description: |-
-              §b• §fПозволяют летать
-
-              §b• §fПомогают добираться до крыш для доставки
-
-              §cДействует до конца сезона
+              §b• §fСани с §eбесконечным топливом
+              §fДоступны только ночью
+              §fДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.angel-wings}
@@ -1179,8 +1155,14 @@ wada:
         special:
         - clazz: special
           key: starter-pack
-          name: Стартовый набор
-          description: "§b• §fСостав набора пока не указан"
+          name: Набор для эльфов
+          description: |-
+            §b• §fЗапас энергии эльфов §e×2
+            §b• §fСкорость восстановления энергии §e×2
+            §b• §fОдно дополнительное рабочее место в каждой секции каждой локации
+            §fБонусы энергии учитывают обычные улучшения
+            §fЭльф для дополнительного места приобретается отдельно
+            §fДействует до конца сезона
           bannerImage: ${simulator.storage}/new-year/locations/2.png
           tags:
           - ${simulator.donate.tags.value}
@@ -1201,8 +1183,13 @@ wada:
             - 1
         - clazz: special
           key: advanced-pack
-          name: Продвинутый набор
-          description: "§b• §fСостав набора пока не указан"
+          name: Набор для открытия кейсов
+          description: |-
+            §b• §fОткрытие по §e5§f кейсов одновременно
+            §b• §fБыстрая прокрутка и получение награды
+            §b• §fАвтоматическое открытие выбранных кейсов без повторного запуска
+            §fВ набор входят улучшения открытия, сами кейсы не включены
+            §fДействует до конца сезона
           bannerImage: ${simulator.storage}/new-year/locations/3.png
           tags:
           - ${simulator.donate.tags.exclusive}
