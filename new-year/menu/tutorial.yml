@@ -38,12 +38,12 @@ wada:
               - id: flower-harvesting
                 title: Цветы
                 pages:
-                  - image: ${simulator.storage}/new-year/tutorial/flower-harvesting.png
+                  - image: ${simulator.storage}/new-year/tutorial/flower-harvesting.png?v=c36cab3c3a79
                     text: "Собирайте растения ножницами на §eцветочной поляне§r. Удерживайте  ПКМ, чтобы наносить удары. У растений есть §eHP§r, а скорость ударов зависит от ножниц и бонусов добычи. После сбора растение восстанавливается через §e10 секунд§r"
-                  - image: ${simulator.storage}/new-year/tutorial/flower-harvesting.png
+                  - image: ${simulator.storage}/new-year/tutorial/flower-harvesting-highlight.png?v=3cd4195ab3eb
                     text: |-
                       §eСнежный первоцвет§r - обычный цветок, §eМорозный огнецвет§r - редкий, §eЛедяная орхидея§r - эпический, §eЦветок северного сияния§r - легендарный, §eЗвезда зимнего солнцестояния§r - мифический
-                  - image: ${simulator.storage}/new-year/tutorial/flower-harvesting.png
+                  - image: ${simulator.storage}/new-year/tutorial/flower-harvesting-highlight.png?v=3cd4195ab3eb
                     text: |-
                       Цветы перерабатываются в §eкраску§r той же редкости. За сбор также выдаются §eснежинки§r для найма и улучшения эльфов
               - id: wood-harvesting
@@ -136,25 +136,31 @@ wada:
               - id: gift-storage
                 title: Подарки в инвентаре
                 pages:
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/gift-storage.png?v=897f79805fc8
+                    text: |-
                       Готовые подарки сразу попадают в §eинвентарь§r. Откройте вкладку подарков, чтобы выбрать коробку для доставки
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/gift-storage.png?v=897f79805fc8
+                    text: |-
                       Перед упаковкой проверяйте свободные места во вкладке подарков. Для доставки выберите готовый подарок прямо в инвентаре
           - sectionName: Доставка
             topics:
               - id: day-night
                 title: День и ночь
                 pages:
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/day-night.png?v=58cdcf296d9c
+                    text: |-
                       Игровой §eдень длится 20 минут§r, §eночь - 8 минут§r. Фаза общая для сервера. Время до смены фазы отображается на экране
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/day-night.png?v=58cdcf296d9c
+                    text: |-
                       Добыча, переработка и упаковка доступны днем и ночью. Обычная §eдоставка подарков доступна только ночью§r. Для полета на санях дождитесь ночи
               - id: delivery-markers
                 title: Метки
                 pages:
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/delivery-markers.png?v=e40f82f6e635
+                    text: |-
                       §eОтмеченные точки§r показывают, куда доставлять подарки. Выберите подарок в инвентаре и отправляйтесь к получателю
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/delivery-markers.png?v=e40f82f6e635
+                    text: |-
                       Обычные сани заправляются §eдревесиной§r по нажатию  ПКМ. Полеты на санях доступны только ночью
               - id: angel-wings
                 title: "Сани"
@@ -176,32 +182,40 @@ wada:
               - id: pets
                 title: Питомцы
                 pages:
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/pets.png?v=55fc28c9cf1f
+                    text: |-
                       §eПитомцы§r дают бонусы в активных слотах. Получите питомца из кейса и активируйте его в коллекции. Изначально можно использовать §e4 питомца§r
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/pets.png?v=55fc28c9cf1f
+                    text: |-
                       Питомцы могут усиливать §eденьги, снежинки, скорость добычи и передвижения§r. Характеристики каждого питомца показаны в его карточке
               - id: auras
                 title: Ауры
                 pages:
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/auras.png?v=a879bf93552a
+                    text: |-
                       §eАуры§r дают визуальный эффект и бонусы к характеристикам. Получите ауру из кейса и выберите ее в коллекции
               - id: lootboxes
                 title: Кейсы
                 pages:
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/lootboxes.png?v=db7c4419518a
+                    text: |-
                       На площади находятся §eкейс питомцев, донатный кейс питомцев и кейс аур§r. Содержимое и шансы наград показаны в меню каждого кейса
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/lootboxes.png?v=db7c4419518a
+                    text: |-
                       Обычный кейс питомцев или аур открывается за §e100 денег§r. В меню есть варианты на §e3 и 5 открытий§r; для них могут требоваться дополнительные условия. Донатный кейс оплачивается отдельно
               - id: awakening
                 title: Пробуждение
                 pages:
-                  - text: "§eПробуждение§r усиливает питомца. У Инота выберите питомца и проверьте стоимость и шанс успеха. Для попытки нужен §eРезонит§r"
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/awakening.png?v=b91ebc882d69
+                    text: "§eПробуждение§r усиливает питомца. У Инота выберите питомца и проверьте стоимость и шанс успеха. Для попытки нужен §eРезонит§r"
+                  - image: ${simulator.storage}/new-year/tutorial/awakening.png?v=b91ebc882d69
+                    text: |-
                       Базовый шанс успеха составляет §e50%§r, усиление при успехе - §e10%§r. Итоговые значения показаны перед попыткой
               - id: awakening-protection
                 title: Катализатор защиты
                 pages:
-                  - text: |-
+                  - image: ${simulator.storage}/new-year/tutorial/awakening-protection.png?v=a518f038c95d
+                    text: |-
                       §eКатализатор защиты§r сохраняет питомца при неудачном пробуждении. Включите его использование перед попыткой
           - sectionName: События
             topics:
