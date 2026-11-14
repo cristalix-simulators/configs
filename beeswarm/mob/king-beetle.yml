@@ -9,12 +9,15 @@ simulator:
           maxHealth: 600
           damage: 40
           speed: 15.1
-          width: 0.7
-          height: 2.2
+          width: 5.2
+          height: 1.86
           modelDisplay:
             path: bedrock/beeswarm/mob/king-beetle.model
             texturePath: texture
             scale: 1.4
+          walkAnimation: walk
+          attackAnimation: bite
+          attackAnimationDuration: PT0.75S
           respawnInterval: PT6H
           spawnZone: kingbeetle
           spawnPoint: king-beetle

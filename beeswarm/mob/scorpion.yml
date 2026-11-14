@@ -9,12 +9,15 @@ simulator:
           maxHealth: 220
           damage: 25
           speed: 13
-          width: 0.6
-          height: 2.3
+          width: 6.12
+          height: 1.43
           modelDisplay:
             path: bedrock/beeswarm/mob/scorpion.model
             texturePath: texture
             scale: 1.5
+          walkAnimation: walk
+          attackAnimation: bite
+          attackAnimationDuration: PT0.75S
           respawnInterval: PT20M
           spawnZone: rose
           spawnPoint: scorpion-1
@@ -56,12 +59,15 @@ simulator:
           maxHealth: 220
           damage: 25
           speed: 13
-          width: 0.6
-          height: 2.3
+          width: 6.12
+          height: 1.43
           modelDisplay:
             path: bedrock/beeswarm/mob/scorpion.model
             texturePath: texture
             scale: 1.5
+          walkAnimation: walk
+          attackAnimation: bite
+          attackAnimationDuration: PT0.75S
           respawnInterval: PT20M
           spawnZone: rose
           spawnPoint: scorpion-2
