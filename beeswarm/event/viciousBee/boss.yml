@@ -1,0 +1,56 @@
+simulator:
+  event:
+    viciousBee:
+      boss:
+        displayName: 'Злобная пчела'
+        # A bee of a lower level cannot damage the vicious bee: its strikes miss.
+        level: 1
+        maxHealth: 2500
+        # The network id of the entity the model is drawn on.
+        entityTypeId: 30
+        width: 1.4
+        height: 1.0
+        modelDisplay:
+          path: bedrock/beeswarm/mob/vicious-bee.model
+          texturePath: texture
+          scale: 1.5
+        spawnPoint: 'vicious-bee-spawn'
+        endDelay: PT5S
+
+        flight:
+          # Blocks per second.
+          speed: 3
+          radius: 12
+          minHeight: 3
+          maxHeight: 6
+          hoverDuration: PT1S
+
+        spike:
+          modelDisplay:
+            path: bedrock/beeswarm/spike.model
+            texturePath: spike
+          duration: PT2S
+          damage: 25
+          poisonDuration: PT4S
+          poisonAmplifier: 0
+
+        groundSpikes:
+          firstDelay: PT5S
+          cooldown: PT10S
+          # How long a circle fills up before the spikes come out of it.
+          warningDuration: PT3S
+          radius: 2.5
+          # Circles at random points around the spawn point, besides one at every player.
+          randomCircles: 2
+          # Spikes drawn in a circle, one in the middle and the rest around it.
+          spikesPerCircle: 5
+
+        thrownSpikes:
+          # The vicious bee throws its spikes every this much of damage it takes.
+          healthStep: 500
+          count: 8
+          minDistance: 3
+          maxDistance: 9
+          flightDuration: PT1S
+          arcHeight: 3
+          radius: 1.5

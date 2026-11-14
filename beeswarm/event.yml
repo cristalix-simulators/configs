@@ -47,8 +47,8 @@ simulator:
     events:
       - type: vicious-bee
         id: vicious-bee
-        displayName: 'i18n.simulator.alien.event.events.meteor_shower.display_name'
-        description: 'i18n.simulator.alien.event.events.meteor_shower.description'
+        displayName: 'i18n.simulator.beeswarm.event.events.vicious_bee.display_name'
+        description: 'i18n.simulator.beeswarm.event.events.vicious_bee.description'
         duration: PT15M
         minPlayers: 1
         maxPlayers: 16
@@ -61,7 +61,7 @@ simulator:
           4: 10
           9: 0
 
-        previewTexture: ${simulator.storage}/alien/locations/e1.png
+        previewTexture: ${simulator.storage}/beeswarm/locations/vicious-bee.png
         times:
           - 01:00
           - 07:00
@@ -70,8 +70,7 @@ simulator:
         titleItemStack:
           material: CLAY_BALL
           nbt:
-            aliensimulator: event-meteor-shower
+            beeswarm: event-vicious-bee
         tags:
-          - 'i18n.simulator.alien.event.events.meteor_shower.tags.0'
-          - 'i18n.simulator.alien.event.events.meteor_shower.tags.1'
-          - 'i18n.simulator.alien.event.events.meteor_shower.tags.2'
+          - 'i18n.simulator.beeswarm.event.events.vicious_bee.tags.0'
+          - 'i18n.simulator.beeswarm.event.events.vicious_bee.tags.1'
