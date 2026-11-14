@@ -1,0 +1,32 @@
+simulator:
+  world:
+    entityMetadata:
+      npc:
+        tutorial:
+          type: npc
+          id: tutorial-npc
+          description: Обучение игровым механикам
+          display:
+            type: texture
+            path: ${simulator.storage}/beeswarm/npc/heads/npc_tutorial.png
+        donate:
+          type: npc
+          id: donate-npc
+          description: Донатные возможности, предметы и бустеры
+          display:
+            type: texture
+            path: ${simulator.storage}/beeswarm/npc/heads/npc_donate.png
+        battlePass:
+          type: npc
+          id: battlepass-npc
+          description: Боевой пропуск, задания и награды
+          display:
+            type: texture
+            path: ${simulator.storage}/beeswarm/npc/heads/npc_battlepass.png
+        glossary:
+          type: npc
+          id: glossary-npc
+          description: Игровой справочник
+          display:
+            type: texture
+            path: ${simulator.storage}/beeswarm/npc/heads/npc_glossary.png
