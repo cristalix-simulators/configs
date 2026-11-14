@@ -3,3 +3,17 @@ core:
     maxPlayers: 100
     readableName: 'BeeSwarm #%REALM_ID%'
     canReconnect: true
+profiles:
+  dev:
+    core:
+      realm:
+        lobbyFallback: BSSQ-1
+  test:
+    core:
+      realm:
+        lobbyFallback: TEST-9000
+  prod:
+    core:
+      realm:
+        groupName: BeeSwarm
+        lobbyFallback: BSSQ-1
