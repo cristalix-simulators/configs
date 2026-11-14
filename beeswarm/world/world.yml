@@ -1,6 +1,8 @@
 simulator:
   world:
     startingWorldId: 'start-1'
+    entityGroups:
+      npc: NPC
     worlds:
       - id: 'start-1'
         teleportY: 0
@@ -11,6 +13,11 @@ simulator:
         map:
           group: beeswarm
           name: 'start-1'
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.tutorial}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.battlePass}
+          - ${simulator.world.entityMetadata.npc.glossary}
       - id: 'gate_5'
         teleportY: 0
         displayName: 'Ворота: 5 пчел'
