@@ -1,12 +1,12 @@
 simulator:
   world:
-    startingWorldId: 'start-1'
+    startingWorldId: '1'
     entityGroups:
       npc: NPC
       lootbox: Кейсы
       field: Поля
     worlds:
-      - id: 'start-1'
+      - id: '1'
         teleportY: 0
         displayName: 'Начальная локация'
         description: 'Стартовая локация'
@@ -20,7 +20,7 @@ simulator:
           - ${simulator.world.entityMetadata.npc.donate}
           - ${simulator.world.entityMetadata.npc.battlePass}
           - ${simulator.world.entityMetadata.npc.glossary}
-      - id: 'gate_5'
+      - id: '2'
         teleportY: 0
         displayName: 'Логово паука'
         description: 'Требуется 5 пчел'
@@ -29,7 +29,7 @@ simulator:
         map:
           group: beeswarm
           name: 'gate_5'
-      - id: 'gate_10'
+      - id: '3'
         teleportY: 0
         displayName: 'Старый пень'
         description: 'Требуется 10 пчел'
@@ -38,7 +38,7 @@ simulator:
         map:
           group: beeswarm
           name: 'gate_10'
-      - id: 'gate_15'
+      - id: '4'
         teleportY: 0
         displayName: 'Пещера оборотня'
         description: 'Требуется 15 пчел'
@@ -47,7 +47,7 @@ simulator:
         map:
           group: beeswarm
           name: 'gate_15'
-      - id: 'gate_20'
+      - id: '5'
         teleportY: 0
         displayName: 'Муравейник'
         description: 'Требуется 20 пчел'
@@ -56,7 +56,7 @@ simulator:
         map:
           group: beeswarm
           name: 'gate_20'
-      - id: 'gate_25'
+      - id: '6'
         teleportY: 0
         displayName: 'Великая гора'
         description: 'Требуется 25 пчел'
@@ -65,7 +65,7 @@ simulator:
         map:
           group: beeswarm
           name: 'gate_25'
-      - id: 'gate_30'
+      - id: '7'
         teleportY: 0
         displayName: 'Зал славы'
         description: 'Требуется 30 пчел'

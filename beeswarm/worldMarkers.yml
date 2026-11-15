@@ -1,3 +1,61 @@
+simulator:
+  world:
+    virtualObjects:
+      '1':
+        - type: point
+          name: sunflower-marker
+          position: [49, 82, 31]
+        - type: point
+          name: dandelion-marker
+          position: [-33, 87, 55]
+        - type: point
+          name: mushroom-marker
+          position: [73, 84, 78]
+        - type: point
+          name: blueflower-marker
+          position: [-9, 102, 95]
+        - type: point
+          name: clover-marker
+          position: [35, 89, 113]
+      '2':
+        - type: point
+          name: strawberry-marker
+          position: [29, 94, -27]
+        - type: point
+          name: spider-marker
+          position: [-42, 104, -7]
+        - type: point
+          name: bamboo-marker
+          position: [-20, 100, 38]
+      '3':
+        - type: point
+          name: pineapple-marker
+          position: [-24, 99, 29]
+        - type: point
+          name: stump-marker
+          position: [15, 107, -32]
+      '4':
+        - type: point
+          name: cactus-marker
+          position: [-29, 102, -30]
+        - type: point
+          name: pumpkin-marker
+          position: [22, 103, 34]
+        - type: point
+          name: pinetree-marker
+          position: [-24, 100, 25]
+        - type: point
+          name: rose-marker
+          position: [20, 101, -33]
+      '5':
+        - type: point
+          name: ant-marker
+          position: [-71, 102, 6]
+      '6':
+        - type: point
+          name: mountain-marker
+          position: [-50, 126, 0]
+
 wada:
   worldMarker:
     worldMarkers:
@@ -21,3 +79,55 @@ wada:
         ownerName: Пчелиный магазин
         emoji: 
         hideDistanceThreshold: 7
+
+      # Fields: points are the virtualObjects above
+      - &marker-field
+        location: sunflower-marker
+        color: ORANGE
+        ownerName: Поле подсолнухов
+        hideDistanceThreshold: 15
+      - <<: *marker-field
+        location: dandelion-marker
+        ownerName: Поле одуванчиков
+      - <<: *marker-field
+        location: mushroom-marker
+        ownerName: Грибное поле
+      - <<: *marker-field
+        location: blueflower-marker
+        ownerName: Поле голубых цветов
+      - <<: *marker-field
+        location: clover-marker
+        ownerName: Клеверное поле
+      - <<: *marker-field
+        location: strawberry-marker
+        ownerName: Клубничное поле
+      - <<: *marker-field
+        location: spider-marker
+        ownerName: Паучье поле
+      - <<: *marker-field
+        location: bamboo-marker
+        ownerName: Бамбуковое поле
+      - <<: *marker-field
+        location: pineapple-marker
+        ownerName: Ананасовое поле
+      - <<: *marker-field
+        location: stump-marker
+        ownerName: Пень
+      - <<: *marker-field
+        location: cactus-marker
+        ownerName: Кактусовое поле
+      - <<: *marker-field
+        location: pumpkin-marker
+        ownerName: Тыквенное поле
+      - <<: *marker-field
+        location: pinetree-marker
+        ownerName: Сосновое поле
+      - <<: *marker-field
+        location: rose-marker
+        ownerName: Розовое поле
+      - <<: *marker-field
+        location: ant-marker
+        ownerName: Муравьиное поле
+      - <<: *marker-field
+        location: mountain-marker
+        ownerName: Горное поле
