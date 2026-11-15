@@ -3,64 +3,71 @@ simulator:
     virtualObjects:
       '1':
         - type: point
+          name: event-portal-marker-0
+          position: [83.5, 90, 54.5]
+        - type: point
+          name: hive-marker
+          position: [20.5, 85, 69.5]
+
+        - type: point
           name: sunflower-marker
-          position: [49, 82, 31]
+          position: [49.5, 82, 31.5]
         - type: point
           name: dandelion-marker
-          position: [-33, 87, 55]
+          position: [-32.5, 87, 55.5]
         - type: point
           name: mushroom-marker
-          position: [73, 84, 78]
+          position: [73.5, 84, 78.5]
         - type: point
           name: blueflower-marker
-          position: [-9, 102, 95]
+          position: [-8.5, 102, 95.5]
         - type: point
           name: clover-marker
-          position: [35, 89, 113]
+          position: [35.5, 89, 113.5]
       '2':
         - type: point
           name: strawberry-marker
-          position: [29, 94, -27]
+          position: [29.5, 94, -26.5]
         - type: point
           name: spider-marker
-          position: [-42, 104, -7]
+          position: [-41.5, 104, -6.5]
         - type: point
           name: bamboo-marker
-          position: [-20, 100, 38]
+          position: [-19.5, 100, 38.5]
       '3':
         - type: point
           name: pineapple-marker
-          position: [-24, 99, 29]
+          position: [-23.5, 99, 29.5]
         - type: point
           name: stump-marker
-          position: [15, 107, -32]
+          position: [15.5, 107, -31.5]
       '4':
         - type: point
           name: cactus-marker
-          position: [-29, 102, -30]
+          position: [-28.5, 102, -29.5]
         - type: point
           name: pumpkin-marker
-          position: [22, 103, 34]
+          position: [22.5, 103, 34.5]
         - type: point
           name: pinetree-marker
-          position: [-24, 100, 25]
+          position: [-23.5, 100, 25.5]
         - type: point
           name: rose-marker
-          position: [20, 101, -33]
+          position: [20.5, 101, -32.5]
       '5':
         - type: point
           name: ant-marker
-          position: [-71, 102, 6]
+          position: [-70.5, 102, 6.5]
       '6':
         - type: point
           name: mountain-marker
-          position: [-50, 126, 0]
+          position: [-49.5, 126, 0.5]
 
 wada:
   worldMarker:
     worldMarkers:
       - &marker-event-portal
-        location: e-portal-0
+        location: event-portal-marker-0
         color: ORANGE
         ownerName: Портал событий
         emoji: 
@@ -77,6 +84,13 @@ wada:
         location: bee-shop
         color: GREEN
         ownerName: Пчелиный магазин
+        emoji: 
+        hideDistanceThreshold: 7
+
+      - &hive
+        location: hive-marker
+        color: ORANGE
+        ownerName: Улей
         emoji: 
         hideDistanceThreshold: 7
 
