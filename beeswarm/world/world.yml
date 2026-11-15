@@ -3,10 +3,12 @@ simulator:
     startingWorldId: 'start-1'
     entityGroups:
       npc: NPC
+      lootbox: Кейсы
+      field: Поля
     worlds:
       - id: 'start-1'
         teleportY: 0
-        displayName: 'Луг'
+        displayName: 'Начальная локация'
         description: 'Стартовая локация'
         previewTexture:
           path: ${simulator.storage}/beeswarm/locations/start-1.png
@@ -20,7 +22,7 @@ simulator:
           - ${simulator.world.entityMetadata.npc.glossary}
       - id: 'gate_5'
         teleportY: 0
-        displayName: 'Ворота: 5 пчел'
+        displayName: 'Логово паука'
         description: 'Требуется 5 пчел'
         previewTexture:
           path: ${simulator.storage}/beeswarm/locations/gate_5.png
@@ -29,7 +31,7 @@ simulator:
           name: 'gate_5'
       - id: 'gate_10'
         teleportY: 0
-        displayName: 'Ворота: 10 пчел'
+        displayName: 'Старый пень'
         description: 'Требуется 10 пчел'
         previewTexture:
           path: ${simulator.storage}/beeswarm/locations/gate_10.png
@@ -38,7 +40,7 @@ simulator:
           name: 'gate_10'
       - id: 'gate_15'
         teleportY: 0
-        displayName: 'Ворота: 15 пчел'
+        displayName: 'Пещера оборотня'
         description: 'Требуется 15 пчел'
         previewTexture:
           path: ${simulator.storage}/beeswarm/locations/gate_15.png
@@ -47,7 +49,7 @@ simulator:
           name: 'gate_15'
       - id: 'gate_20'
         teleportY: 0
-        displayName: 'Ворота: 20 пчел'
+        displayName: 'Муравейник'
         description: 'Требуется 20 пчел'
         previewTexture:
           path: ${simulator.storage}/beeswarm/locations/gate_20.png
@@ -56,7 +58,7 @@ simulator:
           name: 'gate_20'
       - id: 'gate_25'
         teleportY: 0
-        displayName: 'Ворота: 25 пчел'
+        displayName: 'Великая гора'
         description: 'Требуется 25 пчел'
         previewTexture:
           path: ${simulator.storage}/beeswarm/locations/gate_25.png
@@ -65,7 +67,7 @@ simulator:
           name: 'gate_25'
       - id: 'gate_30'
         teleportY: 0
-        displayName: 'Ворота: 30 пчел'
+        displayName: 'Зал славы'
         description: 'Требуется 30 пчел'
         previewTexture:
           path: ${simulator.storage}/beeswarm/locations/gate_30.png
