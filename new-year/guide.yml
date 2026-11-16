@@ -152,6 +152,7 @@ simulator:
               type: nye-have-guide-item
               id: nye-have-first-flower
               itemName: snow-primrose
+              level: 1
               displayName: "Собери Снежный первоцвет"
               value: 1
             explanation: "Собрав Снежный первоцвет, ты получишь сырье для обычной краски. Цветы срезаются ножницами, а сбор занимает немного времени - вдобавок за каждый цветок дают снежинки, которые позже пригодятся для найма эльфов"
@@ -190,6 +191,7 @@ simulator:
               type: nye-have-guide-item
               id: nye-have-first-paint
               itemName: common-paint
+              level: 1
               displayName: "Получи обычную краску"
               value: 1
             hints:
@@ -238,6 +240,7 @@ simulator:
               type: nye-have-guide-item
               id: nye-have-first-wood
               itemName: wood
+              level: 1
               displayName: "Добудь 5 единиц древесины"
               value: 5
             explanation: "Добыв 5 единиц древесины, ты соберешь сырье для бумаги. Ель рубится топором за несколько ударов, а срубленные деревья со временем восстанавливаются - останется только отнести древесину на переработку"
@@ -276,6 +279,7 @@ simulator:
               type: nye-have-guide-item
               id: nye-have-first-paper
               itemName: paper
+              level: 1
               displayName: "Подготовь 5 единиц бумаги"
               value: 5
             hints:
@@ -308,7 +312,7 @@ simulator:
                   - text: "Нажми §a ПКМ§r по §aизумрудному автомату§r - игрушка попадет в инвентарь"
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Наведи на нее, чтобы увидеть §aредкость, состояние и вес§r"
+                  - text: "На обучении ты получишь §aобычную игрушку первого уровня§r - она подойдет к первой упаковке"
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
@@ -337,7 +341,7 @@ simulator:
                 handlerId: main-hud
                 sequenceId: nye.main-hud
                 showHintKey: money
-            explanation: "Получив игрушку из изумрудного автомата, ты сможешь положить ее в подарок. Автомат открывается нажатием  ПКМ, а игрушка сразу попадает в инвентарь - следующую можно получить через 30 секунд"
+            explanation: "Получи одну игрушку из изумрудного автомата первого уровня. На этом шаге обучения она гарантированно будет обычной и подойдет к обычной упаковочной бумаге для первого подарка"
         next:
           - stage: wrapping-paper
 
@@ -373,6 +377,7 @@ simulator:
               type: nye-have-guide-item
               id: nye-have-first-wrapping-paper
               itemName: common-wrapping-paper
+              level: 1
               displayName: "Создай обычную упаковочную бумагу"
               value: 1
             hints:
