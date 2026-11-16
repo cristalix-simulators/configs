@@ -309,7 +309,7 @@ simulator:
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Нажми §a ПКМ§r по §aизумрудному автомату§r - игрушка попадет в инвентарь"
+                  - text: "Нажми  ПКМ по §aизумрудному автомату§r - игрушка попадет в инвентарь"
                     dialogIcon: TEXT
                     iconValue: ' '
                   - text: "На обучении ты получишь §aобычную игрушку первого уровня§r - она подойдет к первой упаковке"
@@ -334,7 +334,7 @@ simulator:
               - type: location
                 handlerId: toy-machine
                 point: toy1-machine-1
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы получить игрушку"
+                text: "@color@Нажмите §r@color@ ПКМ,\n@color@чтобы получить игрушку"
                 size: [2.0, 3.0, 2.0]
                 showPathArrow: true
               - type: element
@@ -383,7 +383,7 @@ simulator:
             hints:
               - type: location
                 handlerId: location
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть\nстанцию упаковочной бумаги"
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть\n@color@станцию упаковочной бумаги"
                 point: wrap-craft-l1
                 size: [3.9, 1.15, 0.3]
                 origin: [0.5, 0.5, 0.5]
@@ -432,7 +432,7 @@ simulator:
             hints:
               - type: location
                 handlerId: location
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть\nстанцию упаковки подарков"
+                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть\n@color@станцию упаковки подарков"
                 point: gift-craft-l1
                 size: [3.9, 1.15, 0.3]
                 origin: [0.5, 0.5, 0.5]
@@ -457,7 +457,7 @@ simulator:
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Обычные сани заправляются §aдревесиной§r по §a ПКМ§r, сани из магазина - без топлива"
+                  - text: "Обычные сани заправляются §aдревесиной§r по  ПКМ, сани из магазина - без топлива"
                     dialogIcon: TEXT
                     iconValue: ' '
                   - text: "Выбери подарок и лети к отмеченной точке"
@@ -683,7 +683,7 @@ simulator:
                   - text: "Когда игроки локации наполнят мешок, пролетит §aСанта§r и разбросает подарки"
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Жми §a ПКМ§r по упавшим подаркам, пока они не исчезли"
+                  - text: "Жми  ПКМ по упавшим подаркам, пока они не исчезли"
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
