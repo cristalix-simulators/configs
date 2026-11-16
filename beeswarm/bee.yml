@@ -235,6 +235,34 @@ simulator:
             - name: token-link
               probability: 0.7
               spawnCooldown: pt30s
+        - name: cobalt-bee
+          displayName: 'Кобальтовая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_10
+          rarity: EPIC
+          color: BLUE
+          gatherAmount: 4
+          conversionAmount: 35
+          damage: 4
+          abilities:
+            - name: blue-pulse
+              probability: 1
+              spawnCooldown: pt15s
+        - name: crimson-bee
+          displayName: 'Багровая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_13
+          rarity: EPIC
+          color: RED
+          gatherAmount: 4
+          conversionAmount: 35
+          damage: 4
+          abilities:
+            - name: red-pulse
+              probability: 1
+              spawnCooldown: pt15s
         - name: baby-bee
           displayName: 'Маленькая пчела'
           modelDisplay:
