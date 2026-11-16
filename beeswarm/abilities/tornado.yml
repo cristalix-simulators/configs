@@ -1,0 +1,34 @@
+simulator:
+  beeswarm:
+    bee:
+      abilities:
+        - type: tornado
+          name: tornado
+          displayName: 'Торнадо'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: tornado
+          tokenLifetime: PT8S
+          tornadoModelDisplay:
+            path: bedrock/beeswarm/tornado.model
+            texturePath: texture
+            animation: idle
+            scale: 1
+          # Armor stand.
+          entityTypeId: 30
+          duration: PT10S
+          # Blocks per second.
+          speed: 6
+          collectInterval: PT0.25S
+          # Blocks from the tornado's center to a token it collects.
+          tokenRadius: 2.25
+          collectPattern:
+            type: static
+            pattern:
+              - '--+--'
+              - '-+++-'
+              - '+++++'
+              - '-+++-'
+              - '--+--'
+          pollenAmount: 8
+          pollenPerLevelPercent: 5

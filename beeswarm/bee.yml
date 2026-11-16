@@ -331,23 +331,6 @@ simulator:
             - name: token-link
               probability: 0.15
               spawnCooldown: pt30s
-        - name: electro-bee
-          displayName: 'Электро-пчела'
-          modelDisplay:
-            <<: *model-display
-            texturePath: texture_45
-          rarity: LEGENDARY
-          color: BLUE
-          gatherAmount: 4
-          conversionAmount: 50
-          damage: 3
-          abilities:
-            - name: lightning-strike
-              probability: 0.5
-              spawnCooldown: pt10s
-            - name: electric-field
-              probability: 0.5
-              spawnCooldown: pt30s
         - name: ninja-bee
           displayName: 'Пчела-ниндзя'
           modelDisplay:
@@ -368,6 +351,23 @@ simulator:
           gatherAmount: 5
           conversionAmount: 60
           damage: 2
+        - name: electro-bee
+          displayName: 'Электро-пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_45
+          rarity: MYTHIC
+          color: BLUE
+          gatherAmount: 4
+          conversionAmount: 50
+          damage: 3
+          abilities:
+            - name: lightning-strike
+              probability: 0.5
+              spawnCooldown: pt10s
+            - name: electric-field
+              probability: 0.5
+              spawnCooldown: pt30s
         - name: vector-bee
           displayName: 'Векторная пчела'
           modelDisplay:
@@ -459,3 +459,17 @@ simulator:
           gatherAmount: 5
           conversionAmount: 30
           damage: 3
+        - name: windy-bee
+          displayName: 'Ветреная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_44
+          rarity: SECRET
+          color: COLORLESS
+          gatherAmount: 6
+          conversionAmount: 60
+          damage: 4
+          abilities:
+            - name: tornado
+              probability: 0.4
+              spawnCooldown: pt20s
