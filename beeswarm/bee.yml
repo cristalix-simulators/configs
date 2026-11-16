@@ -331,6 +331,23 @@ simulator:
             - name: token-link
               probability: 0.15
               spawnCooldown: pt30s
+        - name: electro-bee
+          displayName: 'Электро-пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_45
+          rarity: LEGENDARY
+          color: BLUE
+          gatherAmount: 4
+          conversionAmount: 50
+          damage: 3
+          abilities:
+            - name: lightning-strike
+              probability: 0.5
+              spawnCooldown: pt10s
+            - name: electric-field
+              probability: 0.5
+              spawnCooldown: pt30s
         - name: ninja-bee
           displayName: 'Пчела-ниндзя'
           modelDisplay:
