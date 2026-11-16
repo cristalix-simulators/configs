@@ -280,6 +280,20 @@ newYear:
             name: snowflake-bonus
             value: 0.50
 
+    emptyPodiumDisplays:
+      - &empty-patron-display
+        path: bedrock/patrons/patrons.model
+        texturePath: texture_1
+        animation: black.pose1
+        scale: 1
+        baseSize: 32
+      - <<: *empty-patron-display
+        texturePath: texture_2
+        animation: black.pose2
+      - <<: *empty-patron-display
+        texturePath: texture_3
+        animation: black.pose3
+
     podiums:
       - &patron-podium-1
         worldId: '1'
