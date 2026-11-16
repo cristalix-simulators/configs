@@ -5,6 +5,10 @@ core:
     canReconnect: true
 
 profiles:
+  test:
+    core:
+      realm:
+        readableName: 'Новогодняя ночь #%REALM_ID%'
   prod:
     core:
       realm:
