@@ -124,7 +124,7 @@ simulator:
         '1': 749
       advanced-pack:
         '1': 1049
-      angel-wings:
+      infinite-sleigh-fuel:
         '1': 699
       fast-nature-respawn:
         '1': 499
@@ -264,7 +264,7 @@ simulator:
       advanced-pack:
         type: texture
         path: ${simulator.storage}/new-year/donate/packs/advanced-pack.png
-      angel-wings:
+      infinite-sleigh-fuel:
         type: texture
         path: ${simulator.storage}/new-year/donate/perks/angel-wings.png
       fast-nature-respawn:
@@ -627,12 +627,13 @@ simulator:
         '1': ${simulator.donate.prices.advanced-pack.1}
       category: GAME_ITEM
       humanDescription: Набор открытия кейсов x5, быстрого и автоматического открытия
-    - id: angel-wings
-      display: ${simulator.donate.displays.angel-wings}
+    - id: infinite-sleigh-fuel
+      limit: 1
+      display: ${simulator.donate.displays.infinite-sleigh-fuel}
       price:
-        '1': ${simulator.donate.prices.angel-wings.1}
+        '1': ${simulator.donate.prices.infinite-sleigh-fuel.1}
       category: GAME_ITEM
-      humanDescription: "Сани с бесконечным топливом для ночных полетов до конца сезона"
+      humanDescription: "Бездонный бак: полеты на санях без расхода топлива и заправки до конца сезона"
     - id: fast-nature-respawn
       limit: 1
       display: ${simulator.donate.displays.fast-nature-respawn}

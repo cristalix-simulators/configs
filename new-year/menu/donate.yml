@@ -807,21 +807,21 @@ wada:
             rarityColor: *id011
         - name: Перки
           items:
-          - key: angel-wings
-            name: "Сани"
+          - key: infinite-sleigh-fuel
+            name: "Бездонный бак"
             description: |-
-              §b• §fСани с §eбесконечным топливом
-              §b• §fДоступны §eтолько ночью
+              §b• §fТопливо саней §eне расходуется
+              §b• §fРейсы доступны §eтолько ночью
 
               §cДействует до конца сезона
             tags:
             - ${simulator.donate.tags.exclusive}
-            display: ${simulator.donate.displays.angel-wings}
+            display: ${simulator.donate.displays.infinite-sleigh-fuel}
             price:
               type: dynamic
               price:
                 donate:
-                  '1': ${simulator.donate.prices.angel-wings.1}
+                  '1': ${simulator.donate.prices.infinite-sleigh-fuel.1}
             amount: *id001
             rarityColor:
             - 238
