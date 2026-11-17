@@ -148,8 +148,6 @@ simulator:
         '1': 399
       elf-skin:
         '1': 399
-      material-storage-expansion:
-        '1': 399
       fast-order-refresh:
         '1': 199
       offline-processing:
@@ -307,9 +305,6 @@ simulator:
           - 0
           - 200
           - 0
-      material-storage-expansion:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/workshop/material-storage-expansion.png
       fast-order-refresh:
         type: texture
         path: ${simulator.storage}/new-year/donate/travel/fast-order-refresh.png?t=3
@@ -692,12 +687,6 @@ simulator:
       category: GAME_ITEM
       humanDescription: Дополнительное рабочее место для эльфа в каждой секции каждой локации
       limit: 1
-    - id: material-storage-expansion
-      display: ${simulator.donate.displays.material-storage-expansion}
-      price:
-        '1': ${simulator.donate.prices.material-storage-expansion.1}
-      category: GAME_ITEM
-      humanDescription: Дополнительные места в хранилище материалов
     - id: fast-order-refresh
       display: ${simulator.donate.displays.fast-order-refresh}
       price:

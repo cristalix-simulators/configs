@@ -787,25 +787,6 @@ wada:
                   '1': ${simulator.donate.prices.extra-elf-slot.1}
             amount: *id010
             rarityColor: *id011
-          - key: material-storage-expansion
-            name: Большое хранилище
-            description: |-
-              §b• §fУвеличивает вместимость хранилища §eсырья и компонентов
-              §b• §fНапример, позволяет хранить больше §eдревесины§f для производства бумаги
-              §b• §fПозволяет хранить больше §eцветов§f для производства краски
-              §b• §fЭльфы и переработчики реже останавливаются из-за заполнения
-
-              §cДействует до конца сезона
-            tags:
-            - ${simulator.donate.tags.value}
-            display: ${simulator.donate.displays.material-storage-expansion}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.material-storage-expansion.1}
-            amount: *id010
-            rarityColor: *id011
           - key: fast-order-refresh
             name: Постоянный заказчик
             description: |-
