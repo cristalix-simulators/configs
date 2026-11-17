@@ -34,9 +34,9 @@ newYear:
             idleAnimation: idle
             walkAnimation: walk
             workAnimation: idle
-            displayName: Подарки
-            elfDisplayName: Эльф-упаковщик
-            elfDescription: "Автоматически упаковывает игрушки с бумагой одинаковой редкости из вашего инвентаря. Приоритет и разрешенные редкости настраиваются у каждого эльфа"
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_description'
             resourceLevel: 1
             regularSlots: 1
             energyPerCycle: 3
@@ -67,24 +67,24 @@ newYear:
                   animation: idle
             upgrades:
               EFFICIENCY:
-                displayName: Производительность
-                description: Количество подарков за одну упаковку
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.description'
                 levels:
                   - {level: 1, value: 2, cost: 500}
                   - {level: 2, value: 3, cost: 1500}
                   - {level: 3, value: 4, cost: 4500}
                   - {level: 4, value: 5, cost: 12000}
               SPEED:
-                displayName: Скорость упаковки
-                description: Уменьшает время упаковки
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.description'
                 levels:
                   - {level: 1, value: 16, cost: 500}
                   - {level: 2, value: 12, cost: 1500}
                   - {level: 3, value: 9, cost: 4500}
                   - {level: 4, value: 6, cost: 12000}
               ENERGY_EFFICIENCY:
-                displayName: Энергоэффективность
-                description: Уменьшает расход энергии на один подарок
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.description'
                 levels:
                   - {level: 1, value: 2.5, cost: 500}
                   - {level: 2, value: 2, cost: 1500}
@@ -97,9 +97,9 @@ newYear:
             idleAnimation: idle.wood
             walkAnimation: walk.wood
             workAnimation: work.wood
-            displayName: Лес
-            elfDisplayName: Эльф-лесоруб
-            elfDescription: "Добывает древесину и доставляет ее в переработку"
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_description'
 
             resourceLevel: 1
             regularSlots: 2
@@ -145,8 +145,8 @@ newYear:
 
             upgrades:
               EFFICIENCY:
-                displayName: Эффективность
-                description: Увеличивает количество древесины за рабочий цикл
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.description'
                 levels:
                   - {level: 1, value: 2, cost: 100}
                   - {level: 2, value: 3, cost: 300}
@@ -155,8 +155,8 @@ newYear:
                   - {level: 5, value: 12, cost: 7000}
 
               SPEED:
-                displayName: Скорость
-                description: Уменьшает время добычи древесины
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.description'
                 levels:
                   - {level: 1, value: 10, cost: 150}
                   - {level: 2, value: 8, cost: 500}
@@ -165,8 +165,8 @@ newYear:
                   - {level: 5, value: 3, cost: 12000}
 
               CAPACITY:
-                displayName: Вместительность
-                description: Увеличивает количество древесины в одной партии
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.description'
                 levels:
                   - {level: 1, value: 10, cost: 100}
                   - {level: 2, value: 20, cost: 400}
@@ -175,8 +175,8 @@ newYear:
                   - {level: 5, value: 125, cost: 10000}
 
               DELIVERY_SPEED:
-                displayName: Логистика
-                description: Уменьшает время доставки древесины в переработку
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.description'
                 levels:
                   - {level: 1, value: 24, cost: 100}
                   - {level: 2, value: 18, cost: 400}
@@ -190,9 +190,9 @@ newYear:
             idleAnimation: idle.flower
             walkAnimation: walk.flower
             workAnimation: work.flower
-            displayName: Цветочная поляна
-            elfDisplayName: Эльф-сборщик
-            elfDescription: Собирает случайные цветы и доставляет их в переработку
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_description'
 
             resourceLevel: 1
             regularSlots: 2
@@ -238,8 +238,8 @@ newYear:
 
             upgrades:
               EFFICIENCY:
-                displayName: Эффективность
-                description: Увеличивает количество цветов за рабочий цикл
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.efficiency.description'
                 levels:
                   - {level: 1, value: 2, cost: 100}
                   - {level: 2, value: 3, cost: 300}
@@ -248,8 +248,8 @@ newYear:
                   - {level: 5, value: 12, cost: 7000}
 
               SPEED:
-                displayName: Скорость
-                description: Уменьшает время сбора цветов
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.speed.description'
                 levels:
                   - {level: 1, value: 8, cost: 150}
                   - {level: 2, value: 6, cost: 500}
@@ -258,8 +258,8 @@ newYear:
                   - {level: 5, value: 2, cost: 12000}
 
               CAPACITY:
-                displayName: Вместительность
-                description: Увеличивает количество цветов в одной партии
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.capacity.description'
                 levels:
                   - {level: 1, value: 10, cost: 100}
                   - {level: 2, value: 20, cost: 400}
@@ -268,8 +268,8 @@ newYear:
                   - {level: 5, value: 125, cost: 10000}
 
               DELIVERY_SPEED:
-                displayName: Логистика
-                description: Уменьшает время доставки цветов в переработку
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.delivery_speed.description'
                 levels:
                   - {level: 1, value: 24, cost: 100}
                   - {level: 2, value: 18, cost: 400}
@@ -287,9 +287,9 @@ newYear:
             idleAnimation: idle
             walkAnimation: walk
             workAnimation: idle
-            displayName: Подарки
-            elfDisplayName: Эльф-упаковщик
-            elfDescription: "Автоматически упаковывает игрушки с бумагой одинаковой редкости из вашего инвентаря. Приоритет и разрешенные редкости настраиваются у каждого эльфа"
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_description'
             resourceLevel: 2
             regularSlots: 1
             energyPerCycle: 3
@@ -320,24 +320,24 @@ newYear:
                   animation: idle
             upgrades:
               EFFICIENCY:
-                displayName: Производительность
-                description: Количество подарков за одну упаковку
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.description'
                 levels:
                   - {level: 1, value: 2, cost: 1000}
                   - {level: 2, value: 3, cost: 3000}
                   - {level: 3, value: 4, cost: 9000}
                   - {level: 4, value: 5, cost: 24000}
               SPEED:
-                displayName: Скорость упаковки
-                description: Уменьшает время упаковки
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.description'
                 levels:
                   - {level: 1, value: 16, cost: 1000}
                   - {level: 2, value: 12, cost: 3000}
                   - {level: 3, value: 9, cost: 9000}
                   - {level: 4, value: 6, cost: 24000}
               ENERGY_EFFICIENCY:
-                displayName: Энергоэффективность
-                description: Уменьшает расход энергии на один подарок
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.description'
                 levels:
                   - {level: 1, value: 2.5, cost: 1000}
                   - {level: 2, value: 2, cost: 3000}
@@ -350,9 +350,9 @@ newYear:
             idleAnimation: idle.wood
             walkAnimation: walk.wood
             workAnimation: work.wood
-            displayName: Лес
-            elfDisplayName: Эльф-лесоруб
-            elfDescription: "Добывает древесину и доставляет ее в переработку"
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_description'
 
             resourceLevel: 2
             regularSlots: 2
@@ -398,8 +398,8 @@ newYear:
 
             upgrades:
               EFFICIENCY:
-                displayName: Эффективность
-                description: Увеличивает количество древесины за рабочий цикл
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.description'
                 levels:
                   - {level: 1, value: 2, cost: 100}
                   - {level: 2, value: 3, cost: 300}
@@ -408,8 +408,8 @@ newYear:
                   - {level: 5, value: 12, cost: 7000}
 
               SPEED:
-                displayName: Скорость
-                description: Уменьшает время добычи древесины
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.description'
                 levels:
                   - {level: 1, value: 10, cost: 150}
                   - {level: 2, value: 8, cost: 500}
@@ -418,8 +418,8 @@ newYear:
                   - {level: 5, value: 3, cost: 12000}
 
               CAPACITY:
-                displayName: Вместительность
-                description: Увеличивает количество древесины в одной партии
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.description'
                 levels:
                   - {level: 1, value: 10, cost: 100}
                   - {level: 2, value: 20, cost: 400}
@@ -428,8 +428,8 @@ newYear:
                   - {level: 5, value: 125, cost: 10000}
 
               DELIVERY_SPEED:
-                displayName: Логистика
-                description: Уменьшает время доставки древесины в переработку
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.description'
                 levels:
                   - {level: 1, value: 24, cost: 100}
                   - {level: 2, value: 18, cost: 400}
@@ -443,9 +443,9 @@ newYear:
             idleAnimation: idle.flower
             walkAnimation: walk.flower
             workAnimation: work.flower
-            displayName: Цветочная поляна
-            elfDisplayName: Эльф-сборщик
-            elfDescription: Собирает случайные цветы и доставляет их в переработку
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_description'
 
             resourceLevel: 2
             regularSlots: 2
@@ -491,8 +491,8 @@ newYear:
 
             upgrades:
               EFFICIENCY:
-                displayName: Эффективность
-                description: Увеличивает количество цветов за рабочий цикл
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.efficiency.description'
                 levels:
                   - {level: 1, value: 2, cost: 100}
                   - {level: 2, value: 3, cost: 300}
@@ -501,8 +501,8 @@ newYear:
                   - {level: 5, value: 12, cost: 7000}
 
               SPEED:
-                displayName: Скорость
-                description: Уменьшает время сбора цветов
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.speed.description'
                 levels:
                   - {level: 1, value: 8, cost: 150}
                   - {level: 2, value: 6, cost: 500}
@@ -511,8 +511,8 @@ newYear:
                   - {level: 5, value: 2, cost: 12000}
 
               CAPACITY:
-                displayName: Вместительность
-                description: Увеличивает количество цветов в одной партии
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.capacity.description'
                 levels:
                   - {level: 1, value: 10, cost: 100}
                   - {level: 2, value: 20, cost: 400}
@@ -521,8 +521,8 @@ newYear:
                   - {level: 5, value: 125, cost: 10000}
 
               DELIVERY_SPEED:
-                displayName: Логистика
-                description: Уменьшает время доставки цветов в переработку
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.delivery_speed.description'
                 levels:
                   - {level: 1, value: 24, cost: 100}
                   - {level: 2, value: 18, cost: 400}
@@ -540,9 +540,9 @@ newYear:
             idleAnimation: idle
             walkAnimation: walk
             workAnimation: idle
-            displayName: Подарки
-            elfDisplayName: Эльф-упаковщик
-            elfDescription: "Автоматически упаковывает игрушки с бумагой одинаковой редкости из вашего инвентаря. Приоритет и разрешенные редкости настраиваются у каждого эльфа"
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_description'
             resourceLevel: 3
             regularSlots: 1
             energyPerCycle: 3
@@ -573,24 +573,24 @@ newYear:
                   animation: idle
             upgrades:
               EFFICIENCY:
-                displayName: Производительность
-                description: Количество подарков за одну упаковку
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.description'
                 levels:
                   - {level: 1, value: 2, cost: 1500}
                   - {level: 2, value: 3, cost: 4500}
                   - {level: 3, value: 4, cost: 13500}
                   - {level: 4, value: 5, cost: 36000}
               SPEED:
-                displayName: Скорость упаковки
-                description: Уменьшает время упаковки
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.description'
                 levels:
                   - {level: 1, value: 16, cost: 1500}
                   - {level: 2, value: 12, cost: 4500}
                   - {level: 3, value: 9, cost: 13500}
                   - {level: 4, value: 6, cost: 36000}
               ENERGY_EFFICIENCY:
-                displayName: Энергоэффективность
-                description: Уменьшает расход энергии на один подарок
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.description'
                 levels:
                   - {level: 1, value: 2.5, cost: 1500}
                   - {level: 2, value: 2, cost: 4500}
@@ -603,9 +603,9 @@ newYear:
             idleAnimation: idle.wood
             walkAnimation: walk.wood
             workAnimation: work.wood
-            displayName: Лес
-            elfDisplayName: Эльф-лесоруб
-            elfDescription: "Добывает древесину и доставляет ее в переработку"
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_description'
 
             resourceLevel: 3
             regularSlots: 2
@@ -651,8 +651,8 @@ newYear:
 
             upgrades:
               EFFICIENCY:
-                displayName: Эффективность
-                description: Увеличивает количество древесины за рабочий цикл
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.description'
                 levels:
                   - {level: 1, value: 2, cost: 100}
                   - {level: 2, value: 3, cost: 300}
@@ -661,8 +661,8 @@ newYear:
                   - {level: 5, value: 12, cost: 7000}
 
               SPEED:
-                displayName: Скорость
-                description: Уменьшает время добычи древесины
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.description'
                 levels:
                   - {level: 1, value: 10, cost: 150}
                   - {level: 2, value: 8, cost: 500}
@@ -671,8 +671,8 @@ newYear:
                   - {level: 5, value: 3, cost: 12000}
 
               CAPACITY:
-                displayName: Вместительность
-                description: Увеличивает количество древесины в одной партии
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.description'
                 levels:
                   - {level: 1, value: 10, cost: 100}
                   - {level: 2, value: 20, cost: 400}
@@ -681,8 +681,8 @@ newYear:
                   - {level: 5, value: 125, cost: 10000}
 
               DELIVERY_SPEED:
-                displayName: Логистика
-                description: Уменьшает время доставки древесины в переработку
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.description'
                 levels:
                   - {level: 1, value: 24, cost: 100}
                   - {level: 2, value: 18, cost: 400}
@@ -696,9 +696,9 @@ newYear:
             idleAnimation: idle.flower
             walkAnimation: walk.flower
             workAnimation: work.flower
-            displayName: Цветочная поляна
-            elfDisplayName: Эльф-сборщик
-            elfDescription: Собирает случайные цветы и доставляет их в переработку
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_description'
 
             resourceLevel: 3
             regularSlots: 2
@@ -744,8 +744,8 @@ newYear:
 
             upgrades:
               EFFICIENCY:
-                displayName: Эффективность
-                description: Увеличивает количество цветов за рабочий цикл
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.efficiency.description'
                 levels:
                   - {level: 1, value: 2, cost: 100}
                   - {level: 2, value: 3, cost: 300}
@@ -754,8 +754,8 @@ newYear:
                   - {level: 5, value: 12, cost: 7000}
 
               SPEED:
-                displayName: Скорость
-                description: Уменьшает время сбора цветов
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.speed.description'
                 levels:
                   - {level: 1, value: 8, cost: 150}
                   - {level: 2, value: 6, cost: 500}
@@ -764,8 +764,8 @@ newYear:
                   - {level: 5, value: 2, cost: 12000}
 
               CAPACITY:
-                displayName: Вместительность
-                description: Увеличивает количество цветов в одной партии
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.capacity.description'
                 levels:
                   - {level: 1, value: 10, cost: 100}
                   - {level: 2, value: 20, cost: 400}
@@ -774,8 +774,8 @@ newYear:
                   - {level: 5, value: 125, cost: 10000}
 
               DELIVERY_SPEED:
-                displayName: Логистика
-                description: Уменьшает время доставки цветов в переработку
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.delivery_speed.description'
                 levels:
                   - {level: 1, value: 24, cost: 100}
                   - {level: 2, value: 18, cost: 400}

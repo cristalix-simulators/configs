@@ -13,20 +13,14 @@ wada:
         currencies:
         - key: donate
           emoji: 
-          tooltip: Донат-валюта
+          tooltip: 'i18n.simulator.new_year.donate_menu.settings.currencies.donate.tooltip'
         categories:
-        - name: Инструменты
+        - name: 'i18n.simulator.new_year.donate_menu.settings.categories.0.name'
           items:
           - key: legendary-axe
             limit: 1
-            name: Легендарный топор
-            description: |-
-              §b• §fРубит деревья в §e2 раза быстрее§f обычного топора
-              §b• §fДобывает в §e2 раза больше древесины§f за удар
-              §b• §fДает в §e1,5 раза больше снежинок
-              §b• §fИмеет §eотдельные улучшения
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_axe.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_axe.description'
             tags:
             - ${simulator.donate.tags.exclusive}
             display:
@@ -56,14 +50,8 @@ wada:
             - 255
           - key: legendary-shears
             limit: 1
-            name: Легендарные ножницы
-            description: |-
-              §b• §fНаносят в §e2 раза больше урона§f цветам, чем обычные ножницы
-              §b• §fДают в §e1,5 раза больше снежинок
-              §b• §fШанс двойной добычи цветов - §e10%
-              §b• §fИмеют §eотдельные улучшения
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_shears.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_shears.description'
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.legendary-shears}
@@ -80,14 +68,8 @@ wada:
             - 255
           - key: legendary-tool-pack
             content:
-            - title: Легендарный топор
-              description: |-
-                §b• §fРубит деревья в §e2 раза быстрее§f обычного топора
-                §b• §fДобывает в §e2 раза больше древесины§f за удар
-                §b• §fДает в §e1,5 раза больше снежинок
-                §b• §fИмеет §eотдельные улучшения
-
-                §cДействует до конца сезона
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_axe.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_axe.description'
               display:
                 type: bukkit-item
                 itemStack:
@@ -100,22 +82,12 @@ wada:
                     - minecraft:log
                     - minecraft:log2
               amount: 1
-            - title: Легендарные ножницы
-              description: |-
-                §b• §fНаносят в §e2 раза больше урона§f цветам, чем обычные ножницы
-                §b• §fДают в §e1,5 раза больше снежинок
-                §b• §fШанс двойной добычи цветов - §e10%
-                §b• §fИмеют §eотдельные улучшения
-
-                §cДействует до конца сезона
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_shears.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_shears.description'
               display: ${simulator.donate.displays.legendary-shears}
               amount: 1
-            name: Набор легендарных инструментов
-            description: |-
-              §b• §fЛегендарный топор §7- §f ${simulator.donate.prices.legendary-axe.1}
-              §b• §fЛегендарные ножницы §7- §f ${simulator.donate.prices.legendary-shears.1}
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_tool_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_tool_pack.description|!|${simulator.donate.prices.legendary-axe.1}|!|${simulator.donate.prices.legendary-shears.1}'
             tags:
             - ${simulator.donate.tags.value}
             rarityColor:
@@ -130,14 +102,11 @@ wada:
                 donate:
                   '1': ${simulator.donate.prices.legendary-tool-pack.1}
             amount: *id001
-        - name: Питомцы и кейсы
+        - name: 'i18n.simulator.new_year.donate_menu.settings.categories.1.name'
           items:
           - key: loot-box-x5-open
-            name: Открытие кейсов §bx5§f
-            description: |-
-              §b• §fПозволяет открывать по §e5§f кейсов за один раз
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_x5_open.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_x5_open.description'
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.loot-box-x5-open}
@@ -156,12 +125,8 @@ wada:
             - 194
             - 255
           - key: gift-sack
-            name: Подарочный мешок
-            description: |-
-              §b• §fСодержит §e5 случайных подарков
-              §b• §fУровень подарков - §eмаксимальная открытая локация
-
-              §b• §fПодарки выдаются §eсразу после покупки
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.gift_sack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.gift_sack.description'
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.gift-sack}
@@ -173,11 +138,8 @@ wada:
             amount: *id003
             rarityColor: *id004
           - key: loot-box-fast-open
-            name: Быстрое открытие кейсов
-            description: |-
-              §b• §fУскоряет процесс открытия кейсов
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_fast_open.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_fast_open.description'
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.loot-box-fast-open}
@@ -189,11 +151,8 @@ wada:
             amount: *id003
             rarityColor: *id004
           - key: loot-box-auto-open
-            name: Автооткрытие кейсов
-            description: |-
-              §b• §fАвтоматически открывает выбранные кейсы
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_auto_open.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_auto_open.description'
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.loot-box-auto-open}
@@ -206,13 +165,8 @@ wada:
             rarityColor: *id004
           - key: patron-slot
             limit: 1
-            name: Слот покровителя
-            description: |-
-              §b• §fДобавляет §e1 активный слот §fдля покровителя
-              §b• §fПозволяет использовать еще одного покровителя
-              §b• §fСам покровитель в покупку не входит
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.patron_slot.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.patron_slot.description'
             tags: []
             display: ${simulator.donate.displays.patron-slot}
             price:
@@ -224,12 +178,8 @@ wada:
             rarityColor: *id004
           - key: pet-slot-1
             limit: 1
-            name: Слот питомца I
-            description: |-
-              §b• §fОткрывает первый дополнительный активный слот
-              §b• §fПозволяет одновременно использовать еще одного питомца
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.pet_slot_1.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.pet_slot_1.description'
             tags: []
             display: ${simulator.donate.displays.pet-slot-1}
             price:
@@ -241,12 +191,8 @@ wada:
             rarityColor: *id004
           - key: pet-slot-2
             limit: 1
-            name: Слот питомца II
-            description: |-
-              §b• §fОткрывает второй дополнительный активный слот
-              §b• §fПозволяет одновременно использовать еще одного питомца
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.pet_slot_2.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.pet_slot_2.description'
             tags: []
             display: ${simulator.donate.displays.pet-slot-2}
             price:
@@ -257,10 +203,8 @@ wada:
             amount: *id003
             rarityColor: *id004
           - key: awakening-crystal
-            name: "Резонит"
-            description: |-
-              §b• §fМатериал для пробуждения питомцев
-              §b• §fИспользуется у Пробудителя
+            name: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.crystal.title'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.awakening_crystal.description'
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.awakening-crystal}
@@ -280,11 +224,8 @@ wada:
             rarityColor: *id004
           - key: awakening-protection-catalyst
             limit: -1
-            name: Катализатор защиты
-            description: |-
-              §b• §fИспользуется при пробуждении питомца или улучшении подарка
-              §b• §fСохраняет предмет при неудаче
-              §b• §fРасходуется за каждую защищенную попытку
+            name: 'i18n.simulator.new_year.awakening.protection_catalyst.display_name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.awakening_protection_catalyst.description'
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.pet-protection-catalyst}
@@ -297,47 +238,29 @@ wada:
                   '10': ${simulator.donate.prices.pet-protection-catalyst.10}
             amount: *id013
             rarityColor: *id004
-        - name: Бустеры
+        - name: 'i18n.simulator.new_year.donate_menu.settings.categories.2.name'
           items:
           - key: global-booster-pack
             content:
-            - title: Глобальный бустер дохода
-              description: |-
-                §b• §fУвеличивает деньги за доставку подарков для всех игроков на 30 минут
-
-                §c• §fПрименяется в инвентаре
+            - title: 'i18n.simulator.new_year.booster.boosters.global_profit_booster.display_name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.content.0.description'
               display: ${simulator.donate.displays.global-profit-booster}
               amount: 1
-            - title: Глобальный бустер добычи
-              description: |-
-                §b• §fУвеличивает добычу древесины и цветов для всех игроков на 30 минут
-
-                §c• §fПрименяется в инвентаре
+            - title: 'i18n.simulator.new_year.booster.boosters.global_production_booster.display_name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.content.1.description'
               display: ${simulator.donate.displays.global-production-booster}
               amount: 1
-            - title: Глобальный бустер скорости добычи
-              description: |-
-                §b• §fУвеличивает частоту ударов по цветам и деревьям для всех игроков на 30 минут
-
-                §c• §fПрименяется в инвентаре
+            - title: 'i18n.simulator.new_year.booster.boosters.global_harvest_speed_booster.display_name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.content.2.description'
               display: ${simulator.donate.displays.global-harvest-speed-booster}
               amount: 1
-            - title: Глобальный бустер снежинок
-              description: |-
-                §b• §fУвеличивает количество снежинок за добычу для всех игроков на 30 минут
-
-                §c• §fПрименяется в инвентаре
+            - title: 'i18n.simulator.new_year.booster.boosters.global_snowflake_booster.display_name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.content.3.description'
               display: ${simulator.donate.displays.global-snowflake-booster}
               amount: 1
             limit: -1
-            name: Набор глобальных бустеров
-            description: |-
-              §b• §fГлобальный бустер дохода §7- §f ${simulator.donate.prices.global-profit-booster.1}
-              §b• §fГлобальный бустер добычи §7- §f ${simulator.donate.prices.global-production-booster.1}
-              §b• §fГлобальный бустер скорости добычи §7- §f ${simulator.donate.prices.global-harvest-speed-booster.1}
-              §b• §fГлобальный бустер снежинок §7- §f ${simulator.donate.prices.global-snowflake-booster.1}
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.description|!|${simulator.donate.prices.global-profit-booster.1}|!|${simulator.donate.prices.global-production-booster.1}|!|${simulator.donate.prices.global-harvest-speed-booster.1}|!|${simulator.donate.prices.global-snowflake-booster.1}'
             tags:
             - ${simulator.donate.tags.exclusive}
             rarityColor:
@@ -358,11 +281,8 @@ wada:
               amounts: [1, 5, 10]
           - key: global-profit-booster
             limit: -1
-            name: Глобальный бустер дохода
-            description: |-
-              §b• §fУвеличивает деньги за доставку подарков для всех игроков на 30 минут
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.booster.boosters.global_profit_booster.display_name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.content.0.description'
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.global-profit-booster}
@@ -383,11 +303,8 @@ wada:
             - 255
           - key: global-production-booster
             limit: -1
-            name: Глобальный бустер добычи
-            description: |-
-              §b• §fУвеличивает добычу древесины и цветов для всех игроков на 30 минут
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.booster.boosters.global_production_booster.display_name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.content.1.description'
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.global-production-booster}
@@ -404,11 +321,8 @@ wada:
             rarityColor: *id009
           - key: global-harvest-speed-booster
             limit: -1
-            name: Глобальный бустер скорости добычи
-            description: |-
-              §b• §fУвеличивает частоту ударов по цветам и деревьям для всех игроков на 30 минут
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.booster.boosters.global_harvest_speed_booster.display_name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.content.2.description'
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.global-harvest-speed-booster}
@@ -425,11 +339,8 @@ wada:
             rarityColor: *id009
           - key: global-snowflake-booster
             limit: -1
-            name: Глобальный бустер снежинок
-            description: |-
-              §b• §fУвеличивает количество снежинок за добычу для всех игроков на 30 минут
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.booster.boosters.global_snowflake_booster.display_name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.global_booster_pack.content.3.description'
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.global-snowflake-booster}
@@ -446,47 +357,25 @@ wada:
             rarityColor: *id009
           - key: local-booster-pack
             content:
-            - title: Личный бустер дохода
-              description: |-
-                §b• §fУвеличивает деньги за доставку подарков
-                §b• §fДействует 30 минут только на вас
-
-                §c• §fПрименяется в инвентаре
+            - title: 'i18n.simulator.new_year.booster.boosters.local_profit_booster.display_name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.content.0.description'
               display: ${simulator.donate.displays.local-profit-booster}
               amount: 1
-            - title: Личный бустер добычи
-              description: |-
-                §b• §fУвеличивает количество добываемой древесины и цветов
-                §b• §fДействует 30 минут только на вас
-
-                §c• §fПрименяется в инвентаре
+            - title: 'i18n.simulator.new_year.booster.boosters.local_production_booster.display_name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.content.1.description'
               display: ${simulator.donate.displays.local-production-booster}
               amount: 1
-            - title: Личный бустер скорости добычи
-              description: |-
-                §b• §fУвеличивает частоту ударов по цветам и деревьям
-                §b• §fДействует 30 минут только на вас
-
-                §c• §fПрименяется в инвентаре
+            - title: 'i18n.simulator.new_year.booster.boosters.local_harvest_speed_booster.display_name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.content.2.description'
               display: ${simulator.donate.displays.local-harvest-speed-booster}
               amount: 1
-            - title: Личный бустер снежинок
-              description: |-
-                §b• §fУвеличивает количество снежинок за добычу
-                §b• §fДействует 30 минут только на вас
-
-                §c• §fПрименяется в инвентаре
+            - title: 'i18n.simulator.new_year.booster.boosters.local_snowflake_booster.display_name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.content.3.description'
               display: ${simulator.donate.displays.local-snowflake-booster}
               amount: 1
             limit: -1
-            name: "Набор личных бустеров"
-            description: |-
-              §b• §fЛичный бустер дохода §7- §f ${simulator.donate.prices.local-profit-booster.1}
-              §b• §fЛичный бустер добычи §7- §f ${simulator.donate.prices.local-production-booster.1}
-              §b• §fЛичный бустер скорости добычи §7- §f ${simulator.donate.prices.local-harvest-speed-booster.1}
-              §b• §fЛичный бустер снежинок §7- §f ${simulator.donate.prices.local-snowflake-booster.1}
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.description|!|${simulator.donate.prices.local-profit-booster.1}|!|${simulator.donate.prices.local-production-booster.1}|!|${simulator.donate.prices.local-harvest-speed-booster.1}|!|${simulator.donate.prices.local-snowflake-booster.1}'
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.local-booster-pack}
@@ -507,12 +396,8 @@ wada:
             - 255
           - key: local-profit-booster
             limit: -1
-            name: "Личный бустер дохода"
-            description: |-
-              §b• §fУвеличивает деньги за доставку подарков
-              §b• §fДействует 30 минут только на вас
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.booster.boosters.local_profit_booster.display_name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.content.0.description'
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.local-profit-booster}
@@ -529,12 +414,8 @@ wada:
             rarityColor: *id007
           - key: local-production-booster
             limit: -1
-            name: "Личный бустер добычи"
-            description: |-
-              §b• §fУвеличивает количество добываемой древесины и цветов
-              §b• §fДействует 30 минут только на вас
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.booster.boosters.local_production_booster.display_name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.content.1.description'
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.local-production-booster}
@@ -551,12 +432,8 @@ wada:
             rarityColor: *id007
           - key: local-harvest-speed-booster
             limit: -1
-            name: "Личный бустер скорости добычи"
-            description: |-
-              §b• §fУвеличивает частоту ударов по цветам и деревьям
-              §b• §fДействует 30 минут только на вас
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.booster.boosters.local_harvest_speed_booster.display_name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.content.2.description'
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.local-harvest-speed-booster}
@@ -573,12 +450,8 @@ wada:
             rarityColor: *id007
           - key: local-snowflake-booster
             limit: -1
-            name: "Личный бустер снежинок"
-            description: |-
-              §b• §fУвеличивает количество снежинок за добычу
-              §b• §fДействует 30 минут только на вас
-
-              §c• §fПрименяется в инвентаре
+            name: 'i18n.simulator.new_year.booster.boosters.local_snowflake_booster.display_name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.local_booster_pack.content.3.description'
             tags:
             - ${simulator.donate.tags.booster}
             display: ${simulator.donate.displays.local-snowflake-booster}
@@ -593,15 +466,12 @@ wada:
               type: dropDown
               amounts: [1, 5, 10]
             rarityColor: *id007
-        - name: Мастерская
+        - name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.name'
           items:
           - key: reset-rebirth-talent-tree
             limit: -1
-            name: Сброс ветки улучшений
-            description: |-
-              §b• §fСбрасывает выбранные улучшения в дереве
-              §b• §fВозвращает §eвсе потраченные очки§f для повторного распределения
-              §b• §fОдна покупка - §eодин сброс
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.reset_rebirth_talent_tree.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.reset_rebirth_talent_tree.description'
             tags: []
             display: ${simulator.donate.displays.upgrade-tree-reset}
             price:
@@ -615,12 +485,8 @@ wada:
             rarityColor: [72, 156, 194, 255]
           - key: game-object-sorter
             limit: 1
-            name: Снежный сортировщик
-            description: |-
-              §b• §fСортировка питомцев по редкости
-              §b• §fВыбор характеристик и их приоритета при сортировке
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.game_object_sorter.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.game_object_sorter.description'
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.game-object-sorter}
@@ -634,11 +500,8 @@ wada:
               amounts: [1]
             rarityColor: *id007
           - key: offline-elf-income
-            name: Офлайн-работа эльфов
-            description: |-
-              §b• §fЭльфы работают и восстанавливают энергию вне игры с половиной обычной скорости
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_elf_income.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_elf_income.description'
             tags:
             - ${simulator.donate.tags.offline}
             display: ${simulator.donate.displays.offline-elf-income}
@@ -653,12 +516,8 @@ wada:
             rarityColor: *id007
           - key: offline-processing
             limit: 1
-            name: Офлайн переработка
-            description: |-
-              §b• §fПерерабатывает загруженную древесину и цветы §eвне игры
-              §b• §fСкорость переработки вне игры - §e50%§f от обычной
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_processing.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_processing.description'
             tags:
             - ${simulator.donate.tags.offline}
             display: ${simulator.donate.displays.offline-processing}
@@ -673,12 +532,8 @@ wada:
             rarityColor: *id007
           - key: recycler-speed-x2
             limit: 1
-            name: Быстрая переработка
-            description: |-
-              §b• §fУвеличивает скорость переработки древесины и цветов §eв 2 раза
-              §b• §fУчитывает улучшения персонажа
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.description'
             tags:
               - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.recycler-speed-x2}
@@ -693,12 +548,8 @@ wada:
             rarityColor: [ 210, 154, 55, 255 ]
           - key: auto-event-gift-collection
             limit: 1
-            name: Ивентовый сборщик
-            description: |-
-              §b• §fАвтоматически собирает подарки новогодних событий
-              §b• §fПодбор каждого подарка вручную не требуется
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.auto_event_gift_collection.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.auto_event_gift_collection.description'
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.auto-event-gift-collection}
@@ -718,12 +569,8 @@ wada:
             - 255
           - key: tireless-elves
             limit: 1
-            name: Неутомимые эльфы
-            description: |-
-              §b• §fЭльфы больше не накапливают усталость
-              §b• §fПри заполненном хранилище помощники все равно остановятся
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.tireless_elves.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.tireless_elves.description'
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.tireless-elves}
@@ -736,12 +583,8 @@ wada:
             rarityColor: *id011
           - key: extra-energy
             limit: 1
-            name: Больше энергии
-            description: |-
-              §b• §fУвеличивает максимальный запас энергии эльфов §eв 2 раза
-              §b• §fУчитывает обычные улучшения запаса энергии
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.extra_energy.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.extra_energy.description'
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.extra-energy}
@@ -754,12 +597,8 @@ wada:
             rarityColor: *id011
           - key: fast-energy-recovery
             limit: 1
-            name: Быстрое восстановление энергии
-            description: |-
-              §b• §fУвеличивает скорость восстановления энергии эльфов §eв 2 раза
-              §b• §fУчитывает обычные улучшения восстановления энергии
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.fast_energy_recovery.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.fast_energy_recovery.description'
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.fast-energy-recovery}
@@ -772,12 +611,8 @@ wada:
             rarityColor: *id011
           - key: extra-elf-slot
             limit: 1
-            name: Дополнительное место для эльфов
-            description: |-
-              §b• §fДобавляет §eодно рабочее место§f в каждой секции каждой локации
-              §b• §fЭльф для дополнительного места §eприобретается отдельно
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.extra_elf_slot.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.extra_elf_slot.description'
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.extra-elf-slot}
@@ -789,12 +624,8 @@ wada:
             amount: *id010
             rarityColor: *id011
           - key: fast-order-refresh
-            name: Постоянный заказчик
-            description: |-
-              §b• §fСокращает §eожидание нового предложения§f заказчика
-              §b• §fНовое предложение появляется раньше - можно быстрее перейти к следующему заказу
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.fast_order_refresh.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.fast_order_refresh.description'
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.fast-order-refresh}
@@ -805,15 +636,11 @@ wada:
                   '1': ${simulator.donate.prices.fast-order-refresh.1}
             amount: *id010
             rarityColor: *id011
-        - name: Перки
+        - name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.name'
           items:
           - key: infinite-sleigh-fuel
-            name: "Бездонный бак"
-            description: |-
-              §b• §fТопливо саней §eне расходуется
-              §b• §fРейсы доступны §eтолько ночью
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.infinite_sleigh_fuel.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.infinite_sleigh_fuel.description'
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.infinite-sleigh-fuel}
@@ -830,12 +657,8 @@ wada:
             - 255
           - key: fast-nature-respawn
             limit: 1
-            name: "Быстрое восстановление природы"
-            description: |-
-              §b• §fУскоряет восстановление цветков §eв 2 раза
-              §b• §fУскоряет восстановление срубленных деревьев §eв 2 раза
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.fast_nature_respawn.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.fast_nature_respawn.description'
             tags:
             - ${simulator.donate.tags.automation}
             display: ${simulator.donate.displays.fast-nature-respawn}
@@ -852,13 +675,8 @@ wada:
             - 255
           - key: rare-flower-luck
             limit: 1
-            name: Удача цветовода
-            description: |-
-              §b• §fПовышает шанс появления более редких цветов
-              §b• §fДействует при каждом восстановлении цветков
-              §b• §fРаботает на эльфов, включая офлайн-сбор
-
-              §cДействует до конца сезона
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.rare_flower_luck.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.rare_flower_luck.description'
             tags:
             - ${simulator.donate.tags.exclusive}
             display: ${simulator.donate.displays.rare-flower-luck}
@@ -873,17 +691,12 @@ wada:
             - 154
             - 55
             - 255
-        - name: Вместимость
+        - name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.name'
           items:
             - key: inventory-donate-slots
               limit: 1
-              name: Расширение инвентаря
-              description: |-
-                §b• §fДобавляет §e100 слотов§f для игрушек
-                §b• §fДобавляет §e100 слотов§f для питомцев
-                §b• §fДобавляет §e100 слотов§f для аур
-
-                §cДействует до конца сезона
+              name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.inventory_donate_slots.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.inventory_donate_slots.description'
               display: ${simulator.donate.displays.inventory-donate-slots}
               price:
                 type: dynamic
@@ -898,25 +711,25 @@ wada:
         - tags:
           - ${simulator.donate.tags.value}
           image: ${simulator.storage}/new-year/locations/1.png
-          type: Питомцы и кейсы
-          title: Быстрое открытие
-          description: "Ускоряет открытие новогодних кейсов"
+          type: 'i18n.simulator.new_year.donate_menu.settings.categories.1.name'
+          title: 'i18n.simulator.new_year.donate_menu.settings.banners.0.title'
+          description: 'i18n.simulator.new_year.donate_menu.settings.banners.0.description'
           clickAction: OPEN_ITEM
           clickValue: loot-box-fast-open
         - tags:
           - ${simulator.donate.tags.exclusive}
           image: ${simulator.storage}/new-year/locations/2.png
-          type: Питомцы и кейсы
-          title: Дополнительные слоты
-          description: "Увеличивает число активных питомцев"
+          type: 'i18n.simulator.new_year.donate_menu.settings.categories.1.name'
+          title: 'i18n.simulator.new_year.donate_menu.settings.banners.1.title'
+          description: 'i18n.simulator.new_year.donate_menu.settings.banners.1.description'
           clickAction: OPEN_ITEM
           clickValue: pet-slot-1
         - tags:
           - ${simulator.donate.tags.new}
           image: ${simulator.storage}/new-year/locations/3.png
-          type: Питомцы и кейсы
-          title: Открытие сразу пяти кейсов
-          description: "Открывает пять кейсов одновременно"
+          type: 'i18n.simulator.new_year.donate_menu.settings.categories.1.name'
+          title: 'i18n.simulator.new_year.donate_menu.settings.banners.2.title'
+          description: 'i18n.simulator.new_year.donate_menu.settings.banners.2.description'
           clickAction: OPEN_ITEM
           clickValue: loot-box-x5-open
         palette:
@@ -1194,37 +1007,20 @@ wada:
         - clazz: special
           key: starter-pack
           content:
-          - title: Больше энергии
-            description: |-
-              §b• §fУвеличивает максимальный запас энергии эльфов §eв 2 раза
-              §b• §fУчитывает обычные улучшения запаса энергии
-
-              §cДействует до конца сезона
+          - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.extra_energy.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.extra_energy.description'
             display: ${simulator.donate.displays.extra-energy}
             amount: 1
-          - title: Быстрое восстановление энергии
-            description: |-
-              §b• §fУвеличивает скорость восстановления энергии эльфов §eв 2 раза
-              §b• §fУчитывает обычные улучшения восстановления энергии
-
-              §cДействует до конца сезона
+          - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.fast_energy_recovery.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.fast_energy_recovery.description'
             display: ${simulator.donate.displays.fast-energy-recovery}
             amount: 1
-          - title: Дополнительное место для эльфов
-            description: |-
-              §b• §fДобавляет §eодно рабочее место§f в каждой секции каждой локации
-              §b• §fЭльф для дополнительного места §eприобретается отдельно
-
-              §cДействует до конца сезона
+          - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.extra_elf_slot.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.extra_elf_slot.description'
             display: ${simulator.donate.displays.extra-elf-slot}
             amount: 1
-          name: Набор для эльфов
-          description: |-
-            §b• §fБольше энергии §7- §f ${simulator.donate.prices.extra-energy.1}
-            §b• §fБыстрое восстановление энергии §7- §f ${simulator.donate.prices.fast-energy-recovery.1}
-            §b• §fДополнительное место для эльфов §7- §f ${simulator.donate.prices.extra-elf-slot.1}
-
-            §cДействует до конца сезона
+          name: 'i18n.simulator.new_year.donate_menu.settings.special.starter_pack.name'
+          description: 'i18n.simulator.new_year.donate_menu.settings.special.starter_pack.description|!|${simulator.donate.prices.extra-energy.1}|!|${simulator.donate.prices.fast-energy-recovery.1}|!|${simulator.donate.prices.extra-elf-slot.1}'
           bannerImage: ${simulator.storage}/new-year/locations/2.png
           tags:
           - ${simulator.donate.tags.value}
@@ -1246,34 +1042,20 @@ wada:
         - clazz: special
           key: advanced-pack
           content:
-          - title: Открытие кейсов §bx5§f
-            description: |-
-              §b• §fПозволяет открывать по §e5§f кейсов за один раз
-
-              §cДействует до конца сезона
+          - title: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_x5_open.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_x5_open.description'
             display: ${simulator.donate.displays.loot-box-x5-open}
             amount: 1
-          - title: Быстрое открытие кейсов
-            description: |-
-              §b• §fУскоряет процесс открытия кейсов
-
-              §cДействует до конца сезона
+          - title: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_fast_open.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_fast_open.description'
             display: ${simulator.donate.displays.loot-box-fast-open}
             amount: 1
-          - title: Автооткрытие кейсов
-            description: |-
-              §b• §fАвтоматически открывает выбранные кейсы
-
-              §cДействует до конца сезона
+          - title: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_auto_open.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.loot_box_auto_open.description'
             display: ${simulator.donate.displays.loot-box-auto-open}
             amount: 1
-          name: Набор для открытия кейсов
-          description: |-
-            §b• §fОткрытие кейсов §bx5§f §7- §f ${simulator.donate.prices.loot-box-x5-open.1}
-            §b• §fБыстрое открытие кейсов §7- §f ${simulator.donate.prices.loot-box-fast-open.1}
-            §b• §fАвтооткрытие кейсов §7- §f ${simulator.donate.prices.loot-box-auto-open.1}
-
-            §cДействует до конца сезона
+          name: 'i18n.simulator.new_year.donate_menu.settings.special.advanced_pack.name'
+          description: 'i18n.simulator.new_year.donate_menu.settings.special.advanced_pack.description|!|${simulator.donate.prices.loot-box-x5-open.1}|!|${simulator.donate.prices.loot-box-fast-open.1}|!|${simulator.donate.prices.loot-box-auto-open.1}'
           bannerImage: ${simulator.storage}/new-year/locations/3.png
           tags:
           - ${simulator.donate.tags.exclusive}

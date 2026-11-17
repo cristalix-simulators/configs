@@ -3,12 +3,12 @@ simulator:
     startingWorldId: '1'
     entityGroups:
       npc: "NPC"
-      lootbox: Кейсы
+      lootbox: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.lootboxes.title'
 
     worlds:
       - id: '1'
-        displayName: Снежная
-        description: "Под снегом дремлет город, но в окнах мастерских еще горит свет. Здесь начинается путь каждого, кто готов вернуть зиме праздник"
+        displayName: 'i18n.simulator.new_year.quest.branches.location_1.display_name'
+        description: 'i18n.simulator.new_year.world.worlds.1.description'
         previewTexture:
           path: ${simulator.storage}/new-year/locations/1.png
         constantTime: -1
@@ -19,21 +19,21 @@ simulator:
           - &location-guide-npc
             type: npc
             id: guide-npc
-            description: Пошаговое обучение у Рейна
+            description: 'i18n.simulator.new_year.world.worlds.1.entity_metadata.guide_npc.description'
             display:
               type: texture
               path: simulator:textures/menu/rain-head.png
           - &location-menu-npc-0
             type: npc
             id: location-npc
-            description: Перемещение между локациями
+            description: 'i18n.simulator.new_year.world.worlds.1.entity_metadata.location_npc.description'
             display:
               type: texture
               path: ${simulator.storage}/new-year/npc/heads/npc_locations.png
           - &location-menu-npc-1
             type: npc
             id: tutorial-npc
-            description: Обучение игровым механикам
+            description: 'i18n.simulator.new_year.world.worlds.1.entity_metadata.tutorial_npc.description'
             display:
               type: texture
               path: ${simulator.storage}/new-year/npc/heads/npc_mechanics.png
@@ -44,7 +44,7 @@ simulator:
           - &location-menu-npc-2
             type: npc
             id: donate-npc
-            description: Донатные возможности, предметы и бустеры
+            description: 'i18n.simulator.new_year.world.worlds.1.entity_metadata.donate_npc.description'
             display:
               type: texture
               path: ${simulator.storage}/new-year/npc/heads/npc_xmas_nutcracker.png
@@ -55,14 +55,14 @@ simulator:
           - &location-menu-npc-3
             type: npc
             id: quest-npc
-            description: Задания и награды за их выполнение
+            description: 'i18n.simulator.new_year.world.worlds.1.entity_metadata.quest_npc.description'
             display:
               type: texture
               path: ${simulator.storage}/new-year/npc/heads/npc_iskrik_snowman.png
           - &location-menu-npc-4
             type: npc
             id: bestiary-npc
-            description: Игровой справочник
+            description: 'i18n.simulator.new_year.world.worlds.1.entity_metadata.bestiary_npc.description'
             display:
               type: texture
               path: ${simulator.storage}/new-year/npc/heads/npc_xmas_reindeer.png
@@ -73,28 +73,28 @@ simulator:
           - &location-menu-npc-5
             type: npc
             id: awakening-npc
-            description: Пробуждение питомцев
+            description: 'i18n.simulator.new_year.world.worlds.1.entity_metadata.awakening_npc.description'
             display:
               type: texture
               path: ${simulator.storage}/new-year/npc/heads/npc_awakening.png
           - &location-menu-npc-6
             type: npc
             id: npc1-upgrade1
-            description: Улучшение ножниц для сбора цветов
+            description: 'i18n.simulator.new_year.world.worlds.1.entity_metadata.npc1_upgrade1.description'
             display:
               type: texture
               path: ${simulator.storage}/new-year/npc/heads/npc_upgrade1.png
           - &location-menu-npc-7
             type: npc
             id: npc2-upgrade1
-            description: Улучшение топора для добычи древесины
+            description: 'i18n.simulator.new_year.world.worlds.1.entity_metadata.npc2_upgrade1.description'
             display:
               type: texture
               path: ${simulator.storage}/new-year/npc/heads/npc_upgrade2.png
 
       - id: '2'
-        displayName: Зачарованный лес
-        description: "Между вековыми елями спрятались теплые дома. Лес хранит старые зимние сказки и ждет тех, кто принесет в них новые подарки"
+        displayName: 'i18n.simulator.new_year.quest.branches.location_2.display_name'
+        description: 'i18n.simulator.new_year.world.worlds.2.description'
         previewTexture:
           path: ${simulator.storage}/new-year/locations/2.png
         constantTime: -1
@@ -115,8 +115,8 @@ simulator:
             id: npc2-upgrade2
 
       - id: '3'
-        displayName: Сердце стужи
-        description: "За ледяными сводами мерцают кристаллы, а стужа не стихает даже днем. Лишь огни поселения напоминают, что праздник добирается и сюда"
+        displayName: 'i18n.simulator.new_year.quest.branches.location_3.display_name'
+        description: 'i18n.simulator.new_year.world.worlds.3.description'
         previewTexture:
           path: ${simulator.storage}/new-year/locations/3.png
         constantTime: -1

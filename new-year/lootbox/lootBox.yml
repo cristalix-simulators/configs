@@ -48,8 +48,7 @@ simulator:
         - type: multiple-open
           id: loot-box-x3-open
           modalType: ERROR
-          unavailableText: |-
-            §7Завершите цепочку квестов локации §bСнежная§7, чтобы открывать §a3 кейса одновременно
+          unavailableText: 'i18n.simulator.new_year.loot_box.settings.options.loot_box_x3_open.unavailable_text'
           count: 3
 
         - type: multiple-open
@@ -58,11 +57,8 @@ simulator:
           count: 5
 
     pet:
-      text: >-
-        Кейс с питомцами
-
-        %price%
-      title: Кейс с питомцами
+      text: 'i18n.simulator.new_year.loot_box.pet.text'
+      title: 'i18n.simulator.new_year.guide.stages.pet_case.display_name'
       display:
         type: bukkit-item
         itemStack:
@@ -71,11 +67,8 @@ simulator:
             bedrockModel: bedrock/chests/christmas_2025_chest.model
 
     donatePet:
-      text: >-
-        Донатный кейс
-
-        %price%
-      title: Донатный кейс
+      text: 'i18n.simulator.new_year.loot_box.donate_pet.text'
+      title: 'i18n.simulator.new_year.loot_box.donate_pet.title'
       display:
         type: bukkit-item
         itemStack:
@@ -84,11 +77,8 @@ simulator:
             bedrockModel: bedrock/chests/gold_chest.model
 
     aura:
-      text: >-
-        Кейс с аурами
-
-        %price%
-      title: Кейс с аурами
+      text: 'i18n.simulator.new_year.loot_box.aura.text'
+      title: 'i18n.simulator.new_year.loot_box.aura.title'
       display:
         type: bukkit-item
         itemStack:
