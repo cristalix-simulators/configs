@@ -1,6 +1,7 @@
 newYear:
   giftDelivery:
     sleigh:
+      stationPoint: sleigh
       enabled: true
       maximumOrders: 3
       minimumOrderSeconds: 300
@@ -17,8 +18,8 @@ newYear:
       timingToleranceMillis: 200
       targetWidth: 0.18
       maximumFlightSeconds: 180
-      cameraHeight: 28
-      cameraSide: 18
+      cameraHeight: 5
+      cameraSide: 7
       model:
         path: bedrock/sleighs/christmas_santa_sled_java.model
         animation: idle
@@ -26,6 +27,13 @@ newYear:
         baseSize: 16
         pos: [0, 0, 0]
         rotation: [0, 0, 0]
+      stationModel:
+        path: bedrock/sleighs/christmas_santa_sled_java.model
+        animation: idle
+        scale: 1
+        baseSize: 16
+        pos: [0, 0, 0]
+        rotation: [0, 180, 0]
 
     chimneys:
       - id: house-1
