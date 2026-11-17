@@ -159,9 +159,9 @@ wada:
             name: Подарочный мешок
             description: |-
               §b• §fСодержит §e5 случайных подарков
-              §b• §fНаграды выдаются при открытии мешка
+              §b• §fУровень подарков — §eмаксимальная открытая локация
 
-              §c• §fПрименяется в инвентаре
+              §b• §fПодарки выдаются §eсразу после покупки
             tags:
             - ${simulator.donate.tags.new}
             display: ${simulator.donate.displays.gift-sack}
@@ -279,6 +279,7 @@ wada:
               - 10
             rarityColor: *id004
           - key: awakening-protection-catalyst
+            limit: -1
             name: Катализатор защиты
             description: |-
               §b• §fИспользуется при пробуждении питомца или улучшении подарка
@@ -594,7 +595,7 @@ wada:
             rarityColor: *id007
         - name: Мастерская
           items:
-          - key: upgrade-tree-reset
+          - key: reset-rebirth-talent-tree
             limit: -1
             name: Сброс ветки улучшений
             description: |-
@@ -691,6 +692,7 @@ wada:
               amounts: [ 1 ]
             rarityColor: [ 210, 154, 55, 255 ]
           - key: auto-event-gift-collection
+            limit: 1
             name: Ивентовый сборщик
             description: |-
               §b• §fАвтоматически собирает подарки новогодних событий

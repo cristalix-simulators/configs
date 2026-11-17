@@ -418,7 +418,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.gift-sack.1}
       category: GAME_ITEM
-      humanDescription: Подарочный мешок с пятью случайными подарками
+      humanDescription: Пять случайных подарков максимальной открытой локации. Выдаются сразу после покупки
     - id: legendary-shears
       display: ${simulator.donate.displays.legendary-shears}
       price:
@@ -442,7 +442,7 @@ simulator:
             - minecraft:log
             - minecraft:log2
 
-    - id: upgrade-tree-reset
+    - id: reset-rebirth-talent-tree
       display: ${simulator.donate.displays.upgrade-tree-reset}
       price:
         '1': ${simulator.donate.prices.upgrade-tree-reset.1}
@@ -572,6 +572,7 @@ simulator:
       limit: 1
 
     - id: auto-event-gift-collection
+      limit: 1
       display: ${simulator.donate.displays.auto-event-gift-collection}
       price:
         '1': ${simulator.donate.prices.auto-event-gift-collection.1}
@@ -658,6 +659,7 @@ simulator:
       category: GAME_ITEM
       humanDescription: "Резонит для пробуждения питомцев"
     - id: awakening-protection-catalyst
+      limit: -1
       display: ${simulator.donate.displays.pet-protection-catalyst}
       price:
         '1': ${simulator.donate.prices.pet-protection-catalyst.1}
