@@ -3,6 +3,8 @@ simulator:
     meteorShower:
       ore:
         defaultPickaxe: bad-pickaxe
+        offlineRecyclingPercent: 0.6
+        mineralDoublerChance: 0.5
         ores:
           - id: iron_ore
             materials:
@@ -21,3 +23,20 @@ simulator:
               - YELLOW_CRYSTAL_BLOCK
             respawnInterval: PT1M
             points: 50
+        rawOres:
+          - name: mysterious-green-crystal
+            displayName: 'i18n.simulator.alien.ore.ores.green_crystal.display_name'
+            description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+            recycleProbability: 0.59
+            modelDisplay:
+              path: bedrock/crystals/mysterious_crystal.model
+              pos:
+                - 0
+                - 14
+                - 0
+              baseSize: 30
+              rotation:
+                - 0
+                - 30
+                - 0
+              texturePath: texture
