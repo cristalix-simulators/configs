@@ -24,280 +24,222 @@ wada:
           pageIndicatorSelectedColor: [ 226, 174, 111, 245 ]
 
         sections:
-          - sectionName: Добыча
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.section_name'
             topics:
               - id: tool-upgrades
-                title: Инструменты
+                title: 'i18n.simulator.new_year.donate_menu.settings.categories.0.name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/tool-upgrades.png
-                    text: |-
-                      §eТопор§r используется для рубки деревьев, §eножницы§r - для сбора цветов. Улучшайте их у мастеров инструментов. Цена и результат показаны перед покупкой
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.tool_upgrades.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/tool-upgrades.png
-                    text: |-
-                      У топора улучшаются скорость рубки, добыча древесины и снежинки. У ножниц - урон по цветам, скорость ударов, снежинки, шанс двойной добычи. Бонус скорости добычи увеличивает частоту ударов. §eЛегендарные инструменты§r доступны в меню доната и имеют отдельные улучшения
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.tool_upgrades.pages.1.text'
               - id: flower-harvesting
-                title: Цветы
+                title: 'i18n.simulator.new_year.guide.stages.flowers.display_name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/flower-harvesting.png?v=c36cab3c3a79
-                    text: "Собирайте растения ножницами на §eцветочной поляне§r. Удерживайте  ПКМ, чтобы наносить удары. У растений есть §eHP§r, а скорость ударов зависит от ножниц и бонусов добычи. После сбора растение восстанавливается через §e10 секунд§r"
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.flower_harvesting.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/flower-harvesting-highlight.png?v=3cd4195ab3eb
-                    text: |-
-                      §eСнежный первоцвет§r - обычный цветок, §eМорозный огнецвет§r - редкий, §eЛедяная орхидея§r - эпический, §eЦветок северного сияния§r - легендарный, §eЗвезда зимнего солнцестояния§r - мифический
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.flower_harvesting.pages.1.text'
                   - image: ${simulator.storage}/new-year/tutorial/flower-harvesting-highlight.png?v=3cd4195ab3eb
-                    text: |-
-                      Цветы перерабатываются в §eкраску§r той же редкости. За сбор также выдаются §eснежинки§r для найма и улучшения эльфов
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.flower_harvesting.pages.2.text'
               - id: wood-harvesting
-                title: Деревья
+                title: 'i18n.simulator.new_year.guide.stages.wood.display_name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/wood-harvesting.jpg
-                    text: |-
-                      Рубите деревья топором в §eлесу§r. Чтобы добыть древесину, исчерпайте прочность дерева. Древесина перерабатывается в бумагу
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_harvesting.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/wood-harvesting.jpg
-                    text: |-
-                      После вырубки дерево восстанавливается. На первой локации это занимает §e10 или 20 секунд§r в зависимости от вида дерева
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_harvesting.pages.1.text'
                   - image: ${simulator.storage}/new-year/tutorial/wood-harvesting.jpg
-                    text: |-
-                      За рубку вы получаете §eдревесину и снежинки§r. Древесина нужна для бумаги, снежинки - для найма и улучшения эльфов
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_harvesting.pages.2.text'
               - id: wood-processing
-                title: Переработчики
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_processing.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/wood-processing.jpg
-                    text: |-
-                      §eПереработчик древесины§r выпускает бумагу, §eпереработчик цветов§r - краску. Для загрузки используйте площадки «Сдать все бревна» и «Сдать все цветы»
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_processing.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/wood-processing.jpg
-                    text: |-
-                      §eБыстрая переработка§r удваивает скорость обработки древесины и цветов. §eОфлайн переработка§r обрабатывает загруженное сырье вне игры с половиной обычной скорости. Готовые подарки упаковываются отдельно
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_processing.pages.1.text'
               - id: recycler-speed-x2
-                title: Быстрая переработка
+                title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/wood-processing.jpg
-                    text: |-
-                      Удваивает скорость переработки древесины и цветов с учетом улучшений персонажа
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.recycler_speed_x2.pages.0.text'
               - id: elf-hiring
-                title: Эльфы
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
-                    text: |-
-                      §eЭльфы§r добывают материалы для переработчиков. Лесорубы приносят древесину, сборщики - цветы. Найм и улучшения оплачиваются §eснежинками§r
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
-                    text: |-
-                      В каждой секции доступны §e2 обычных рабочих места§r. Дополнительное место открывается отдельной покупкой. Эльфа для него нужно нанять отдельно
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.pages.1.text'
                   - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
-                    text: |-
-                      §eЭффективность§r увеличивает добычу за цикл, §eСкорость§r сокращает время добычи, §eВместительность§r увеличивает размер партии, §eЛогистика§r сокращает время доставки
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.pages.2.text'
                   - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
-                    text: |-
-                      Запас §eэнергии§r и скорость его восстановления показаны в меню эльфов. §eНеутомимые эльфы§r отключают накопление усталости, но при заполненном хранилище работа останавливается. Упаковку и доставку подарков выполняете вы
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.pages.3.text'
               - id: tireless-elves
-                title: Неутомимые эльфы
+                title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.tireless_elves.name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
-                    text: |-
-                      Эльфы больше не накапливают усталость
-                      При заполненном хранилище помощники все равно остановятся
-          - sectionName: Подарки
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.tireless_elves.pages.0.text'
+          - sectionName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.display_name'
             topics:
               - id: toy-machines
-                title: Автоматы игрушек
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_machines.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/toy-machines.png
-                    text: |-
-                      §eИгрушки§r можно получить в автоматах на фабрике. На первой локации доступны изумрудный, фиолетовый и розовый автоматы. Перерыв между использованиями составляет §e30 секунд§r
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_machines.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/toy-machines.png
-                    text: |-
-                      Доступ к третьему автомату первой локации открывает §e«Автомат игрушек первого уровня»§r из меню доната
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_machines.pages.1.text'
               - id: toy-rarity
-                title: Игрушки
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_rarity.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/toy-rarity.png
-                    text: |-
-                      Игрушки бывают §eобычными, редкими, эпическими, легендарными и мифическими§r. Редкость полученной игрушки указана в ее карточке
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_rarity.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/toy-rarity.png
-                    text: |-
-                      У каждой игрушки есть §eсостояние и вес§r. Вес составляет §e0,2-1,5 кг§r. Эти показатели отображаются в карточке игрушки
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_rarity.pages.1.text'
               - id: wrapping-paper
-                title: Подарочная бумага
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.wrapping_paper.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/wrapping-paper.png
-                    text: |-
-                      §eУпаковочная бумага§r используется для подарков. Откройте станцию «Создать упаковочную бумагу» и выберите рецепт. В меню показаны необходимые бумага и краска, их количество и время изготовления
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.wrapping_paper.pages.0.text'
               - id: gift-assembly
-                title: Создание подарков
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_assembly.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/gift-assembly.png
-                    text: |-
-                      Откройте станцию §e«Упаковать подарок»§r, выберите доступные компоненты и проверьте результат. Затем начните упаковку
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_assembly.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/gift-assembly.png
-                    text: |-
-                      Следуйте подсказкам §eупаковочного стола§r и соберите коробку. Готовый подарок сразу попадет в инвентарь. Каждый подарок упаковывается вручную
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_assembly.pages.1.text'
                   - image: ${simulator.storage}/new-year/tutorial/gift-assembly.png
-                    text: |-
-                      §eСтоимость подарка§r показана в его карточке. Награда за доставку зависит от переданного подарка, условий заказа и действующих бонусов
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_assembly.pages.2.text'
               - id: gift-storage
-                title: Подарки в инвентаре
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_storage.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/gift-storage.png?v=897f79805fc8
-                    text: |-
-                      Готовые подарки сразу попадают в §eинвентарь§r. Проверьте запас во вкладке подарков - для обычного рейса сани выберут подарок автоматически
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_storage.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/gift-storage.png?v=897f79805fc8
-                    text: |-
-                      Перед упаковкой проверяйте свободные места во вкладке подарков. Для доставки подойдите к саням и выберите режим рейса в их меню
-          - sectionName: Доставка
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_storage.pages.1.text'
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.section_name'
             topics:
               - id: day-night
-                title: День и ночь
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.day_night.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/day-night.png?v=58cdcf296d9c
-                    text: |-
-                      Игровой §eдень длится 20 минут§r, §eночь - 8 минут§r. Фаза общая для сервера. Время до смены фазы отображается на экране
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.day_night.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/day-night.png?v=58cdcf296d9c
-                    text: |-
-                      Добыча, переработка и упаковка доступны днем и ночью. §eДоставка на санях начинается только ночью§r. Днем можно подготовить подарки и заправить сани
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.day_night.pages.1.text'
               - id: delivery-markers
-                title: Метки доставки
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_markers.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/delivery-markers.png?v=e40f82f6e635
-                    text: |-
-                      Во время рейса §eметка дома§r показывает текущую цель. Сани сами выбирают маршрут и облетают препятствия - управлять полетом не нужно
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_markers.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/delivery-markers.png?v=e40f82f6e635
-                    text: |-
-                      Над домом появится §eшкала сброса§r. Нажмите §eПРОБЕЛ§r в зеленой зоне, чтобы доставить подарок. При промахе подарок останется в инвентаре
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_markers.pages.1.text'
               - id: sleigh-flight
-                title: Полеты на санях
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.sleigh_flight.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/night-delivery.png
-                    text: |-
-                      Подойдите к §eсаням§r и нажмите §eПКМ или ЛКМ§r, чтобы открыть меню. Заправьте их §eдревесиной текущей локации§r и ночью выберите §e«Доставка подарков»§r. Подарок для рейса выбирается автоматически из инвентаря
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.sleigh_flight.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/night-delivery.png
-                    text: |-
-                      Сани сами летят между домами. Нажимайте §eПРОБЕЛ§r по шкале для сброса подарков. Для возвращения на площадку нажмите §eR§r. Когда подарки или ночь закончатся, сани вернутся автоматически
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.sleigh_flight.pages.1.text'
                   - image: ${simulator.storage}/new-year/tutorial/night-delivery.png
-                    text: |-
-                      Улучшение §e«Бездонный бак»§r отключает расход топлива и необходимость заправки до конца сезона. Ночные рейсы, управление и правила доставки остаются такими же
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.sleigh_flight.pages.2.text'
               - id: delivery-orders
-                title: Заказы на изготовление
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_orders.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/delivery-orders.png
-                    text: |-
-                      §eЗаказы поступают автоматически§r, пока вы в игре. В меню саней показано, какой подарок нужно изготовить. §eОдин заказ - один подарок§r, без дополнительных требований к уровню и упаковке
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_orders.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/delivery-orders.png
-                    text: |-
-                      Изготовьте подарок после получения заказа и ночью выберите §e«Доставка заказов»§r. За попадание в дымоход вы получите §eдоплату§r. От ненужного заказа можно отказаться, а при заполнении всех мест таймер новых заказов приостанавливается
-          - sectionName: Питомцы
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_orders.pages.1.text'
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.section_name'
             topics:
               - id: pets
-                title: Питомцы
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.section_name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/pets.png?v=55fc28c9cf1f
-                    text: |-
-                      §eПитомцы§r дают бонусы в активных слотах. Получите питомца из кейса и активируйте его в коллекции. Изначально можно использовать §e4 питомца§r
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.pets.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/pets.png?v=55fc28c9cf1f
-                    text: |-
-                      Питомцы могут усиливать §eденьги, снежинки, скорость добычи и передвижения§r. Характеристики каждого питомца показаны в его карточке
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.pets.pages.1.text'
               - id: auras
-                title: Ауры
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.auras.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/auras.png?v=a879bf93552a
-                    text: |-
-                      §eАуры§r дают визуальный эффект и бонусы к характеристикам. Получите ауру из кейса и выберите ее в коллекции
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.auras.pages.0.text'
               - id: lootboxes
-                title: Кейсы
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.lootboxes.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/lootboxes.png?v=db7c4419518a
-                    text: |-
-                      На площади находятся §eкейс питомцев, донатный кейс питомцев и кейс аур§r. Содержимое и шансы наград показаны в меню каждого кейса
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.lootboxes.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/lootboxes.png?v=db7c4419518a
-                    text: |-
-                      Обычный кейс питомцев или аур открывается за §e100 денег§r. В меню есть варианты на §e3 и 5 открытий§r; для них могут требоваться дополнительные условия. Донатный кейс оплачивается отдельно
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.lootboxes.pages.1.text'
               - id: awakening
-                title: Пробуждение
+                title: 'i18n.simulator.new_year.guide.stages.awakening.display_name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/awakening.png?v=b91ebc882d69
-                    text: "§eПробуждение§r усиливает питомца. У Инота выберите питомца и проверьте стоимость и шанс успеха. Для попытки нужен §eРезонит§r"
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.awakening.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/awakening.png?v=b91ebc882d69
-                    text: |-
-                      Базовый шанс успеха составляет §e50%§r, усиление при успехе - §e10%§r. Итоговые значения показаны перед попыткой
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.awakening.pages.1.text'
               - id: awakening-protection
-                title: Катализатор защиты
+                title: 'i18n.simulator.new_year.awakening.protection_catalyst.display_name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/awakening-protection.png?v=a518f038c95d
-                    text: |-
-                      §eКатализатор защиты§r сохраняет питомца при неудачном пробуждении. Включите его использование перед попыткой
-          - sectionName: События
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.awakening_protection.pages.0.text'
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.section_name'
             topics:
               - id: santa-bag
-                title: Общий мешок
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_bag.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/santa-bag.png
-                    text: |-
-                      Наполняйте §eмешок Санты§r на площади вместе с другими игроками. После заполнения Санта пролетает над картой и разбрасывает подарки
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_bag.pages.0.text'
               - id: santa-flight
-                title: Санта
+                title: 'i18n.simulator.new_year.cats.cats.santa.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/santa-flight.jpg
-                    text: |-
-                      Санта разбрасывает подарки в течение §e40 секунд§r. Интервал между подарками составляет §e1-2,5 секунды§r
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_flight.pages.0.text'
               - id: santa-presents
-                title: Падающие подарки
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_presents.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/santa-presents.jpg
-                    text: |-
-                      Нажмите  ПКМ по упавшему подарку, чтобы получить случайную награду. Подарок исчезает через §e60 секунд§r. За одно событие можно подобрать до §e20 подарков§r
-                  - text: "Санта может подарить §eденьги, бумагу, краску, упаковочную бумагу, резонит или катализатор защиты§r. Награда выбирается случайно"
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_presents.pages.0.text'
+                  - text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_presents.pages.1.text'
                   - image: ${simulator.storage}/new-year/tutorial/santa-presents.jpg
-                    text: |-
-                      §eАвтосбор подарков событий§r подбирает подарки автоматически. Улучшение доступно в меню доната и через кнопку под дисплеем
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_presents.pages.2.text'
               - id: auto-event-gift-collection
-                title: Ивентовый сборщик
+                title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.auto_event_gift_collection.name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/santa-presents.jpg
-                    text: |-
-                      Автоматически собирает подарки новогодних событий
-                      Подбор каждого подарка вручную не требуется
-          - sectionName: Прочее
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.auto_event_gift_collection.pages.0.text'
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.section_name'
             topics:
               - id: patrons
-                title: Покровители
+                title: 'i18n.simulator.new_year.guide.stages.patrons.display_name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/patrons.png
-                    text: |-
-                      §eПокровители§r дают бонусы к доходу, добыче, снежинкам и другим характеристикам, пока находятся в активных слотах. Откройте коллекцию у Велеса и выберите нужных покровителей
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.patrons.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/patrons.png
-                    text: |-
-                      Для получения случайного покровителя нужен §eключ§r. Один ключ собирается из §e10 осколков§r. Редкость и характеристики полученного покровителя указаны в его карточке
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.patrons.pages.1.text'
               - id: upgrade-tree
-                title: Дерево улучшений
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.upgrade_tree.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/upgrade-tree.png?v=13d86a731b08
-                    text: |-
-                      Тратьте §eочки улучшений§r на открытие узлов дерева. Начните с центрального узла и двигайтесь по соединенным веткам. Перед покупкой выберите улучшение, чтобы посмотреть его стоимость и требования
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.upgrade_tree.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/upgrade-tree.png?v=13d86a731b08
-                    text: |-
-                      §eСброс ветки улучшений§r из меню доната возвращает потраченные очки для повторного распределения. Одна покупка дает один сброс
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.upgrade_tree.pages.1.text'
               - id: daily-rewards
-                title: Ежедневные награды
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.daily_rewards.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/daily-rewards.png?v=fc68ba4357c9
-                    text: |-
-                      Обратитесь к NPC §e«Колесо фортуны»§r. В его меню доступны часовое и ежедневное колеса со случайными наградами. Среди призов есть деньги, снежинки, материалы, бустеры и предметы для пробуждения питомцев
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.daily_rewards.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/daily-rewards.png?v=fc68ba4357c9
-                    text: |-
-                      У каждого колеса свой таймер. Оставшееся время до следующего бесплатного вращения показано в меню
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.daily_rewards.pages.1.text'
               - id: cats
-                title: Котики
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.cats.title'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/cats.png?v=701fb028a749
-                    text: |-
-                      §eКотики§r появляются над панелью быстрого доступа и украшают интерфейс. Они не усиливают персонажа и не занимают активные слоты питомцев
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.cats.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/cats.png?v=701fb028a749
-                    text: |-
-                      Обратитесь к §eСнежку§r, откройте коллекцию котиков и выберите полученного котика. Котики доступны за §eснежинки§r, в наградах и в меню доната. Способ получения указан в карточке
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.cats.pages.1.text'
               - id: gift-upgrade
-                title: Апгрейдер подарков
+                title: 'i18n.simulator.new_year.guide.stages.gift_upgrade.display_name'
                 pages:
                   - image: ${simulator.storage}/new-year/tutorial/gift-upgrade.png
-                    text: |-
-                      Обратитесь к NPC §e«Апгрейдер подарков»§r. Выберите подарок из инвентаря и настройте попытку. Перед запуском проверьте шанс успеха и стоимость подарка при успехе
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.gift_upgrade.pages.0.text'
                   - image: ${simulator.storage}/new-year/tutorial/gift-upgrade.png
-                    text: |-
-                      При успехе стоимость подарка увеличится, при неудаче §eподарок потеряется§r. Используйте апгрейдер, только если готовы рискнуть выбранным подарком
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.gift_upgrade.pages.1.text'

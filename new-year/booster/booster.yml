@@ -4,8 +4,8 @@ simulator:
       - &income-booster
         type: stat-booster
         name: local-profit-booster
-        displayName: "Личный бустер дохода"
-        description: "Увеличивает деньги за доставку подарков на 30 минут только вам"
+        displayName: 'i18n.simulator.new_year.booster.boosters.local_profit_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.local_profit_booster.description'
         textureDisplay:
           path: ${simulator.donate.displays.local-profit-booster.path}
         itemDisplay:
@@ -22,15 +22,15 @@ simulator:
 
       - <<: *income-booster
         name: global-profit-booster
-        displayName: Глобальный бустер дохода
-        description: "Увеличивает деньги за доставку подарков на 30 минут всем игрокам"
+        displayName: 'i18n.simulator.new_year.booster.boosters.global_profit_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.global_profit_booster.description'
         boosterType: GLOBAL
 
       - &production-booster
         <<: *income-booster
         name: local-production-booster
-        displayName: "Личный бустер добычи"
-        description: "Увеличивает добычу древесины и цветов на 30 минут только вам"
+        displayName: 'i18n.simulator.new_year.booster.boosters.local_production_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.local_production_booster.description'
         textureDisplay:
           path: ${simulator.donate.displays.local-production-booster.path}
         stat:
@@ -41,15 +41,15 @@ simulator:
 
       - <<: *production-booster
         name: global-production-booster
-        displayName: Глобальный бустер добычи
-        description: "Увеличивает добычу древесины и цветов на 30 минут всем игрокам"
+        displayName: 'i18n.simulator.new_year.booster.boosters.global_production_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.global_production_booster.description'
         boosterType: GLOBAL
 
       - &harvest-booster
         <<: *income-booster
         name: local-harvest-speed-booster
-        displayName: "Личный бустер скорости добычи"
-        description: "Увеличивает частоту ударов по цветам и деревьям на 30 минут только вам"
+        displayName: 'i18n.simulator.new_year.booster.boosters.local_harvest_speed_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.local_harvest_speed_booster.description'
         textureDisplay:
           path: ${simulator.donate.displays.local-harvest-speed-booster.path}
         stat:
@@ -60,15 +60,15 @@ simulator:
 
       - <<: *harvest-booster
         name: global-harvest-speed-booster
-        displayName: Глобальный бустер скорости добычи
-        description: "Увеличивает частоту ударов по цветам и деревьям на 30 минут всем игрокам"
+        displayName: 'i18n.simulator.new_year.booster.boosters.global_harvest_speed_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.global_harvest_speed_booster.description'
         boosterType: GLOBAL
 
       - &snowflake-booster
         <<: *income-booster
         name: local-snowflake-booster
-        displayName: "Личный бустер снежинок"
-        description: "Увеличивает количество снежинок за добычу на 30 минут только вам"
+        displayName: 'i18n.simulator.new_year.booster.boosters.local_snowflake_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.local_snowflake_booster.description'
         textureDisplay:
           path: ${simulator.donate.displays.local-snowflake-booster.path}
         stat:
@@ -79,6 +79,6 @@ simulator:
 
       - <<: *snowflake-booster
         name: global-snowflake-booster
-        displayName: Глобальный бустер снежинок
-        description: "Увеличивает количество снежинок за добычу на 30 минут всем игрокам"
+        displayName: 'i18n.simulator.new_year.booster.boosters.global_snowflake_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.global_snowflake_booster.description'
         boosterType: GLOBAL

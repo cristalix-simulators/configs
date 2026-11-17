@@ -2,23 +2,23 @@ simulator:
   resource:
     resources:
       - name: money
-        displayName: Деньги
-        description: "Валюта для покупки улучшений и открытия кейсов"
+        displayName: 'i18n.simulator.new_year.board.boards.lb_money1.columns.1.name'
+        description: 'i18n.simulator.new_year.resource.resources.money.description'
         textureDisplay:
           path: simulator:textures/resource/money.png
         textDisplay:
           text: 
         shortFormat: true
       - name: snowflakes
-        displayName: Снежинки
-        description: Награда за сбор цветов и рубку деревьев
+        displayName: 'i18n.simulator.new_year.resource.resources.snowflakes.display_name'
+        description: 'i18n.simulator.new_year.resource.resources.snowflakes.description'
         textDisplay:
           text: 
         shortFormat: true
 
       - name: rezonit
-        displayName: "Резонит"
-        description: Используется для пробуждения питомцев
+        displayName: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.crystal.title'
+        description: 'i18n.simulator.new_year.resource.resources.rezonit.description'
         textureDisplay:
           path: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
         shortFormat: false

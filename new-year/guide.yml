@@ -9,10 +9,7 @@ wada:
         currentModelAnimationId: animation.rain.idle
         hitboxWidth: 1.2
         hitboxHeight: 2.2
-        customName: >-
-          §fРейн
-
-          §a<Гайд>
+        customName: 'i18n.simulator.new_year.npc.label|!|i18n.simulator.new_year.npc.names.guide|!|i18n.simulator.new_year.npc.roles.guide'
         metadata:
           worldEntity: guide-npc
           guideMenu: true
@@ -86,39 +83,39 @@ simulator:
       - guide-0-l3
     stages:
       - id: introduction
-        displayName: Первый подарок
+        displayName: 'i18n.simulator.new_year.guide.stages.introduction.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
               id: talk-nye-introduction
               npcKey: guide-1
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Привет! Я §aРейн§r. Давай соберем твой первый §aподарок§r и заработаем на доставке"
+                  - text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Внутри подарка - §aигрушка§r, снаружи - §aупаковка§r из бумаги и краски"
+                  - text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Начнем с §aцветов§r: из них делают краску. Иди за указателем"
+                  - text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "Сделать первый подарок"
+                  - text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-1
-            explanation: "Поговорив с Рейн, ты узнаешь, как работает мастерская. Здесь ты будешь добывать материалы, собирать подарки и доставлять их за деньги - Рейн покажет, с чего начать и как собрать первый подарок"
+            explanation: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.explanation'
         next:
           - stage: flowers
 
       - id: flowers
-        displayName: Цветы
+        displayName: 'i18n.simulator.new_year.guide.stages.flowers.display_name'
         relativeTutorials:
           - flower-harvesting
         requirements:
@@ -127,40 +124,40 @@ simulator:
               id: talk-nye-flowers
               npcKey: guide-2
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Краску для упаковки делают из §aцветов§r с поляны"
+                  - text: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Возьми §aножницы§r и собери §aСнежный первоцвет§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "За сбор еще дают §aснежинки§r - они нужны для найма §aэльфов§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К цветам"
+                  - text: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-2
-            explanation: "Поговорив с Рейн, ты узнаешь, где взять краску для упаковки. Ее делают из цветов, которые растут на поляне, а за их сбор еще и дают снежинки - Рейн подскажет, какой цветок собрать первым и чем его срезать"
+            explanation: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.explanation'
           - requirement:
               type: nye-have-guide-item
               id: nye-have-first-flower
               itemName: snow-primrose
               level: 1
-              displayName: "Собери Снежный первоцвет"
+              displayName: 'i18n.simulator.new_year.guide.stages.flowers.requirements.1.requirement.display_name'
               value: 1
-            explanation: "Собрав Снежный первоцвет, ты получишь сырье для обычной краски. Цветы срезаются ножницами, а сбор занимает немного времени - вдобавок за каждый цветок дают снежинки, которые позже пригодятся для найма эльфов"
+            explanation: 'i18n.simulator.new_year.guide.stages.flowers.requirements.1.explanation'
         next:
           - stage: flower-recycling
 
       - id: flower-recycling
-        displayName: Переработка цветов
+        displayName: 'i18n.simulator.new_year.guide.stages.flower_recycling.display_name'
         relativeTutorials:
           - wood-processing
         requirements:
@@ -169,44 +166,44 @@ simulator:
               id: talk-nye-flower-recycling
               npcKey: guide-3
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Цветок нужно превратить в §aкраску§r у переработчика"
+                  - text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Встань на плиту §a«Сдать все цветы»§r и дождись §a1 обычной краски§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К переработчику"
+                  - text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-3
-            explanation: "Поговорив с Рейн, ты узнаешь, как превратить цветы в краску. Сам цветок для упаковки не подходит, сначала его нужно отдать переработчику - Рейн объяснит, куда встать и сколько краски понадобится"
+            explanation: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.explanation'
           - requirement:
               type: nye-have-guide-item
               id: nye-have-first-paint
               itemName: common-paint
               level: 1
-              displayName: "Получи обычную краску"
+              displayName: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.1.requirement.display_name'
               value: 1
             hints:
               - type: location
                 handlerId: recycler-plate
-                text: "@color@Встаньте в зону, чтобы сдать все цветы в переработчик"
+                text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.1.hints.location.text'
                 point: fl-rec-plate-1
                 size: [2.0, 1.0, 2.0]
                 showPathArrow: false
-            explanation: "Переработав цветы, ты получишь краску для упаковки. Цветы сдаются на плите «Сдать все цветы» у переработчика, а из Снежного первоцвета получается обычная краска - для первого подарка хватит одной"
+            explanation: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.1.explanation'
         next:
           - stage: wood
 
       - id: wood
-        displayName: Деревья
+        displayName: 'i18n.simulator.new_year.guide.stages.wood.display_name'
         relativeTutorials:
           - wood-harvesting
         requirements:
@@ -215,40 +212,40 @@ simulator:
               id: talk-nye-wood
               npcKey: guide-4
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Теперь нужна §aдревесина§r - из нее делают бумагу"
+                  - text: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Возьми §aтопор§r и наруби §a5 древесины§r с елей в лесу"
+                  - text: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Срубленные ели со временем §aвосстанавливаются§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "В лес"
+                  - text: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-4
-            explanation: "Поговорив с Рейн, ты узнаешь, откуда берется бумага для упаковки. Ее делают из древесины, которую рубят топором в лесу - Рейн подскажет, сколько древесины нужно и что будет со срубленными деревьями"
+            explanation: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.explanation'
           - requirement:
               type: nye-have-guide-item
               id: nye-have-first-wood
               itemName: wood
               level: 1
-              displayName: "Добудь 5 единиц древесины"
+              displayName: 'i18n.simulator.new_year.guide.stages.wood.requirements.1.requirement.display_name'
               value: 5
-            explanation: "Добыв 5 единиц древесины, ты соберешь сырье для бумаги. Ель рубится топором за несколько ударов, а срубленные деревья со временем восстанавливаются - останется только отнести древесину на переработку"
+            explanation: 'i18n.simulator.new_year.guide.stages.wood.requirements.1.explanation'
         next:
           - stage: wood-recycling
 
       - id: wood-recycling
-        displayName: Переработка древесины
+        displayName: 'i18n.simulator.new_year.guide.stages.wood_recycling.display_name'
         relativeTutorials:
           - wood-processing
         requirements:
@@ -257,44 +254,44 @@ simulator:
               id: talk-nye-wood-recycling
               npcKey: guide-5
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Этот переработчик делает из §aдревесины§r §aбумагу§r для упаковки"
+                  - text: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Встань на плиту §a«Сдать все бревна»§r и получи §a5 бумаги§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К переработчику"
+                  - text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-5
-            explanation: "Поговорив с Рейн, ты узнаешь, как получить бумагу из древесины. Бумага станет основой упаковки, а делает ее переработчик древесины - Рейн объяснит, как сдать древесину и сколько бумаги понадобится"
+            explanation: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.0.explanation'
           - requirement:
               type: nye-have-guide-item
               id: nye-have-first-paper
               itemName: paper
               level: 1
-              displayName: "Подготовь 5 единиц бумаги"
+              displayName: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.1.requirement.display_name'
               value: 5
             hints:
               - type: location
                 handlerId: recycler-plate
-                text: "@color@Встаньте в зону, чтобы сдать все бревна в переработчик"
+                text: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.1.hints.location.text'
                 point: wd-rec-plate-1
                 size: [2.0, 1.0, 2.0]
                 showPathArrow: false
-            explanation: "Переработав древесину, ты получишь бумагу для упаковки. Древесина сдается на плите «Сдать все бревна», а для первой упаковки нужно 5 единиц бумаги - вместе с обычной краской этого хватит на один рецепт"
+            explanation: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.1.explanation'
         next:
           - stage: toy-machines
 
       - id: toy-machines
-        displayName: Автоматы с игрушками
+        displayName: 'i18n.simulator.new_year.guide.stages.toy_machines.display_name'
         relativeTutorials:
           - toy-machines
         requirements:
@@ -303,50 +300,50 @@ simulator:
               id: talk-nye-toy-machines
               npcKey: guide-6
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Игрушку для подарка выдают §aавтоматы§r на фабрике"
+                  - text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Нажми  ПКМ по §aизумрудному автомату§r - игрушка попадет в инвентарь"
+                  - text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "На обучении ты получишь §aобычную игрушку первого уровня§r - она подойдет к первой упаковке"
+                  - text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К автомату"
+                  - text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-6
-            explanation: "Поговорив с Рейн, ты узнаешь, где взять игрушку для подарка. Игрушки выдают автоматы на фабрике, и у каждой есть редкость, состояние и вес - Рейн подскажет, с какого автомата начать"
+            explanation: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.explanation'
           - requirement:
               type: nye-guide-action
               id: nye-use-first-toy-machine
               statistic: nye:toy-machine-uses
-              displayName: "Получи игрушку из автомата"
+              displayName: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.1.requirement.display_name'
               value: 1
             hints:
               - type: location
                 handlerId: toy-machine
                 point: toy1-machine-1
-                text: "@color@Нажмите §r@color@ ПКМ,\n@color@чтобы получить игрушку"
+                text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.1.hints.location.text'
                 size: [2.0, 3.0, 2.0]
                 showPathArrow: true
               - type: element
                 handlerId: main-hud
                 sequenceId: nye.main-hud
                 showHintKey: money
-            explanation: "Получи одну игрушку из изумрудного автомата первого уровня. На этом шаге обучения она гарантированно будет обычной и подойдет к обычной упаковочной бумаге для первого подарка"
+            explanation: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.1.explanation'
         next:
           - stage: wrapping-paper
 
       - id: wrapping-paper
-        displayName: Крафт бумаги
+        displayName: 'i18n.simulator.new_year.guide.stages.wrapping_paper.display_name'
         relativeTutorials:
           - wrapping-paper
         requirements:
@@ -355,45 +352,45 @@ simulator:
               id: talk-nye-wrapping-paper
               npcKey: guide-7
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Из бумаги и краски делают §aупаковочную бумагу§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Открой станцию §a«Создать упаковочную бумагу»§r и выбери обычный рецепт"
+                  - text: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К станку"
+                  - text: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-7
-            explanation: "Поговорив с Рейн, ты узнаешь, как сделать упаковку для подарка. Ее создают на отдельной станции из бумаги и краски - Рейн объяснит, какой рецепт выбрать и сколько материалов он потребует"
+            explanation: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.0.explanation'
           - requirement:
               type: nye-have-guide-item
               id: nye-have-first-wrapping-paper
               itemName: common-wrapping-paper
               level: 1
-              displayName: "Создай обычную упаковочную бумагу"
+              displayName: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.1.requirement.display_name'
               value: 1
             hints:
               - type: location
                 handlerId: location
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть\n@color@станцию упаковочной бумаги"
+                text: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.1.hints.location.text'
                 point: wrap-craft-l1
                 size: [3.9, 1.15, 0.3]
                 origin: [0.5, 0.5, 0.5]
                 showPathArrow: true
-            explanation: "Создав упаковочную бумагу, ты подготовишь все для сборки подарка. На станции выбирается обычный рецепт, который тратит 5 единиц бумаги и 1 обычную краску - готовую упаковку останется соединить с игрушкой"
+            explanation: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.1.explanation'
         next:
           - stage: gift-crafting
 
       - id: gift-crafting
-        displayName: Крафт подарков
+        displayName: 'i18n.simulator.new_year.guide.stages.gift_crafting.display_name'
         relativeTutorials:
           - gift-assembly
         requirements:
@@ -402,47 +399,47 @@ simulator:
               id: talk-nye-gift-crafting
               npcKey: guide-8
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Осталось собрать §aподарок§r из игрушки и упаковки"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Открой станцию §a«Упаковать подарок»§r и складывай коробку по подсказкам"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Готовый подарок попадет в §aинвентарь§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К упаковке"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-8
-            explanation: "Поговорив с Рейн, ты узнаешь, как собрать подарок. Игрушку и упаковку соединяют на упаковочном столе, а коробку складывают вручную - Рейн подскажет, что делать на каждом шаге сборки"
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.explanation'
           - requirement:
               type: nye-guide-action
               id: nye-craft-first-gift
               statistic: nye:gifts-crafted
-              displayName: "Собери первый подарок"
+              displayName: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.1.requirement.display_name'
               value: 1
             hints:
               - type: location
                 handlerId: location
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть\n@color@станцию упаковки подарков"
+                text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.1.hints.location.text'
                 point: gift-craft-l1
                 size: [3.9, 1.15, 0.3]
                 origin: [0.5, 0.5, 0.5]
                 showPathArrow: true
-            explanation: "Собрав первый подарок, ты сможешь отправить его на доставку. На станции «Упаковать подарок» выбираются игрушка и упаковка, а коробка складывается по подсказкам - готовый подарок сразу попадет в инвентарь"
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.1.explanation'
         next:
           - stage: gift-delivery
 
       - id: gift-delivery
-        displayName: Доставка на санях
+        displayName: 'i18n.simulator.new_year.guide.stages.gift_delivery.display_name'
         relativeTutorials:
           - day-night
           - sleigh-flight
@@ -453,47 +450,47 @@ simulator:
               id: talk-nye-gift-delivery
               npcKey: guide-9
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Готовый подарок пора §aдоставить§r. Сани отправляются в рейс §aтолько ночью§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Подойди к §aсаням§r и нажми  ПКМ, чтобы открыть меню"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Заправь сани §aдревесиной первой локации§r через кнопки в меню"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Дождись ночи и нажми §a«Доставка подарков»§r. Сани сами полетят к нужному дому"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.2.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Нажми §aПРОБЕЛ§r, когда указатель окажется в §aзеленой зоне§r. При промахе подарок останется у тебя"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.3.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "После первой доставки сани вернутся на площадку. В обычном рейсе можно вернуться по клавише §aR§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.4.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К саням"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-9
-            explanation: "Поговорив с Рейн, ты узнаешь, как доставлять подарки на санях. Открой меню у площадки отправления, заправь сани древесиной первой локации и дождись ночи - маршрут сани пройдут сами, а подарок нужно сбросить по сигналу"
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.explanation'
           - requirement:
               type: nye-deliver-guide-gift
               id: nye-deliver-first-gift
               worldId: '1'
               chimneyId: house-1
-            explanation: "Доставив первый подарок на санях, ты получишь деньги на развитие мастерской. Стрелка приведет к площадке отправления. В меню заправь сани древесиной первой локации, дождись ночи и выбери «Доставка подарков». Над домом нажми ПРОБЕЛ в зеленой зоне - за попадание начисляется награда, а при промахе подарок сохраняется. После успешной учебной доставки сани вернут тебя на площадку"
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.1.explanation'
         next:
           - stage: patrons
 
       - id: patrons
-        displayName: Покровители
+        displayName: 'i18n.simulator.new_year.guide.stages.patrons.display_name'
         relativeTutorials:
           - patrons
         requirements:
@@ -502,27 +499,27 @@ simulator:
               id: talk-nye-patrons
               npcKey: guide-10
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "§aПокровители§r дают бонусы к доходу и добыче"
+                  - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Я дам тебе §aключ§r - открой коллекцию у §aВелеса§r и получи покровителя"
+                  - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Поставь его в §aактивный слот§r, иначе бонусы не работают"
+                  - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К покровителям"
+                  - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-10
-            explanation: "Поговорив с Рейн, ты узнаешь, зачем нужны покровители. Пока покровитель стоит в активном слоте, он дает бонусы к доходу, добыче и другим характеристикам - Рейн расскажет, где их получить"
+            explanation: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.explanation'
           - requirement:
               type: nye-roll-patron
               id: nye-roll-first-patron
@@ -530,14 +527,14 @@ simulator:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть коллекцию покровителей"
+                text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.1.hints.entity.text'
                 metadataValue: patron
-            explanation: "Получив покровителя, ты сможешь усилить доход и добычу. Коллекция открывается у Велеса, а случайный покровитель выдается за ключ из 10 осколков - для обучения Рейн выдаст тебе один ключ"
+            explanation: 'i18n.simulator.new_year.guide.stages.patrons.requirements.1.explanation'
         next:
           - stage: pet-case
 
       - id: pet-case
-        displayName: Кейс с питомцами
+        displayName: 'i18n.simulator.new_year.guide.stages.pet_case.display_name'
         relativeTutorials:
           - lootboxes
         requirements:
@@ -546,24 +543,24 @@ simulator:
               id: talk-nye-pet-case
               npcKey: guide-11
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "§aПитомцы§r дают бонусы, и чем выше редкость, тем они сильнее"
+                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Открой первый §aкейс§r и поставь питомца в §aактивный слот§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К кейсу"
+                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-11
-            explanation: "Поговорив с Рейн, ты узнаешь, зачем нужны питомцы. Пока питомец стоит в активном слоте, он дает бонусы к характеристикам - Рейн расскажет, где взять питомцев и от чего зависит сила их бонусов"
+            explanation: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.explanation'
           - requirement:
               type: open-loot-box
               id: nye-open-first-pet-case
@@ -573,16 +570,16 @@ simulator:
             hints:
               - type: location
                 handlerId: location
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть меню кейса"
+                text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.1.hints.location.text'
                 point: lb-pet1
                 size: [1.5, 2, 1.5]
                 showPathArrow: false
-            explanation: "Открыв кейс с питомцами, ты получишь своего первого питомца. Какой именно выпадет, решает случай, а чем выше редкость питомца, тем сильнее его бонусы - не забудь поставить его в активный слот через коллекцию"
+            explanation: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.1.explanation'
         next:
           - stage: awakening
 
       - id: awakening
-        displayName: Пробуждение
+        displayName: 'i18n.simulator.new_year.guide.stages.awakening.display_name'
         relativeTutorials:
           - awakening
         requirements:
@@ -591,27 +588,27 @@ simulator:
               id: talk-nye-awakening
               npcKey: guide-12
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "§aИнот§r пробуждает питомцев за §aрезонит§r - их бонусы становятся сильнее"
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "При неудаче питомец пропадет, если не включить §aКатализатор защиты§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Я дам резонит и катализатор. Включи защиту и попробуй - засчитается любая попытка"
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "Понятно"
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-12
-            explanation: "Поговорив с Рейн, ты узнаешь, как сделать питомца сильнее. За резонит Инот пробуждает питомца и повышает его бонусы, но при неудаче питомец исчезнет - уберечь его поможет Катализатор защиты"
+            explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.explanation'
           - requirement:
               type: awake-object
               id: nye-awake-first-pet
@@ -622,38 +619,38 @@ simulator:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть меню пробуждения"
+                text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.hints.entity.text'
                 metadataValue: awakening
-            explanation: "Пробудив питомца у Инота, ты сможешь усилить его бонусы. Каждое пробуждение стоит резонит и удается не всегда - зато для этого этапа засчитается любая попытка, даже неудачная"
+            explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.explanation'
         next:
           - stage: quests
 
       - id: quests
-        displayName: Квестовик
+        displayName: 'i18n.simulator.new_year.guide.stages.quests.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
               id: talk-nye-quests
               npcKey: guide-13
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "У §aСнеговичка§r есть задания с наградами"
+                  - text: 'i18n.simulator.new_year.guide.stages.quests.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Возьми задание - прогресс видно в §aменю заданий§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.quests.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К заданиям"
+                  - text: 'i18n.simulator.new_year.guide.stages.quests.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-13
-            explanation: "Поговорив с Рейн, ты узнаешь, где брать задания. Их выдает Снеговичок, и за каждое выполненное задание полагается награда - Рейн расскажет, как задания помогут быстрее развивать мастерскую"
+            explanation: 'i18n.simulator.new_year.guide.stages.quests.requirements.0.explanation'
           - requirement:
               type: complete-quest
               id: nye-complete-first-quest
@@ -663,14 +660,14 @@ simulator:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть меню заданий"
+                text: 'i18n.simulator.new_year.guide.stages.quests.requirements.1.hints.entity.text'
                 metadataValue: quest
-            explanation: "Выполнив задание Снеговичка, ты получишь дополнительную награду. Сначала задание нужно взять в его меню, а прогресс по нему засчитывается автоматически, пока ты играешь - условия и награда видны в меню заданий"
+            explanation: 'i18n.simulator.new_year.guide.stages.quests.requirements.1.explanation'
         next:
           - stage: event-gifts
 
       - id: event-gifts
-        displayName: Подарки и событие
+        displayName: 'i18n.simulator.new_year.guide.stages.event_gifts.display_name'
         relativeTutorials:
           - santa-bag
           - santa-presents
@@ -680,46 +677,46 @@ simulator:
               id: talk-nye-event-gifts
               npcKey: guide-14
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Подарки можно сдавать в §aмешок Санты§r на площади"
+                  - text: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Когда игроки локации наполнят мешок, пролетит §aСанта§r и разбросает подарки"
+                  - text: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Жми  ПКМ по упавшим подаркам, пока они не исчезли"
+                  - text: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "Понятно"
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-14
-            explanation: "Поговорив с Рейн, ты узнаешь, как запустить полет Санты. Готовые подарки можно не только доставлять, но и сдавать в общий мешок на площади - Рейн объяснит, что будет, когда мешок наполнится"
+            explanation: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.0.explanation'
           - requirement:
               type: nye-guide-action
               id: nye-add-first-bag-gift
               statistic: nye:santa-bag-gifts
-              displayName: "Положи 1 подарок в мешок Санты"
+              displayName: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.1.requirement.display_name'
               value: 1
             hints:
               - type: location
                 handlerId: location
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть мешок Санты"
+                text: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.1.hints.location.text'
                 point: santa-bag-1
                 size: [2.75, 3.0, 2.75]
                 showPathArrow: true
-            explanation: "Положив подарок в мешок Санты, ты приблизишь его полет над локацией. Мешок наполняют все игроки локации, и у каждой локации он свой - когда он заполнится, Санта разбросает подарки, которые подбираются нажатием  ПКМ"
+            explanation: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.1.explanation'
         next:
           - stage: important-npcs
 
       - id: important-npcs
-        displayName: Котики и колесо фортуны
+        displayName: 'i18n.simulator.new_year.guide.stages.important_npcs.display_name'
         relativeTutorials:
           - cats
           - daily-rewards
@@ -729,45 +726,45 @@ simulator:
               id: talk-nye-important-npcs
               npcKey: guide-15
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "У §aСнежка§r можно выбрать §aкотика§r для интерфейса - бонусов он не дает"
+                  - text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "У §aКолеса фортуны§r есть часовое и ежедневное колесо с бесплатными попытками"
+                  - text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Подойди к нему и запусти одну прокрутку"
+                  - text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К колесу"
+                  - text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-15
-            explanation: "Поговорив с Рейн, ты узнаешь про котиков и колесо фортуны. Котиков выбирают у Снежка для украшения интерфейса, а колесо фортуны дает случайные награды - Рейн расскажет, как часто его можно крутить бесплатно"
+            explanation: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.explanation'
           - requirement:
               type: nye-guide-action
               id: nye-spin-first-wheel
               statistic: nye:fortune-wheel-spins
-              displayName: "Крути колесо фортуны"
+              displayName: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.1.requirement.display_name'
               value: 1
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть колесо фортуны"
+                text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.1.hints.entity.text'
                 metadataValue: fortune-wheel
-            explanation: "Прокрутив колесо фортуны, ты получишь случайную награду. В меню есть часовое и ежедневное колесо, и у каждого свой таймер бесплатной попытки - заглядывай к нему, как только таймер обнулится"
+            explanation: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.1.explanation'
         next:
           - stage: gift-upgrade
 
       - id: gift-upgrade
-        displayName: Апгрейдер подарков
+        displayName: 'i18n.simulator.new_year.guide.stages.gift_upgrade.display_name'
         relativeTutorials:
           - gift-upgrade
         requirements:
@@ -776,67 +773,67 @@ simulator:
               id: talk-nye-gift-upgrade
               npcKey: guide-16
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "§aАпгрейдер подарков§r повышает их стоимость, но при неудаче §cподарок пропадет§r"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Выбери подарок, которым не жалко рискнуть. Засчитается любая попытка"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "К апгрейдеру"
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-16
-            explanation: "Поговорив с Рейн, ты узнаешь, как повысить стоимость подарка. Апгрейдер может сделать подарок дороже, но при неудаче подарок потеряется - Рейн подскажет, как выбрать подарок для попытки"
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.0.explanation'
           - requirement:
               type: nye-guide-action
               id: nye-try-first-gift-upgrade
               statistic: nye:gift-upgrade-attempts
-              displayName: "Попробуй улучшить подарок в апгрейдере"
+              displayName: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.1.requirement.display_name'
               value: 1
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы открыть апгрейдер подарков"
+                text: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.1.hints.entity.text'
                 metadataValue: gift-upgrade
-            explanation: "Попробовав улучшить подарок, ты сможешь повысить его стоимость. Перед попыткой видны шанс успеха и стоимость при успехе, а при неудаче подарок пропадет - для этого этапа засчитается любая попытка, даже неудачная"
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.1.explanation'
         next:
           - stage: finale
 
       - id: finale
-        displayName: Конец
+        displayName: 'i18n.simulator.new_year.guide.stages.finale.display_name'
         requirements:
           - requirement:
               type: talk-with-npc
               id: talk-nye-finale
               npcKey: guide-17
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
-                  - text: "Ты прошел основы - дальше развивай §aмастерскую§r сам"
+                  - text: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.requirement.dialog.dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Днем собирай материалы и делай подарки, ночью - доставляй"
+                  - text: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Улучшай инструменты, нанимай §aэльфов§r и выполняй задания"
+                  - text: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "Готово"
+                  - text: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
               - type: entity
                 handlerId: entity
                 showPathArrow: true
-                text: "@color@Нажмите §r@color@ ПКМ, чтобы поговорить с Рейн"
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-17
-            explanation: "Поговорив с Рейн, ты завершишь обучение и узнаешь, чем заняться дальше. Впереди свободная игра, в которой ты будешь добывать материалы, собирать подарки, нанимать эльфов и доставлять подарки ночью - а если запутаешься, Рейн всегда ждет тебя на старте"
+            explanation: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.explanation'
         next: []

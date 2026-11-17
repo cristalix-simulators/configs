@@ -3,12 +3,12 @@ simulator:
     rewardQuality:
       common: &ny-bp-common
         id: common
-        title: Обычная
+        title: 'i18n.simulator.new_year.battle_pass.reward_quality.common.title'
         color: '#ffffffff'
 
       premium: &ny-bp-premium
         id: premium
-        title: Премиум
+        title: 'i18n.simulator.new_year.battle_pass.reward_quality.premium.title'
         color: '#ffd700ff'
 
     levels:
@@ -26,8 +26,8 @@ simulator:
               scale: 1.0
             quality: *ny-bp-common
             tooltip:
-              title: 100 денег
-              description: "Награда обычной линии за первый уровень"
+              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|100'
+              description: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.description'
 
         premiumRewardType: DIRECT
         premiumRewards:
@@ -42,8 +42,8 @@ simulator:
               scale: 1.0
             quality: *ny-bp-premium
             tooltip:
-              title: 200 денег
-              description: "Награда премиальной линии за первый уровень"
+              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|200'
+              description: 'i18n.simulator.new_year.battle_pass.levels.0.premium_rewards.0.tooltip.description'
 
       - requiredXp: 100
         rewardType: DIRECT
@@ -59,8 +59,8 @@ simulator:
               scale: 1.0
             quality: *ny-bp-common
             tooltip:
-              title: 300 денег
-              description: "Награда обычной линии за второй уровень"
+              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|300'
+              description: 'i18n.simulator.new_year.battle_pass.levels.1.rewards.0.tooltip.description'
 
         premiumRewardType: DIRECT
         premiumRewards:
@@ -75,8 +75,8 @@ simulator:
               scale: 1.0
             quality: *ny-bp-premium
             tooltip:
-              title: 600 денег
-              description: "Награда премиальной линии за второй уровень"
+              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|600'
+              description: 'i18n.simulator.new_year.battle_pass.levels.1.premium_rewards.0.tooltip.description'
 
       - requiredXp: 100
         rewardType: DIRECT
@@ -92,8 +92,8 @@ simulator:
               scale: 1.0
             quality: *ny-bp-common
             tooltip:
-              title: 500 денег
-              description: "Награда обычной линии за третий уровень"
+              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|500'
+              description: 'i18n.simulator.new_year.battle_pass.levels.2.rewards.0.tooltip.description'
 
         premiumRewardType: DIRECT
         premiumRewards:
@@ -108,5 +108,5 @@ simulator:
               scale: 1.0
             quality: *ny-bp-premium
             tooltip:
-              title: 1000 денег
-              description: "Награда премиальной линии за третий уровень"
+              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|1000'
+              description: 'i18n.simulator.new_year.battle_pass.levels.2.premium_rewards.0.tooltip.description'
