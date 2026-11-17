@@ -2,7 +2,7 @@ newYear:
   giftDelivery:
     sleigh:
       stationPoint: sleigh
-      requireNearStation: false
+      requireNearStation: true
       enabled: true
       maximumOrders: 3
       minimumOrderSeconds: 300
@@ -19,8 +19,9 @@ newYear:
       timingToleranceMillis: 200
       targetWidth: 0.18
       maximumFlightSeconds: 180
-      cameraHeight: 5
-      cameraSide: 7
+      cameraHeight: 2.5
+      cameraSide: 6
+      modelYaw: 180
       model:
         path: bedrock/sleighs/christmas_santa_sled_java.model
         animation: idle
