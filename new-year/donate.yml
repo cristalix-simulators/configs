@@ -100,8 +100,6 @@ simulator:
         '1': 499
       cargo-module:
         '1': 299
-      auto-gift-delivery:
-        '1': 199
       auto-event-gift-collection:
         '1': 249
       global-profit-booster:
@@ -247,9 +245,6 @@ simulator:
       cargo-module:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/cargo-module.png
-      auto-gift-delivery:
-        type: texture
-        path: ${simulator.storage}/new-year/donate/workshop/auto-gift-delivery.png
       auto-event-gift-collection:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/auto-event-gift-collection.png
@@ -576,12 +571,6 @@ simulator:
       humanDescription: Удвоенная скорость восстановления энергии эльфов
       limit: 1
 
-    - id: auto-gift-delivery
-      display: ${simulator.donate.displays.auto-gift-delivery}
-      price:
-        '1': ${simulator.donate.prices.auto-gift-delivery.1}
-      category: GAME_ITEM
-      humanDescription: Автоматическая отправка подарков в центральный мешок
     - id: auto-event-gift-collection
       display: ${simulator.donate.displays.auto-event-gift-collection}
       price:

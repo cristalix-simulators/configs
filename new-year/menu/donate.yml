@@ -690,30 +690,6 @@ wada:
               type: dropDown
               amounts: [ 1 ]
             rarityColor: [ 210, 154, 55, 255 ]
-          - key: auto-gift-delivery
-            name: Почта Деда Мороза
-            description: |-
-              §b• §fАвтоматически отправляет собранные подарки в центральный мешок
-              §b• §fНе требует переносить подарки вручную
-
-              §cДействует до конца сезона
-            tags:
-            - ${simulator.donate.tags.automation}
-            display: ${simulator.donate.displays.auto-gift-delivery}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.auto-gift-delivery.1}
-            amount: &id010
-              type: dropDown
-              amounts:
-              - 1
-            rarityColor: &id011
-            - 72
-            - 156
-            - 194
-            - 255
           - key: auto-event-gift-collection
             name: Ивентовый сборщик
             description: |-
@@ -729,8 +705,15 @@ wada:
               price:
                 donate:
                   '1': ${simulator.donate.prices.auto-event-gift-collection.1}
-            amount: *id010
-            rarityColor: *id011
+            amount: &id010
+              type: dropDown
+              amounts:
+              - 1
+            rarityColor: &id011
+            - 72
+            - 156
+            - 194
+            - 255
           - key: tireless-elves
             name: Неутомимые эльфы
             description: |-
