@@ -47,11 +47,11 @@ simulator:
 
       - &harvest-booster
         <<: *income-booster
-        name: local-ore-respawn-booster
+        name: local-harvest-speed-booster
         displayName: "Личный бустер скорости добычи"
         description: "Увеличивает частоту ударов по цветам и деревьям на 30 минут только вам"
         textureDisplay:
-          path: ${simulator.donate.displays.local-ore-respawn-booster.path}
+          path: ${simulator.donate.displays.local-harvest-speed-booster.path}
         stat:
           type: percent
           name: harvest-speed
@@ -59,7 +59,7 @@ simulator:
         emoji: 
 
       - <<: *harvest-booster
-        name: global-ore-respawn-booster
+        name: global-harvest-speed-booster
         displayName: Глобальный бустер скорости добычи
         description: "Увеличивает частоту ударов по цветам и деревьям на 30 минут всем игрокам"
         boosterType: GLOBAL

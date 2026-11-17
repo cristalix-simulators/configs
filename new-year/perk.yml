@@ -1,6 +1,18 @@
 simulator:
   perk:
     perks:
+      - name: fast-nature-respawn
+        displayName: Быстрое восстановление природы
+        description: Ускоряет восстановление деревьев и цветов в 2 раза
+        textureDisplay:
+          path: ${simulator.donate.displays.fast-nature-respawn.path}
+
+      - name: rare-flower-luck
+        displayName: Удача цветовода
+        description: Повышает шанс редких цветов при восстановлении и сборе эльфами
+        textureDisplay:
+          path: ${simulator.donate.displays.rare-flower-luck.path}
+
       - name: auto-event-gift-collection
         displayName: Ивентовый сборщик
         description: Автоматически собирает ваши подарки ивента после приземления

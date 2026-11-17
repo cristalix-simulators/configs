@@ -320,7 +320,7 @@ wada:
                 §b• §fУвеличивает частоту ударов по цветам и деревьям для всех игроков на 30 минут
 
                 §c• §fПрименяется в инвентаре
-              display: ${simulator.donate.displays.global-ore-respawn-booster}
+              display: ${simulator.donate.displays.global-harvest-speed-booster}
               amount: 1
             - title: Глобальный бустер снежинок
               description: |-
@@ -334,7 +334,7 @@ wada:
             description: |-
               §b• §fГлобальный бустер дохода §7- §f ${simulator.donate.prices.global-profit-booster.1}
               §b• §fГлобальный бустер добычи §7- §f ${simulator.donate.prices.global-production-booster.1}
-              §b• §fГлобальный бустер скорости добычи §7- §f ${simulator.donate.prices.global-ore-respawn-booster.1}
+              §b• §fГлобальный бустер скорости добычи §7- §f ${simulator.donate.prices.global-harvest-speed-booster.1}
               §b• §fГлобальный бустер снежинок §7- §f ${simulator.donate.prices.global-snowflake-booster.1}
 
               §c• §fПрименяется в инвентаре
@@ -402,7 +402,7 @@ wada:
               type: dropDown
               amounts: [1, 5, 10]
             rarityColor: *id009
-          - key: global-ore-respawn-booster
+          - key: global-harvest-speed-booster
             limit: -1
             name: Глобальный бустер скорости добычи
             description: |-
@@ -411,14 +411,14 @@ wada:
               §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
-            display: ${simulator.donate.displays.global-ore-respawn-booster}
+            display: ${simulator.donate.displays.global-harvest-speed-booster}
             price:
               type: dynamic
               price:
                 donate:
-                  '1': ${simulator.donate.prices.global-ore-respawn-booster.1}
-                  '5': ${simulator.donate.prices.global-ore-respawn-booster.5}
-                  '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
+                  '1': ${simulator.donate.prices.global-harvest-speed-booster.1}
+                  '5': ${simulator.donate.prices.global-harvest-speed-booster.5}
+                  '10': ${simulator.donate.prices.global-harvest-speed-booster.10}
             amount:
               type: dropDown
               amounts: [1, 5, 10]
@@ -468,7 +468,7 @@ wada:
                 §b• §fДействует 30 минут только на вас
 
                 §c• §fПрименяется в инвентаре
-              display: ${simulator.donate.displays.local-ore-respawn-booster}
+              display: ${simulator.donate.displays.local-harvest-speed-booster}
               amount: 1
             - title: Личный бустер снежинок
               description: |-
@@ -483,7 +483,7 @@ wada:
             description: |-
               §b• §fЛичный бустер дохода §7- §f ${simulator.donate.prices.local-profit-booster.1}
               §b• §fЛичный бустер добычи §7- §f ${simulator.donate.prices.local-production-booster.1}
-              §b• §fЛичный бустер скорости добычи §7- §f ${simulator.donate.prices.local-ore-respawn-booster.1}
+              §b• §fЛичный бустер скорости добычи §7- §f ${simulator.donate.prices.local-harvest-speed-booster.1}
               §b• §fЛичный бустер снежинок §7- §f ${simulator.donate.prices.local-snowflake-booster.1}
 
               §c• §fПрименяется в инвентаре
@@ -549,7 +549,7 @@ wada:
               type: dropDown
               amounts: [1, 5, 10]
             rarityColor: *id007
-          - key: local-ore-respawn-booster
+          - key: local-harvest-speed-booster
             limit: -1
             name: "Личный бустер скорости добычи"
             description: |-
@@ -559,14 +559,14 @@ wada:
               §c• §fПрименяется в инвентаре
             tags:
             - ${simulator.donate.tags.booster}
-            display: ${simulator.donate.displays.local-ore-respawn-booster}
+            display: ${simulator.donate.displays.local-harvest-speed-booster}
             price:
               type: dynamic
               price:
                 donate:
-                  '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
-                  '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
-                  '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
+                  '1': ${simulator.donate.prices.local-harvest-speed-booster.1}
+                  '5': ${simulator.donate.prices.local-harvest-speed-booster.5}
+                  '10': ${simulator.donate.prices.local-harvest-speed-booster.10}
             amount:
               type: dropDown
               amounts: [1, 5, 10]
@@ -828,10 +828,11 @@ wada:
             - 255
             - 255
           - key: fast-nature-respawn
+            limit: 1
             name: "Быстрое восстановление природы"
             description: |-
-              §b• §fУскоряет восстановление цветков
-              §b• §fУскоряет восстановление срубленных деревьев
+              §b• §fУскоряет восстановление цветков §eв 2 раза
+              §b• §fУскоряет восстановление срубленных деревьев §eв 2 раза
 
               §cДействует до конца сезона
             tags:
@@ -849,10 +850,12 @@ wada:
             - 118
             - 255
           - key: rare-flower-luck
+            limit: 1
             name: Удача цветовода
             description: |-
               §b• §fПовышает шанс появления более редких цветов
               §b• §fДействует при каждом восстановлении цветков
+              §b• §fРаботает на эльфов, включая офлайн-сбор
 
               §cДействует до конца сезона
             tags:

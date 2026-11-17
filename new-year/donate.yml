@@ -78,7 +78,7 @@ simulator:
         '1': 129
         '5': 625
         '10': 1225
-      local-ore-respawn-booster:
+      local-harvest-speed-booster:
         '1': 129
         '5': 625
         '10': 1225
@@ -110,7 +110,7 @@ simulator:
         '1': 199
         '5': 965
         '10': 1890
-      global-ore-respawn-booster:
+      global-harvest-speed-booster:
         '1': 199
         '5': 965
         '10': 1890
@@ -222,9 +222,9 @@ simulator:
       local-production-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/production-booster.png?t=1
-      local-ore-respawn-booster:
+      local-harvest-speed-booster:
         type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png?t=1
+        path: ${simulator.storage}/new-year/donate/boosters/harvest-speed-booster.png?t=1
       local-snowflake-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/snowflake-booster.png?t=1
@@ -252,9 +252,9 @@ simulator:
       global-production-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/production-booster.png?t=1
-      global-ore-respawn-booster:
+      global-harvest-speed-booster:
         type: texture
-        path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png?t=1
+        path: ${simulator.storage}/new-year/donate/boosters/harvest-speed-booster.png?t=1
       global-snowflake-booster:
         type: texture
         path: ${simulator.storage}/new-year/donate/boosters/snowflake-booster.png?t=1
@@ -499,12 +499,12 @@ simulator:
       category: BOOSTER
       humanDescription: "Личный бустер добычи"
       limit: -1
-    - id: local-ore-respawn-booster
-      display: ${simulator.donate.displays.local-ore-respawn-booster}
+    - id: local-harvest-speed-booster
+      display: ${simulator.donate.displays.local-harvest-speed-booster}
       price:
-        '1': ${simulator.donate.prices.local-ore-respawn-booster.1}
-        '5': ${simulator.donate.prices.local-ore-respawn-booster.5}
-        '10': ${simulator.donate.prices.local-ore-respawn-booster.10}
+        '1': ${simulator.donate.prices.local-harvest-speed-booster.1}
+        '5': ${simulator.donate.prices.local-harvest-speed-booster.5}
+        '10': ${simulator.donate.prices.local-harvest-speed-booster.10}
       category: BOOSTER
       humanDescription: "Личный бустер скорости добычи"
       limit: -1
@@ -591,12 +591,12 @@ simulator:
       category: BOOSTER
       humanDescription: Глобальный бустер добычи
       limit: -1
-    - id: global-ore-respawn-booster
-      display: ${simulator.donate.displays.global-ore-respawn-booster}
+    - id: global-harvest-speed-booster
+      display: ${simulator.donate.displays.global-harvest-speed-booster}
       price:
-        '1': ${simulator.donate.prices.global-ore-respawn-booster.1}
-        '5': ${simulator.donate.prices.global-ore-respawn-booster.5}
-        '10': ${simulator.donate.prices.global-ore-respawn-booster.10}
+        '1': ${simulator.donate.prices.global-harvest-speed-booster.1}
+        '5': ${simulator.donate.prices.global-harvest-speed-booster.5}
+        '10': ${simulator.donate.prices.global-harvest-speed-booster.10}
       category: BOOSTER
       humanDescription: Глобальный бустер скорости добычи
       limit: -1
@@ -634,6 +634,7 @@ simulator:
       category: GAME_ITEM
       humanDescription: "Сани с бесконечным топливом для ночных полетов до конца сезона"
     - id: fast-nature-respawn
+      limit: 1
       display: ${simulator.donate.displays.fast-nature-respawn}
       price:
         '1': ${simulator.donate.prices.fast-nature-respawn.1}
@@ -741,29 +742,29 @@ simulator:
         '1': ${simulator.donate.prices.battle-pass-skip-level.1}
       category: GAME_ITEM
       humanDescription: "Добавляет один уровень боевого пропуска"
-  bundles:
-    - id: starter-pack
-      products:
-        extra-energy: 1
-        fast-energy-recovery: 1
-        extra-elf-slot: 1
+    bundles:
+      - id: starter-pack
+        products:
+          extra-energy: 1
+          fast-energy-recovery: 1
+          extra-elf-slot: 1
 
-    - id: advanced-pack
-      products:
-        loot-box-x5-open: 1
-        loot-box-fast-open: 1
-        loot-box-auto-open: 1
+      - id: advanced-pack
+        products:
+          loot-box-x5-open: 1
+          loot-box-fast-open: 1
+          loot-box-auto-open: 1
 
-    - id: local-booster-pack
-      products:
-        local-profit-booster: 1
-        local-production-booster: 1
-        local-ore-respawn-booster: 1
-        local-snowflake-booster: 1
+      - id: local-booster-pack
+        products:
+          local-profit-booster: 1
+          local-production-booster: 1
+          local-harvest-speed-booster: 1
+          local-snowflake-booster: 1
 
-    - id: global-booster-pack
-      products:
-        global-profit-booster: 1
-        global-production-booster: 1
-        global-ore-respawn-booster: 1
-        global-snowflake-booster: 1
+      - id: global-booster-pack
+        products:
+          global-profit-booster: 1
+          global-production-booster: 1
+          global-harvest-speed-booster: 1
+          global-snowflake-booster: 1
