@@ -1,5 +1,32 @@
 newYear:
   giftDelivery:
+    sleigh:
+      enabled: true
+      maximumOrders: 3
+      minimumOrderSeconds: 300
+      maximumOrderSeconds: 600
+      orderBonus: 0.30
+      fastOrdersPerkId: fast-order-refresh
+      fastOrdersMultiplier: 2
+      fuelCapacity: 100
+      fuelPerWood: 10
+      fuelPerBlock: 0.02
+      blocksPerSecond: 10
+      altitude: 14
+      windowMillis: 3000
+      timingToleranceMillis: 200
+      targetWidth: 0.18
+      maximumFlightSeconds: 180
+      cameraHeight: 28
+      cameraSide: 18
+      model:
+        path: bedrock/sleighs/christmas_santa_sled_java.model
+        animation: idle
+        scale: 1
+        baseSize: 16
+        pos: [0, 0, 0]
+        rotation: [0, 0, 0]
+
     chimneys:
       - id: house-1
         worldId: '1'
