@@ -6,7 +6,7 @@ simulator:
           location: sub-dis0
           display:
             type: texture
-            path: simulator:textures/donate/subscription.png
+            path: ${simulator.storage}/alien/donate/packs/subscription.png
           size: &display-size
             - 32
             - 32
@@ -28,7 +28,7 @@ simulator:
           location: catalyst-dis0
           display:
             type: texture
-            path: simulator:textures/donate/protection-catalyst.png
+            path: ${simulator.storage}/alien/donate/evolution/protection-catalyst.png
           size: *display-size
         - <<: *display-2
           location: catalyst-dis1
