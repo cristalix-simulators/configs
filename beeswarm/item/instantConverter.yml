@@ -5,5 +5,11 @@ simulator:
         - name: instant-converter
           displayName: 'Мгновенный конвертер'
           description: 'Мгновенно превращает всю пыльцу е рюкзаке в мед'
+          bonusHoneyPercent: 0.05
           textureDisplay:
             path: simulator:textures/item/micro-converter.png
+      # Every Wada zone with metadata instant-converter: true
+      zone:
+        bonusHoneyPercent: 0.1
+        price:
+          ticket: 1

@@ -1,0 +1,31 @@
+simulator:
+  beeswarm:
+    dice:
+      dices:
+        - name: field-dice
+          displayName: 'Игральная кость'
+          description: 'Таинственный предмет, способный увеличить добываемую пыльцу на случайном поле'
+          textureDisplay:
+            path: simulator:textures/item/dice/field-dice.png
+          stats:
+            pollen: 1
+          duration: PT15M
+          fieldAmount: 1
+        - name: smooth-dice
+          displayName: 'Гладкие кости'
+          description: 'Таинственный предмет, способный вдвойне увеличить добываемую пыльцу на двух случайных полях'
+          textureDisplay:
+            path: simulator:textures/item/dice/smooth-dice.png
+          stats:
+            pollen: 2
+          duration: PT15M
+          fieldAmount: 2
+        - name: loaded-dice
+          displayName: 'Нечестные кости'
+          description: 'Таинственный предмет, способный втройне увеличить добываемую пыльцу на трёх случайных полях'
+          textureDisplay:
+            path: simulator:textures/item/dice/loaded-dice.png
+          stats:
+            pollen: 3
+          duration: PT15M
+          fieldAmount: 3
