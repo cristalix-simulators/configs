@@ -7,7 +7,7 @@ simulator:
           displayName: 'Сапоги собирателя'
           description: 'Собирают пыльцу с цветков под ногами'
           equipmentType: BOOTS
-          itemDisplay:
+          display:
             type: bukkit-item
             itemStack:
               material: LEATHER_BOOTS
@@ -31,7 +31,7 @@ simulator:
           displayName: 'Липкие сапоги'
           description: 'Собирают пыльцу и оставляют след из слизи'
           equipmentType: BOOTS
-          itemDisplay:
+          display:
             type: bukkit-item
             itemStack:
               material: LEATHER_BOOTS
@@ -58,3 +58,98 @@ simulator:
                 pattern:
                   - '+'
               lifetime: PT5S
+        - type: apparel
+          name: boots-1
+          displayName: 'Роликовый ботинок'
+          description: 'Колесики тихо шуршат по траве'
+          equipmentType: BOOTS
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/boots/boots_01.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: percent
+                name: move-speed
+                value:
+                  min: 0.05
+                  max: 0.05
+        - type: apparel
+          name: boots-2
+          displayName: 'Крылатые сапоги'
+          description: 'Легкие крылья у щиколоток'
+          equipmentType: BOOTS
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/boots/boots_02.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: percent
+                name: move-speed
+                value:
+                  min: 0.05
+                  max: 0.05
+        - type: apparel
+          name: boots-3
+          displayName: 'Ботинок прыгуна'
+          description: 'Пружинистая подошва смягчает каждый шаг'
+          equipmentType: BOOTS
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/boots/boots_03.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: percent
+                name: move-speed
+                value:
+                  min: 0.05
+                  max: 0.05
+        - type: apparel
+          name: boots-4
+          displayName: 'Ботинок экзоскелета'
+          description: 'Механическая поддержка при каждом шаге'
+          equipmentType: BOOTS
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/boots/boots_04.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: percent
+                name: move-speed
+                value:
+                  min: 0.05
+                  max: 0.05
+        - type: apparel
+          name: boots-5
+          displayName: 'Стальные сапоги'
+          description: 'Тяжелые, зато надежные'
+          equipmentType: BOOTS
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/boots/boots_05.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: percent
+                name: move-speed
+                value:
+                  min: 0.05
+                  max: 0.05

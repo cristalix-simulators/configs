@@ -7,10 +7,390 @@ simulator:
           displayName: 'Рюкзак'
           description: 'Стартовый рюкзак'
           equipmentType: BAG
-          itemDisplay:
+          display:
             type: bukkit-item
             itemStack:
               material: LEATHER_CHESTPLATE
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-1
+          displayName: 'Походный ранец'
+          description: 'Удобный рюкзак для долгих прогулок по лугам'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_01.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-2
+          displayName: 'Бамбуковая корзина'
+          description: 'Плетеная корзина из молодого бамбука'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_02.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-3
+          displayName: 'Медовая банка'
+          description: 'Пахнет медом, даже когда пустая'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_03.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-4
+          displayName: 'Заплечный сундучок'
+          description: 'Компактный сундук с крепкими ремнями'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_04.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-5
+          displayName: 'Черный саквояж'
+          description: 'Строгий саквояж для деловых полетов'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_05.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-6
+          displayName: 'Ракетный ранец'
+          description: 'Реактивная тяга пригодится на крутых склонах'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_06.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-7
+          displayName: 'Плюшевый барашек'
+          description: 'Мягкий барашек всегда прикроет спину'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_07.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-8
+          displayName: 'Стальной контейнер'
+          description: 'Надежный контейнер для самых ценных находок'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_08.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-9
+          displayName: 'Кожаный портфель'
+          description: 'В нем удобно носить документы и немного пыльцы'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_09.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-10
+          displayName: 'Сумка странника'
+          description: 'Повидала немало дорог и еще больше цветов'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_10.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-11
+          displayName: 'Шестеренчатый ранец'
+          description: 'Механизмы внутри тихо жужжат'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_11.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-12
+          displayName: 'Кристальный накопитель'
+          description: 'Кристаллы мерцают в такт полету'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_12.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-13
+          displayName: 'Полевой терминал'
+          description: 'Портативная станция для работы в поле'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_13.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-14
+          displayName: 'Рюкзак исследователя'
+          description: 'Для тех, кто любит заглядывать в неизведанные места'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_14.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-15
+          displayName: 'Рыбацкий рюкзак'
+          description: 'Пахнет свежей рыбой и приключениями'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_15.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-16
+          displayName: 'Двухъярусный рюкзак'
+          description: 'Два отделения помогают держать вещи в порядке'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_16.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-17
+          displayName: 'Экспедиционный рюкзак'
+          description: 'Снаряжение для долгих экспедиций'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_17.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-18
+          displayName: 'Крылатый ранец'
+          description: 'Крылья придают походке легкость'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_18.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-19
+          displayName: 'Медный баллон'
+          description: 'Медный корпус блестит на солнце'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_19.model
+            texturePath: texture
+          stats:
+            count:
+              min: 1
+              max: 1
+            stats:
+              - type: flat
+                name: capacity
+                value:
+                  min: 100000
+                  max: 100000
+        - type: apparel
+          name: bag-20
+          displayName: 'Телевизор на спине'
+          description: 'Прямая трансляция с пасеки'
+          equipmentType: BAG
+          display:
+            type: model
+            path: bedrock/beeswarm/equipment/bag/bag_20.model
+            texturePath: texture
           stats:
             count:
               min: 1
