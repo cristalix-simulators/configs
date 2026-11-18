@@ -1,0 +1,700 @@
+simulator:
+  beeswarm:
+    sprout:
+      sprouts:
+        - name: emerald-sprout
+          displayName: Изумрудный росток
+          textureDisplay:
+            path: ${simulator.storage}/beeswarm/sprout/emerald-sprout.png
+          rarity: MYTHIC
+          spawnProbability: 0.0002
+          spawnTime:
+            min: 0
+            max: 23999
+          templateZone: emeraldsprout
+          health:
+            min: 30000000
+            max: 40000000
+          lifetime: PT8M
+          rewards:
+            - itemName: treat
+              probability: 1.0
+              quantity:
+                min: 10
+                max: 30
+            - itemName: royal-jelly
+              probability: 1.0
+              quantity:
+                min: 1
+                max: 3
+            - itemName: ticket
+              probability: 0.45
+              quantity:
+                min: 1
+                max: 2
+          fieldRewards:
+            sunflower-field:
+              - itemName: loaded-dice
+                probability: 0.25
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: super-smoothie
+                probability: 0.1
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: oil
+                probability: 0.5
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: sunflower-seed
+                probability: 1.0
+                quantity:
+                  min: 10
+                  max: 25
+              - itemName: pineapple
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 10
+            dandelion-field:
+              - itemName: loaded-dice
+                probability: 0.25
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: super-smoothie
+                probability: 0.1
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: enzyme
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: sunflower-seed
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 12
+              - itemName: strawberry
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 12
+              - itemName: blueberry
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 12
+            mushroom-field:
+              - itemName: loaded-dice
+                probability: 0.25
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: super-smoothie
+                probability: 0.1
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: red-extract
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: pineapple
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 12
+              - itemName: strawberry
+                probability: 1.0
+                quantity:
+                  min: 7
+                  max: 18
+            blueflower-field:
+              - itemName: loaded-dice
+                probability: 0.25
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: super-smoothie
+                probability: 0.1
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: blue-extract
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: pineapple
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 12
+              - itemName: blueberry
+                probability: 1.0
+                quantity:
+                  min: 7
+                  max: 18
+            clover-field:
+              - itemName: loaded-dice
+                probability: 0.25
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: super-smoothie
+                probability: 0.1
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: sunflower-seed
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 15
+              - itemName: strawberry
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 12
+              - itemName: blueberry
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 12
+            strawberry-field:
+              - itemName: loaded-dice
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: star-treat
+                probability: 0.25
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.2
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: red-extract
+                probability: 0.15
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: strawberry
+                probability: 1.0
+                quantity:
+                  min: 15
+                  max: 30
+              - itemName: pineapple
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 15
+            spider-field:
+              - itemName: loaded-dice
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: star-treat
+                probability: 0.25
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.2
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: oil
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: sunflower-seed
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 15
+              - itemName: pineapple
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 15
+            bamboo-field:
+              - itemName: loaded-dice
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: star-treat
+                probability: 0.25
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.2
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: blue-extract
+                probability: 0.5
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: pineapple
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 15
+              - itemName: blueberry
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 15
+            pineapple-field:
+              - itemName: loaded-dice
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: star-treat
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: field-dice
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: enzyme
+                probability: 0.5
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: pineapple
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 25
+              - itemName: strawberry
+                probability: 0.75
+                quantity:
+                  min: 3
+                  max: 5
+              - itemName: blueberry
+                probability: 0.75
+                quantity:
+                  min: 3
+                  max: 5
+            stump-field:
+              - itemName: loaded-dice
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: star-treat
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: field-dice
+                probability: 0.3
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: blue-extract
+                probability: 0.7
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: sunflower-seed
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 15
+              - itemName: blueberry
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 15
+            cactus-field:
+              - itemName: loaded-dice
+                probability: 0.5
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: star-treat
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: smooth-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: diamond-egg
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: night-bell
+                probability: 0.1
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: sunflower-seed
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 15
+              - itemName: stinger
+                probability: 0.2
+                quantity:
+                  min: 1
+                  max: 2
+            pumpkin-field:
+              - itemName: loaded-dice
+                probability: 0.5
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: star-treat
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: smooth-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: diamond-egg
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: blue-extract
+                probability: 0.35
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: red-extract
+                probability: 0.35
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: sunflower-seed
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 20
+              - itemName: strawberry
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 12
+              - itemName: blueberry
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 12
+            pinetree-field:
+              - itemName: loaded-dice
+                probability: 0.5
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: star-treat
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: smooth-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: diamond-egg
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: blue-extract
+                probability: 0.65
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: pineapple
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 12
+              - itemName: blueberry
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 23
+            rose-field:
+              - itemName: loaded-dice
+                probability: 0.5
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: star-treat
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: smooth-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: diamond-egg
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.4
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: red-extract
+                probability: 0.65
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: sunflower-seed
+                probability: 0.85
+                quantity:
+                  min: 5
+                  max: 12
+              - itemName: strawberry
+                probability: 1.0
+                quantity:
+                  min: 5
+                  max: 20
+            mountain-field:
+              - itemName: loaded-dice
+                probability: 0.7
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: star-treat
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: super-smoothie
+                probability: 0.5
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: star-jelly
+                probability: 1.0
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: smooth-dice
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 2
+              - itemName: diamond-egg
+                probability: 0.9
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: epic-egg
+                probability: 0.1
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: field-dice
+                probability: 0.6
+                quantity:
+                  min: 1
+                  max: 3
+              - itemName: rare-egg
+                probability: 0.1
+                quantity:
+                  min: 1
+                  max: 1
+              - itemName: blueberry
+                probability: 1.0
+                quantity:
+                  min: 8
+                  max: 25
+              - itemName: strawberry
+                probability: 1.0
+                quantity:
+                  min: 8
+                  max: 25
