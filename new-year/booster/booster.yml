@@ -11,7 +11,9 @@ simulator:
         itemDisplay:
           type: bukkit-item
           itemStack:
-            material: PAPER
+            material: CLAY_BALL
+            nbt:
+              nye: booster_profit
         boosterType: LOCAL
         stat:
           type: percent
@@ -33,6 +35,12 @@ simulator:
         description: 'i18n.simulator.new_year.booster.boosters.local_production_booster.description'
         textureDisplay:
           path: ${simulator.donate.displays.local-production-booster.path}
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: booster_production
         stat:
           type: percent
           name: production-bonus
@@ -52,6 +60,12 @@ simulator:
         description: 'i18n.simulator.new_year.booster.boosters.local_harvest_speed_booster.description'
         textureDisplay:
           path: ${simulator.donate.displays.local-harvest-speed-booster.path}
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: booster_harvest_speed
         stat:
           type: percent
           name: harvest-speed
@@ -71,6 +85,12 @@ simulator:
         description: 'i18n.simulator.new_year.booster.boosters.local_snowflake_booster.description'
         textureDisplay:
           path: ${simulator.donate.displays.local-snowflake-booster.path}
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: booster_snowflake
         stat:
           type: percent
           name: snowflake-bonus
