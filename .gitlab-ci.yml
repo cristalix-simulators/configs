@@ -1,6 +1,6 @@
 stages:
   - format
-  - translate-i18n
+  # - translate-i18n  # auto-translate disabled
   - publish-i18n
   - sync-achievement
 
@@ -29,38 +29,39 @@ format-configs:
       git commit -m "chore: auto-format yml configs [skip ci]"
       git push "https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git" "HEAD:${CI_COMMIT_BRANCH}"
 
-translate-i18n:
-  stage: translate-i18n
-  image: python:3.12
-  resource_group: translate-i18n
-  rules:
-    # Only translate on test and prod branches.
-    - if: '$CI_COMMIT_BRANCH == "test" || $CI_COMMIT_BRANCH == "prod"'
-      when: on_success
-    - when: never
-  script:
-    - |
-      set -eu
-      AUTH_URL="https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
-      git fetch "$AUTH_URL" "$CI_COMMIT_BRANCH"
-      git reset --hard FETCH_HEAD
-    - python i18n/translator.py
-    - |
-      set -eu
-      git config user.name "configs i18n translator"
-      git config user.email "configs-i18n@${CI_SERVER_HOST}"
-      git add i18n
-      if git diff --cached --quiet; then
-        echo "No i18n translation changes."
-        exit 0
-      fi
-      git commit -m "chore: auto-translate i18n [skip ci]"
-      AUTH_URL="https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
-      git push "$AUTH_URL" "HEAD:${CI_COMMIT_BRANCH}"
-  artifacts:
-    paths:
-      - i18n/
-    expire_in: 1 week
+# Auto-translate disabled
+# translate-i18n:
+#   stage: translate-i18n
+#   image: python:3.12
+#   resource_group: translate-i18n
+#   rules:
+#     # Only translate on test and prod branches.
+#     - if: '$CI_COMMIT_BRANCH == "test" || $CI_COMMIT_BRANCH == "prod"'
+#       when: on_success
+#     - when: never
+#   script:
+#     - |
+#       set -eu
+#       AUTH_URL="https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+#       git fetch "$AUTH_URL" "$CI_COMMIT_BRANCH"
+#       git reset --hard FETCH_HEAD
+#     - python i18n/translator.py
+#     - |
+#       set -eu
+#       git config user.name "configs i18n translator"
+#       git config user.email "configs-i18n@${CI_SERVER_HOST}"
+#       git add i18n
+#       if git diff --cached --quiet; then
+#         echo "No i18n translation changes."
+#         exit 0
+#       fi
+#       git commit -m "chore: auto-translate i18n [skip ci]"
+#       AUTH_URL="https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+#       git push "$AUTH_URL" "HEAD:${CI_COMMIT_BRANCH}"
+#   artifacts:
+#     paths:
+#       - i18n/
+#     expire_in: 1 week
 
 publish-i18n:
   stage: publish-i18n
