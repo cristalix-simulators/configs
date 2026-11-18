@@ -10,7 +10,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_01.model
-            baseSize: 11.06
+            baseSize: 13.01
             pos: [0.2, 5, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -32,7 +32,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_02.model
-            baseSize: 12.12
+            baseSize: 14.26
             pos: [0.74, 5.37, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -54,7 +54,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_03.model
-            baseSize: 10.71
+            baseSize: 12.6
             pos: [-0.03, 5.89, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -76,7 +76,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_04.model
-            baseSize: 10.12
+            baseSize: 11.91
             pos: [-0.24, 5.86, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -98,7 +98,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_05.model
-            baseSize: 10.71
+            baseSize: 12.6
             pos: [-0.16, 4.94, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -120,7 +120,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_06.model
-            baseSize: 16.94
+            baseSize: 19.93
             pos: [-0.24, 3.91, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -142,7 +142,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_07.model
-            baseSize: 13.18
+            baseSize: 15.51
             pos: [0.06, 6.17, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -164,7 +164,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_08.model
-            baseSize: 12.00
+            baseSize: 14.12
             pos: [0.3, 5.6, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -186,7 +186,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_09.model
-            baseSize: 11.65
+            baseSize: 13.71
             pos: [0.52, 5.03, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -208,7 +208,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_10.model
-            baseSize: 10.71
+            baseSize: 12.6
             pos: [-0.09, 4.93, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -230,7 +230,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_11.model
-            baseSize: 13.18
+            baseSize: 15.51
             pos: [1.24, 5.26, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -252,7 +252,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_12.model
-            baseSize: 10.94
+            baseSize: 12.87
             pos: [0.11, 4.57, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -272,12 +272,11 @@ simulator:
           description: 'Портативная станция для работы в поле'
           equipmentType: BAG
           display:
-            type: model
-            path: bedrock/beeswarm/equipment/bag/bag_13.model
-            baseSize: 22.94
-            pos: [0.65, 8.1, 0]
-            rotation: [15, 25, 0]
-            texturePath: texture
+            type: bukkit-item
+            itemStack:
+              material: CLAY_BALL
+              nbt:
+                bedrockModel: bedrock/beeswarm/equipment/bag/bag_13.model
           stats:
             count:
               min: 1
@@ -294,12 +293,11 @@ simulator:
           description: 'Для тех, кто любит заглядывать в неизведанные места'
           equipmentType: BAG
           display:
-            type: model
-            path: bedrock/beeswarm/equipment/bag/bag_14.model
-            baseSize: 22.24
-            pos: [1.08, 3.53, 0]
-            rotation: [15, 25, 0]
-            texturePath: texture
+            type: bukkit-item
+            itemStack:
+              material: CLAY_BALL
+              nbt:
+                bedrockModel: bedrock/beeswarm/equipment/bag/bag_14.model
           stats:
             count:
               min: 1
@@ -316,12 +314,11 @@ simulator:
           description: 'Пахнет свежей рыбой и приключениями'
           equipmentType: BAG
           display:
-            type: model
-            path: bedrock/beeswarm/equipment/bag/bag_15.model
-            baseSize: 24.24
-            pos: [1.89, 8.07, 0]
-            rotation: [15, 25, 0]
-            texturePath: texture
+            type: bukkit-item
+            itemStack:
+              material: CLAY_BALL
+              nbt:
+                bedrockModel: bedrock/beeswarm/equipment/bag/bag_15.model
           stats:
             count:
               min: 1
@@ -340,7 +337,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_16.model
-            baseSize: 10.82
+            baseSize: 12.73
             pos: [-0.0, 4.29, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -362,7 +359,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_17.model
-            baseSize: 17.76
+            baseSize: 20.89
             pos: [0.69, 7.62, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -382,12 +379,11 @@ simulator:
           description: 'Крылья придают походке легкость'
           equipmentType: BAG
           display:
-            type: model
-            path: bedrock/beeswarm/equipment/bag/bag_18.model
-            baseSize: 20.82
-            pos: [-0.0, 6.42, 0]
-            rotation: [15, 25, 0]
-            texturePath: texture
+            type: bukkit-item
+            itemStack:
+              material: CLAY_BALL
+              nbt:
+                bedrockModel: bedrock/beeswarm/equipment/bag/bag_18.model
           stats:
             count:
               min: 1
@@ -406,7 +402,7 @@ simulator:
           display:
             type: model
             path: bedrock/beeswarm/equipment/bag/bag_19.model
-            baseSize: 17.18
+            baseSize: 20.21
             pos: [-0.0, 7.56, 0]
             rotation: [15, 25, 0]
             texturePath: texture
@@ -426,12 +422,11 @@ simulator:
           description: 'Прямая трансляция с пасеки'
           equipmentType: BAG
           display:
-            type: model
-            path: bedrock/beeswarm/equipment/bag/bag_20.model
-            baseSize: 21.29
-            pos: [2.27, 8.95, 0]
-            rotation: [15, 25, 0]
-            texturePath: texture
+            type: bukkit-item
+            itemStack:
+              material: CLAY_BALL
+              nbt:
+                bedrockModel: bedrock/beeswarm/equipment/bag/bag_20.model
           stats:
             count:
               min: 1
