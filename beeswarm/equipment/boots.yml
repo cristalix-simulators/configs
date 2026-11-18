@@ -3,62 +3,6 @@ simulator:
     equipment:
       equipment:
         - type: apparel
-          name: gatherer-boots
-          displayName: 'Сапоги собирателя'
-          description: 'Собирают пыльцу с цветков под ногами'
-          equipmentType: BOOTS
-          display:
-            type: bukkit-item
-            itemStack:
-              material: LEATHER_BOOTS
-          stats:
-            count:
-              min: 1
-              max: 1
-            stats:
-              - type: percent
-                name: move-speed
-                value:
-                  min: 0.05
-                  max: 0.05
-          passiveAbilities:
-            - type: gather-walk
-              name: gather-walk
-              displayName: 'Сбор на ходу'
-              gatherAmount: 2
-        - type: apparel
-          name: goo-boots
-          displayName: 'Липкие сапоги'
-          description: 'Собирают пыльцу и оставляют след из слизи'
-          equipmentType: BOOTS
-          display:
-            type: bukkit-item
-            itemStack:
-              material: LEATHER_BOOTS
-          stats:
-            count:
-              min: 1
-              max: 1
-            stats:
-              - type: percent
-                name: move-speed
-                value:
-                  min: 0.1
-                  max: 0.1
-          passiveAbilities:
-            - type: gather-walk
-              name: gather-walk
-              displayName: 'Сбор на ходу'
-              gatherAmount: 4
-            - type: goo-trail
-              name: goo-trail
-              displayName: 'Слизистый след'
-              collectPattern:
-                type: static
-                pattern:
-                  - '+'
-              lifetime: PT5S
-        - type: apparel
           name: boots-1
           displayName: 'Роликовый ботинок'
           description: 'Колесики тихо шуршат по траве'
@@ -77,6 +21,11 @@ simulator:
                 value:
                   min: 0.05
                   max: 0.05
+          passiveAbilities:
+            - type: gather-walk
+              name: gather-walk
+              displayName: 'Сбор на ходу'
+              gatherAmount: 2
         - type: apparel
           name: boots-2
           displayName: 'Крылатые сапоги'
@@ -96,6 +45,11 @@ simulator:
                 value:
                   min: 0.05
                   max: 0.05
+          passiveAbilities:
+            - type: gather-walk
+              name: gather-walk
+              displayName: 'Сбор на ходу'
+              gatherAmount: 3
         - type: apparel
           name: boots-3
           displayName: 'Ботинок прыгуна'
@@ -115,6 +69,11 @@ simulator:
                 value:
                   min: 0.05
                   max: 0.05
+          passiveAbilities:
+            - type: gather-walk
+              name: gather-walk
+              displayName: 'Сбор на ходу'
+              gatherAmount: 4
         - type: apparel
           name: boots-4
           displayName: 'Ботинок экзоскелета'
@@ -134,6 +93,11 @@ simulator:
                 value:
                   min: 0.05
                   max: 0.05
+          passiveAbilities:
+            - type: gather-walk
+              name: gather-walk
+              displayName: 'Сбор на ходу'
+              gatherAmount: 5
         - type: apparel
           name: boots-5
           displayName: 'Стальные сапоги'
@@ -153,3 +117,16 @@ simulator:
                 value:
                   min: 0.05
                   max: 0.05
+          passiveAbilities:
+            - type: gather-walk
+              name: gather-walk
+              displayName: 'Сбор на ходу'
+              gatherAmount: 6
+            - type: goo-trail
+              name: goo-trail
+              displayName: 'Слизистый след'
+              collectPattern:
+                type: static
+                pattern:
+                  - '+'
+              lifetime: PT5S

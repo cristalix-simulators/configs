@@ -3,25 +3,6 @@ simulator:
     equipment:
       equipment:
         - type: apparel
-          name: helmet
-          displayName: 'Шлем'
-          description: 'Повышает шанс критического сбора пыльцы'
-          equipmentType: HAT
-          display:
-            type: bukkit-item
-            itemStack:
-              material: LEATHER_HELMET
-          stats:
-            count:
-              min: 1
-              max: 1
-            stats:
-              - type: percent
-                name: critical-chance
-                value:
-                  min: 0.05
-                  max: 0.05
-        - type: apparel
           name: hat-1
           displayName: 'Соломенная шляпа'
           description: 'Легкая шляпа для солнечных дней'
