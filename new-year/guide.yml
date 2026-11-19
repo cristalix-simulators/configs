@@ -485,6 +485,13 @@ simulator:
               id: nye-deliver-first-gift
               worldId: '1'
               chimneyId: house-1
+              sleighHint:
+                type: location
+                handlerId: location
+                text: 'i18n.simulator.new_year.sleigh.tutorial_open'
+                size: [3, 2, 4]
+                origin: [0.5, 0, 0.5]
+                showPathArrow: true
             explanation: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.1.explanation'
         next:
           - stage: patrons
