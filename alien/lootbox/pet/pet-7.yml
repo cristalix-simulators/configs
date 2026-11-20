@@ -1,0 +1,59 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: loot-box-pet7
+        location: t-pet7
+        text: ${simulator.lootBox.pet.text}
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: pet7
+        display: ${simulator.lootBox.pet.display}
+        location: lb-pet7
+        textKey: loot-box-pet7
+        currency: money
+        price:
+          '1': 10935000000
+          '3': 32805000000
+          '5': 54675000000
+        rewards:
+          - gameObjectId: street-bot
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: cyan-drone
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: pixel-duck
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: orange-byte
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: neon-visor
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: split-circuit
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: red-glitch
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: shadow-pixel
+            probability: 0.055
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: neon-totem
+            probability: 0.055
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: scarlet-mask
+            probability: 0.032
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: synth-skull
+            probability: 0.007
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
+          - gameObjectId: hollow-mask
+            probability: 0.001
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
+        settings:
+          title: ${simulator.lootBox.pet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          options: ${simulator.lootBox.settings.options}

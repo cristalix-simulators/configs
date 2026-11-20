@@ -1,0 +1,87 @@
+simulator:
+  lootBox:
+    dropSounds:
+      common: &new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_common.ogg
+        volume: 100.0
+        pitch: 1.0
+        attenuation: NONE
+        skipIfAlreadyPlaying: true
+      rare:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_rare.ogg
+      epic:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_epic.ogg
+      legendary:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_legendary.ogg
+      mythic:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_mythic.ogg
+      secret:
+        <<: *new-year-lootbox-drop-sound
+        url: ${simulator.storage}/new-year/sounds/nye/opencase_secret.ogg
+
+    settings:
+      enableBan: true
+      enableDropHide: false
+      options:
+        - type: speed-roll
+          id: loot-box-default-open
+          speed: DEFAULT
+
+        - type: speed-roll
+          id: loot-box-fast-open
+          modalType: DONATE
+          speed: FAST
+
+        - type: speed-roll
+          id: loot-box-auto-open
+          modalType: DONATE
+          speed: AUTO
+
+        - type: multiple-open
+          id: loot-box-x1-open
+          count: 1
+
+        - type: multiple-open
+          id: loot-box-x3-open
+          modalType: ERROR
+          unavailableText: 'i18n.simulator.new_year.loot_box.settings.options.loot_box_x3_open.unavailable_text'
+          count: 3
+
+        - type: multiple-open
+          id: loot-box-x5-open
+          modalType: DONATE
+          count: 5
+
+    pet:
+      text: 'i18n.simulator.new_year.loot_box.pet.text'
+      title: 'i18n.simulator.new_year.guide.stages.pet_case.display_name'
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            bedrockModel: bedrock/chests/christmas_2025_chest.model
+
+    donatePet:
+      text: 'i18n.simulator.new_year.loot_box.donate_pet.text'
+      title: 'i18n.simulator.new_year.loot_box.donate_pet.title'
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            bedrockModel: bedrock/chests/gold_chest.model
+
+    aura:
+      text: 'i18n.simulator.new_year.loot_box.aura.text'
+      title: 'i18n.simulator.new_year.loot_box.aura.title'
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            bedrockModel: bedrock/chests/chest_aura.model

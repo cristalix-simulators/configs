@@ -1,0 +1,29 @@
+simulator:
+  quest:
+    branches:
+      - id: location-0
+        displayName: 'Луг'
+        requirements:
+          - id: quest-location-0-branch-requirement-1
+            type: world
+            worldId: '1'
+        quests:
+          - id: location-0-honey
+            displayName: 'Первый мед'
+            description: 'Соберите 100 меда'
+            requirements:
+              - id: quest-location-0-honey-requirement-1
+                type: resource
+                resourceName: honey
+                value: 100
+            rewards:
+              - type: game-object
+                name: honey
+                quantity: 10
+                id: quest-location-0-honey-reward-1
+            nodeSettings:
+              pos: [0, 0]
+              size: [128, 128]
+              texture:
+                type: texture
+                path: ${simulator.storage}/beeswarm/quest/honey.png

@@ -1,0 +1,59 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: loot-box-pet5
+        location: t-pet5
+        text: ${simulator.lootBox.pet.text}
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: pet5
+        display: ${simulator.lootBox.pet.display}
+        location: lb-pet5
+        textKey: loot-box-pet5
+        currency: money
+        price:
+          '1': 1215000000
+          '3': 3645000000
+          '5': 6075000000
+        rewards:
+          - gameObjectId: maintenance-blob
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: bronze-bot
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: service-terminal
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: cargo-drone
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: monitor-drone
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: tv-unit
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: reactor-monitor
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: magenta-drone
+            probability: 0.055
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: security-automaton
+            probability: 0.055
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: armored-automaton
+            probability: 0.032
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: golden-cyclops
+            probability: 0.007
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
+          - gameObjectId: berserker-chassis
+            probability: 0.001
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
+        settings:
+          title: ${simulator.lootBox.pet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          options: ${simulator.lootBox.settings.options}

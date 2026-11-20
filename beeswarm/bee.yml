@@ -1,0 +1,491 @@
+simulator:
+  beeswarm:
+    bee:
+      bees:
+        - name: basic-bee
+          displayName: 'Обычная пчела'
+          modelDisplay: &model-display
+            path: bedrock/beeswarm/bee.model
+            texturePath: texture_1
+            baseSize: 18
+            pos: [0, 9, 0]
+            rotation: [0, 225, 0]
+          rarity: COMMON
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 1
+        - name: bomber-bee
+          displayName: 'Пчела-бомбардир'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_4
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 30
+          damage: 2
+        - name: brave-bee
+          displayName: 'Храбрая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_5
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 50
+          damage: 5
+        - name: bumble-bee
+          displayName: 'Пчела-шмель'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_8
+          rarity: RARE
+          color: BLUE
+          gatherAmount: 4
+          conversionAmount: 25
+          damage: 1
+        - name: cool-bee
+          displayName: 'Крутая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_12
+          rarity: RARE
+          color: BLUE
+          gatherAmount: 3
+          conversionAmount: 30
+          damage: 2
+        - name: hasty-bee
+          displayName: 'Торопливая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_25
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 3
+          conversionAmount: 25
+          damage: 1
+        - name: looker-bee
+          displayName: 'Зоркая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_28
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 3
+          conversionAmount: 40
+          damage: 1
+        - name: red-bee
+          displayName: 'Красная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_36
+          rarity: RARE
+          color: RED
+          gatherAmount: 3
+          conversionAmount: 25
+          damage: 1
+        - name: rascal-bee
+          displayName: 'Пчела-проказница'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_35
+          rarity: RARE
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 3
+        - name: stubborn-bee
+          displayName: 'Упрямая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_40
+          rarity: RARE
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 25
+          damage: 2
+          abilities:
+            - name: pollen-mark
+              probability: 1
+              spawnCooldown: pt30s
+        - name: bubble-bee
+          displayName: 'Пузырьковая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_6
+          rarity: EPIC
+          color: BLUE
+          gatherAmount: 2
+          conversionAmount: 40
+          damage: 3
+        - name: bucko-bee
+          displayName: 'Пчела-бакко'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_7
+          rarity: EPIC
+          color: BLUE
+          gatherAmount: 4
+          conversionAmount: 25
+          damage: 5
+        - name: commander-bee
+          displayName: 'Пчела-командир'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_11
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 4
+          conversionAmount: 20
+          damage: 4
+        - name: demo-bee
+          displayName: 'Пчела-подрывник'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_14
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 50
+          damage: 3
+        - name: exhausted-bee
+          displayName: 'Уставшая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_19
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 60
+          damage: 1
+          abilities:
+            - name: token-link
+              probability: 0.6
+              spawnCooldown: pt30s
+        - name: fire-bee
+          displayName: 'Огненная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_21
+          rarity: EPIC
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 4
+        - name: frosty-bee
+          displayName: 'Морозная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_23
+          rarity: EPIC
+          color: BLUE
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 1
+        - name: honey-bee
+          displayName: 'Медовая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_26
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 140
+          damage: 1
+          abilities:
+            - name: pollen-mark
+              probability: 1
+              spawnCooldown: pt30s
+        - name: rage-bee
+          displayName: 'Яростная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_34
+          rarity: EPIC
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 4
+          abilities:
+            - name: token-link
+              probability: 1
+              spawnCooldown: pt30s
+        - name: riley-bee
+          displayName: 'Райли-пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_37
+          rarity: EPIC
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 35
+          damage: 5
+        - name: shocked-bee
+          displayName: 'Шокированная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_38
+          rarity: EPIC
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 40
+          damage: 2
+          abilities:
+            - name: token-link
+              probability: 0.7
+              spawnCooldown: pt30s
+        - name: baby-bee
+          displayName: 'Маленькая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_2
+          rarity: LEGENDARY
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 16
+          damage: 0
+        - name: carpenter-bee
+          displayName: 'Пчела-плотник'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_9
+          rarity: LEGENDARY
+          color: COLORLESS
+          gatherAmount: 3
+          conversionAmount: 30
+          damage: 5
+          abilities:
+            - name: pollen-mark
+              probability: 1
+              spawnCooldown: pt30s
+        - name: demon-bee
+          displayName: 'Пчела-демон'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_15
+          rarity: LEGENDARY
+          color: RED
+          gatherAmount: 9
+          conversionAmount: 15
+          damage: 8
+        - name: diamond-bee
+          displayName: 'Алмазная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_16
+          rarity: LEGENDARY
+          color: BLUE
+          gatherAmount: 2
+          conversionAmount: 250
+          damage: 1
+        - name: lion-bee
+          displayName: 'Пчела-лев'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_27
+          rarity: LEGENDARY
+          color: COLORLESS
+          gatherAmount: 5
+          conversionAmount: 80
+          damage: 8
+        - name: music-bee
+          displayName: 'Музыкальная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_30
+          rarity: LEGENDARY
+          color: COLORLESS
+          gatherAmount: 4
+          conversionAmount: 60
+          damage: 1
+          abilities:
+            - name: token-link
+              probability: 0.15
+              spawnCooldown: pt30s
+        - name: ninja-bee
+          displayName: 'Пчела-ниндзя'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_31
+          rarity: LEGENDARY
+          color: BLUE
+          gatherAmount: 5
+          conversionAmount: 40
+          damage: 4
+        - name: shy-bee
+          displayName: 'Застенчивая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_39
+          rarity: LEGENDARY
+          color: RED
+          gatherAmount: 5
+          conversionAmount: 60
+          damage: 2
+        - name: electro-bee
+          displayName: 'Электро-пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_45
+          rarity: MYTHIC
+          color: BLUE
+          gatherAmount: 4
+          conversionAmount: 50
+          damage: 3
+          abilities:
+            - name: lightning-strike
+              probability: 0.5
+              spawnCooldown: pt10s
+            - name: electric-field
+              probability: 0.5
+              spawnCooldown: pt30s
+        - name: vector-bee
+          displayName: 'Векторная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_42
+          rarity: MYTHIC
+          color: COLORLESS
+          gatherAmount: 3
+          conversionAmount: 52
+          damage: 5
+        - name: bear-bee
+          displayName: 'Медвежья пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_3
+          rarity: SECRET
+          color: COLORLESS
+          gatherAmount: 10
+          conversionAmount: 100
+          damage: 5
+          abilities:
+            - name: black-bear-morph
+              probability: 0.3
+              spawnCooldown: pt30s
+            - name: brown-bear-morph
+              probability: 0.3
+              spawnCooldown: pt30s
+            - name: panda-bear-morph
+              probability: 0.5
+              spawnCooldown: pt30s
+            - name: polar-bear-morph
+              probability: 0.5
+              spawnCooldown: pt30s
+            - name: science-bear-morph
+              probability: 0.3
+              spawnCooldown: pt30s
+        - name: gummy-bee
+          displayName: 'Мармеладная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_24
+          rarity: SECRET
+          color: COLORLESS
+          gatherAmount: 2
+          conversionAmount: 200
+          damage: 3
+          abilities:
+            - name: glob
+              probability: 0.6
+              spawnCooldown: pt10s
+            - name: gumdrop-barrage
+              probability: 0.4
+              spawnCooldown: pt10s
+        - name: photon-bee
+          displayName: 'Фотонная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_32
+          rarity: SECRET
+          color: COLORLESS
+          gatherAmount: 10
+          conversionAmount: 120
+          damage: 3
+          abilities:
+            - name: beam-storm
+              probability: 1
+              spawnCooldown: pt30s
+        - name: vicious-bee
+          displayName: 'Злобная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_43
+          rarity: SECRET
+          color: BLUE
+          gatherAmount: 2
+          conversionAmount: 20
+          damage: 8
+        - name: flower-bee
+          displayName: 'Цветочная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_22
+          rarity: SECRET
+          color: COLORLESS
+          gatherAmount: 8
+          conversionAmount: 40
+          damage: 3
+        - name: love-bee
+          displayName: 'Влюбленная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_29
+          rarity: SECRET
+          color: RED
+          gatherAmount: 2
+          conversionAmount: 30
+          damage: 2
+        - name: easter-bee
+          displayName: 'Пасхальная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_17
+          rarity: SECRET
+          color: COLORLESS
+          gatherAmount: 5
+          conversionAmount: 30
+          damage: 3
+        - name: windy-bee
+          displayName: 'Ветреная пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_44
+          rarity: SECRET
+          color: COLORLESS
+          gatherAmount: 6
+          conversionAmount: 60
+          damage: 4
+          abilities:
+            - name: tornado
+              probability: 0.4
+              spawnCooldown: pt20s
+        - name: cobalt-bee
+          displayName: 'Кобальтовая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_10
+          rarity: SECRET
+          color: BLUE
+          gatherAmount: 4
+          conversionAmount: 35
+          damage: 4
+          abilities:
+            - name: blue-pulse
+              probability: 1
+              spawnCooldown: pt15s
+        - name: crimson-bee
+          displayName: 'Багровая пчела'
+          modelDisplay:
+            <<: *model-display
+            texturePath: texture_13
+          rarity: SECRET
+          color: RED
+          gatherAmount: 4
+          conversionAmount: 35
+          damage: 4
+          abilities:
+            - name: red-pulse
+              probability: 1
+              spawnCooldown: pt15s

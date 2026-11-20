@@ -1,0 +1,59 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: loot-box-pet0
+        location: t-pet0
+        text: ${simulator.lootBox.pet.text}
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: pet0
+        display: ${simulator.lootBox.pet.display}
+        location: lb-pet0
+        textKey: loot-box-pet0
+        currency: money
+        price:
+          '1': 5000000
+          '3': 15000000
+          '5': 25000000
+        rewards:
+          - gameObjectId: lunar-fennec
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: moon-sprite
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: orbit-imp
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: starless-wisp
+            probability: 0.15
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: eclipse-cub
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: dark-comet
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: moonshade
+            probability: 0.08333333333333333
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: nebula-slime
+            probability: 0.055
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: aurora-specter
+            probability: 0.055
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: void-rover
+            probability: 0.032
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: lunar-invader
+            probability: 0.007
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
+          - gameObjectId: red-eye-singularity
+            probability: 0.001
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
+        settings:
+          title: ${simulator.lootBox.pet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          options: ${simulator.lootBox.settings.options}

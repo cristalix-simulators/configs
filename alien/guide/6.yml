@@ -1,0 +1,23 @@
+simulator:
+  guide:
+    stages:
+      - id: earn-pickaxe-money
+        relativeTutorials:
+          - mine
+        displayName: 'i18n.simulator.alien.guide.stages.earn_pickaxe_money.display_name'
+        requirements:
+          - requirement:
+              type: resource
+              id: earn-pickaxe-money
+              resourceName: money
+              value: 5000
+            hints:
+              - type: location
+                handlerId: location
+                text: 'i18n.simulator.alien.guide.hint.sell_ether'
+                objectKey: sell-zone-0
+                size: [ 2.5, 2.5, 2.5 ]
+                showPathArrow: true
+            explanation: 'i18n.simulator.alien.guide.stages.earn_pickaxe_money.requirements.0.explanation'
+        next:
+          - stage: buy-pickaxe

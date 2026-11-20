@@ -1,0 +1,5967 @@
+{
+  "type": "object",
+  "properties": {
+    "wada": {
+      "type": "object",
+      "properties": {
+        "banner": {
+          "type": "object",
+          "properties": {
+            "banners": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "carved": {
+                    "type": "boolean"
+                  },
+                  "height": {
+                    "type": "number"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "itemStack": {
+                    "$ref": "#/$defs/PotionItemStackProperties"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "lookAtPlayer": {
+                    "type": "boolean"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "texture": {
+                    "type": "string"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  },
+                  "width": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "battlePass": {
+          "$ref": "#/$defs/BattlePassProperties"
+        },
+        "board": {
+          "type": "object",
+          "properties": {
+            "boards": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "columns": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "size": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "local": {
+                    "type": "boolean"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "cube": {
+          "type": "object",
+          "properties": {
+            "cubes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "collisionEnabled": {
+                    "type": "boolean"
+                  },
+                  "color": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "colorProvider": {
+                    "$ref": "#/$defs/Function(Player,Color)"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "onEntityCollision": {
+                    "type": "object"
+                  },
+                  "onPlayerCollision": {
+                    "type": "object"
+                  },
+                  "onPlayerInteract": {
+                    "type": "object"
+                  },
+                  "size": {
+                    "$ref": "#/$defs/V3Properties"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "healthBar": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "mode": {
+              "type": "string",
+              "enum": [
+                "EMPTY",
+                "ARMOR",
+                "COINS",
+                "COINS_NO_ARMOR",
+                "XP",
+                "XP_NO_ARMOR",
+                "VANILLA",
+                "VANILLA_NO_XP"
+              ]
+            }
+          }
+        },
+        "healthDisplay": {
+          "type": "object",
+          "properties": {
+            "damageShownForNonLivingEntities": {
+              "type": "boolean"
+            },
+            "entityDamageDisplayEnabled": {
+              "type": "boolean"
+            },
+            "healthDisplay": {
+              "type": "object",
+              "properties": {
+                "flags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "HEALTH",
+                      "MAX_HEALTH",
+                      "CHANGE_COLOR_BY_HEALTH",
+                      "DISABLE_ANIMATION",
+                      "SHOW_ONLY_MOBS_HEALTH",
+                      "SMALL_VERSION",
+                      "STATIC_SIZE",
+                      "NONE",
+                      "SHOW_ONLY_PLAYER_HEALTH"
+                    ]
+                  }
+                },
+                "verticalPosition": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        },
+        "hud": {
+          "type": "object",
+          "properties": {
+            "armorHud": {
+              "type": "boolean"
+            },
+            "itemTooltip": {
+              "type": "object",
+              "properties": {
+                "position": {
+                  "$ref": "#/$defs/V3Properties"
+                }
+              }
+            },
+            "lobbyHud": {
+              "type": "object",
+              "properties": {
+                "currentExp": {
+                  "type": "integer"
+                },
+                "level": {
+                  "type": "string"
+                },
+                "maxExp": {
+                  "type": "integer"
+                },
+                "money": {
+                  "type": "integer"
+                },
+                "verticalPosition": {
+                  "type": "number"
+                }
+              }
+            },
+            "potionIndicator": {
+              "type": "object",
+              "properties": {
+                "position": {
+                  "$ref": "#/$defs/V3Properties"
+                }
+              }
+            }
+          }
+        },
+        "indicator": {
+          "type": "object",
+          "properties": {
+            "disabled": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Indicator"
+              }
+            },
+            "enabled": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Indicator"
+              }
+            }
+          }
+        },
+        "nameTag": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "flags": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "PLAYER",
+                  "WADA_NPC",
+                  "ARMOR_STAND",
+                  "ITEM",
+                  "OTHER_ENTITY"
+                ]
+              }
+            },
+            "multiLine": {
+              "type": "boolean"
+            },
+            "renderNameIfInvisible": {
+              "type": "boolean"
+            },
+            "seeThroughWalls": {
+              "type": "boolean"
+            },
+            "vanillaStyle": {
+              "type": "boolean"
+            }
+          }
+        },
+        "npc": {
+          "type": "object",
+          "properties": {
+            "npcs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "bodyRotation": {
+                    "type": "number"
+                  },
+                  "currentModelAnimationId": {
+                    "type": "string"
+                  },
+                  "currentModelTexture": {
+                    "type": "string"
+                  },
+                  "customName": {
+                    "type": "string"
+                  },
+                  "customNameProvider": {
+                    "$ref": "#/$defs/Function(Player,String)"
+                  },
+                  "entityScaleData": {
+                    "$ref": "#/$defs/V3Properties"
+                  },
+                  "entityType": {
+                    "type": "string",
+                    "enum": [
+                      "DROPPED_ITEM",
+                      "EXPERIENCE_ORB",
+                      "AREA_EFFECT_CLOUD",
+                      "ELDER_GUARDIAN",
+                      "WITHER_SKELETON",
+                      "STRAY",
+                      "EGG",
+                      "LEASH_HITCH",
+                      "PAINTING",
+                      "ARROW",
+                      "SNOWBALL",
+                      "FIREBALL",
+                      "SMALL_FIREBALL",
+                      "ENDER_PEARL",
+                      "ENDER_SIGNAL",
+                      "SPLASH_POTION",
+                      "THROWN_EXP_BOTTLE",
+                      "ITEM_FRAME",
+                      "WITHER_SKULL",
+                      "PRIMED_TNT",
+                      "FALLING_BLOCK",
+                      "FIREWORK",
+                      "HUSK",
+                      "SPECTRAL_ARROW",
+                      "SHULKER_BULLET",
+                      "DRAGON_FIREBALL",
+                      "ZOMBIE_VILLAGER",
+                      "SKELETON_HORSE",
+                      "ZOMBIE_HORSE",
+                      "ARMOR_STAND",
+                      "DONKEY",
+                      "MULE",
+                      "EVOKER_FANGS",
+                      "EVOKER",
+                      "VEX",
+                      "VINDICATOR",
+                      "ILLUSIONER",
+                      "MINECART_COMMAND",
+                      "BOAT",
+                      "MINECART",
+                      "MINECART_CHEST",
+                      "MINECART_FURNACE",
+                      "MINECART_TNT",
+                      "MINECART_HOPPER",
+                      "MINECART_MOB_SPAWNER",
+                      "CREEPER",
+                      "SKELETON",
+                      "SPIDER",
+                      "GIANT",
+                      "ZOMBIE",
+                      "SLIME",
+                      "GHAST",
+                      "PIG_ZOMBIE",
+                      "ENDERMAN",
+                      "CAVE_SPIDER",
+                      "SILVERFISH",
+                      "BLAZE",
+                      "MAGMA_CUBE",
+                      "ENDER_DRAGON",
+                      "WITHER",
+                      "BAT",
+                      "WITCH",
+                      "ENDERMITE",
+                      "GUARDIAN",
+                      "SHULKER",
+                      "PIG",
+                      "SHEEP",
+                      "COW",
+                      "CHICKEN",
+                      "SQUID",
+                      "WOLF",
+                      "MUSHROOM_COW",
+                      "SNOWMAN",
+                      "OCELOT",
+                      "IRON_GOLEM",
+                      "HORSE",
+                      "RABBIT",
+                      "POLAR_BEAR",
+                      "LLAMA",
+                      "LLAMA_SPIT",
+                      "PARROT",
+                      "VILLAGER",
+                      "ENDER_CRYSTAL",
+                      "LINGERING_POTION",
+                      "FISHING_HOOK",
+                      "LIGHTNING",
+                      "WEATHER",
+                      "PLAYER",
+                      "COMPLEX_PART",
+                      "TIPPED_ARROW",
+                      "COD",
+                      "SALMON",
+                      "GLOW_SQUID",
+                      "TROPICAL_FISH",
+                      "PUFFERFISH",
+                      "TURTLE",
+                      "DOLPHIN",
+                      "TRIDENT",
+                      "UNKNOWN"
+                    ]
+                  },
+                  "equipment": {
+                    "type": "object"
+                  },
+                  "hitboxHeight": {
+                    "type": "number"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "hitboxWidth": {
+                    "type": "number"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "lookAtPlayerDistanceLimit": {
+                    "type": "integer"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "modelResourcePath": {
+                    "type": "string"
+                  },
+                  "modelVersion": {
+                    "type": "string"
+                  },
+                  "npcState": {
+                    "type": "string",
+                    "enum": [
+                      "STAND",
+                      "SIT",
+                      "SLEEP",
+                      "SNEAKING"
+                    ]
+                  },
+                  "onPlayerInteract": {
+                    "type": "object"
+                  },
+                  "onPlayerLeftClick": {
+                    "$ref": "#/$defs/BiConsumer(Player,FlexibleNPC)"
+                  },
+                  "onPlayerRightClick": {
+                    "$ref": "#/$defs/BiConsumer(Player,FlexibleNPC)"
+                  },
+                  "personalization": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  },
+                  "personalizationOptions": {
+                    "type": "object"
+                  },
+                  "personalizationProvider": {
+                    "type": "object"
+                  },
+                  "playerProfile": {
+                    "type": "object"
+                  },
+                  "playerProfileProvider": {
+                    "type": "object"
+                  },
+                  "shouldHideInsteadOfRemove": {
+                    "type": "boolean"
+                  },
+                  "shouldLookAtPlayer": {
+                    "type": "boolean"
+                  },
+                  "skin": {
+                    "type": "object",
+                    "properties": {
+                      "capeUrl": {
+                        "type": "string"
+                      },
+                      "signature": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "usePlayerPersonalization": {
+                    "type": "boolean"
+                  },
+                  "viewProvider": {
+                    "type": "object"
+                  },
+                  "visibilityDistance": {
+                    "type": "number"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "phrase": {
+          "type": "object",
+          "properties": {
+            "bindingKey": {
+              "type": "integer"
+            },
+            "phrases": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "worldReactiveProgress": {
+          "type": "object",
+          "properties": {
+            "worldReactiveProgresses": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "adjustForTimer": {
+                    "type": "boolean"
+                  },
+                  "color": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "currentProgress": {
+                    "type": "number"
+                  },
+                  "duration": {
+                    "type": "number"
+                  },
+                  "endTimestamp": {
+                    "type": "integer"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "lookAtPlayer": {
+                    "type": "boolean"
+                  },
+                  "maxProgress": {
+                    "type": "number"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "progressAnimated": {
+                    "type": "boolean"
+                  },
+                  "removeNewlinesAndGrayCode": {
+                    "type": "boolean"
+                  },
+                  "scale": {
+                    "type": "number"
+                  },
+                  "size": {
+                    "$ref": "#/$defs/V3Properties"
+                  },
+                  "small": {
+                    "type": "boolean"
+                  },
+                  "startTimestamp": {
+                    "type": "integer"
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "textShadow": {
+                    "type": "boolean"
+                  },
+                  "timestamp": {
+                    "type": "number"
+                  },
+                  "useProgressTime": {
+                    "type": "boolean"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "screenDimmer": {
+          "type": "object",
+          "properties": {
+            "screenDimmer": {
+              "type": "object",
+              "properties": {
+                "color": {
+                  "$ref": "#/$defs/Color"
+                },
+                "displayTime": {
+                  "type": "number"
+                },
+                "fadeInTime": {
+                  "type": "number"
+                },
+                "fadeOutTime": {
+                  "type": "number"
+                },
+                "texture": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "sphere": {
+          "type": "object",
+          "properties": {
+            "spheres": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "collisionEnabled": {
+                    "type": "boolean"
+                  },
+                  "color": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "colorProvider": {
+                    "$ref": "#/$defs/Function(Player,Color)"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "onEntityCollision": {
+                    "type": "object"
+                  },
+                  "onPlayerCollision": {
+                    "type": "object"
+                  },
+                  "onPlayerInteract": {
+                    "type": "object"
+                  },
+                  "radius": {
+                    "type": "number"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "structure": {
+          "type": "object",
+          "properties": {
+            "structures": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "alignYawToPlayer": {
+                    "type": "boolean"
+                  },
+                  "centerLabelText": {
+                    "type": "boolean"
+                  },
+                  "fillColor": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "fillColorProvider": {
+                    "$ref": "#/$defs/Function(Player,Color)"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "hoverEnabled": {
+                    "type": "boolean"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "labelOffset": {
+                    "$ref": "#/$defs/V3Properties"
+                  },
+                  "labelProvider": {
+                    "$ref": "#/$defs/Function(Player,String)"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "onPlayerInteract": {
+                    "type": "object"
+                  },
+                  "outlineColor": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "outlineColorProvider": {
+                    "$ref": "#/$defs/Function(Player,Color)"
+                  },
+                  "size": {
+                    "$ref": "#/$defs/V3Properties"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  },
+                  "yaw": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "menu": {
+          "type": "object",
+          "properties": {
+            "top": {
+              "type": "object",
+              "properties": {
+                "settings": {
+                  "type": "object",
+                  "properties": {
+                    "collectionName": {
+                      "type": "string"
+                    },
+                    "defaultIndexTime": {
+                      "type": "integer"
+                    },
+                    "fields": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "defaultStatIndex": {
+                            "type": "integer"
+                          },
+                          "defaultTypeIndex": {
+                            "type": "integer"
+                          },
+                          "displayName": {
+                            "type": "string"
+                          },
+                          "key": {
+                            "type": "string"
+                          },
+                          "statOptions": {
+                            "type": "array",
+                            "items": {
+                              "$ref": "#/$defs/TopFilterProperties"
+                            }
+                          },
+                          "timeOptions": {
+                            "type": "array",
+                            "items": {
+                              "$ref": "#/$defs/TopFilterProperties"
+                            }
+                          },
+                          "typeOptions": {
+                            "type": "array",
+                            "items": {
+                              "$ref": "#/$defs/TopFilterProperties"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "hiddenPlayers": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "format": "uuid"
+                      }
+                    },
+                    "limit": {
+                      "type": "integer"
+                    },
+                    "timeFilters": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/$defs/TopFilterProperties"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "tycoonPlate": {
+          "type": "object",
+          "properties": {
+            "tycoonPlates": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "autoUpdate": {
+                    "type": "boolean"
+                  },
+                  "carveSize": {
+                    "type": "number"
+                  },
+                  "collisionEnabled": {
+                    "type": "boolean"
+                  },
+                  "color": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "hitboxHeight": {
+                    "type": "number"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "labelYOffset": {
+                    "type": "number"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "onEntityCollision": {
+                    "type": "object"
+                  },
+                  "onPlayerCollision": {
+                    "type": "object"
+                  },
+                  "particlesEnabled": {
+                    "type": "boolean"
+                  },
+                  "size": {
+                    "$ref": "#/$defs/V3Properties"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "worldMarker": {
+          "type": "object",
+          "properties": {
+            "worldMarkers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "color": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "emoji": {
+                    "type": "string"
+                  },
+                  "hideDistanceThreshold": {
+                    "type": "number"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "ownerName": {
+                    "type": "string"
+                  },
+                  "timestamp": {
+                    "type": "number"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "worldText": {
+          "type": "object",
+          "properties": {
+            "worldTexts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "backgroundColor": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "font": {
+                    "type": "string"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "lookAtPlayerX": {
+                    "type": "boolean"
+                  },
+                  "lookAtPlayerY": {
+                    "type": "boolean"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "onPlayerInteract": {
+                    "type": "object"
+                  },
+                  "renderDistance": {
+                    "type": "number"
+                  },
+                  "scale": {
+                    "type": "number"
+                  },
+                  "shadow": {
+                    "type": "boolean"
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "textProvider": {
+                    "$ref": "#/$defs/Function(Player,String)"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "zone": {
+          "type": "object",
+          "properties": {
+            "zones": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "collisionEnabled": {
+                    "type": "boolean"
+                  },
+                  "color": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "colorProvider": {
+                    "$ref": "#/$defs/Function(Player,Color)"
+                  },
+                  "height": {
+                    "type": "integer"
+                  },
+                  "hitboxVisible": {
+                    "type": "boolean"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "$ref": "#/$defs/Map(String,Object)"
+                  },
+                  "onEntityCollision": {
+                    "type": "object"
+                  },
+                  "onPlayerCollision": {
+                    "type": "object"
+                  },
+                  "particle": {
+                    "type": "boolean"
+                  },
+                  "size": {
+                    "type": "number"
+                  },
+                  "visibleWhenEmpty": {
+                    "type": "boolean"
+                  },
+                  "whoCanView": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "talent": {
+          "type": "object",
+          "properties": {
+            "talentTrees": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "buttons": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "buttonId": {
+                          "type": "string"
+                        },
+                        "color": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "label": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "nodes": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "availableWithoutParents": {
+                          "type": "boolean"
+                        },
+                        "description": {
+                          "type": "string"
+                        },
+                        "exclusiveGroup": {
+                          "type": "string"
+                        },
+                        "iconScale": {
+                          "type": "number"
+                        },
+                        "iconTexture": {
+                          "type": "string"
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "START",
+                            "NORMAL",
+                            "NOTABLE",
+                            "KEYSTONE",
+                            "DECORATION"
+                          ]
+                        },
+                        "maxRank": {
+                          "type": "integer"
+                        },
+                        "nodeId": {
+                          "type": "string"
+                        },
+                        "parents": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "pos": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "rankCosts": {
+                          "type": "array",
+                          "items": {
+                            "type": "integer"
+                          }
+                        },
+                        "size": {
+                          "type": "number"
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "tooltip": {
+                          "$ref": "#/$defs/TooltipProperties"
+                        }
+                      }
+                    }
+                  },
+                  "rules": {
+                    "type": "object",
+                    "properties": {
+                      "refundAllowed": {
+                        "type": "boolean"
+                      },
+                      "requireConnectionToStart": {
+                        "type": "boolean"
+                      },
+                      "resetAllowed": {
+                        "type": "boolean"
+                      },
+                      "schemeVersion": {
+                        "type": "integer"
+                      },
+                      "upgradeTimeoutMillis": {
+                        "type": "integer"
+                      },
+                      "usePoints": {
+                        "type": "boolean"
+                      }
+                    }
+                  },
+                  "style": {
+                    "type": "object",
+                    "properties": {
+                      "activeLinkColor": {
+                        "$ref": "#/$defs/Color"
+                      },
+                      "animatedLinks": {
+                        "type": "boolean"
+                      },
+                      "backgroundHeight": {
+                        "type": "integer"
+                      },
+                      "backgroundMode": {
+                        "type": "string",
+                        "enum": [
+                          "NONE",
+                          "TILE",
+                          "FILL",
+                          "FILL_WIDTH",
+                          "FILL_HEIGHT"
+                        ]
+                      },
+                      "backgroundParallax": {
+                        "type": "number"
+                      },
+                      "backgroundTexture": {
+                        "type": "string"
+                      },
+                      "backgroundWidth": {
+                        "type": "integer"
+                      },
+                      "coloredLinks": {
+                        "type": "boolean"
+                      },
+                      "decorCount": {
+                        "type": "integer"
+                      },
+                      "decorFrames": {
+                        "type": "integer"
+                      },
+                      "decorTextures": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "dottedBackground": {
+                        "type": "boolean"
+                      },
+                      "frames": {
+                        "type": "object"
+                      },
+                      "linkColor": {
+                        "$ref": "#/$defs/Color"
+                      },
+                      "linkColors": {
+                        "type": "object",
+                        "properties": {
+                          "availableFill": {
+                            "$ref": "#/$defs/Color"
+                          },
+                          "availableStroke": {
+                            "$ref": "#/$defs/Color"
+                          },
+                          "excludedFill": {
+                            "$ref": "#/$defs/Color"
+                          },
+                          "excludedStroke": {
+                            "$ref": "#/$defs/Color"
+                          },
+                          "lockedFill": {
+                            "$ref": "#/$defs/Color"
+                          },
+                          "lockedStroke": {
+                            "$ref": "#/$defs/Color"
+                          },
+                          "unlockedFill": {
+                            "$ref": "#/$defs/Color"
+                          },
+                          "unlockedStroke": {
+                            "$ref": "#/$defs/Color"
+                          }
+                        }
+                      },
+                      "maxZoom": {
+                        "type": "number"
+                      },
+                      "minZoom": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "texts": {
+                    "type": "object",
+                    "properties": {
+                      "cost": {
+                        "type": "string"
+                      },
+                      "pathCost": {
+                        "type": "string"
+                      },
+                      "points": {
+                        "type": "string"
+                      },
+                      "progress": {
+                        "type": "string"
+                      },
+                      "rank": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "title": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "addons": {
+          "type": "object",
+          "properties": {
+            "donateMenu": {
+              "type": "object",
+              "properties": {
+                "settings": {
+                  "type": "object",
+                  "properties": {
+                    "allItemsCategory": {
+                      "type": "boolean"
+                    },
+                    "backgroundAlpha": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "backgroundBlur": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "backgroundImage": {
+                      "type": "object",
+                      "properties": {
+                        "fps": {
+                          "type": "integer"
+                        },
+                        "frames": {
+                          "type": "integer"
+                        },
+                        "hash": {
+                          "type": "string"
+                        },
+                        "path": {
+                          "type": "string"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "backgroundImageEnabled": {
+                      "type": "boolean"
+                    },
+                    "bannerChangePeriod": {
+                      "type": "string",
+                      "format": "duration"
+                    },
+                    "banners": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "clazz": {
+                            "type": "string"
+                          },
+                          "clickAction": {
+                            "type": "string",
+                            "enum": [
+                              "OPEN_URL",
+                              "OPEN_CATEGORY",
+                              "OPEN_ITEM"
+                            ]
+                          },
+                          "clickValue": {},
+                          "description": {
+                            "type": "string"
+                          },
+                          "image": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "key": {
+                            "type": "string"
+                          },
+                          "tags": {
+                            "type": "array",
+                            "items": {
+                              "$ref": "#/$defs/TagData"
+                            }
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "categories": {
+                      "minItems": 1,
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "items": {
+                            "minItems": 1,
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "amount": {
+                                  "$ref": "#/$defs/ItemAmount"
+                                },
+                                "clazz": {
+                                  "type": "string"
+                                },
+                                "content": {
+                                  "type": "array",
+                                  "items": {
+                                    "$ref": "#/$defs/ContentItem"
+                                  }
+                                },
+                                "description": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "discount": {
+                                  "type": "number",
+                                  "minimum": 0,
+                                  "maximum": 1
+                                },
+                                "display": {
+                                  "$ref": "#/$defs/Display-1"
+                                },
+                                "gift": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string",
+                                    "minLength": 1
+                                  }
+                                },
+                                "key": {
+                                  "type": "string"
+                                },
+                                "name": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "price": {
+                                  "$ref": "#/$defs/ItemPrice"
+                                },
+                                "rarityColor": {
+                                  "$ref": "#/$defs/Color"
+                                },
+                                "tags": {
+                                  "type": "array",
+                                  "items": {
+                                    "$ref": "#/$defs/TagData"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "name": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        }
+                      }
+                    },
+                    "currencies": {
+                      "minItems": 1,
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "canTopUp": {
+                            "type": "boolean"
+                          },
+                          "emoji": {
+                            "type": "string"
+                          },
+                          "hidden": {
+                            "type": "boolean"
+                          },
+                          "key": {
+                            "type": "string"
+                          },
+                          "tooltip": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "discount": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "palette": {
+                      "type": "object",
+                      "properties": {
+                        "amountButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "amountButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "amountFailBaseColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "amountFailColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "bannerButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "bannerButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "bannerButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "bannerButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "bannerOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "bannerTextBackgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "buyButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "buyButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "buyButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "buyButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "cancelButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "cancelButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "cancelButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "cancelButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "categoryButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "categoryButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "categoryButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "categoryButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "categoryScrollColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "categoryScrollOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "confirmButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "confirmButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "confirmButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "confirmButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "contentItemBackgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "dropdownColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "giftButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "giftButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "giftButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "giftButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "itemBackgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "itemHoverBackgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "itemHoverOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "itemOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "menuScrollBarColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "menuScrollHandleColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "modalBackgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "modalDividerColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "modalScrollBarColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "modalScrollHandleColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "purchasedButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "purchasedButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "purchasedButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "purchasedButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "tagBackgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "tagTextColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topUpButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topUpButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topUpButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topUpButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "unavailableButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "unavailableButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "unavailableButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "unavailableButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        }
+                      }
+                    },
+                    "promoCode": {
+                      "type": "boolean"
+                    },
+                    "special": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "amount": {
+                            "$ref": "#/$defs/ItemAmount"
+                          },
+                          "bannerImage": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "clazz": {
+                            "type": "string"
+                          },
+                          "content": {
+                            "type": "array",
+                            "items": {
+                              "$ref": "#/$defs/ContentItem"
+                            }
+                          },
+                          "description": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "discount": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "display": {
+                            "$ref": "#/$defs/Display-1"
+                          },
+                          "gift": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "key": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "price": {
+                            "$ref": "#/$defs/ItemPrice"
+                          },
+                          "rarityColor": {
+                            "$ref": "#/$defs/Color"
+                          },
+                          "tags": {
+                            "type": "array",
+                            "items": {
+                              "$ref": "#/$defs/TagData"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "specialChangePeriod": {
+                      "type": "string",
+                      "format": "duration"
+                    },
+                    "title": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            },
+            "tutorialMenu": {
+              "type": "object",
+              "properties": {
+                "combinedSection": {
+                  "type": "boolean"
+                },
+                "settings": {
+                  "type": "object",
+                  "properties": {
+                    "palette": {
+                      "type": "object",
+                      "properties": {
+                        "backgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "imageOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageButtonActiveColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageButtonDefaultColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageButtonHoverColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageIndicatorColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "pageIndicatorSelectedColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicButtonBackgroundColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicButtonDisabledColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicButtonHoverOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicButtonOutlineColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicsScrollBarColor": {
+                          "$ref": "#/$defs/Color"
+                        },
+                        "topicsScrollHandleColor": {
+                          "$ref": "#/$defs/Color"
+                        }
+                      }
+                    },
+                    "searchMode": {
+                      "type": "string",
+                      "enum": [
+                        "CLIENT",
+                        "CLIENT_AGGRESSIVE",
+                        "SERVER"
+                      ]
+                    },
+                    "sections": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "sectionDescription": {
+                            "type": "string"
+                          },
+                          "sectionName": {
+                            "type": "string"
+                          },
+                          "topics": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "id": {
+                                  "type": "string"
+                                },
+                                "pages": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "image": {
+                                        "type": "string"
+                                      },
+                                      "subtitle": {
+                                        "type": "string"
+                                      },
+                                      "text": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                },
+                                "title": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "core": {
+      "type": "object",
+      "properties": {
+        "realm": {
+          "type": "object",
+          "properties": {
+            "canReconnect": {
+              "type": "boolean"
+            },
+            "extraSlots": {
+              "type": "integer"
+            },
+            "groupName": {
+              "type": "string"
+            },
+            "lobbyFallback": {
+              "$ref": "#/$defs/RealmId"
+            },
+            "lobbyServer": {
+              "type": "boolean"
+            },
+            "maxPlayers": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "optimisticOnline": {
+              "type": "boolean"
+            },
+            "overflowMultiplier": {
+              "type": "number"
+            },
+            "readableName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "realmScoreboard": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "save": {
+              "$ref": "#/$defs/RealmId"
+            },
+            "servicedServers": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "simulator": {
+      "type": "object",
+      "properties": {
+        "permission": {
+          "type": "object",
+          "properties": {
+            "globalPermissions": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "permissions": {
+              "type": "object"
+            }
+          }
+        },
+        "whitelist": {
+          "type": "object",
+          "properties": {
+            "blacklistedPermissions": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "blacklistedPlayers": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uuid"
+              }
+            },
+            "whitelistedPermissions": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "whitelistedPlayers": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uuid"
+              }
+            }
+          }
+        },
+        "resourcePack": {
+          "type": "object",
+          "properties": {
+            "hash": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "database": {
+          "type": "object",
+          "properties": {
+            "mongo": {
+              "type": "object",
+              "properties": {
+                "database": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "hosts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "password": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "playerCollection": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "replicaSet": {
+                  "type": "string"
+                },
+                "user": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        },
+        "player": {
+          "type": "object",
+          "properties": {
+            "cargoModuleLimits": {
+              "$ref": "#/$defs/Map(String,Integer)"
+            },
+            "defaultItemLimit": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "inventoryBaseLimits": {
+              "$ref": "#/$defs/Map(String,Integer)"
+            },
+            "unlimitedItems": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "donate": {
+          "allOf": [
+            {
+              "type": "object",
+              "properties": {
+                "bundles": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "products": {
+                        "$ref": "#/$defs/Map(String,Integer)",
+                        "minProperties": 1
+                      }
+                    }
+                  }
+                },
+                "globalDiscount": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "products": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "allowBonuses": {
+                        "type": "boolean"
+                      },
+                      "category": {
+                        "type": "string",
+                        "enum": [
+                          "LOOT_BOX",
+                          "PET",
+                          "BATTLE_PASS",
+                          "BOOSTER",
+                          "P13N",
+                          "SKIN",
+                          "SUBSCRIPTION",
+                          "GAME_CURRENCY",
+                          "GAME_ITEM",
+                          "DONATE_STATUS",
+                          "GAME_CLASS",
+                          "OTHER"
+                        ]
+                      },
+                      "display": {
+                        "$ref": "#/$defs/Display-2"
+                      },
+                      "humanDescription": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "limit": {
+                        "type": "integer"
+                      },
+                      "price": {
+                        "type": "object",
+                        "minProperties": 1
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "vip": {
+                  "type": "object",
+                  "properties": {
+                    "battlePassXpBonusMultiplier": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "periods": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "leaderboard": {
+          "type": "object",
+          "properties": {
+            "leaderboards": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "boardKeys": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "columns": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "bigNumber": {
+                          "type": "boolean"
+                        },
+                        "criterion": {
+                          "type": "string"
+                        },
+                        "format": {
+                          "type": "string",
+                          "enum": [
+                            "RAW_NUMBER",
+                            "SHORT_NUMBER",
+                            "NUMBER_WITH_DOT",
+                            "TIME"
+                          ]
+                        },
+                        "path": {
+                          "type": "string"
+                        },
+                        "period": {
+                          "type": "string",
+                          "enum": [
+                            "ALL",
+                            "QUARTER",
+                            "MONTH",
+                            "WEEK",
+                            "DAY"
+                          ]
+                        },
+                        "provider": {
+                          "type": "string"
+                        },
+                        "rank": {
+                          "type": "boolean"
+                        },
+                        "resource": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "entriesLimit": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "hiddenPlayers": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uuid"
+                    }
+                  },
+                  "showSelfContent": {
+                    "type": "boolean"
+                  },
+                  "updateInterval": {
+                    "type": "string",
+                    "format": "duration"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "world": {
+          "type": "object",
+          "properties": {
+            "entityGroups": {
+              "$ref": "#/$defs/Map(String,String)"
+            },
+            "startingWorldId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "worlds": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "constantTime": {
+                    "type": "integer"
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "entityMetadata": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "description": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "display": {
+                          "$ref": "#/$defs/Display-2"
+                        },
+                        "id": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "type": {
+                          "const": "npc"
+                        }
+                      },
+                      "required": [
+                        "type"
+                      ]
+                    }
+                  },
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "map": {
+                    "type": "object",
+                    "properties": {
+                      "group": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "version": {
+                        "type": "integer"
+                      }
+                    }
+                  },
+                  "previewTexture": {
+                    "$ref": "#/$defs/TextureDisplay"
+                  },
+                  "requirements": {
+                    "type": "array",
+                    "items": {
+                      "anyOf": [
+                        {
+                          "$ref": "#/$defs/ResourceRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/RebirthRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/RebornRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/TeleportToWorldRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/CompleteQuestRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/JoinEventRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/GoToPointRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/BuyShopProductRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/TalkWithNpcRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/OpenLootBoxRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/AwakeObjectRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/WorldRequirement"
+                        }
+                      ]
+                    }
+                  },
+                  "teleportY": {
+                    "type": "integer"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "decorativeBlocks": {
+          "type": "object",
+          "properties": {
+            "blockIds": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "refreshRadiusChunks": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "inventory": {
+          "type": "object",
+          "properties": {
+            "hiddenObjects": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "lootBox": {
+          "type": "object",
+          "properties": {
+            "lootBoxes": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "currency": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "display": {
+                    "$ref": "#/$defs/BukkitItemDisplay"
+                  },
+                  "location": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "price": {
+                    "type": "object",
+                    "minProperties": 1
+                  },
+                  "rewards": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "gameObjectId": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "onDropSound": {
+                          "$ref": "#/$defs/SoundProperties"
+                        },
+                        "probability": {
+                          "type": "number",
+                          "minimum": 0
+                        }
+                      }
+                    }
+                  },
+                  "settings": {
+                    "type": "object",
+                    "properties": {
+                      "currencyEmoji": {
+                        "type": "string"
+                      },
+                      "enableBan": {
+                        "type": "boolean"
+                      },
+                      "enableDropHide": {
+                        "type": "boolean"
+                      },
+                      "options": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string"
+                            },
+                            "modalType": {
+                              "type": "string",
+                              "enum": [
+                                "ERROR",
+                                "DONATE"
+                              ]
+                            },
+                            "unavailableText": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      },
+                      "title": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "textKey": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "stat": {
+          "type": "object",
+          "properties": {
+            "defaultStats": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "displayName": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "textDisplay": {
+                    "$ref": "#/$defs/TextDisplay"
+                  }
+                }
+              }
+            },
+            "stats": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "defaultValue": {
+                    "type": "number"
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "maxValue": {
+                    "type": "number"
+                  },
+                  "minValue": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "softCap": {
+                    "type": "number"
+                  },
+                  "textDisplay": {
+                    "$ref": "#/$defs/TextDisplay"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "resource": {
+          "type": "object",
+          "properties": {
+            "initialResources": {
+              "type": "object"
+            },
+            "resources": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "shortFormat": {
+                    "type": "boolean"
+                  },
+                  "textDisplay": {
+                    "$ref": "#/$defs/TextDisplay"
+                  },
+                  "textureDisplay": {
+                    "$ref": "#/$defs/TextureDisplay"
+                  },
+                  "value": {
+                    "$ref": "#/$defs/BigNumber"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "booster": {
+          "type": "object",
+          "properties": {
+            "boosters": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "boosterType": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "duration": {
+                    "type": "string",
+                    "format": "duration"
+                  },
+                  "emoji": {
+                    "type": "string"
+                  },
+                  "itemDisplay": {
+                    "$ref": "#/$defs/BukkitItemDisplay"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "textureDisplay": {
+                    "$ref": "#/$defs/TextureDisplay"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "aura": {
+          "type": "object",
+          "properties": {
+            "auras": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "rarity": {
+                    "$ref": "#/$defs/Rarity"
+                  },
+                  "stats": {
+                    "$ref": "#/$defs/StatRangeSet"
+                  },
+                  "textureDisplay": {
+                    "type": "object",
+                    "properties": {
+                      "fps": {
+                        "type": "integer"
+                      },
+                      "frames": {
+                        "type": "integer"
+                      },
+                      "hash": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "path": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pet": {
+          "type": "object",
+          "properties": {
+            "maxActivePets": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "pets": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "modelDisplay": {
+                    "$ref": "#/$defs/ModelDisplay"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "rarity": {
+                    "$ref": "#/$defs/Rarity"
+                  },
+                  "stats": {
+                    "$ref": "#/$defs/StatRangeSet"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "perk": {
+          "type": "object",
+          "properties": {
+            "perks": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "textureDisplay": {
+                    "$ref": "#/$defs/TextureDisplay"
+                  },
+                  "type": {
+                    "const": "vip-perk"
+                  }
+                },
+                "required": [
+                  "type"
+                ]
+              }
+            }
+          }
+        },
+        "shop": {
+          "type": "object",
+          "properties": {
+            "shops": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "categories": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "displayName": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "products": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "limit": {
+                                "$ref": "#/$defs/BigNumber"
+                              },
+                              "name": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "price": {
+                                "type": "object",
+                                "minProperties": 1
+                              },
+                              "quantity": {
+                                "$ref": "#/$defs/BigNumber"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "paymentResources": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "rebirth": {
+          "type": "object",
+          "properties": {
+            "cacheLevels": {
+              "type": "object"
+            },
+            "levels": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "mainRequirement": {
+                    "anyOf": [
+                      {
+                        "$ref": "#/$defs/ResourceRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/RebirthRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/RebornRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/TeleportToWorldRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/CompleteQuestRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/JoinEventRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/GoToPointRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/BuyShopProductRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/TalkWithNpcRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/OpenLootBoxRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/AwakeObjectRequirement"
+                      },
+                      {
+                        "$ref": "#/$defs/WorldRequirement"
+                      }
+                    ]
+                  },
+                  "rebirth": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "requirements": {
+                    "type": "array",
+                    "items": {
+                      "anyOf": [
+                        {
+                          "$ref": "#/$defs/ResourceRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/RebirthRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/RebornRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/TeleportToWorldRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/CompleteQuestRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/JoinEventRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/GoToPointRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/BuyShopProductRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/TalkWithNpcRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/OpenLootBoxRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/AwakeObjectRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/WorldRequirement"
+                        }
+                      ]
+                    }
+                  },
+                  "rewards": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/Reward"
+                    }
+                  }
+                }
+              }
+            },
+            "onRebornSound": {
+              "$ref": "#/$defs/SoundProperties"
+            },
+            "talentNodes": {
+              "type": "object",
+              "minProperties": 1
+            }
+          }
+        },
+        "guide": {
+          "type": "object",
+          "properties": {
+            "hiddenObjectIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "stages": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "hidden": {
+                    "type": "boolean"
+                  },
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "next": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "requirements": {
+                          "type": "array",
+                          "items": {
+                            "anyOf": [
+                              {
+                                "$ref": "#/$defs/ResourceRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/RebirthRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/RebornRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/TeleportToWorldRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/CompleteQuestRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/JoinEventRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/GoToPointRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/BuyShopProductRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/TalkWithNpcRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/OpenLootBoxRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/AwakeObjectRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/WorldRequirement"
+                              }
+                            ]
+                          }
+                        },
+                        "stage": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  },
+                  "relativeTutorials": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "requirements": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "explanation": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "hint": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "elementId": {
+                                  "type": "string"
+                                },
+                                "handlerId": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "text": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "type": {
+                                  "const": "element"
+                                }
+                              },
+                              "required": [
+                                "type"
+                              ]
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "handlerId": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "metadataKey": {
+                                  "type": "string"
+                                },
+                                "metadataValue": {
+                                  "type": "string"
+                                },
+                                "objectKey": {
+                                  "type": "string"
+                                },
+                                "showMarker": {
+                                  "type": "boolean"
+                                },
+                                "showPathArrow": {
+                                  "type": "boolean"
+                                },
+                                "showWaypointArrow": {
+                                  "type": "boolean"
+                                },
+                                "text": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "type": {
+                                  "const": "entity"
+                                }
+                              },
+                              "required": [
+                                "type"
+                              ]
+                            }
+                          ]
+                        },
+                        "requirement": {
+                          "anyOf": [
+                            {
+                              "$ref": "#/$defs/ResourceRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/RebirthRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/RebornRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/TeleportToWorldRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/CompleteQuestRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/JoinEventRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/GoToPointRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/BuyShopProductRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/TalkWithNpcRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/OpenLootBoxRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/AwakeObjectRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/WorldRequirement"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  "rewards": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/Reward"
+                    }
+                  }
+                }
+              }
+            },
+            "startStage": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "awakening": {
+          "type": "object",
+          "properties": {
+            "beamSourcePoint": {
+              "type": "string",
+              "minLength": 1
+            },
+            "defaultBeamColor": {
+              "$ref": "#/$defs/Color"
+            },
+            "failedAnimation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "failedPhaseDuration": {
+              "type": "string",
+              "format": "duration"
+            },
+            "firstPhaseDuration": {
+              "type": "string",
+              "format": "duration"
+            },
+            "lazerDisplays": {
+              "type": "object"
+            },
+            "machines": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minProbability": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "objectTypes": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "probabilities": {
+                    "$ref": "#/$defs/Map(Rarity,Double)",
+                    "minProperties": 1
+                  },
+                  "rezonitPrice": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0
+                  },
+                  "successProbabilityReductionPerLevel": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "upgradePercents": {
+                    "$ref": "#/$defs/Map(Rarity,Double)",
+                    "minProperties": 1
+                  }
+                }
+              }
+            },
+            "onFailedSound": {
+              "$ref": "#/$defs/SoundProperties"
+            },
+            "onStartSound": {
+              "$ref": "#/$defs/SoundProperties"
+            },
+            "onSuccessSound": {
+              "$ref": "#/$defs/SoundProperties"
+            },
+            "protectionCatalyst": {
+              "type": "object",
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "displayName": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "textureDisplay": {
+                  "$ref": "#/$defs/TextureDisplay"
+                }
+              }
+            },
+            "secondPhaseDuration": {
+              "type": "string",
+              "format": "duration"
+            },
+            "statUpgradePercent": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "successAnimation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "successPhaseDuration": {
+              "type": "string",
+              "format": "duration"
+            },
+            "targetObjectPoint": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "event": {
+          "type": "object",
+          "properties": {
+            "events": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "duration": {
+                    "type": "string",
+                    "format": "duration"
+                  },
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "maxPlayers": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0
+                  },
+                  "minPlayers": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0
+                  },
+                  "participationPointsReward": {
+                    "type": "integer"
+                  },
+                  "pointsReward": {
+                    "type": "object",
+                    "minProperties": 1
+                  },
+                  "previewTexture": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "tags": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "time": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "time"
+                    }
+                  },
+                  "titleItemStack": {
+                    "$ref": "#/$defs/PotionItemStackProperties"
+                  },
+                  "type": {
+                    "const": "EventProperties"
+                  }
+                },
+                "required": [
+                  "type"
+                ]
+              }
+            }
+          }
+        },
+        "visual": {
+          "type": "object",
+          "properties": {
+            "worldDisplay": {
+              "type": "object",
+              "properties": {
+                "displays": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "display": {
+                        "$ref": "#/$defs/Display-2"
+                      },
+                      "key": {
+                        "type": "string"
+                      },
+                      "location": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "scale": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "size": {
+                        "minItems": 2,
+                        "maxItems": 3,
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "donateButton": {
+              "type": "object",
+              "properties": {
+                "buttons": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "donateItemKey": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "key": {
+                        "type": "string"
+                      },
+                      "location": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "price": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "size": {
+                        "minItems": 2,
+                        "maxItems": 2,
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "tutorialButton": {
+              "type": "object",
+              "properties": {
+                "buttons": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "key": {
+                        "type": "string"
+                      },
+                      "location": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "tutorialId": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "text": {
+              "type": "object",
+              "properties": {
+                "texts": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "key": {
+                        "type": "string"
+                      },
+                      "location": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "scale": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "object": {
+              "type": "object",
+              "properties": {
+                "groups": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "changeInterval": {
+                        "type": "string",
+                        "format": "duration"
+                      },
+                      "objectKeys": {
+                        "minItems": 1,
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "battlePass": {
+          "type": "object",
+          "properties": {
+            "bundleLevels": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            },
+            "levels": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "premiumRewardType": {
+                    "$ref": "#/$defs/RewardType"
+                  },
+                  "premiumRewards": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/BattlePassReward"
+                    }
+                  },
+                  "requiredXp": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0
+                  },
+                  "rewardType": {
+                    "$ref": "#/$defs/RewardType"
+                  },
+                  "rewards": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/BattlePassReward"
+                    }
+                  }
+                }
+              }
+            },
+            "menu": {
+              "$ref": "#/$defs/BattlePassProperties"
+            },
+            "questCategories": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "quests": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "requirement": {
+                          "anyOf": [
+                            {
+                              "$ref": "#/$defs/ResourceRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/RebirthRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/RebornRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/TeleportToWorldRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/CompleteQuestRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/JoinEventRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/GoToPointRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/BuyShopProductRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/TalkWithNpcRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/OpenLootBoxRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/AwakeObjectRequirement"
+                            },
+                            {
+                              "$ref": "#/$defs/WorldRequirement"
+                            }
+                          ]
+                        },
+                        "xpReward": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0
+                        }
+                      }
+                    }
+                  },
+                  "updateInterval": {
+                    "type": "string",
+                    "format": "duration"
+                  }
+                }
+              }
+            },
+            "questsCache": {
+              "type": "object"
+            },
+            "updateZone": {
+              "type": "string"
+            }
+          }
+        },
+        "quest": {
+          "type": "object",
+          "properties": {
+            "branches": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "quests": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "displayName": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "id": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "nodeSettings": {
+                          "type": "object",
+                          "properties": {
+                            "affordable": {
+                              "type": "string"
+                            },
+                            "available": {
+                              "type": "string"
+                            },
+                            "excluded": {
+                              "type": "string"
+                            },
+                            "locked": {
+                              "type": "string"
+                            },
+                            "pos": {
+                              "minItems": 1,
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "rotation": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "size": {
+                              "minItems": 2,
+                              "maxItems": 2,
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "texture": {
+                              "$ref": "#/$defs/Display-2"
+                            },
+                            "unlocked": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "parents": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "requirements": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "anyOf": [
+                              {
+                                "$ref": "#/$defs/ResourceRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/RebirthRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/RebornRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/TeleportToWorldRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/CompleteQuestRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/JoinEventRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/GoToPointRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/BuyShopProductRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/TalkWithNpcRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/OpenLootBoxRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/AwakeObjectRequirement"
+                              },
+                              {
+                                "$ref": "#/$defs/WorldRequirement"
+                              }
+                            ]
+                          }
+                        },
+                        "rewards": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/$defs/Reward"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "requirements": {
+                    "type": "array",
+                    "items": {
+                      "anyOf": [
+                        {
+                          "$ref": "#/$defs/ResourceRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/RebirthRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/RebornRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/TeleportToWorldRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/CompleteQuestRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/JoinEventRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/GoToPointRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/BuyShopProductRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/TalkWithNpcRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/OpenLootBoxRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/AwakeObjectRequirement"
+                        },
+                        {
+                          "$ref": "#/$defs/WorldRequirement"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "menuSettings": {
+              "type": "object",
+              "properties": {
+                "backgroundHeight": {
+                  "type": "integer"
+                },
+                "backgroundMode": {
+                  "type": "string",
+                  "enum": [
+                    "NONE",
+                    "TILE",
+                    "FILL",
+                    "FILL_WIDTH",
+                    "FILL_HEIGHT"
+                  ]
+                },
+                "backgroundParallax": {
+                  "type": "number"
+                },
+                "backgroundTexture": {
+                  "type": "string"
+                },
+                "backgroundWidth": {
+                  "type": "integer"
+                },
+                "decorCount": {
+                  "type": "integer"
+                },
+                "decorDisplays": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/Display-2"
+                  }
+                },
+                "decorFrames": {
+                  "type": "integer"
+                },
+                "dottedBackground": {
+                  "type": "boolean"
+                },
+                "linkColors": {
+                  "type": "object",
+                  "properties": {
+                    "availableFill": {
+                      "$ref": "#/$defs/Color"
+                    },
+                    "availableStroke": {
+                      "$ref": "#/$defs/Color"
+                    },
+                    "excludedFill": {
+                      "$ref": "#/$defs/Color"
+                    },
+                    "excludedStroke": {
+                      "$ref": "#/$defs/Color"
+                    },
+                    "lockedFill": {
+                      "$ref": "#/$defs/Color"
+                    },
+                    "lockedStroke": {
+                      "$ref": "#/$defs/Color"
+                    },
+                    "unlockedFill": {
+                      "$ref": "#/$defs/Color"
+                    },
+                    "unlockedStroke": {
+                      "$ref": "#/$defs/Color"
+                    }
+                  }
+                },
+                "list": {
+                  "type": "object",
+                  "properties": {
+                    "selectedColor": {
+                      "$ref": "#/$defs/Color"
+                    },
+                    "selectedScale": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "maxScale": {
+                  "type": "number"
+                },
+                "minScale": {
+                  "type": "number"
+                }
+              }
+            },
+            "questCache": {
+              "type": "object"
+            }
+          }
+        },
+        "chat": {
+          "type": "object",
+          "properties": {
+            "joinMessage": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/NotificationMessage"
+                },
+                {
+                  "$ref": "#/$defs/ChatMessage"
+                }
+              ]
+            },
+            "randomMessageInterval": {
+              "type": "string",
+              "format": "duration"
+            },
+            "randomMessages": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/NotificationMessage"
+                  },
+                  {
+                    "$ref": "#/$defs/ChatMessage"
+                  }
+                ]
+              }
+            },
+            "scheduledMessages": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/NotificationMessage"
+                  },
+                  {
+                    "$ref": "#/$defs/ChatMessage"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "egg": {
+          "type": "object",
+          "properties": {
+            "eggs": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "alienId": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evolutions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "growDuration": {
+                    "type": "string",
+                    "format": "duration"
+                  },
+                  "modelDisplay": {
+                    "$ref": "#/$defs/ModelDisplay"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "placementAllowedWorlds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "rarity": {
+                    "$ref": "#/$defs/Rarity"
+                  },
+                  "skipGrowPrice": {
+                    "$ref": "#/$defs/IntRange"
+                  }
+                }
+              }
+            },
+            "offlineGrowPercent": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            }
+          }
+        },
+        "alien": {
+          "allOf": [
+            {
+              "type": "object",
+              "properties": {
+                "alienTierUpgradeStatPercent": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "aliens": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "modelDisplay": {
+                        "$ref": "#/$defs/ModelDisplay"
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "productionAmount": {
+                        "$ref": "#/$defs/BigNumber"
+                      },
+                      "rarity": {
+                        "$ref": "#/$defs/Rarity"
+                      },
+                      "stats": {
+                        "$ref": "#/$defs/StatRangeSet"
+                      }
+                    }
+                  }
+                },
+                "evolutionCleansers": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "textureDisplay": {
+                        "$ref": "#/$defs/TextureDisplay"
+                      }
+                    }
+                  }
+                },
+                "evolutionSelectors": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "textureDisplay": {
+                        "$ref": "#/$defs/TextureDisplay"
+                      }
+                    }
+                  }
+                },
+                "evolutionTierUpgradeStatPercent": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "evolutions": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "probability": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "rarity": {
+                        "$ref": "#/$defs/Rarity"
+                      },
+                      "stats": {
+                        "$ref": "#/$defs/StatRangeSet"
+                      }
+                    }
+                  }
+                },
+                "maxEvolutionsByRarity": {
+                  "type": "object",
+                  "minProperties": 1
+                },
+                "maxTier": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "offlineProductionPercent": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "productionStats": {
+                  "type": "object",
+                  "properties": {
+                    "cacheTtlSeconds": {
+                      "type": "integer",
+                      "exclusiveMinimum": 0
+                    },
+                    "mongoCollection": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "periods": {
+                      "minItems": 1,
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "format": "duration"
+                      }
+                    },
+                    "persistIntervalSeconds": {
+                      "type": "integer",
+                      "exclusiveMinimum": 0
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "incubator": {
+          "allOf": [
+            {
+              "type": "object",
+              "properties": {
+                "autoIncubatorSlots": {
+                  "type": "object"
+                },
+                "factorySlots": {
+                  "$ref": "#/$defs/Map(String,Map(String,Integer))",
+                  "minProperties": 1
+                },
+                "initialSlots": {
+                  "$ref": "#/$defs/Map(String,Map(String,Integer))",
+                  "minProperties": 1
+                },
+                "slots": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "allowedPlaceTypes": {
+                        "minItems": 1,
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "displayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "free": {
+                        "type": "boolean"
+                      },
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "modelDisplay": {
+                        "$ref": "#/$defs/ModelDisplay"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "autoGrower": {
+                  "type": "object",
+                  "properties": {
+                    "inputEggsLimit": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "ore": {
+          "type": "object",
+          "properties": {
+            "evolites": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "rarity": {
+                    "$ref": "#/$defs/Rarity"
+                  },
+                  "textureDisplay": {
+                    "$ref": "#/$defs/TextureDisplay"
+                  }
+                }
+              }
+            },
+            "mineRefreshers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "textureDisplay": {
+                    "$ref": "#/$defs/TextureDisplay"
+                  }
+                }
+              }
+            },
+            "mineralDoublerChance": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1
+            },
+            "offlineRecyclingPercent": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "ores": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "hardness": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "loot": {
+                    "type": "object",
+                    "minProperties": 1
+                  },
+                  "materials": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/Material"
+                    }
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "respawnInterval": {
+                    "type": "string",
+                    "format": "duration"
+                  }
+                }
+              }
+            },
+            "pickaxes": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "itemDisplay": {
+                    "type": "object"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "radius": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
+            },
+            "rawOres": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "modelDisplay": {
+                    "$ref": "#/$defs/ModelDisplay"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "recycleProbability": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 9223372036854775807
+                  }
+                }
+              }
+            },
+            "recycler": {
+              "type": "object",
+              "properties": {
+                "afkSpeedMultiplier": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "bars": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "location": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "size": {
+                        "minItems": 2,
+                        "maxItems": 2,
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  }
+                },
+                "recipes": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "inputItemName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "outputItemCount": {
+                        "$ref": "#/$defs/BigNumber"
+                      },
+                      "outputItemName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "processDuration": {
+                        "type": "string",
+                        "format": "duration"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "ufos": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "bagCapacity": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "displayName": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "height": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "miningSpeed": {
+                    "type": "string",
+                    "format": "duration"
+                  },
+                  "modelDisplay": {
+                    "type": "object",
+                    "properties": {
+                      "animation": {
+                        "type": "string"
+                      },
+                      "baseSize": {
+                        "type": "number"
+                      },
+                      "path": {
+                        "type": "string"
+                      },
+                      "pos": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "rotation": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "scale": {
+                        "type": "number"
+                      },
+                      "size": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "texturePath": {
+                        "type": "string"
+                      },
+                      "versionNbt": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
+                  "movementSpeed": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "width": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "AwakeObjectRequirement": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "$ref": "#/$defs/BigNumber"
+        },
+        "id": {
+          "type": "string"
+        },
+        "objectType": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "awake-object"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "BaseComponent": {
+      "type": "object",
+      "properties": {
+        "bold": {
+          "type": "boolean"
+        },
+        "clickEvent": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "OPEN_URL",
+                "OPEN_FILE",
+                "RUN_COMMAND",
+                "SUGGEST_COMMAND",
+                "CHANGE_PAGE"
+              ]
+            },
+            "value": {
+              "type": "string"
+            }
+          }
+        },
+        "color": {
+          "type": "string",
+          "enum": [
+            "BLACK",
+            "DARK_BLUE",
+            "DARK_GREEN",
+            "DARK_AQUA",
+            "DARK_RED",
+            "DARK_PURPLE",
+            "GOLD",
+            "GRAY",
+            "DARK_GRAY",
+            "BLUE",
+            "GREEN",
+            "AQUA",
+            "RED",
+            "LIGHT_PURPLE",
+            "YELLOW",
+            "WHITE",
+            "MAGIC",
+            "BOLD",
+            "STRIKETHROUGH",
+            "UNDERLINE",
+            "ITALIC",
+            "RESET"
+          ]
+        },
+        "extra": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BaseComponent"
+          }
+        },
+        "hoverEvent": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "SHOW_TEXT",
+                "SHOW_ACHIEVEMENT",
+                "SHOW_ITEM",
+                "SHOW_ENTITY"
+              ]
+            },
+            "value": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/BaseComponent"
+              }
+            }
+          }
+        },
+        "insertion": {
+          "type": "string"
+        },
+        "italic": {
+          "type": "boolean"
+        },
+        "obfuscated": {
+          "type": "boolean"
+        },
+        "strikethrough": {
+          "type": "boolean"
+        },
+        "underlined": {
+          "type": "boolean"
+        }
+      }
+    },
+    "BattlePassProperties": {
+      "type": "object",
+      "properties": {
+        "economy": {
+          "type": "object",
+          "properties": {
+            "discountPercent": {
+              "type": "number"
+            },
+            "gift": {
+              "$ref": "#/$defs/PricingProperties"
+            },
+            "levelSkips": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "level": {
+                    "type": "integer"
+                  },
+                  "price": {
+                    "$ref": "#/$defs/PricingProperties"
+                  }
+                }
+              }
+            },
+            "purchase": {
+              "$ref": "#/$defs/PricingProperties"
+            },
+            "special": {
+              "$ref": "#/$defs/PricingProperties"
+            },
+            "stackableDiscount": {
+              "type": "boolean"
+            }
+          }
+        },
+        "endTime": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "purchaseModalSettings": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "regularOffer": {
+              "$ref": "#/$defs/Offer"
+            },
+            "specialOffer": {
+              "$ref": "#/$defs/Offer"
+            }
+          }
+        },
+        "settings": {
+          "type": "object",
+          "properties": {
+            "battlePassResetButtonEnabled": {
+              "type": "boolean"
+            },
+            "battlePassResetLevel": {
+              "type": "integer"
+            },
+            "claimAllRewardsButtonEnabled": {
+              "type": "boolean"
+            },
+            "levelBroadcastButtonEnabled": {
+              "type": "boolean"
+            },
+            "pinnedPreviewLevel": {
+              "type": "integer"
+            },
+            "questRefreshButtonEnabled": {
+              "type": "boolean"
+            },
+            "shouldAdaptQuestContainerHeightToY": {
+              "type": "boolean"
+            },
+            "shouldGroupRewardsByQuality": {
+              "type": "boolean"
+            }
+          }
+        },
+        "startTime": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "BattlePassReward": {
+      "type": "object",
+      "properties": {
+        "icon": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "scale": {
+                  "type": "number"
+                },
+                "texture": {
+                  "type": "string"
+                },
+                "uvMax": {
+                  "$ref": "#/$defs/V3Properties"
+                },
+                "uvMin": {
+                  "$ref": "#/$defs/V3Properties"
+                },
+                "type": {
+                  "const": "textured"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "itemStack": {
+                  "$ref": "#/$defs/PotionItemStackProperties"
+                },
+                "scale": {
+                  "type": "number"
+                },
+                "type": {
+                  "const": "item"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "animation": {
+                  "type": "string"
+                },
+                "modelPath": {
+                  "type": "string"
+                },
+                "position": {
+                  "$ref": "#/$defs/V3Properties"
+                },
+                "rotation": {
+                  "$ref": "#/$defs/V3Properties"
+                },
+                "scale": {
+                  "type": "number"
+                },
+                "texture": {
+                  "type": "string"
+                },
+                "type": {
+                  "const": "bedrock_model"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "playerId": {
+                  "type": "string",
+                  "format": "uuid"
+                },
+                "scale": {
+                  "type": "number"
+                },
+                "type": {
+                  "const": "player_head"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "modelId": {
+                  "type": "string",
+                  "format": "uuid"
+                },
+                "position": {
+                  "$ref": "#/$defs/V3Properties"
+                },
+                "renderYawOffset": {
+                  "type": "number"
+                },
+                "rotationYawHead": {
+                  "type": "number"
+                },
+                "scale": {
+                  "type": "number"
+                },
+                "shopPreview": {
+                  "type": "boolean"
+                },
+                "yaw": {
+                  "type": "number"
+                },
+                "type": {
+                  "const": "player_personalization"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            }
+          ]
+        },
+        "quality": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "$ref": "#/$defs/Color"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "title": {
+              "type": "string"
+            }
+          }
+        },
+        "reward": {
+          "$ref": "#/$defs/Reward"
+        },
+        "tooltip": {
+          "$ref": "#/$defs/TooltipProperties"
+        }
+      }
+    },
+    "BiConsumer(Player,FlexibleNPC)": {
+      "type": "object"
+    },
+    "BigNumber": {
+      "type": "object",
+      "properties": {
+        "exponent": {
+          "type": "integer"
+        },
+        "mantissa": {
+          "type": "number"
+        }
+      }
+    },
+    "BukkitItemDisplay": {
+      "type": "object",
+      "properties": {
+        "itemStack": {
+          "$ref": "#/$defs/PotionItemStackProperties",
+          "writeOnly": true
+        }
+      }
+    },
+    "BuyShopProductRequirement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "productId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quantity": {
+          "$ref": "#/$defs/BigNumber"
+        },
+        "shopName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "buy-shop-product"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "ChatMessage": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BaseComponent"
+          }
+        },
+        "times": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "time"
+          }
+        },
+        "zone": {
+          "type": "string"
+        },
+        "type": {
+          "const": "chat"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "Color": {
+      "type": "object",
+      "properties": {
+        "alpha": {
+          "type": "number"
+        },
+        "b": {
+          "type": "number"
+        },
+        "g": {
+          "type": "number"
+        },
+        "r": {
+          "type": "number"
+        }
+      }
+    },
+    "CompleteQuestRequirement": {
+      "type": "object",
+      "properties": {
+        "branchId": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "questId": {
+          "type": "string"
+        },
+        "type": {
+          "const": "complete-quest"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "ContentItem": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "type": "integer"
+        },
+        "description": {
+          "type": "string"
+        },
+        "display": {
+          "$ref": "#/$defs/Display-1"
+        },
+        "rarityColor": {
+          "$ref": "#/$defs/Color"
+        },
+        "title": {
+          "type": "string"
+        }
+      }
+    },
+    "DialogLineProperties": {
+      "type": "object",
+      "properties": {
+        "dialogIcon": {
+          "type": "string",
+          "enum": [
+            "TEXT",
+            "IMAGE",
+            "URL_IMAGE",
+            "PLAYER_HEAD"
+          ]
+        },
+        "iconValue": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "Display-1": {
+      "type": "object"
+    },
+    "Display-2": {
+      "type": "object"
+    },
+    "Function(Player,Color)": {
+      "type": "object"
+    },
+    "Function(Player,String)": {
+      "type": "object"
+    },
+    "GoToPointRequirement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "pointName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "showMarker": {
+          "type": "boolean"
+        },
+        "showPathArrow": {
+          "type": "boolean"
+        },
+        "showWaypointArrow": {
+          "type": "boolean"
+        },
+        "type": {
+          "const": "go-to-point"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "Indicator": {
+      "type": "string",
+      "enum": [
+        "HEALTH",
+        "EXP",
+        "HUNGER",
+        "ARMOR",
+        "VEHICLE",
+        "TAB",
+        "HOT_BAR",
+        "AIR_BAR",
+        "POTIONS",
+        "HAND",
+        "NAME_TEMPLATE",
+        "BOSS_BAR",
+        "ITEM_NAME",
+        "INVENTORY_RECIPE_BOOK",
+        "INVENTORY_POTION_EFFECTS",
+        "SPECTATOR_MENU",
+        "CRISTALIX_TOOLTIP",
+        "DEBUG",
+        "JUMP_POWER",
+        "ATTACK_INDICATOR",
+        "MOUNT_MESSAGE"
+      ]
+    },
+    "IntRange": {
+      "type": "object",
+      "properties": {
+        "max": {
+          "type": "integer"
+        },
+        "min": {
+          "type": "integer"
+        }
+      }
+    },
+    "ItemAmount": {
+      "type": "object"
+    },
+    "ItemPrice": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "integer"
+        }
+      }
+    },
+    "JoinEventRequirement": {
+      "type": "object",
+      "properties": {
+        "eventId": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "times": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "type": {
+          "const": "join-event"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "Map(Rarity,Double)": {
+      "type": "object"
+    },
+    "Map(String,Integer)": {
+      "type": "object"
+    },
+    "Map(String,Map(String,Integer))": {
+      "type": "object"
+    },
+    "Map(String,Object)": {
+      "type": "object"
+    },
+    "Map(String,String)": {
+      "type": "object"
+    },
+    "Material": {
+      "type": "object",
+      "properties": {
+        "ctor": {
+          "type": "object"
+        },
+        "durability": {
+          "type": "integer"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "maxStack": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "ordinal": {
+          "type": "integer"
+        }
+      }
+    },
+    "ModelDisplay": {
+      "type": "object",
+      "properties": {
+        "animation": {
+          "type": "string"
+        },
+        "baseSize": {
+          "type": "number"
+        },
+        "path": {
+          "type": "string"
+        },
+        "pos": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "rotation": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "scale": {
+          "type": "number"
+        },
+        "size": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "texturePath": {
+          "type": "string"
+        }
+      }
+    },
+    "NotificationMessage": {
+      "type": "object",
+      "properties": {
+        "color": {
+          "$ref": "#/$defs/Color"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "times": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "time"
+          }
+        },
+        "zone": {
+          "type": "string"
+        },
+        "type": {
+          "const": "notification"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "Offer": {
+      "type": "object",
+      "properties": {
+        "benefits": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
+      }
+    },
+    "OpenLootBoxRequirement": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "$ref": "#/$defs/BigNumber"
+        },
+        "id": {
+          "type": "string"
+        },
+        "lootBoxIds": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "type": {
+          "const": "open-loot-box"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "PotionItemStackProperties": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "type": "integer"
+        },
+        "baseType": {
+          "type": "string",
+          "enum": [
+            "UNCRAFTABLE",
+            "WATER",
+            "MUNDANE",
+            "THICK",
+            "AWKWARD",
+            "NIGHT_VISION",
+            "INVISIBILITY",
+            "JUMP",
+            "FIRE_RESISTANCE",
+            "SPEED",
+            "SLOWNESS",
+            "WATER_BREATHING",
+            "INSTANT_HEAL",
+            "INSTANT_DAMAGE",
+            "POISON",
+            "REGEN",
+            "STRENGTH",
+            "WEAKNESS",
+            "LUCK"
+          ]
+        },
+        "color": {
+          "type": "object",
+          "properties": {
+            "blue": {
+              "type": "string"
+            },
+            "green": {
+              "type": "string"
+            },
+            "red": {
+              "type": "string"
+            }
+          }
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "durability": {
+          "type": "integer"
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "amplifier": {
+                "type": "integer"
+              },
+              "duration": {
+                "type": "string",
+                "format": "duration"
+              },
+              "type": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "enchantments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "force": {
+                "type": "boolean"
+              },
+              "level": {
+                "type": "integer"
+              },
+              "name": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "extended": {
+          "type": "boolean"
+        },
+        "itemFlags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "HIDE_ENCHANTS",
+              "HIDE_ATTRIBUTES",
+              "HIDE_UNBREAKABLE",
+              "HIDE_DESTROYS",
+              "HIDE_PLACED_ON",
+              "HIDE_POTION_EFFECTS"
+            ]
+          }
+        },
+        "localizedName": {
+          "type": "string"
+        },
+        "lore": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "material": {
+          "$ref": "#/$defs/Material"
+        },
+        "nbt": {
+          "$ref": "#/$defs/Map(String,Object)"
+        },
+        "unbreakable": {
+          "type": "boolean"
+        },
+        "upgraded": {
+          "type": "boolean"
+        },
+        "type": {
+          "const": "potion"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "PricingProperties": {
+      "type": "object",
+      "properties": {
+        "basePrice": {
+          "type": "integer"
+        },
+        "discountPercent": {
+          "type": "number"
+        },
+        "stackable": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Rarity": {
+      "type": "string",
+      "enum": [
+        "COMMON",
+        "RARE",
+        "EPIC",
+        "LEGENDARY",
+        "MYTHIC",
+        "SECRET"
+      ]
+    },
+    "RealmId": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "typeName": {
+          "type": "string"
+        }
+      }
+    },
+    "RebirthRequirement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "value": {
+          "$ref": "#/$defs/BigNumber"
+        },
+        "type": {
+          "const": "rebirth"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "RebornRequirement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "times": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "type": {
+          "const": "reborn"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "ResourceRequirement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "resourceName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "$ref": "#/$defs/BigNumber"
+        },
+        "type": {
+          "const": "resource"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "Reward": {
+      "type": "object",
+      "properties": {
+        "display": {
+          "$ref": "#/$defs/Display-2"
+        },
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    "RewardType": {
+      "type": "string",
+      "enum": [
+        "PICKED",
+        "RANDOM",
+        "DIRECT",
+        "SELECT"
+      ]
+    },
+    "SoundProperties": {
+      "type": "object",
+      "properties": {
+        "attenuation": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "LINEAR"
+          ]
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "MASTER",
+            "MUSIC",
+            "RECORDS",
+            "WEATHER",
+            "BLOCKS",
+            "HOSTILE",
+            "NEUTRAL",
+            "PLAYERS",
+            "AMBIENT",
+            "VOICE",
+            "CUSTOM"
+          ]
+        },
+        "pitch": {
+          "type": "number"
+        },
+        "skipIfAlreadyPlaying": {
+          "type": "boolean"
+        },
+        "url": {
+          "type": "string"
+        },
+        "volume": {
+          "type": "number"
+        }
+      }
+    },
+    "StatRangeSet": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "$ref": "#/$defs/IntRange"
+        },
+        "stats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "displayName": {
+                "type": "string"
+              },
+              "hardCap": {
+                "type": "number"
+              },
+              "name": {
+                "type": "string"
+              },
+              "softCap": {
+                "type": "number"
+              },
+              "textDisplay": {
+                "$ref": "#/$defs/TextDisplay"
+              },
+              "value": {
+                "type": "object",
+                "properties": {
+                  "max": {
+                    "type": "number"
+                  },
+                  "min": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "TagData": {
+      "type": "object",
+      "properties": {
+        "color": {
+          "$ref": "#/$defs/Color"
+        },
+        "emoji": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "textColor": {
+          "$ref": "#/$defs/Color"
+        },
+        "tooltip": {
+          "type": "string"
+        }
+      }
+    },
+    "TalkWithNpcRequirement": {
+      "type": "object",
+      "properties": {
+        "dialog": {
+          "type": "object",
+          "properties": {
+            "answerDelay": {
+              "type": "number"
+            },
+            "answerOptions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "color": {
+                    "$ref": "#/$defs/Color"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "closeOnEscape": {
+              "type": "boolean"
+            },
+            "dialogLines": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/DialogLineProperties"
+              }
+            },
+            "focused": {
+              "type": "boolean"
+            },
+            "interactionDisabledOnChatScreen": {
+              "type": "boolean"
+            },
+            "postClickDialogLines": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/DialogLineProperties"
+              }
+            },
+            "postOverlay": {
+              "type": "boolean"
+            },
+            "timeOut": {
+              "type": "number"
+            },
+            "title": {
+              "type": "string"
+            }
+          }
+        },
+        "id": {
+          "type": "string"
+        },
+        "npcKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vanillaDialog": {
+          "type": "object",
+          "properties": {
+            "answers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "charsPerSecond": {
+              "type": "number"
+            },
+            "pages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "playSound": {
+              "type": "boolean"
+            },
+            "speakerColor": {
+              "$ref": "#/$defs/Color"
+            },
+            "speakerName": {
+              "type": "string"
+            }
+          }
+        },
+        "type": {
+          "const": "talk-with-npc"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "TeleportToWorldRequirement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "worldName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "teleport-to-world"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    },
+    "TextDisplay": {
+      "type": "object",
+      "properties": {
+        "font": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "TextureDisplay": {
+      "type": "object",
+      "properties": {
+        "fps": {
+          "type": "integer"
+        },
+        "frames": {
+          "type": "integer"
+        },
+        "hash": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      }
+    },
+    "TooltipProperties": {
+      "type": "object",
+      "properties": {
+        "cornerColor": {
+          "$ref": "#/$defs/Color"
+        },
+        "description": {
+          "type": "string"
+        },
+        "gradientOutlineColor": {
+          "$ref": "#/$defs/Color"
+        },
+        "headerTag": {
+          "$ref": "#/$defs/TooltipTagProperties"
+        },
+        "maxSizeLine": {
+          "type": "integer"
+        },
+        "sizeChangeAnimation": {
+          "type": "boolean"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TooltipTagProperties"
+          }
+        },
+        "title": {
+          "type": "string"
+        },
+        "useCarvedShadow": {
+          "type": "boolean"
+        },
+        "useTextShadow": {
+          "type": "boolean"
+        }
+      }
+    },
+    "TooltipTagProperties": {
+      "type": "object",
+      "properties": {
+        "color": {
+          "$ref": "#/$defs/Color"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "TopFilterProperties": {
+      "type": "object",
+      "properties": {
+        "dataPeriod": {
+          "type": "string"
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string"
+        },
+        "key": {
+          "type": "string"
+        },
+        "path": {
+          "$ref": "#/$defs/Map(String,String)"
+        }
+      }
+    },
+    "V3Properties": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "z": {
+          "type": "number"
+        }
+      }
+    },
+    "WorldRequirement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "worldId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "world"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    }
+  }
+}

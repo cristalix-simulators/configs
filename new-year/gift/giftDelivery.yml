@@ -1,0 +1,154 @@
+newYear:
+  giftDelivery:
+    sleigh:
+      stationPoint: sleigh
+      requireNearStation: true
+      enabled: true
+      maximumOrders: 3
+      minimumOrderSeconds: 300
+      maximumOrderSeconds: 600
+      orderBonus: 0.30
+      fastOrdersPerkId: fast-order-refresh
+      fastOrdersMultiplier: 2
+      fuelCapacity: 100
+      fuelPerWood: 10
+      fuelPerBlock: 0.02
+      blocksPerSecond: 10
+      altitude: 14
+      obstacleClearance: 3
+      windowMillis: 3000
+      timingToleranceMillis: 200
+      targetWidth: 0.18
+      maximumFlightSeconds: 180
+      cameraHeight: 7.5
+      cameraSide: 6
+      modelYaw: 180
+      model:
+        path: bedrock/sleighs/christmas_santa_sled_java.model
+        animation: idle
+        scale: 1
+        baseSize: 16
+        pos: [0, 0, 0]
+        rotation: [0, 0, 0]
+      stationModel:
+        path: bedrock/sleighs/christmas_santa_sled_java.model
+        animation: idle
+        scale: 1
+        baseSize: 32
+        pos: [0, 0, 0]
+        rotation: [0, 180, 0]
+
+    chimneys:
+      - id: house-1
+        worldId: '1'
+        point: chim-house-1
+        markerOffsetY: 0
+      - id: house-2
+        worldId: '1'
+        point: chim-house-2
+      - id: house-3
+        worldId: '1'
+        point: chim-house-3
+        markerOffsetY: 0
+      - id: house-4
+        worldId: '1'
+        point: chim-house-4
+      - id: house-5
+        worldId: '1'
+        point: chim-house-5
+        markerOffsetY: 0
+      - id: house-6
+        worldId: '1'
+        point: chim-house-6
+
+      - id: house-1-l2
+        worldId: '2'
+        point: chim-house-1
+        markerOffsetY: 0
+      - id: house-2-l2
+        worldId: '2'
+        point: chim-house-2
+      - id: house-3-l2
+        worldId: '2'
+        point: chim-house-3
+        markerOffsetY: 0
+      - id: house-4-l2
+        worldId: '2'
+        point: chim-house-4
+      - id: house-5-l2
+        worldId: '2'
+        point: chim-house-5
+        markerOffsetY: 0
+      - id: house-6-l2
+        worldId: '2'
+        point: chim-house-6
+      - id: house-7-l2
+        worldId: '2'
+        point: chim-house-7
+      - id: house-8-l2
+        worldId: '2'
+        point: chim-house-8
+      - id: house-9-l2
+        worldId: '2'
+        point: chim-house-9
+
+      - id: house-1
+        worldId: '3'
+        point: chim-house-1
+      - id: house-2
+        worldId: '3'
+        point: chim-house-2
+      - id: house-3
+        worldId: '3'
+        point: chim-house-3
+      - id: house-4
+        worldId: '3'
+        point: chim-house-4
+      - id: house-5
+        worldId: '3'
+        point: chim-house-5
+      - id: house-6
+        worldId: '3'
+        point: chim-house-6
+      - id: house-7
+        worldId: '3'
+        point: chim-house-7
+      - id: house-8
+        worldId: '3'
+        point: chim-house-8
+      - id: house-9
+        worldId: '3'
+        point: chim-house-9
+      - id: house-10
+        worldId: '3'
+        point: chim-house-10
+      - id: house-11
+        worldId: '3'
+        point: chim-house-11
+      - id: house-12
+        worldId: '3'
+        point: chim-house-12
+      - id: house-13
+        worldId: '3'
+        point: chim-house-13
+      - id: house-14
+        worldId: '3'
+        point: chim-house-14
+
+    throwing:
+      chargeTicks: 16
+      minSpeed: 0.35
+      maxSpeed: 1.05
+      gravity: 0.035
+      maxFlightTicks: 60
+      hitRadius: 0.8
+      perfectRadius: 0.35
+      comboBonusPerHit: 0.05
+      maxCombo: 5
+    orders:
+      enabled: true
+      minIntervalSeconds: 45
+      maxIntervalSeconds: 90
+      durationSeconds: 60
+      minBonus: 0.50
+      maxBonus: 1.50

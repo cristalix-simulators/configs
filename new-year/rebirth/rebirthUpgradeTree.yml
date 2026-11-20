@@ -1,0 +1,668 @@
+wada:
+  talent:
+    talentTrees:
+      - key: rebirth_tree
+        title: 'i18n.simulator.new_year.talent.talent_trees.rebirth_tree.title'
+        description: 'i18n.simulator.new_year.talent.talent_trees.rebirth_tree.description'
+        rules:
+          requireConnectionToStart: true
+          resetAllowed: true
+          refundAllowed: true
+          upgradeTimeoutMillis: 10000
+          usePoints: true
+          schemeVersion: 1
+        style:
+          backgroundTexture: ${simulator.storage}/new-year/upgrade/background/winter-panorama-dark.png
+          backgroundParallax: 0.16
+          backgroundMode: FILL
+          backgroundWidth: 5120
+          backgroundHeight: 1440
+          decorTextures:
+            - ${simulator.storage}/new-year/upgrade/decor/snow-crystal-crisp.png?v=4a190801a78e
+            - ${simulator.storage}/new-year/upgrade/decor/bauble-crisp.png?v=eb7731c99f28
+            - ${simulator.storage}/new-year/upgrade/decor/winter-heart-crisp.png?v=b1eb20789bfd
+          decorCount: 6
+          decorFrames: 120
+          frames:
+            START: &winter-start-frames
+              locked: ${simulator.storage}/new-year/upgrade/frames/start-locked.png?v=d4f83f616d0b
+              excluded: ${simulator.storage}/new-year/upgrade/frames/start-excluded.png?v=daf61b886160
+              available: ${simulator.storage}/new-year/upgrade/frames/start-available.png?v=88c39b6f5a88
+              affordable: ${simulator.storage}/new-year/upgrade/frames/start-affordable.png?v=08f4aaa0c292
+              unlocked: ${simulator.storage}/new-year/upgrade/frames/start-unlocked.png?v=6b8d713920b9
+            NORMAL: &winter-normal-frames
+              locked: ${simulator.storage}/new-year/upgrade/frames/normal-locked.png?v=45ebffb0a3f7
+              excluded: ${simulator.storage}/new-year/upgrade/frames/normal-excluded.png?v=1dadec60f1cb
+              available: ${simulator.storage}/new-year/upgrade/frames/normal-available.png?v=58182f357c22
+              affordable: ${simulator.storage}/new-year/upgrade/frames/normal-affordable.png?v=a883abfe0cc5
+              unlocked: ${simulator.storage}/new-year/upgrade/frames/normal-unlocked.png?v=c8023ae862a4
+            NOTABLE: *winter-normal-frames
+            KEYSTONE: *winter-start-frames
+            DECORATION: *winter-normal-frames
+          linkColors:
+            lockedFill: '#182B38'
+            lockedStroke: '#54798C'
+            availableFill: '#326479'
+            availableStroke: '#A7F3FF'
+            unlockedFill: '#82D9EB'
+            unlockedStroke: '#E0FAFF'
+            excludedFill: '#202830'
+            excludedStroke: '#48545E'
+          coloredLinks: true
+          animatedLinks: true
+          dottedBackground: false
+          minZoom: 0.35
+          maxZoom: 1.35
+          linkColor: '#54798C'
+          activeLinkColor: '#A7F3FF'
+        texts:
+          points: "Доступно очков: %a"
+          progress: "Изучено улучшений: %a/%b"
+          pathCost: "Стоимость улучшений на пути: %a"
+          rank: "Уровень улучшения: %a/%b"
+          cost: "Стоимость улучшения: %a"
+        nodes:
+          - nodeId: '1'
+            rankCosts: [1]
+            kind: START
+            pos:
+              - 0
+              - 0
+            size: 104
+            maxRank: 1
+            title: Сердце зимы
+            description: '§a+1% §7к деньгам за доставку подарков'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/winter-heart.png?v=caecffbf6ce7
+            iconScale: 0.7
+          - nodeId: '101'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 0
+              - -180
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Доставка 1
+            description: '§a+6% §7к деньгам за доставку подарков'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/gift-income.png?v=dde99f56a3c4
+            iconScale: 0.7
+          - nodeId: '102'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 0
+              - -360
+            size: 64
+            maxRank: 1
+            parents:
+              - '101'
+            title: Доставка 2
+            description: '§a+2% §7к деньгам за доставку подарков'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/gift-income.png?v=dde99f56a3c4
+            iconScale: 0.7
+          - nodeId: '103'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 0
+              - -540
+            size: 80
+            maxRank: 1
+            parents:
+              - '102'
+            title: Доставка 3
+            description: '§a+6% §7к деньгам за доставку подарков'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/gift-income.png?v=dde99f56a3c4
+            iconScale: 0.7
+          - nodeId: '104'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -110
+              - -300
+            size: 64
+            maxRank: 1
+            parents:
+              - '101'
+            title: Доставка 4
+            description: '§a+2% §7к деньгам за доставку подарков'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/gift-income.png?v=dde99f56a3c4
+            iconScale: 0.7
+          - nodeId: '105'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 110
+              - -300
+            size: 64
+            maxRank: 1
+            parents:
+              - '101'
+            title: Доставка 5
+            description: '§a+2% §7к деньгам за доставку подарков'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/gift-income.png?v=dde99f56a3c4
+            iconScale: 0.7
+          - nodeId: '106'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -110
+              - -470
+            size: 64
+            maxRank: 1
+            parents:
+              - '102'
+            title: Доставка 6
+            description: '§a+2% §7к деньгам за доставку подарков'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/gift-income.png?v=dde99f56a3c4
+            iconScale: 0.7
+          - nodeId: '107'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 110
+              - -470
+            size: 64
+            maxRank: 1
+            parents:
+              - '102'
+            title: Доставка 7
+            description: '§a+2% §7к деньгам за доставку подарков'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/gift-income.png?v=dde99f56a3c4
+            iconScale: 0.7
+          - nodeId: '201'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 156
+              - -90
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Снежинки 1
+            description: '§a+6% §7к получаемым снежинкам'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/snowflakes.png?v=c9be8dea0f3e
+            iconScale: 0.7
+          - nodeId: '202'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 312
+              - -180
+            size: 64
+            maxRank: 1
+            parents:
+              - '201'
+            title: Снежинки 2
+            description: '§a+2% §7к получаемым снежинкам'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/snowflakes.png?v=c9be8dea0f3e
+            iconScale: 0.7
+          - nodeId: '203'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 468
+              - -270
+            size: 80
+            maxRank: 1
+            parents:
+              - '202'
+            title: Снежинки 3
+            description: '§a+6% §7к получаемым снежинкам'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/snowflakes.png?v=c9be8dea0f3e
+            iconScale: 0.7
+          - nodeId: '204'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 205
+              - -245
+            size: 64
+            maxRank: 1
+            parents:
+              - '201'
+            title: Снежинки 4
+            description: '§a+2% §7к получаемым снежинкам'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/snowflakes.png?v=c9be8dea0f3e
+            iconScale: 0.7
+          - nodeId: '205'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 315
+              - -55
+            size: 64
+            maxRank: 1
+            parents:
+              - '201'
+            title: Снежинки 5
+            description: '§a+2% §7к получаемым снежинкам'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/snowflakes.png?v=c9be8dea0f3e
+            iconScale: 0.7
+          - nodeId: '206'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 352
+              - -330
+            size: 64
+            maxRank: 1
+            parents:
+              - '202'
+            title: Снежинки 6
+            description: '§a+2% §7к получаемым снежинкам'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/snowflakes.png?v=c9be8dea0f3e
+            iconScale: 0.7
+          - nodeId: '207'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 462
+              - -140
+            size: 64
+            maxRank: 1
+            parents:
+              - '202'
+            title: Снежинки 7
+            description: '§a+2% §7к получаемым снежинкам'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/snowflakes.png?v=c9be8dea0f3e
+            iconScale: 0.7
+          - nodeId: '301'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 156
+              - 90
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Добыча 1
+            description: '§a+6% §7к скорости рубки деревьев и сбора цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/harvest-speed.png?v=483fde6bd7e1
+            iconScale: 0.7
+          - nodeId: '302'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 312
+              - 180
+            size: 64
+            maxRank: 1
+            parents:
+              - '301'
+            title: Добыча 2
+            description: '§a+2% §7к скорости рубки деревьев и сбора цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/harvest-speed.png?v=483fde6bd7e1
+            iconScale: 0.7
+          - nodeId: '303'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 468
+              - 270
+            size: 80
+            maxRank: 1
+            parents:
+              - '302'
+            title: Добыча 3
+            description: '§a+6% §7к скорости рубки деревьев и сбора цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/harvest-speed.png?v=483fde6bd7e1
+            iconScale: 0.7
+          - nodeId: '304'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 315
+              - 55
+            size: 64
+            maxRank: 1
+            parents:
+              - '301'
+            title: Добыча 4
+            description: '§a+2% §7к скорости рубки деревьев и сбора цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/harvest-speed.png?v=483fde6bd7e1
+            iconScale: 0.7
+          - nodeId: '305'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 205
+              - 245
+            size: 64
+            maxRank: 1
+            parents:
+              - '301'
+            title: Добыча 5
+            description: '§a+2% §7к скорости рубки деревьев и сбора цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/harvest-speed.png?v=483fde6bd7e1
+            iconScale: 0.7
+          - nodeId: '306'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 462
+              - 140
+            size: 64
+            maxRank: 1
+            parents:
+              - '302'
+            title: Добыча 6
+            description: '§a+2% §7к скорости рубки деревьев и сбора цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/harvest-speed.png?v=483fde6bd7e1
+            iconScale: 0.7
+          - nodeId: '307'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 352
+              - 330
+            size: 64
+            maxRank: 1
+            parents:
+              - '302'
+            title: Добыча 7
+            description: '§a+2% §7к скорости рубки деревьев и сбора цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/harvest-speed.png?v=483fde6bd7e1
+            iconScale: 0.7
+          - nodeId: '401'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 0
+              - 180
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Материалы 1
+            description: '§a+6% §7к количеству добываемой древесины и цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/materials.png?v=2237940ea3ee
+            iconScale: 0.7
+          - nodeId: '402'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 0
+              - 360
+            size: 64
+            maxRank: 1
+            parents:
+              - '401'
+            title: Материалы 2
+            description: '§a+2% §7к количеству добываемой древесины и цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/materials.png?v=2237940ea3ee
+            iconScale: 0.7
+          - nodeId: '403'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - 0
+              - 540
+            size: 80
+            maxRank: 1
+            parents:
+              - '402'
+            title: Материалы 3
+            description: '§a+6% §7к количеству добываемой древесины и цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/materials.png?v=2237940ea3ee
+            iconScale: 0.7
+          - nodeId: '404'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 110
+              - 300
+            size: 64
+            maxRank: 1
+            parents:
+              - '401'
+            title: Материалы 4
+            description: '§a+2% §7к количеству добываемой древесины и цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/materials.png?v=2237940ea3ee
+            iconScale: 0.7
+          - nodeId: '405'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -110
+              - 300
+            size: 64
+            maxRank: 1
+            parents:
+              - '401'
+            title: Материалы 5
+            description: '§a+2% §7к количеству добываемой древесины и цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/materials.png?v=2237940ea3ee
+            iconScale: 0.7
+          - nodeId: '406'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - 110
+              - 470
+            size: 64
+            maxRank: 1
+            parents:
+              - '402'
+            title: Материалы 6
+            description: '§a+2% §7к количеству добываемой древесины и цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/materials.png?v=2237940ea3ee
+            iconScale: 0.7
+          - nodeId: '407'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -110
+              - 470
+            size: 64
+            maxRank: 1
+            parents:
+              - '402'
+            title: Материалы 7
+            description: '§a+2% §7к количеству добываемой древесины и цветов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/materials.png?v=2237940ea3ee
+            iconScale: 0.7
+          - nodeId: '501'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - -156
+              - 90
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Курьер 1
+            description: '§a+6% §7к скорости передвижения игрока'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/courier-speed.png?v=bff7f90f4608
+            iconScale: 0.7
+          - nodeId: '502'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -312
+              - 180
+            size: 64
+            maxRank: 1
+            parents:
+              - '501'
+            title: Курьер 2
+            description: '§a+2% §7к скорости передвижения игрока'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/courier-speed.png?v=bff7f90f4608
+            iconScale: 0.7
+          - nodeId: '503'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - -468
+              - 270
+            size: 80
+            maxRank: 1
+            parents:
+              - '502'
+            title: Курьер 3
+            description: '§a+6% §7к скорости передвижения игрока'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/courier-speed.png?v=bff7f90f4608
+            iconScale: 0.7
+          - nodeId: '504'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -205
+              - 245
+            size: 64
+            maxRank: 1
+            parents:
+              - '501'
+            title: Курьер 4
+            description: '§a+2% §7к скорости передвижения игрока'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/courier-speed.png?v=bff7f90f4608
+            iconScale: 0.7
+          - nodeId: '505'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -315
+              - 55
+            size: 64
+            maxRank: 1
+            parents:
+              - '501'
+            title: Курьер 5
+            description: '§a+2% §7к скорости передвижения игрока'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/courier-speed.png?v=bff7f90f4608
+            iconScale: 0.7
+          - nodeId: '506'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -352
+              - 330
+            size: 64
+            maxRank: 1
+            parents:
+              - '502'
+            title: Курьер 6
+            description: '§a+2% §7к скорости передвижения игрока'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/courier-speed.png?v=bff7f90f4608
+            iconScale: 0.7
+          - nodeId: '507'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -462
+              - 140
+            size: 64
+            maxRank: 1
+            parents:
+              - '502'
+            title: Курьер 7
+            description: '§a+2% §7к скорости передвижения игрока'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/courier-speed.png?v=bff7f90f4608
+            iconScale: 0.7
+          - nodeId: '601'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - -156
+              - -90
+            size: 80
+            maxRank: 1
+            parents:
+              - '1'
+            title: Эльфы 1
+            description: '§a+6% §7к скорости восстановления энергии заданий эльфов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/elves.png?v=55fd60f6c493
+            iconScale: 0.7
+          - nodeId: '602'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -312
+              - -180
+            size: 64
+            maxRank: 1
+            parents:
+              - '601'
+            title: Эльфы 2
+            description: '§a+2% §7к скорости восстановления энергии заданий эльфов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/elves.png?v=55fd60f6c493
+            iconScale: 0.7
+          - nodeId: '603'
+            rankCosts: [3]
+            kind: NOTABLE
+            pos:
+              - -468
+              - -270
+            size: 80
+            maxRank: 1
+            parents:
+              - '602'
+            title: Эльфы 3
+            description: '§a+6% §7к скорости восстановления энергии заданий эльфов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/elves.png?v=55fd60f6c493
+            iconScale: 0.7
+          - nodeId: '604'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -315
+              - -55
+            size: 64
+            maxRank: 1
+            parents:
+              - '601'
+            title: Эльфы 4
+            description: '§a+2% §7к скорости восстановления энергии заданий эльфов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/elves.png?v=55fd60f6c493
+            iconScale: 0.7
+          - nodeId: '605'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -205
+              - -245
+            size: 64
+            maxRank: 1
+            parents:
+              - '601'
+            title: Эльфы 5
+            description: '§a+2% §7к скорости восстановления энергии заданий эльфов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/elves.png?v=55fd60f6c493
+            iconScale: 0.7
+          - nodeId: '606'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -462
+              - -140
+            size: 64
+            maxRank: 1
+            parents:
+              - '602'
+            title: Эльфы 6
+            description: '§a+2% §7к скорости восстановления энергии заданий эльфов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/elves.png?v=55fd60f6c493
+            iconScale: 0.7
+          - nodeId: '607'
+            rankCosts: [1]
+            kind: NORMAL
+            pos:
+              - -352
+              - -330
+            size: 64
+            maxRank: 1
+            parents:
+              - '602'
+            title: Эльфы 7
+            description: '§a+2% §7к скорости восстановления энергии заданий эльфов'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/elves.png?v=55fd60f6c493
+            iconScale: 0.7
+        buttons:
+          - buttonId: reset
+            label: 'i18n.simulator.new_year.talent.talent_trees.rebirth_tree.buttons.0.label'
+            color: RED

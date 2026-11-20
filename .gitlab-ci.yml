@@ -1,0 +1,205 @@
+stages:
+  - format
+  # - translate-i18n  # auto-translate disabled
+  - publish-i18n
+  - sync-achievement
+
+format-configs:
+  stage: format
+  image: python:3.12
+  resource_group: format-configs
+  rules:
+    # Never re-run on the formatter's own commit (GitLab also skips "[skip ci]").
+    - if: '$CI_COMMIT_MESSAGE =~ /\[skip ci\]/'
+      when: never
+    # Run on every branch pipeline.
+    - if: $CI_COMMIT_BRANCH
+      when: always
+    - when: never
+  script:
+    - git config user.name "configs formatter"
+    - git config user.email "configs-formatter@${CI_SERVER_HOST}"
+    - python format.py
+    - git add -A
+    - |
+      if git diff --cached --quiet; then
+        echo "No formatting changes."
+        exit 0
+      fi
+      git commit -m "chore: auto-format yml configs [skip ci]"
+      git push "https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git" "HEAD:${CI_COMMIT_BRANCH}"
+
+# Auto-translate disabled
+# translate-i18n:
+#   stage: translate-i18n
+#   image: python:3.12
+#   resource_group: translate-i18n
+#   rules:
+#     # Only translate on test and prod branches.
+#     - if: '$CI_COMMIT_BRANCH == "test" || $CI_COMMIT_BRANCH == "prod"'
+#       when: on_success
+#     - when: never
+#   script:
+#     - |
+#       set -eu
+#       AUTH_URL="https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+#       git fetch "$AUTH_URL" "$CI_COMMIT_BRANCH"
+#       git reset --hard FETCH_HEAD
+#     - python i18n/translator.py
+#     - |
+#       set -eu
+#       git config user.name "configs i18n translator"
+#       git config user.email "configs-i18n@${CI_SERVER_HOST}"
+#       git add i18n
+#       if git diff --cached --quiet; then
+#         echo "No i18n translation changes."
+#         exit 0
+#       fi
+#       git commit -m "chore: auto-translate i18n [skip ci]"
+#       AUTH_URL="https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+#       git push "$AUTH_URL" "HEAD:${CI_COMMIT_BRANCH}"
+#   artifacts:
+#     paths:
+#       - i18n/
+#     expire_in: 1 week
+
+publish-i18n:
+  stage: publish-i18n
+  image: python:3.12
+  resource_group: publish-i18n
+  rules:
+    # Never publish from the prod branch.
+    - if: '$CI_COMMIT_BRANCH == "prod"'
+      when: never
+    # Run on every other branch pipeline.
+    - if: $CI_COMMIT_BRANCH
+      when: on_success
+    - when: never
+  script:
+    - |
+      set -eu
+      : "${I18N_REPO_URL:?I18N_REPO_URL is not set}"
+      : "${I18N_REPO_TOKEN:?I18N_REPO_TOKEN is not set}"
+      : "${I18N_DEST_DIR:?I18N_DEST_DIR is not set}"
+
+      DEST_BRANCH="${I18N_DEST_BRANCH:-main}"
+      DEST_DIR="${I18N_DEST_DIR#/}"
+
+      case "$DEST_DIR" in
+        ""|"."|".."|*".."*)
+          echo "Invalid I18N_DEST_DIR: '$I18N_DEST_DIR'" >&2
+          exit 1
+          ;;
+      esac
+
+      AUTH_URL=$(printf '%s' "$I18N_REPO_URL" | sed -E "s#^https://#https://oauth2:${I18N_REPO_TOKEN}@#")
+
+      git clone --depth 1 --branch "$DEST_BRANCH" "$AUTH_URL" dest-repo
+
+      mkdir -p "dest-repo/$DEST_DIR"
+      find "dest-repo/$DEST_DIR" -mindepth 1 -delete
+      DEST_ABS="$(pwd)/dest-repo/$DEST_DIR"
+      (
+        cd i18n
+        find . -mindepth 1 -type d -name '__pycache__' -prune -o -type d -exec mkdir -p "$DEST_ABS/{}" \;
+        find . -type d -name '__pycache__' -prune -o -type f \( -name '*.json' -o -name '*.lang' \) -exec cp -a --parents {} "$DEST_ABS/" \;
+      )
+
+      cd dest-repo
+      git config user.name "configs i18n publisher"
+      git config user.email "configs-i18n@${CI_SERVER_HOST}"
+      git add -A
+
+      if git diff --cached --quiet; then
+        echo "No i18n changes."
+        exit 0
+      fi
+
+      git commit -m "${GITLAB_USER_NAME:-unknown} sync i18n (${CI_COMMIT_SHORT_SHA})"
+      git push origin "HEAD:${DEST_BRANCH}"
+
+sync-achievement:
+  stage: sync-achievement
+  image:
+    name: alpine/git:latest
+    entrypoint: [""]
+  resource_group: sync-achievement
+  needs:
+    - job: format-configs
+      optional: true
+  variables:
+    # One mapping per line: "<source file> <destination dir> [uploaded file name]".
+    # Without a file name the source name is kept. Lines starting with # are ignored.
+    ACHIEVEMENT_FILES: |
+      alien/achievement/.c7x-achievement.yml alien-simulator alien-simulator.yml
+    ACHIEVEMENT_REPO_URL: https://git.c7x.dev/sandbox/global-achievement.git
+    ACHIEVEMENT_DEST_BRANCH: staging
+  rules:
+    - if: $CI_COMMIT_BRANCH
+      when: on_success
+    - when: never
+  script:
+    - |
+      set -eu
+      : "${ACHIEVEMENT_REPO_TOKEN:?ACHIEVEMENT_REPO_TOKEN is not set}"
+
+      # Pick up the formatter's commit, if it pushed one.
+      SRC_URL="https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+      git fetch "$SRC_URL" "$CI_COMMIT_BRANCH"
+
+      AUTH_URL=$(printf '%s' "$ACHIEVEMENT_REPO_URL" | sed -E "s#^https://#https://oauth2:${ACHIEVEMENT_REPO_TOKEN}@#")
+      git clone --depth 1 --branch "$ACHIEVEMENT_DEST_BRANCH" "$AUTH_URL" achievement-repo
+
+      synced=0
+      while read -r src dest name extra; do
+        case "$src" in ""|"#"*) continue ;; esac
+        if [ -z "${dest:-}" ] || [ -n "${extra:-}" ]; then
+          echo "Invalid mapping line: '$src ${dest:-} ${name:-} ${extra:-}'" >&2
+          exit 1
+        fi
+        name="${name:-$(basename "$src")}"
+        case "$name" in
+          "."|".."|*"/"*)
+            echo "Invalid file name: '$name'" >&2
+            exit 1
+            ;;
+        esac
+        dest="${dest#/}"
+        dest="${dest%/}"
+        case "/$dest/" in
+          *"/../"*|*"/./"*|"//")
+            echo "Invalid destination dir: '$dest'" >&2
+            exit 1
+            ;;
+        esac
+
+        if ! git checkout -q FETCH_HEAD -- "$src" 2>/dev/null || [ ! -f "$src" ]; then
+          echo "$src not found, skipping."
+          continue
+        fi
+
+        mkdir -p "achievement-repo/$dest"
+        cp "$src" "achievement-repo/$dest/$name"
+        git -C achievement-repo add "$dest/$name"
+        echo "Synced $src -> $dest/$name"
+        synced=$((synced + 1))
+      done <<MAPPINGS
+      $ACHIEVEMENT_FILES
+      MAPPINGS
+
+      if [ "$synced" -eq 0 ]; then
+        echo "No achievement files found, nothing to sync."
+        exit 0
+      fi
+
+      cd achievement-repo
+      git config user.name "configs achievement publisher"
+      git config user.email "configs-achievement@${CI_SERVER_HOST}"
+
+      if git diff --cached --quiet; then
+        echo "No achievement changes."
+        exit 0
+      fi
+
+      git commit -m "${GITLAB_USER_NAME:-unknown} sync achievements  (${CI_COMMIT_SHORT_SHA})"
+      git push origin "HEAD:${ACHIEVEMENT_DEST_BRANCH}"

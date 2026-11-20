@@ -1,0 +1,236 @@
+wada:
+  npc:
+    npcs:
+      - location: ant-accessor
+        hitboxWidth: 1.1
+        hitboxHeight: 2.05
+#        modelResourcePath: bedrock/npc/npc_upgrade.model
+#        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: 'set it later'
+        metadata:
+          ant-challenge: true
+simulator:
+  beeswarm:
+    ant-challenge:
+      field: ant-field
+      antPass: ant-pass
+      duration: PT5M
+      # N: round r asks for N * r pollen.
+      requiredPollen: 2000
+      minRoundDuration: PT3S
+      maxAnts: 40
+      ants:
+        - id: regular-ant
+          displayName: 'Муравей'
+          entityTypeId: 30
+          behavior: WANDER
+          maxHealth: 25
+          damage: 10
+          speed: 3.25
+          width: 0.6
+          height: 1.2
+          modelDisplay:
+            path: bedrock/beeswarm/mob/regular-ant.model
+            texturePath: texture
+            scale: 0.5
+          points: 1
+        - id: fire-ant
+          displayName: 'Огненный муравей'
+          entityTypeId: 30
+          behavior: WANDER
+          maxHealth: 25
+          damage: 15
+          speed: 3.25
+          width: 0.6
+          height: 1.2
+          modelDisplay:
+            path: bedrock/beeswarm/mob/fire-ant.model
+            texturePath: texture
+            scale: 0.5
+          points: 1
+          fireTrail:
+            duration: PT4S
+            damage: 5
+            damageInterval: PT0.5S
+        - id: flying-ant
+          displayName: 'Летающий муравей'
+          entityTypeId: 30
+          behavior: CHASE
+          movementType: FLYING
+          maxHealth: 100
+          damage: 20
+          speed: 4.55
+          width: 0.6
+          height: 1.2
+          modelDisplay:
+            path: bedrock/beeswarm/mob/flying-ant.model
+            texturePath: texture
+            scale: 0.5
+          points: 1
+        - id: army-ant
+          displayName: 'Армейский муравей'
+          entityTypeId: 30
+          behavior: CHASE
+          maxHealth: 50
+          damage: 20
+          speed: 3.9
+          width: 0.6
+          height: 1.35
+          modelDisplay:
+            path: bedrock/beeswarm/mob/army-ant.model
+            texturePath: texture
+            scale: 0.5
+          points: 1
+        - id: giant-ant
+          displayName: 'Гигантский муравей'
+          entityTypeId: 30
+          behavior: CHASE
+          maxHealth: 1500
+          damage: 30
+          speed: 2.6
+          width: 0.85
+          height: 1.4
+          modelDisplay:
+            path: bedrock/beeswarm/mob/giant-ant.model
+            texturePath: texture
+            scale: 0.7
+          points: 5
+      # key = n: the wave comes every round that is a multiple of n.
+      waves:
+        1:
+          regular-ant: 2
+        2:
+          regular-ant: 3
+          flying-ant: 1
+        3:
+          regular-ant: 1
+          fire-ant: 2
+          army-ant: 2
+        5:
+          regular-ant: 3
+          giant-ant: 1
+        40:
+          regular-ant: 3
+          giant-ant: 2
+      lawnmower:
+        entityTypeId: 30
+        modelDisplay:
+          path: bedrock/beeswarm/mob/lawnmower.model
+          texturePath: texture
+          scale: 1
+        width: 3
+        length: 1.5
+        height: 1.5
+        damage: 40
+        # Blocks per second.
+        speed:
+          base: 7.8
+          perRound: 0.104
+          max: 16
+        warningDuration: PT2S
+        # Ticks between two changes of a blinking door.
+        blinkInterval:
+          base: 10
+          perRound: -0.5
+          min: 2
+        blinkMaterial: STAINED_CLAY
+        blinkData: 14
+        minCooldown: PT3S
+        maxCooldown: PT8S
+      doors:
+        - zone: ant-door-1
+          direction: NORTH
+          activationRound: 2
+        - zone: ant-door-2
+          direction: WEST
+          activationRound: 4
+        - zone: ant-door-3
+          direction: SOUTH
+          activationRound: 6
+      # Only the tier with the most points reached pays out.
+      rewards:
+        - points: 0
+          rewards:
+            - type: game-object
+              name: sunflower-seed
+              quantity:
+                min: 5
+                max: 10
+              probability: 0.6
+            - type: game-object
+              name: pineapple
+              quantity:
+                min: 5
+                max: 10
+              probability: 0.6
+        - points: 25
+          rewards:
+            - type: game-object
+              name: sunflower-seed
+              quantity:
+                min: 8
+                max: 15
+              probability: 0.8
+            - type: game-object
+              name: pineapple
+              quantity:
+                min: 8
+                max: 15
+              probability: 0.8
+        - points: 50
+          rewards:
+            - type: game-object
+              name: sunflower-seed
+              quantity:
+                min: 10
+                max: 17
+              probability: 0.9
+            - type: game-object
+              name: pineapple
+              quantity:
+                min: 10
+                max: 17
+              probability: 0.9
+            - type: game-object
+              name: stinger
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.6
+        - points: 100
+          rewards:
+            - type: game-object
+              name: sunflower-seed
+              quantity:
+                min: 12
+                max: 20
+            - type: game-object
+              name: pineapple
+              quantity:
+                min: 12
+                max: 20
+            - type: game-object
+              name: stinger
+              quantity:
+                min: 2
+                max: 4
+              probability: 0.8
+        - points: 150
+          rewards:
+            - type: game-object
+              name: sunflower-seed
+              quantity:
+                min: 15
+                max: 23
+            - type: game-object
+              name: pineapple
+              quantity:
+                min: 15
+                max: 23
+            - type: game-object
+              name: stinger
+              quantity:
+                min: 3
+                max: 5
+              probability: 0.9

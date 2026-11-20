@@ -1,0 +1,163 @@
+simulator:
+  world:
+    virtualObjects:
+      '1':
+        - type: point
+          name: event-portal-marker-0
+          position: [83.5, 90, 54.5]
+        - type: point
+          name: hive-marker
+          position: [20.5, 85, 69.5]
+
+        - type: point
+          name: sunflower-marker
+          position: [49.5, 82, 31.5]
+        - type: point
+          name: dandelion-marker
+          position: [-32.5, 87, 55.5]
+        - type: point
+          name: mushroom-marker
+          position: [73.5, 84, 78.5]
+        - type: point
+          name: blueflower-marker
+          position: [-8.5, 102, 95.5]
+        - type: point
+          name: clover-marker
+          position: [35.5, 89, 113.5]
+      '2':
+        - type: point
+          name: strawberry-marker
+          position: [29.5, 94, -26.5]
+        - type: point
+          name: spider-marker
+          position: [-41.5, 104, -6.5]
+        - type: point
+          name: bamboo-marker
+          position: [-19.5, 100, 38.5]
+      '3':
+        - type: point
+          name: pineapple-marker
+          position: [-23.5, 99, 29.5]
+        - type: point
+          name: stump-marker
+          position: [15.5, 107, -31.5]
+      '4':
+        - type: point
+          name: cactus-marker
+          position: [-28.5, 102, -29.5]
+        - type: point
+          name: pumpkin-marker
+          position: [22.5, 103, 34.5]
+        - type: point
+          name: pinetree-marker
+          position: [-23.5, 100, 25.5]
+        - type: point
+          name: rose-marker
+          position: [20.5, 101, -32.5]
+      '5':
+        - type: point
+          name: ant-marker
+          position: [-70.5, 102, 6.5]
+      '6':
+        - type: point
+          name: mountain-marker
+          position: [-49.5, 126, 0.5]
+
+wada:
+  worldMarker:
+    worldMarkers:
+      - &marker-event-portal
+        location: event-portal-marker-0
+        color: ORANGE
+        ownerName: Портал событий
+        emoji: 
+        hideDistanceThreshold: 7
+
+      - &equipment-shop
+        location: eq-shop-0
+        color: GREEN
+        ownerName: Магазин экипировки
+        emoji: 
+        hideDistanceThreshold: 7
+
+      - &bee-shop
+        location: bee-shop
+        color: GREEN
+        ownerName: Пчелиный магазин
+        emoji: 
+        hideDistanceThreshold: 7
+
+      - &hive
+        location: hive-marker
+        color: ORANGE
+        ownerName: Улей
+        emoji: 
+        hideDistanceThreshold: 7
+
+      # Fields: points are the virtualObjects above
+      - &marker-field
+        location: sunflower-marker
+        color: BLUE
+        ownerName: Поле подсолнухов
+        texture: simulator:textures/field/sunflower.png
+        hideDistanceThreshold: 16
+      - <<: *marker-field
+        location: dandelion-marker
+        ownerName: Поле одуванчиков
+        texture: simulator:textures/field/dandelion.png
+      - <<: *marker-field
+        location: mushroom-marker
+        ownerName: Грибное поле
+        texture: simulator:textures/field/mushroom.png
+      - <<: *marker-field
+        location: blueflower-marker
+        ownerName: Поле голубых цветов
+        texture: simulator:textures/field/blueflower.png
+      - <<: *marker-field
+        location: clover-marker
+        ownerName: Клеверное поле
+        texture: simulator:textures/field/clover.png
+      - <<: *marker-field
+        location: strawberry-marker
+        ownerName: Клубничное поле
+        texture: simulator:textures/field/strawberry.png
+      - <<: *marker-field
+        location: spider-marker
+        ownerName: Паучье поле
+        texture: simulator:textures/field/spider.png
+      - <<: *marker-field
+        location: bamboo-marker
+        ownerName: Бамбуковое поле
+        texture: simulator:textures/field/bamboo.png
+      - <<: *marker-field
+        location: pineapple-marker
+        ownerName: Ананасовое поле
+        texture: simulator:textures/field/pineapple.png
+      - <<: *marker-field
+        location: stump-marker
+        ownerName: Пень
+        texture: simulator:textures/field/stump.png
+      - <<: *marker-field
+        location: cactus-marker
+        ownerName: Кактусовое поле
+        texture: simulator:textures/field/cactus.png
+      - <<: *marker-field
+        location: pumpkin-marker
+        ownerName: Тыквенное поле
+        texture: simulator:textures/field/pumpkin.png
+      - <<: *marker-field
+        location: pinetree-marker
+        ownerName: Сосновое поле
+        texture: simulator:textures/field/pinetree.png
+      - <<: *marker-field
+        location: rose-marker
+        ownerName: Розовое поле
+        texture: simulator:textures/field/rose.png
+      - <<: *marker-field
+        location: ant-marker
+        ownerName: Муравьиное поле
+        texture: simulator:textures/field/ant.png
+      - <<: *marker-field
+        location: mountain-marker
+        ownerName: Горное поле
+        texture: simulator:textures/field/mountain.png

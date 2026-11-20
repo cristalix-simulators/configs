@@ -1,0 +1,83 @@
+simulator:
+  lootBox:
+    dropSounds:
+      common: &loot-box-drop-sound
+        url: minecraft:opencase_common
+        volume: 100.0
+        pitch: 1.0
+        attenuation: NONE
+        skipIfAlreadyPlaying: true
+      rare:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_rare
+      epic:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_epic
+      legendary:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_legendary
+      mythic:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_mythic
+      secret:
+        <<: *loot-box-drop-sound
+        url: minecraft:opencase_secret
+    settings:
+      enableBan: true
+      options:
+        - type: speed-roll
+          id: loot-box-default-open
+          speed: DEFAULT
+        - type: speed-roll
+          id: loot-box-fast-open
+          modalType: DONATE
+          speed: FAST
+        - type: speed-roll
+          id: loot-box-auto-open
+          modalType: DONATE
+          speed: AUTO
+        - type: multiple-open
+          id: loot-box-x1-open
+          count: 1
+        - type: multiple-open
+          id: loot-box-x3-open
+          modalType: ERROR
+          unavailableText: 'i18n.simulator.alien.lootbox.settings.options.loot_box_x3_open.unavailable_text'
+          count: 3
+        - type: multiple-open
+          id: loot-box-x5-open
+          modalType: DONATE
+          count: 5
+      rollSpeeds:
+        - DEFAULT
+        - FAST
+        - AUTO
+      counts:
+        - 1
+        - 3
+        - 5
+    pet:
+      text: 'i18n.simulator.alien.lootbox.label|!|i18n.simulator.alien.lootbox.contents_instrumental.pet'
+      title: 'i18n.simulator.alien.guide.stages.spin_pet.display_name'
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: chest_aura
+    donatePet:
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: chest_dpet
+    aura:
+      text: 'i18n.simulator.alien.lootbox.label|!|i18n.simulator.alien.lootbox.contents_instrumental.aura'
+      title: 'i18n.simulator.alien.lootbox.aura.title'
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            aliensimulator: chest_pet

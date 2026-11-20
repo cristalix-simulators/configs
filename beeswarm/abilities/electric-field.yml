@@ -1,0 +1,19 @@
+simulator:
+  beeswarm:
+    bee:
+      abilities:
+        - type: electric-field
+          name: electric-field
+          displayName: 'Электрическое поле'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: electro-field
+          buffTextureDisplay:
+            path: simulator:textures/buff/ability/electro-field.png
+          tokenLifetime: PT8S
+          radius: 6
+          duration: PT12S
+          stats:
+            move-speed: 0.1
+            critical-chance: 0.03
+          maxStacks: 1

@@ -1,0 +1,66 @@
+wada:
+  zone:
+    zones:
+      - &instant-converter-zone
+        location: instant-converter-1
+        size: 2.8
+        color: YELLOW
+        height: 2
+        metadata:
+          instant-converter: true
+      - <<: *instant-converter-zone
+        location: instant-converter-2
+      - <<: *instant-converter-zone
+        location: instant-converter-3
+  worldText:
+    worldTexts:
+      - &instant-converter-text
+        location: instant-converter-text-1
+        text: моментальный\nконвертер
+        font: Minecraft Ten V2
+        shadow: true
+        scale: 2
+        backgroundColor: GRAY_DARK_62
+      - <<: *instant-converter-text
+        location: instant-converter-text-2
+      - <<: *instant-converter-text
+        location: instant-converter-text-3
+simulator:
+  world:
+    virtualObjects:
+      '1':
+        - type: point
+          name: instant-converter-1
+          position: [ 40.5, 86, 86.5 ]
+        - type: point
+          name: instant-converter-text-1
+          position: [ 40.5, 90, 86.5 ]
+      '3':
+        - type: point
+          name: instant-converter-2
+          position: [ 18.5, 99, -2.5 ]
+        - type: point
+          name: instant-converter-text-2
+          position: [ 18.5, 103, -2.5 ]
+      '6':
+        - type: point
+          name: instant-converter-3
+          position: [ 11.5, 99, -14.5 ]
+        - type: point
+          name: instant-converter-text-3
+          position: [ 11.5, 103, -14.5 ]
+
+  beeswarm:
+    instant-converter:
+      instantConverters:
+        - name: instant-converter
+          displayName: 'Мгновенный конвертер'
+          description: 'Мгновенно превращает всю пыльцу в рюкзаке в мед'
+          bonusHoneyPercent: 0.05
+          textureDisplay:
+            path: simulator:textures/item/micro-converter.png
+      zone:
+        bonusHoneyPercent: 0.1
+        price:
+          ticket: 1
+        cooldown: PT10M

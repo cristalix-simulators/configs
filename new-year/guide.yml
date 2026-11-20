@@ -1,0 +1,883 @@
+wada:
+  npc:
+    npcs:
+      - &nye-guide-menu
+        location: guide-0-npc1
+        key: guide-0
+        modelResourcePath: bedrock/npcs/npc_rain.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.rain.idle
+        hitboxWidth: 1.2
+        hitboxHeight: 2.2
+        customName: 'i18n.simulator.new_year.npc.label|!|i18n.simulator.new_year.npc.names.guide|!|i18n.simulator.new_year.npc.roles.guide'
+        metadata:
+          worldEntity: guide-npc
+          guideMenu: true
+      - <<: *nye-guide-menu
+        location: guide-0-npc2
+        key: guide-0-l2
+      - <<: *nye-guide-menu
+        location: guide-0-npc3
+        key: guide-0-l3
+      - &nye-guide-stage
+        <<: *nye-guide-menu
+        location: guide-1-npc1
+        key: guide-1
+        visibleWhenEmpty: false
+        metadata: {}
+      - <<: *nye-guide-stage
+        location: guide-2-npc1
+        key: guide-2
+      - <<: *nye-guide-stage
+        location: guide-3-npc1
+        key: guide-3
+      - <<: *nye-guide-stage
+        location: guide-4-npc1
+        key: guide-4
+      - <<: *nye-guide-stage
+        location: guide-5-npc1
+        key: guide-5
+      - <<: *nye-guide-stage
+        location: guide-6-npc1
+        key: guide-6
+      - <<: *nye-guide-stage
+        location: guide-7-npc1
+        key: guide-7
+      - <<: *nye-guide-stage
+        location: guide-8-npc1
+        key: guide-8
+      - <<: *nye-guide-stage
+        location: guide-9-npc1
+        key: guide-9
+      - <<: *nye-guide-stage
+        location: guide-10-npc1
+        key: guide-10
+      - <<: *nye-guide-stage
+        location: guide-11-npc1
+        key: guide-11
+      - <<: *nye-guide-stage
+        location: guide-12-npc1
+        key: guide-12
+      - <<: *nye-guide-stage
+        location: guide-13-npc1
+        key: guide-13
+      - <<: *nye-guide-stage
+        location: guide-14-npc1
+        key: guide-14
+      - <<: *nye-guide-stage
+        location: guide-15-npc1
+        key: guide-15
+      - <<: *nye-guide-stage
+        location: guide-16-npc1
+        key: guide-16
+      - <<: *nye-guide-stage
+        location: guide-17-npc1
+        key: guide-17
+      - <<: *nye-guide-stage
+        location: guide-18-npc1
+        key: guide-18
+
+simulator:
+  guide:
+    startStage: introduction
+    hiddenObjectIds:
+      - guide-0
+      - guide-0-l2
+      - guide-0-l3
+    stages:
+      - id: introduction
+        displayName: 'i18n.simulator.new_year.guide.stages.introduction.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-introduction
+              npcKey: guide-1
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-1
+            explanation: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.explanation'
+        next:
+          - stage: flowers
+
+      - id: flowers
+        displayName: 'i18n.simulator.new_year.guide.stages.flowers.display_name'
+        relativeTutorials:
+          - flower-harvesting
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-flowers
+              npcKey: guide-2
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-2
+            explanation: 'i18n.simulator.new_year.guide.stages.flowers.requirements.0.explanation'
+          - requirement:
+              type: nye-have-guide-item
+              id: nye-have-first-flower
+              itemName: snow-primrose
+              level: 1
+              displayName: 'i18n.simulator.new_year.guide.stages.flowers.requirements.1.requirement.display_name'
+              value: 1
+            explanation: 'i18n.simulator.new_year.guide.stages.flowers.requirements.1.explanation'
+        next:
+          - stage: flower-recycling
+
+      - id: flower-recycling
+        displayName: 'i18n.simulator.new_year.guide.stages.flower_recycling.display_name'
+        relativeTutorials:
+          - wood-processing
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-flower-recycling
+              npcKey: guide-3
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-3
+            explanation: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.explanation'
+          - requirement:
+              type: nye-have-guide-item
+              id: nye-have-first-paint
+              itemName: common-paint
+              level: 1
+              displayName: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.1.requirement.display_name'
+              value: 1
+            hints:
+              - type: location
+                handlerId: recycler-plate
+                text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.1.hints.location.text'
+                point: fl-rec-plate-1
+                size: [2.0, 1.0, 2.0]
+                showPathArrow: false
+            explanation: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.1.explanation'
+        next:
+          - stage: wood
+
+      - id: wood
+        displayName: 'i18n.simulator.new_year.guide.stages.wood.display_name'
+        relativeTutorials:
+          - wood-harvesting
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-wood
+              npcKey: guide-4
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-4
+            explanation: 'i18n.simulator.new_year.guide.stages.wood.requirements.0.explanation'
+          - requirement:
+              type: nye-have-guide-item
+              id: nye-have-first-wood
+              itemName: wood
+              level: 1
+              displayName: 'i18n.simulator.new_year.guide.stages.wood.requirements.1.requirement.display_name'
+              value: 5
+            explanation: 'i18n.simulator.new_year.guide.stages.wood.requirements.1.explanation'
+        next:
+          - stage: wood-recycling
+
+      - id: wood-recycling
+        displayName: 'i18n.simulator.new_year.guide.stages.wood_recycling.display_name'
+        relativeTutorials:
+          - wood-processing
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-wood-recycling
+              npcKey: guide-5
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.flower_recycling.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-5
+            explanation: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.0.explanation'
+          - requirement:
+              type: nye-have-guide-item
+              id: nye-have-first-paper
+              itemName: paper
+              level: 1
+              displayName: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.1.requirement.display_name'
+              value: 5
+            hints:
+              - type: location
+                handlerId: recycler-plate
+                text: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.1.hints.location.text'
+                point: wd-rec-plate-1
+                size: [2.0, 1.0, 2.0]
+                showPathArrow: false
+            explanation: 'i18n.simulator.new_year.guide.stages.wood_recycling.requirements.1.explanation'
+        next:
+          - stage: toy-machines
+
+      - id: toy-machines
+        displayName: 'i18n.simulator.new_year.guide.stages.toy_machines.display_name'
+        relativeTutorials:
+          - toy-machines
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-toy-machines
+              npcKey: guide-6
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-6
+            explanation: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.0.explanation'
+          - requirement:
+              type: nye-guide-action
+              id: nye-use-first-toy-machine
+              statistic: nye:toy-machine-uses
+              displayName: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.1.requirement.display_name'
+              value: 1
+            hints:
+              - type: location
+                handlerId: toy-machine
+                point: toy1-machine-1
+                text: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.1.hints.location.text'
+                size: [2.0, 3.0, 2.0]
+                showPathArrow: true
+              - type: element
+                handlerId: main-hud
+                sequenceId: nye.main-hud
+                showHintKey: money
+            explanation: 'i18n.simulator.new_year.guide.stages.toy_machines.requirements.1.explanation'
+        next:
+          - stage: wrapping-paper
+
+      - id: wrapping-paper
+        displayName: 'i18n.simulator.new_year.guide.stages.wrapping_paper.display_name'
+        relativeTutorials:
+          - wrapping-paper
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-wrapping-paper
+              npcKey: guide-7
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-7
+            explanation: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.0.explanation'
+          - requirement:
+              type: nye-have-guide-item
+              id: nye-have-first-wrapping-paper
+              itemName: common-wrapping-paper
+              level: 1
+              displayName: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.1.requirement.display_name'
+              value: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.1.hints.location.text'
+                point: wrap-craft-l1
+                size: [3.9, 1.15, 0.3]
+                origin: [0.5, 0.5, 0.5]
+                showPathArrow: true
+            explanation: 'i18n.simulator.new_year.guide.stages.wrapping_paper.requirements.1.explanation'
+        next:
+          - stage: gift-crafting
+
+      - id: gift-crafting
+        displayName: 'i18n.simulator.new_year.guide.stages.gift_crafting.display_name'
+        relativeTutorials:
+          - gift-assembly
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-gift-crafting
+              npcKey: guide-8
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-8
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.0.explanation'
+          - requirement:
+              type: nye-guide-action
+              id: nye-craft-first-gift
+              statistic: nye:gifts-crafted
+              displayName: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.1.requirement.display_name'
+              value: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.1.hints.location.text'
+                point: gift-craft-l1
+                size: [3.9, 1.15, 0.3]
+                origin: [0.5, 0.5, 0.5]
+                showPathArrow: true
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_crafting.requirements.1.explanation'
+        next:
+          - stage: gift-delivery
+
+      - id: gift-delivery
+        displayName: 'i18n.simulator.new_year.guide.stages.gift_delivery.display_name'
+        relativeTutorials:
+          - day-night
+          - sleigh-flight
+          - delivery-markers
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-gift-delivery
+              npcKey: guide-9
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.2.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.3.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.4.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-9
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.explanation'
+          - requirement:
+              type: nye-deliver-guide-gift
+              id: nye-deliver-first-gift
+              worldId: '1'
+              chimneyId: house-1
+              sleighHint:
+                type: location
+                handlerId: location
+                text: 'i18n.simulator.new_year.sleigh.tutorial_open'
+                size: [3, 2, 4]
+                origin: [0.5, 0, 0.5]
+                showPathArrow: true
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.1.explanation'
+        next:
+          - stage: patrons
+
+      - id: patrons
+        displayName: 'i18n.simulator.new_year.guide.stages.patrons.display_name'
+        relativeTutorials:
+          - patrons
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-patrons
+              npcKey: guide-10
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-10
+            explanation: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.explanation'
+          - requirement:
+              type: nye-roll-patron
+              id: nye-roll-first-patron
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.1.hints.entity.text'
+                metadataValue: patron
+            explanation: 'i18n.simulator.new_year.guide.stages.patrons.requirements.1.explanation'
+        next:
+          - stage: pet-case
+
+      - id: pet-case
+        displayName: 'i18n.simulator.new_year.guide.stages.pet_case.display_name'
+        relativeTutorials:
+          - lootboxes
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-pet-case
+              npcKey: guide-11
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-11
+            explanation: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.explanation'
+          - requirement:
+              type: open-loot-box
+              id: nye-open-first-pet-case
+              lootBoxIds:
+                - lb-pet1
+              count: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.1.hints.location.text'
+                point: lb-pet1
+                size: [1.5, 2, 1.5]
+                showPathArrow: false
+            explanation: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.1.explanation'
+        next:
+          - stage: awakening
+
+      - id: awakening
+        displayName: 'i18n.simulator.new_year.guide.stages.awakening.display_name'
+        relativeTutorials:
+          - awakening
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-awakening
+              npcKey: guide-12
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-12
+            explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.explanation'
+          - requirement:
+              type: awake-object
+              id: nye-awake-first-pet
+              objectType: pet
+              count: 1
+              countFailures: true
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.hints.entity.text'
+                metadataValue: awakening
+            explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.explanation'
+        next:
+          - stage: quests
+
+      - id: quests
+        displayName: 'i18n.simulator.new_year.guide.stages.quests.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-quests
+              npcKey: guide-13
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.quests.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.quests.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.quests.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-13
+            explanation: 'i18n.simulator.new_year.guide.stages.quests.requirements.0.explanation'
+          - requirement:
+              type: complete-quest
+              id: nye-complete-first-quest
+              branchId: location-1
+              quantity: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.quests.requirements.1.hints.entity.text'
+                metadataValue: quest
+            explanation: 'i18n.simulator.new_year.guide.stages.quests.requirements.1.explanation'
+        next:
+          - stage: event-gifts
+
+      - id: event-gifts
+        displayName: 'i18n.simulator.new_year.guide.stages.event_gifts.display_name'
+        relativeTutorials:
+          - santa-bag
+          - santa-presents
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-event-gifts
+              npcKey: guide-14
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-14
+            explanation: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.0.explanation'
+          - requirement:
+              type: nye-guide-action
+              id: nye-add-first-bag-gift
+              statistic: nye:santa-bag-gifts
+              displayName: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.1.requirement.display_name'
+              value: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.1.hints.location.text'
+                point: santa-bag-1
+                size: [2.75, 3.0, 2.75]
+                showPathArrow: true
+            explanation: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.1.explanation'
+        next:
+          - stage: important-npcs
+
+      - id: important-npcs
+        displayName: 'i18n.simulator.new_year.guide.stages.important_npcs.display_name'
+        relativeTutorials:
+          - cats
+          - daily-rewards
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-important-npcs
+              npcKey: guide-15
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-15
+            explanation: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.0.explanation'
+          - requirement:
+              type: nye-guide-action
+              id: nye-spin-first-wheel
+              statistic: nye:fortune-wheel-spins
+              displayName: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.1.requirement.display_name'
+              value: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.1.hints.entity.text'
+                metadataValue: fortune-wheel
+            explanation: 'i18n.simulator.new_year.guide.stages.important_npcs.requirements.1.explanation'
+        next:
+          - stage: gift-upgrade
+
+      - id: gift-upgrade
+        displayName: 'i18n.simulator.new_year.guide.stages.gift_upgrade.display_name'
+        relativeTutorials:
+          - gift-upgrade
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-gift-upgrade
+              npcKey: guide-16
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-16
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.0.explanation'
+          - requirement:
+              type: nye-guide-action
+              id: nye-try-first-gift-upgrade
+              statistic: nye:gift-upgrade-attempts
+              displayName: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.1.requirement.display_name'
+              value: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.1.hints.entity.text'
+                metadataValue: gift-upgrade
+            explanation: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.1.explanation'
+        next:
+          - stage: elves
+
+      - id: elves
+        displayName: 'i18n.simulator.new_year.guide.stages.elves.display_name'
+        relativeTutorials:
+          - elf-hiring
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-elves
+              npcKey: guide-17
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-17
+            explanation: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.explanation'
+        next:
+          - stage: finale
+
+      - id: finale
+        displayName: 'i18n.simulator.new_year.guide.stages.finale.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-finale
+              npcKey: guide-18
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-18
+            explanation: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.explanation'
+        next: []

@@ -1,0 +1,48 @@
+simulator:
+  battlePass:
+    questCategories:
+      - id: hourly
+        displayName: 'Ежечасные'
+        updateInterval: PT1H
+        quests:
+          - xpReward: 10
+            requirement:
+              type: log-in
+              id: bp-hourly-log-in
+              times: 1
+          - xpReward: 10
+            requirement:
+              type: feed-bee
+              id: bp-hourly-feed-strawberry
+              treatName: strawberry
+              quantity: 3
+          - xpReward: 10
+            requirement:
+              type: feed-bee
+              id: bp-hourly-feed-blueberry
+              treatName: blueberry
+              quantity: 3
+          - xpReward: 15
+            requirement:
+              type: buy-shop-product
+              id: bp-hourly-buy-treat
+              shopName: bee-shop
+              productId: treat
+              quantity: 100
+          - xpReward: 15
+            requirement:
+              type: kill-mob
+              id: bp-hourly-kill-ladybug
+              mobName: ladybug-1
+              quantity: 2
+          - xpReward: 15
+            requirement:
+              type: kill-mob
+              id: bp-hourly-kill-rhino-beetle
+              mobName: rhino-beetle-1
+              quantity: 2
+          - xpReward: 15
+            requirement:
+              type: destroy-sprout
+              id: bp-hourly-destroy-sprout
+              quantity: 1

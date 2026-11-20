@@ -1,0 +1,209 @@
+simulator:
+  beeswarm:
+    mob:
+      mobs:
+        - id: ladybug-1
+          displayName: 'Божья коровка'
+          entityTypeId: 30
+          level: 1
+          maxHealth: 35
+          damage: 10
+          speed: 3.9
+          width: 2.325
+          height: 0.935
+          modelDisplay:
+            path: bedrock/beeswarm/mob/ladybug.model
+            texturePath: texture
+            animation: walk
+            scale: 0.75
+          walkAnimation: walk
+          attackAnimation: bite
+          attackAnimationDuration: PT0.75S
+          respawnInterval: PT10M
+          spawnZone: mushroom
+          spawnPoint: ladybug-1
+          rewards:
+            - type: game-object
+              name: treat
+              quantity:
+                min: 1
+                max: 5
+            - type: game-object
+              name: strawberry
+              quantity:
+                min: 1
+                max: 5
+              probability: 0.6
+            - type: game-object
+              name: gumdrops
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.45
+            - type: game-object
+              name: royal-jelly
+              quantity:
+                min: 1
+                max: 2
+              probability: 0.3
+            - type: game-object
+              name: red-extract
+              quantity: 1
+              probability: 0.2
+            - type: game-object
+              name: sprout-bean
+              quantity: 1
+              probability: 0.05
+        - id: ladybug-2
+          displayName: 'Божья коровка'
+          entityTypeId: 30
+          level: 2
+          maxHealth: 35
+          damage: 10
+          speed: 3.9
+          width: 2.325
+          height: 0.935
+          modelDisplay:
+            path: bedrock/beeswarm/mob/ladybug.model
+            texturePath: texture
+            scale: 0.75
+          walkAnimation: walk
+          attackAnimation: bite
+          attackAnimationDuration: PT0.75S
+          respawnInterval: PT10M
+          spawnZone: clover
+          spawnPoint: ladybug-2
+          rewards:
+            - type: game-object
+              name: treat
+              quantity:
+                min: 1
+                max: 5
+            - type: game-object
+              name: strawberry
+              quantity:
+                min: 1
+                max: 5
+              probability: 0.6
+            - type: game-object
+              name: gumdrops
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.45
+            - type: game-object
+              name: royal-jelly
+              quantity:
+                min: 1
+                max: 2
+              probability: 0.3
+            - type: game-object
+              name: red-extract
+              quantity: 1
+              probability: 0.2
+            - type: game-object
+              name: sprout-bean
+              quantity: 1
+              probability: 0.05
+        - id: ladybug-3
+          displayName: 'Божья коровка'
+          entityTypeId: 30
+          level: 2
+          maxHealth: 35
+          damage: 10
+          speed: 3.9
+          width: 2.325
+          height: 0.935
+          modelDisplay:
+            path: bedrock/beeswarm/mob/ladybug.model
+            texturePath: texture
+            scale: 0.75
+          walkAnimation: walk
+          attackAnimation: bite
+          attackAnimationDuration: PT0.75S
+          respawnInterval: PT10M
+          spawnZone: strawberry
+          spawnPoint: ladybug-3
+          rewards:
+            - type: game-object
+              name: treat
+              quantity:
+                min: 1
+                max: 5
+            - type: game-object
+              name: strawberry
+              quantity:
+                min: 1
+                max: 5
+              probability: 0.6
+            - type: game-object
+              name: gumdrops
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.45
+            - type: game-object
+              name: royal-jelly
+              quantity:
+                min: 1
+                max: 2
+              probability: 0.3
+            - type: game-object
+              name: red-extract
+              quantity: 1
+              probability: 0.2
+            - type: game-object
+              name: sprout-bean
+              quantity: 1
+              probability: 0.05
+        - id: ladybug-4
+          displayName: 'Божья коровка'
+          entityTypeId: 30
+          level: 3
+          maxHealth: 35
+          damage: 10
+          speed: 3.9
+          width: 2.325
+          height: 0.935
+          modelDisplay:
+            path: bedrock/beeswarm/mob/ladybug.model
+            texturePath: texture
+            scale: 0.75
+          walkAnimation: walk
+          attackAnimation: bite
+          attackAnimationDuration: PT0.75S
+          respawnInterval: PT10M
+          spawnZone: strawberry
+          spawnPoint: ladybug-4
+          rewards:
+            - type: game-object
+              name: treat
+              quantity:
+                min: 1
+                max: 5
+            - type: game-object
+              name: strawberry
+              quantity:
+                min: 1
+                max: 5
+              probability: 0.6
+            - type: game-object
+              name: gumdrops
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.45
+            - type: game-object
+              name: royal-jelly
+              quantity:
+                min: 1
+                max: 2
+              probability: 0.3
+            - type: game-object
+              name: red-extract
+              quantity: 1
+              probability: 0.2
+            - type: game-object
+              name: sprout-bean
+              quantity: 1
+              probability: 0.05

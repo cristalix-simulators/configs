@@ -1,0 +1,32 @@
+simulator:
+  guide:
+    stages:
+      - id: grow-second-alien
+        relativeTutorials:
+          - eggs
+          - aliens
+        displayName: 'i18n.simulator.alien.guide.stages.grow_second_alien.display_name'
+        requirements:
+          - requirement:
+              type: place-egg
+              id: place-second-egg
+              quantity: 1
+            hints:
+              - type: incubator-slot
+                handlerId: incubator-slot
+                text: 'i18n.simulator.alien.guide.hint.open_slot'
+                empty: true
+                slotType: INCUBATOR
+                anyIfNotFound: true
+              - type: element
+                handlerId: incubator-slot-place-menu
+                sequenceId: alien.incubator-slot-place-menu
+                showHintKey: egg
+            explanation: 'i18n.simulator.alien.guide.stages.grow_second_alien.requirements.0.explanation'
+          - requirement:
+              type: grow-alien
+              id: grow-second-alien
+              quantity: 1
+            explanation: 'i18n.simulator.alien.guide.stages.grow_second_alien.requirements.1.explanation'
+        next:
+          - stage: merge-alien

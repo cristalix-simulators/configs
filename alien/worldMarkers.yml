@@ -1,0 +1,113 @@
+wada:
+  worldMarker:
+    worldMarkers:
+      - &marker-incubator
+        location: inc-0-marker
+        color: RED
+        ownerName: 'i18n.simulator.alien.control_panel.incubator_tab'
+        emoji: 
+        hideDistanceThreshold: 7
+      - <<: *marker-incubator
+        location: inc-1-marker
+      - <<: *marker-incubator
+        location: inc-2-marker
+      - <<: *marker-incubator
+        location: inc-3-marker
+      - <<: *marker-incubator
+        location: inc-4-marker
+      - <<: *marker-incubator
+        location: inc-5-marker
+      - <<: *marker-incubator
+        location: inc-6-marker
+      - &marker-lab
+        location: merge-0-marker
+        color: BLUE
+        ownerName: 'i18n.simulator.alien.control_panel.laboratory_tab'
+        emoji: 
+        hideDistanceThreshold: 7
+      - <<: *marker-lab
+        location: merge-1-marker
+      - <<: *marker-lab
+        location: merge-2-marker
+      - <<: *marker-lab
+        location: merge-3-marker
+      - <<: *marker-lab
+        location: merge-4-marker
+      - <<: *marker-lab
+        location: merge-5-marker
+      - <<: *marker-lab
+        location: merge-6-marker
+      - &marker-mine
+        location: mine-0-marker
+        color: GREEN
+        ownerName: 'i18n.simulator.alien.guide.stages.mine_ore.display_name'
+        emoji: 
+        hideDistanceThreshold: 7
+      - <<: *marker-mine
+        location: mine-1-marker
+      - <<: *marker-mine
+        location: mine-2-marker
+      - <<: *marker-mine
+        location: mine-3-marker
+      - <<: *marker-mine
+        location: mine-4-marker
+      - <<: *marker-mine
+        location: mine-5-marker
+      - <<: *marker-mine
+        location: mine-6-marker
+      - &marker-event-portal
+        location: event-0-marker
+        color: ORANGE
+        ownerName: 'i18n.simulator.alien.world_markers.event_0_marker.owner_name'
+        emoji: 
+        hideDistanceThreshold: 7
+      - <<: *marker-event-portal
+        location: event-1-marker
+      - <<: *marker-event-portal
+        location: event-2-marker
+      - <<: *marker-event-portal
+        location: event-3-marker
+      - <<: *marker-event-portal
+        location: event-4-marker
+      - <<: *marker-event-portal
+        location: event-5-marker
+      - <<: *marker-event-portal
+        location: event-6-marker
+      - &marker-awakening
+        location: awake-0-marker
+        color: WHITE
+        ownerName: 'i18n.simulator.alien.world_markers.awake_0_marker.owner_name'
+        emoji: 
+        hideDistanceThreshold: 7
+      - <<: *marker-awakening
+        location: awake-1-marker
+      - <<: *marker-awakening
+        location: awake-2-marker
+      - <<: *marker-awakening
+        location: awake-3-marker
+      - <<: *marker-awakening
+        location: awake-4-marker
+      - <<: *marker-awakening
+        location: awake-5-marker
+      - <<: *marker-awakening
+        location: awake-6-marker
+      - <<: *marker-incubator
+        location: inc-7-marker
+      - <<: *marker-lab
+        location: merge-7-marker
+      - <<: *marker-mine
+        location: mine-7-marker
+      - <<: *marker-event-portal
+        location: event-7-marker
+      - <<: *marker-awakening
+        location: awake-7-marker
+      - <<: *marker-incubator
+        location: inc-8-marker
+      - <<: *marker-lab
+        location: merge-8-marker
+      - <<: *marker-mine
+        location: mine-8-marker
+      - <<: *marker-event-portal
+        location: event-8-marker
+      - <<: *marker-awakening
+        location: awake-8-marker

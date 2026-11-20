@@ -1,0 +1,57 @@
+simulator:
+  guide:
+    stages:
+      - id: spin-pet
+        relativeTutorials:
+          - pets
+        displayName: 'i18n.simulator.alien.guide.stages.spin_pet.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-pet
+              npcKey: guide-10
+              dialog:
+                title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
+                dialogLines:
+                  - &guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.dialog_lines.0.text'
+                    dialogIcon: ${simulator.guide.dialogLine.dialogIcon}
+                    iconValue: ${simulator.guide.dialogLine.iconValue}
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.post_click_dialog_lines.0.text'
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.dialog.post_click_dialog_lines.1.text'
+                answerOptions:
+                  - text: 'i18n.simulator.alien.guide.answer_options.understood'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
+                objectKey: guide-10
+            explanation: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.0.explanation'
+          - requirement:
+              type: open-loot-box
+              id: open-pet
+              lootBoxIds:
+                - pet0
+                - donate-pet0
+              count: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: 'i18n.simulator.alien.guide.hint.open_loot_box'
+                point: lb-pet0
+                size: [ 1.5, 1.5, 1.5 ]
+                showPathArrow: true
+              - type: element
+                handlerId: loot-box-menu
+                sequenceId: loot-box-menu
+            explanation: 'i18n.simulator.alien.guide.stages.spin_pet.requirements.1.explanation'
+        rewards:
+          - type: game-object
+            name: rezonit
+            quantity: 1
+        next:
+          - stage: awakening

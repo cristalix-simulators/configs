@@ -1,0 +1,341 @@
+newYear:
+  patron:
+    fragmentsPerKey: 10
+    rollMillis: 4500
+
+    secondSlotRequiresQuest: true
+    questSlotPerk: patron-quest-slot
+    donateSlotProduct: patron-slot
+
+    patrons:
+      winter-helper:
+        displayName: 'i18n.simulator.new_year.patron.patrons.winter_helper.display_name'
+        rarity: COMMON
+        weight: 1
+
+        display: &patron-display
+          path: bedrock/patrons/snow_maiden.model
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 32
+          pos: [0, 20, 0]
+          rotation: [0, 200, 0]
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.10
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.05
+
+      gingerbread:
+        displayName: 'i18n.simulator.new_year.patron.patrons.gingerbread.display_name'
+        rarity: COMMON
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/gingerbread.model
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.10
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.05
+
+      gift-keeper:
+        displayName: 'i18n.simulator.new_year.patron.patrons.gift_keeper.display_name'
+        rarity: RARE
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/winter_wizard.model
+
+        stats:
+          - type: percent
+            name: income-bonus
+            value: 0.15
+
+          - type: percent
+            name: paper-production-speed
+            value: 0.10
+
+      elf-king:
+        displayName: 'i18n.simulator.new_year.patron.patrons.elf_king.display_name'
+        rarity: RARE
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/elf_king.model
+
+        stats:
+          - type: percent
+            name: energy-capacity
+            value: 0.20
+
+          - type: percent
+            name: energy-recovery
+            value: 0.20
+
+          - type: percent
+            name: income-bonus
+            value: 0.10
+
+      snow-queen:
+        displayName: 'i18n.simulator.new_year.patron.patrons.snow_queen.display_name'
+        rarity: RARE
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/snow_queen.model
+
+        stats:
+          - type: percent
+            name: snowflake-bonus
+            value: 0.35
+
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+      frost-king:
+        displayName: 'i18n.simulator.new_year.patron.patrons.frost_king.display_name'
+        rarity: RARE
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/frost_king.model
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.35
+
+          - type: percent
+            name: harvest-speed
+            value: 0.20
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.20
+
+      father-frost:
+        displayName: 'i18n.simulator.new_year.patron.patrons.father_frost.display_name'
+        rarity: RARE
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/father_frost.model
+
+        stats:
+          - type: percent
+            name: income-bonus
+            value: 0.40
+
+          - type: percent
+            name: paper-production-speed
+            value: 0.25
+
+          - type: percent
+            name: processing-speed
+            value: 0.25
+
+      nutcracker:
+        displayName: 'i18n.simulator.new_year.patron.patrons.nutcracker.display_name'
+        rarity: RARE
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/nutcracker.model
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+          - type: percent
+            name: harvest-speed
+            value: 0.10
+
+      jack-frost:
+        displayName: 'i18n.simulator.new_year.patron.patrons.jack_frost.display_name'
+        rarity: RARE
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/jack_frost.model
+
+        stats:
+          - type: percent
+            name: snowflake-bonus
+            value: 0.35
+
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+      yeti:
+        displayName: 'i18n.simulator.new_year.patron.patrons.yeti.display_name'
+        rarity: EPIC
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/yeti.model
+          baseSize: 36
+
+        stats:
+          - type: percent
+            name: production-bonus
+            value: 0.20
+
+          - type: percent
+            name: harvest-speed
+            value: 0.10
+
+      ice-spirit:
+        displayName: 'i18n.simulator.new_year.patron.patrons.ice_spirit.display_name'
+        rarity: LEGENDARY
+        weight: 1
+
+        display:
+          <<: *patron-display
+          path: bedrock/patrons/ice_spirit.model
+          baseSize: 36
+          pos: [3, 20, 0]
+
+        stats:
+          - type: percent
+            name: snowflake-bonus
+            value: 0.25
+
+          - type: percent
+            name: harvest-speed
+            value: 0.10
+
+      krampus:
+        displayName: 'i18n.simulator.new_year.patron.patrons.krampus.display_name'
+        rarity: MYTHIC
+        weight: 1
+
+        display:
+          path: bedrock/patrons/krampus.model
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 32
+          pos: [-3, 22, 0]
+          rotation: [0, 200, 0]
+
+        stats:
+          - type: percent
+            name: income-bonus
+            value: 0.50
+
+          - type: percent
+            name: production-bonus
+            value: 0.40
+
+          - type: percent
+            name: harvest-speed
+            value: 0.25
+
+      ice-dragon:
+        displayName: 'i18n.simulator.new_year.patron.patrons.ice_dragon.display_name'
+        rarity: SECRET
+        weight: 1
+
+        display:
+          path: bedrock/patrons/ice_dragon.model
+          texturePath: texture
+          animation: idle
+          scale: 1
+          baseSize: 32
+          pos: [-1, 7, 0]
+          rotation: [0, 195, 0]
+
+        stats:
+          - type: percent
+            name: income-bonus
+            value: 0.60
+
+          - type: percent
+            name: production-bonus
+            value: 0.50
+
+          - type: percent
+            name: snowflake-bonus
+            value: 0.50
+
+    emptyPodiumDisplays:
+      - &empty-patron-display
+        path: bedrock/patrons/patrons.model
+        texturePath: texture_1
+        animation: black.pose1
+        scale: 1
+        baseSize: 32
+      - <<: *empty-patron-display
+        texturePath: texture_2
+        animation: black.pose2
+      - <<: *empty-patron-display
+        texturePath: texture_3
+        animation: black.pose3
+
+    podiums:
+      - &patron-podium-1
+        worldId: '1'
+        slot: 0
+        point: patron-pod-1
+
+      - &patron-podium-2
+        worldId: '1'
+        slot: 1
+        point: patron-pod-2
+
+      - &patron-podium-3
+        worldId: '1'
+        slot: 2
+        point: patron-pod-3
+
+      - &patron-podium-l2-1
+        worldId: '2'
+        slot: 0
+        point: patron-pod-1
+
+      - &patron-podium-l2-2
+        worldId: '2'
+        slot: 1
+        point: patron-pod-2
+
+      - &patron-podium-l2-3
+        worldId: '2'
+        slot: 2
+        point: patron-pod-3
+
+      - &patron-podium-l3-1
+        worldId: '3'
+        slot: 0
+        point: patron-pod-1
+
+      - &patron-podium-l3-2
+        worldId: '3'
+        slot: 1
+        point: patron-pod-2
+
+      - &patron-podium-l3-3
+        worldId: '3'
+        slot: 2
+        point: patron-pod-3

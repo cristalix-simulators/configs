@@ -1,0 +1,104 @@
+newYear:
+  flower:
+    rareFlowerLuckMultiplier: 2.0
+    respawnInterval: PT10S
+    bloom:
+      enabled: true
+      interval: PT30S
+      duration: PT30S
+      searchRadius: 12
+
+    spawnPoints:
+      - name: flower-l1
+        level: 1
+      - name: flower-l2
+        level: 2
+
+      - name: flower-l3
+        level: 3
+
+    flowers:
+      - name: snow-primrose
+        displayName: 'i18n.simulator.new_year.flower.flowers.snow_primrose.display_name'
+        description: 'i18n.simulator.new_year.flower.flowers.snow_primrose.description'
+        rarity: COMMON
+        spawnWeight: 42
+        maxHealth: 20
+        recycleDuration: PT6S
+
+        modelDisplay:
+          path: bedrock/flowers/flower_common.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [0.46, 1.56, 0.83]
+
+      - name: frost-fireflower
+        displayName: 'i18n.simulator.new_year.flower.flowers.frost_fireflower.display_name'
+        description: 'i18n.simulator.new_year.flower.flowers.frost_fireflower.description'
+        rarity: RARE
+        spawnWeight: 27
+        maxHealth: 30
+        recycleDuration: PT9S
+
+        modelDisplay:
+          path: bedrock/flowers/flower_rare.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1.08, 1.56, 0.54]
+
+      - name: ice-orchid
+        displayName: 'i18n.simulator.new_year.flower.flowers.ice_orchid.display_name'
+        description: 'i18n.simulator.new_year.flower.flowers.ice_orchid.description'
+        rarity: EPIC
+        spawnWeight: 18
+        maxHealth: 40
+        recycleDuration: PT12S
+
+        modelDisplay:
+          path: bedrock/flowers/flower_epic.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [0.67, 1.56, 0.30]
+
+      - name: aurora-bloom
+        displayName: 'i18n.simulator.new_year.flower.flowers.aurora_bloom.display_name'
+        description: 'i18n.simulator.new_year.flower.flowers.aurora_bloom.description'
+        rarity: LEGENDARY
+        spawnWeight: 8
+        maxHealth: 50
+        recycleDuration: PT15S
+
+        modelDisplay:
+          path: bedrock/flowers/flower_legendary.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [0.49, 1.56, 0.45]
+
+      - name: winter-solstice-star
+        displayName: 'i18n.simulator.new_year.flower.flowers.winter_solstice_star.display_name'
+        description: 'i18n.simulator.new_year.flower.flowers.winter_solstice_star.description'
+        rarity: MYTHIC
+        spawnWeight: 5
+        maxHealth: 60
+        recycleDuration: PT18S
+
+        modelDisplay:
+          path: bedrock/flowers/flower_mythic.model
+          animation: idle
+          scale: 1
+          baseSize: 45
+          pos: [0, 18, 0]
+          rotation: [0, 0, 0]
+          size: [1.53, 1.56, 1.37]

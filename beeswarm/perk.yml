@@ -1,0 +1,34 @@
+simulator:
+  perk:
+    loot-box-fast-open:
+      name: loot-box-fast-open
+      displayName: 'Быстрое открытие кейсов'
+      description: "§d• §fУскоряет процесс открытия кейсов\n\n§c• Действует только до конца текущего сезона"
+    loot-box-auto-open:
+      name: loot-box-auto-open
+      displayName: 'Автооткрытие кейсов'
+      description: "§d• §fАвтоматически открывает выбранные кейсы\n§d• §fНе требует повторного ручного запуска\n\n§c• Действует только до конца текущего сезона"
+    loot-box-x5-open:
+      name: loot-box-x5-open
+      displayName: 'Открытие кейсов x5'
+      description: "§d• §fПозволяет открывать по §55§f кейсов за один раз\n\n§c• Действует только до конца текущего сезона"
+    perks:
+      - name: vip-perk
+        type: vip-perk
+        displayName: 'VIP'
+        description: 'VIP-статус'
+        textureDisplay:
+          type: texture
+          path: ${simulator.storage}/beeswarm/donate/vip.png
+      - name: ${simulator.perk.loot-box-fast-open.name}
+        displayName: ${simulator.perk.loot-box-fast-open.displayName}
+        description: ${simulator.perk.loot-box-fast-open.description}
+        textureDisplay: ${simulator.donate.displays.loot-box-fast-open}
+      - name: ${simulator.perk.loot-box-auto-open.name}
+        displayName: ${simulator.perk.loot-box-auto-open.displayName}
+        description: ${simulator.perk.loot-box-auto-open.description}
+        textureDisplay: ${simulator.donate.displays.loot-box-auto-open}
+      - name: ${simulator.perk.loot-box-x5-open.name}
+        displayName: ${simulator.perk.loot-box-x5-open.displayName}
+        description: ${simulator.perk.loot-box-x5-open.description}
+        textureDisplay: ${simulator.donate.displays.loot-box-x5-open}

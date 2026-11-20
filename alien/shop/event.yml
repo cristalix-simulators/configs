@@ -1,0 +1,52 @@
+wada:
+  npc:
+    npcs:
+      - &shop-event-shop
+        location: event-shop-npc0
+        hitboxWidth: 1.1
+        hitboxHeight: 1.7
+        modelResourcePath: bedrock/npc/npc_event.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.shop_event|!|i18n.simulator.alien.shop.event.shops.event_shop.display_name'
+        metadata:
+          shop: event-shop
+          worldEntity: event-shop-npc
+      - <<: *shop-event-shop
+        location: event-shop-npc1
+      - <<: *shop-event-shop
+        location: event-shop-npc2
+      - <<: *shop-event-shop
+        location: event-shop-npc3
+      - <<: *shop-event-shop
+        location: event-shop-npc4
+      - <<: *shop-event-shop
+        location: event-shop-npc5
+      - <<: *shop-event-shop
+        location: event-shop-npc6
+      - <<: *shop-event-shop
+        location: event-shop-npc7
+      - <<: *shop-event-shop
+        location: event-shop-npc8
+simulator:
+  shop:
+    shops:
+      - id: event-shop
+        displayName: 'i18n.simulator.alien.shop.event.shops.event_shop.display_name'
+        paymentResources:
+          - event-points
+        categories:
+          - displayName: 'i18n.simulator.alien.shop.event.shops.event_shop.categories.0.display_name'
+            products:
+              - name: rezonit
+                price:
+                  event-points: 40
+              - name: evolution-cleanser
+                price:
+                  event-points: 40
+              - name: evolution-selector
+                price:
+                  event-points: 80
+              - name: awakening-protection-catalyst
+                price:
+                  event-points: 120

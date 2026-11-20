@@ -1,0 +1,185 @@
+wada:
+  npc:
+    npcs:
+      - &npc-awakening-npc
+        location: awakening-npc0
+        hitboxWidth: 1.1
+        hitboxHeight: 2.05
+        modelResourcePath: bedrock/npc/npc_upgrade.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.awakening|!|i18n.simulator.alien.npc.roles.awakening'
+        metadata:
+          awakening-machine: '0'
+          worldEntity: awakening-npc
+          hint: awakening
+      - <<: *npc-awakening-npc
+        location: awakening-npc1
+      - <<: *npc-awakening-npc
+        location: awakening-npc2
+      - <<: *npc-awakening-npc
+        location: awakening-npc3
+      - <<: *npc-awakening-npc
+        location: awakening-npc4
+      - <<: *npc-awakening-npc
+        location: awakening-npc5
+      - <<: *npc-awakening-npc
+        location: awakening-npc6
+      - <<: *npc-awakening-npc
+        location: awakening-npc7
+      - <<: *npc-awakening-npc
+        location: awakening-npc8
+simulator:
+  awakening:
+    lazerDisplays:
+      '1':
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer/lazer.model
+          texturePath: texture_1
+          scale: 0.9
+          animation: animation
+        size:
+          - 1
+          - 1
+      '2':
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer/lazer.model
+          texturePath: texture_2
+          scale: 0.9
+          animation: animation
+        size:
+          - 1
+          - 1
+      '3':
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer/lazer.model
+          texturePath: texture_3
+          scale: 0.9
+          animation: animation
+        size:
+          - 1
+          - 1
+      '4':
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer/lazer.model
+          texturePath: texture_4
+          scale: 0.9
+          animation: animation
+        size:
+          - 1
+          - 1
+      '5':
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer/lazer.model
+          texturePath: texture_5
+          scale: 0.9
+          animation: animation
+        size:
+          - 1
+          - 1
+      '6':
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer/lazer.model
+          texturePath: texture_6
+          scale: 0.9
+          animation: animation
+        size:
+          - 1
+          - 1
+      '7':
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer/lazer.model
+          texturePath: texture_7
+          scale: 0.9
+          animation: animation
+        size:
+          - 1
+          - 1
+      '8':
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer/lazer.model
+          texturePath: texture_8
+          scale: 0.9
+          animation: animation
+        size:
+          - 1
+          - 1
+      '9':
+        location: beam-spawn
+        display:
+          type: model
+          path: bedrock/lazer/lazer.model
+          texturePath: texture_9
+          scale: 0.9
+          animation: animation
+        size:
+          - 1
+          - 1
+    onStartSound:
+      url: minecraft:awakening_beam
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    onSuccessSound:
+      url: minecraft:am6_laser_beam_sfx_1
+      volume: 0.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    onFailedSound:
+      url: minecraft:am6_laser_beam_wind_sfx_1
+      volume: 0.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    firstPhaseDuration: pt1.5s
+    secondPhaseDuration: pt4.75s
+    successAnimation: success
+    successPhaseDuration: pt1.6s
+    failedAnimation: explode
+    failedPhaseDuration: pt2.1s
+    machines:
+      - id: '0'
+        objectTypes:
+          - pet
+        probabilities:
+          COMMON: 0.5
+          RARE: 0.5
+          EPIC: 0.5
+          LEGENDARY: 0.5
+          MYTHIC: 0.5
+          SECRET: 0.5
+        upgradePercents:
+          COMMON: 1.0
+          RARE: 1.0
+          EPIC: 1.0
+          LEGENDARY: 1.0
+          MYTHIC: 1.0
+          SECRET: 1.0
+        successProbabilityReductionPerLevel: 0.1
+        minProbability: 0.01
+        rezonitPrice: 1
+    statUpgradePercent: 1.0
+    protectionCatalyst:
+      name: ${simulator.perk.awakening-protection-catalyst.name}
+      displayName: ${simulator.perk.awakening-protection-catalyst.displayName}
+      description: ${simulator.perk.awakening-protection-catalyst.description}
+      textureDisplay:
+        path: ${simulator.donate.displays.awakening-protection-catalyst.path}

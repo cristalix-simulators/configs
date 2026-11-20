@@ -1,0 +1,175 @@
+wada:
+  board:
+    boards:
+      - &board-total-honey
+        key: board-total-honey
+        location: lb-total-honey
+        title: 'Топ по меду'
+        columns:
+          - name: 'Игрок'
+            size: 35
+          - name: 'Мед'
+            size: 35
+      - &board-daily-honey
+        key: board-daily-honey
+        location: lb-daily-honey
+        title: 'Топ по меду за день'
+        columns:
+          - name: 'Игрок'
+            size: 35
+          - name: 'Мед'
+            size: 35
+      - &board-playtime
+        key: board-playtime
+        location: lb-playtime
+        title: 'Топ по времени игры'
+        columns:
+          - name: 'Игрок'
+            size: 35
+          - name: 'Время'
+            size: 35
+      - &board-red-pollen
+        key: board-red-pollen
+        location: lb-red-pollen
+        title: 'Топ по красной пыльце'
+        columns:
+          - name: 'Игрок'
+            size: 35
+          - name: 'Красная пыльца'
+            size: 35
+      - &board-blue-pollen
+        key: board-blue-pollen
+        location: lb-blue-pollen
+        title: 'Топ по синей пыльце'
+        columns:
+          - name: 'Игрок'
+            size: 35
+          - name: 'Синяя пыльца'
+            size: 35
+      - &board-white-pollen
+        key: board-white-pollen
+        location: lb-white-pollen
+        title: 'Топ по белой пыльце'
+        columns:
+          - name: 'Игрок'
+            size: 35
+          - name: 'Белая пыльца'
+            size: 35
+      - &board-battle-points
+        key: board-battle-points
+        location: lb-battle-point
+        title: 'Топ по очкам битвы'
+        columns:
+          - name: 'Игрок'
+            size: 35
+          - name: 'Очки'
+            size: 35
+      - &board-ant-challenge-score
+        key: board-ant-challenge-score
+        location: lb-ant-score
+        title: 'Топ муравьиного испытания'
+        columns:
+          - name: 'Игрок'
+            size: 35
+          - name: 'Счет'
+            size: 35
+
+simulator:
+  leaderboard:
+    leaderboards:
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 100
+        updateInterval: ${simulator.leaderboard.updateInterval}
+        boardKeys:
+          - board-total-honey
+        columns:
+          - provider: player
+          - provider: player_resource
+            resource: honey
+            format: SHORT_NUMBER
+            rank: true
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 10
+        updateInterval: ${simulator.leaderboard.updateInterval}
+        boardKeys:
+          - board-daily-honey
+        columns:
+          - provider: player
+          - provider: player_statistics
+            criterion: honey
+            period: DAY
+            format: SHORT_NUMBER
+            rank: true
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 100
+        updateInterval: ${simulator.leaderboard.updateInterval}
+        boardKeys:
+          - board-playtime
+        columns:
+          - provider: player
+          - provider: player_document
+            path: statistics.playtime
+            format: TIME
+            period: ALL
+            rank: true
+            bigNumber: true
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 100
+        updateInterval: ${simulator.leaderboard.updateInterval}
+        boardKeys:
+          - board-red-pollen
+        columns:
+          - provider: player
+          - provider: player_statistics
+            criterion: red-pollen
+            period: ALL
+            format: SHORT_NUMBER
+            rank: true
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 100
+        updateInterval: ${simulator.leaderboard.updateInterval}
+        boardKeys:
+          - board-blue-pollen
+        columns:
+          - provider: player
+          - provider: player_statistics
+            criterion: blue-pollen
+            period: ALL
+            format: SHORT_NUMBER
+            rank: true
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 100
+        updateInterval: ${simulator.leaderboard.updateInterval}
+        boardKeys:
+          - board-white-pollen
+        columns:
+          - provider: player
+          - provider: player_statistics
+            criterion: white-pollen
+            period: ALL
+            format: SHORT_NUMBER
+            rank: true
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 100
+        updateInterval: ${simulator.leaderboard.updateInterval}
+        boardKeys:
+          - board-battle-points
+        columns:
+          - provider: player
+          - provider: player_statistics
+            criterion: battle-points
+            period: ALL
+            format: SHORT_NUMBER
+            rank: true
+      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+        entriesLimit: 100
+        updateInterval: ${simulator.leaderboard.updateInterval}
+        boardKeys:
+          - board-ant-challenge-score
+        columns:
+          - provider: player
+          - provider: player_statistics
+            criterion: ant-challenge-score
+            period: ALL
+            format: SHORT_NUMBER
+            rank: true

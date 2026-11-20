@@ -1,0 +1,42 @@
+simulator:
+  achievement:
+    # PRODUCTION | STAGING. Unset falls back to the ACHIEVEMENTS_ENV environment variable.
+    # environment: STAGING
+    achievements:
+      # The requirement target equals the metric maxValue in .c7x-achievement.yml.
+      - key: alien-simulator.aliens.grown
+        type: METRIC
+        requirement:
+          type: grow-alien
+          id: achievement-aliens-grown
+          quantity: 50000
+      - key: alien-simulator.aliens.merged
+        type: METRIC
+        requirement:
+          type: merge-alien
+          id: achievement-aliens-merged
+          quantity: 10000
+      - key: alien-simulator.ores.mined
+        type: METRIC
+        requirement:
+          type: mine-ore
+          id: achievement-ores-mined
+          quantity: 500000
+      - key: alien-simulator.evolutions.applied
+        type: METRIC
+        requirement:
+          type: apply-evolite
+          id: achievement-evolutions-applied
+          quantity: 1000
+      # State-derived: read from the player's current rebirth, no crediting needed.
+      - key: alien-simulator.rebirth.level
+        type: METRIC
+        requirement:
+          type: rebirth
+          id: achievement-rebirth-level
+          value: 70
+profiles:
+  prod:
+    simulator:
+      achievement:
+        environment: PRODUCTION

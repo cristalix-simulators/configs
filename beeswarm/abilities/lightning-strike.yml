@@ -1,0 +1,21 @@
+simulator:
+  beeswarm:
+    bee:
+      abilities:
+        - type: lightning-strike
+          name: lightning-strike
+          displayName: 'Удар молнии'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: lightning-strike
+          tokenLifetime: PT8S
+          collectPattern:
+            type: static
+            pattern:
+              - '--+--'
+              - '-+++-'
+              - '+++++'
+              - '-+++-'
+              - '--+--'
+          pollenAmount: 10
+          pollenPerLevelPercent: 5

@@ -1,0 +1,22 @@
+simulator:
+  beeswarm:
+    bee:
+      abilities:
+        - type: mark
+          name: pollen-mark
+          displayName: 'Пыльцевая метка'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: pollen-mark
+          buffTextureDisplay:
+            path: simulator:textures/buff/ability/pollen-mark.png
+          tokenLifetime: PT8S
+          markModelDisplay:
+            path: bedrock/beeswarm/mark.model
+            texturePath: pollen-mark
+          size: 7
+          duration: PT7S
+          perLevelDuration: PT0.2S
+          stats:
+            pollen: 0.5
+          maxStacks: 1

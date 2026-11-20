@@ -1,0 +1,863 @@
+simulator:
+  rank:
+    conditions:
+      - id: make-honey
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.make_honey'
+        requirement:
+          type: make-honey
+          id: rank-make-honey
+          quantity: 1000000000000
+        display:
+          type: texture
+          path: simulator:textures/badge/honey.png
+        ranks:
+          - &rank-1
+            rank: 1
+            displayName: 'i18n.simulator.beeswarm.rank.names.guardian'
+            required: 1000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.3
+            display:
+              type: texture
+              path: ${simulator.storage}/shared/ranks/1.png
+          - &rank-2
+            rank: 2
+            displayName: 'i18n.simulator.beeswarm.rank.names.crusader'
+            required: 10000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.6
+            display:
+              type: texture
+              path: ${simulator.storage}/shared/ranks/2.png
+          - &rank-3
+            rank: 3
+            displayName: 'i18n.simulator.beeswarm.rank.names.archon'
+            required: 100000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.9
+            display:
+              type: texture
+              path: ${simulator.storage}/shared/ranks/3.png
+          - &rank-4
+            rank: 4
+            displayName: 'i18n.simulator.beeswarm.rank.names.legend'
+            required: 1000000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 1.2
+            display:
+              type: texture
+              path: ${simulator.storage}/shared/ranks/4.png
+          - &rank-5
+            rank: 5
+            displayName: 'i18n.simulator.beeswarm.rank.names.ancient'
+            required: 20000000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 1.5
+            display:
+              type: texture
+              path: ${simulator.storage}/shared/ranks/5.png
+      - id: complete-quest
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.complete_quest'
+        requirement:
+          type: complete-quest
+          id: rank-complete-quest
+          quantity: 1100
+        display:
+          type: texture
+          path: simulator:textures/badge/quests.png
+        ranks:
+          - <<: *rank-1
+            required: 10
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.25
+          - <<: *rank-2
+            required: 50
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.5
+          - <<: *rank-3
+            required: 150
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.75
+          - <<: *rank-4
+            required: 250
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 1.0
+          - <<: *rank-5
+            required: 500
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 1.25
+      - id: collect-ability
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.collect_ability'
+        requirement:
+          type: collect-bee-ability
+          id: rank-collect-ability
+          quantity: 2000000
+        display:
+          type: texture
+          path: simulator:textures/badge/abilities.png
+        ranks:
+          - <<: *rank-1
+            required: 2500
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.25
+          - <<: *rank-2
+            required: 25000
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.5
+          - <<: *rank-3
+            required: 50000
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.75
+          - <<: *rank-4
+            required: 100000
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 1.0
+          - <<: *rank-5
+            required: 500000
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 1.25
+      - id: playtime
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.playtime'
+        requirement:
+          type: play-time
+          id: rank-playtime
+          minutes: 8640
+        display:
+          type: texture
+          path: simulator:textures/badge/playtime.png
+        ranks:
+          - <<: *rank-1
+            required: 240
+            bonusStat:
+              type: percent
+              name: move-speed
+              value: 0.03
+          - <<: *rank-2
+            required: 1440
+            bonusStat:
+              type: percent
+              name: move-speed
+              value: 0.08
+          - <<: *rank-3
+            required: 2160
+            bonusStat:
+              type: percent
+              name: move-speed
+              value: 0.13
+          - <<: *rank-4
+            required: 4320
+            bonusStat:
+              type: percent
+              name: move-speed
+              value: 0.2
+          - <<: *rank-5
+            required: 8640
+            bonusStat:
+              type: percent
+              name: move-speed
+              value: 0.3
+      - id: destroy-sprout
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.destroy_sprout'
+        requirement:
+          type: destroy-sprout
+          id: rank-destroy-sprout
+          quantity: 5000
+        display:
+          type: texture
+          path: simulator:textures/item/magic-bean.png
+        ranks:
+          - <<: *rank-1
+            required: 5
+            bonusStat:
+              type: percent
+              name: critical-power
+              value: 0.05
+          - <<: *rank-2
+            required: 20
+            bonusStat:
+              type: percent
+              name: critical-power
+              value: 0.15
+          - <<: *rank-3
+            required: 50
+            bonusStat:
+              type: percent
+              name: critical-power
+              value: 0.3
+          - <<: *rank-4
+            required: 100
+            bonusStat:
+              type: percent
+              name: critical-power
+              value: 0.5
+          - <<: *rank-5
+            required: 500
+            bonusStat:
+              type: percent
+              name: critical-power
+              value: 0.75
+      - id: field-sunflower
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_sunflower'
+        requirement:
+          type: collect-pollen
+          id: rank-field-sunflower
+          fieldName: sunflower-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/sunflower.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.1
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.2
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.3
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.4
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: capacity-multiplier
+              value: 0.5
+      - id: field-dandelion
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_dandelion'
+        requirement:
+          type: collect-pollen
+          id: rank-field-dandelion
+          fieldName: dandelion-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/dandelion.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: instant-conversion
+              value: 0.01
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: instant-conversion
+              value: 0.02
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: instant-conversion
+              value: 0.03
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: instant-conversion
+              value: 0.04
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: instant-conversion
+              value: 0.05
+      - id: field-mushroom
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_mushroom'
+        requirement:
+          type: collect-pollen
+          id: rank-field-mushroom
+          fieldName: mushroom-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/mushroom.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: mob-respawn-time
+              value: 0.02
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: mob-respawn-time
+              value: 0.04
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: mob-respawn-time
+              value: 0.06
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: mob-respawn-time
+              value: 0.08
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: mob-respawn-time
+              value: 0.1
+      - id: field-blueflower
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_blueflower'
+        requirement:
+          type: collect-pollen
+          id: rank-field-blueflower
+          fieldName: blueflower-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/blueflower.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: critical-chance
+              value: 0.02
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: critical-chance
+              value: 0.04
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: critical-chance
+              value: 0.06
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: critical-chance
+              value: 0.08
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: critical-chance
+              value: 0.1
+      - id: field-clover
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_clover'
+        requirement:
+          type: collect-pollen
+          id: rank-field-clover
+          fieldName: clover-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/clover.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: luck
+              value: 0.1
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: luck
+              value: 0.2
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: luck
+              value: 0.3
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: luck
+              value: 0.4
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: luck
+              value: 0.5
+      - id: field-spider
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_spider'
+        requirement:
+          type: collect-pollen
+          id: rank-field-spider
+          fieldName: spider-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/spider.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: white-pollen
+              value: 0.1
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: white-pollen
+              value: 0.2
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: white-pollen
+              value: 0.3
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: white-pollen
+              value: 0.4
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: white-pollen
+              value: 0.5
+      - id: field-strawberry
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_strawberry'
+        requirement:
+          type: collect-pollen
+          id: rank-field-strawberry
+          fieldName: strawberry-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/strawberry.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: red-pollen
+              value: 0.05
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: red-pollen
+              value: 0.1
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: red-pollen
+              value: 0.15
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: red-pollen
+              value: 0.2
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: red-pollen
+              value: 0.25
+      - id: field-bamboo
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_bamboo'
+        requirement:
+          type: collect-pollen
+          id: rank-field-bamboo
+          fieldName: bamboo-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/bamboo.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: blue-pollen
+              value: 0.05
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: blue-pollen
+              value: 0.1
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: blue-pollen
+              value: 0.15
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: blue-pollen
+              value: 0.2
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: blue-pollen
+              value: 0.25
+      - id: field-pineapple
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pineapple'
+        requirement:
+          type: collect-pollen
+          id: rank-field-pineapple
+          fieldName: pineapple-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/pineapple.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.03
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.06
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.09
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.12
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.15
+      - id: field-stump
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_stump'
+        requirement:
+          type: collect-pollen
+          id: rank-field-stump
+          fieldName: stump-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/stump.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: tool-pollen
+              value: 0.05
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: tool-pollen
+              value: 0.1
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: tool-pollen
+              value: 0.15
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: tool-pollen
+              value: 0.2
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: tool-pollen
+              value: 0.25
+      - id: field-pumpkin
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pumpkin'
+        requirement:
+          type: collect-pollen
+          id: rank-field-pumpkin
+          fieldName: pumpkin-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/pumpkin.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.2
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.4
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.6
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 0.8
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: conversion-multiplier
+              value: 1.0
+      - id: field-cactus
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_cactus'
+        requirement:
+          type: collect-pollen
+          id: rank-field-cactus
+          fieldName: cactus-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/cactus.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: bomb-pollen
+              value: 0.05
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: bomb-pollen
+              value: 0.1
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: bomb-pollen
+              value: 0.15
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: bomb-pollen
+              value: 0.2
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: bomb-pollen
+              value: 0.25
+      - id: field-rose
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_rose'
+        requirement:
+          type: collect-pollen
+          id: rank-field-rose
+          fieldName: rose-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/rose.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: bee-attack
+              value: 0.05
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: bee-attack
+              value: 0.1
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: bee-attack
+              value: 0.15
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: bee-attack
+              value: 0.2
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: bee-attack
+              value: 0.25
+      - id: field-pinetree
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_pinetree'
+        requirement:
+          type: collect-pollen
+          id: rank-field-pinetree
+          fieldName: pinetree-field
+          quantity: 500000000000
+        display:
+          type: texture
+          path: simulator:textures/field/pinetree.png
+        ranks:
+          - <<: *rank-1
+            required: 250000
+            bonusStat:
+              type: percent
+              name: defense
+              value: 0.05
+          - <<: *rank-2
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: defense
+              value: 0.1
+          - <<: *rank-3
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: defense
+              value: 0.15
+          - <<: *rank-4
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: defense
+              value: 0.2
+          - <<: *rank-5
+            required: 5000000000
+            bonusStat:
+              type: percent
+              name: defense
+              value: 0.25
+      - id: field-mountain
+        unrankedName: 'i18n.simulator.beeswarm.rank.names.herald'
+        displayName: 'i18n.simulator.beeswarm.rank.conditions.field_mountain'
+        requirement:
+          type: collect-pollen
+          id: rank-field-mountain
+          fieldName: mountain-field
+          quantity: 5000000000000
+        display:
+          type: texture
+          path: simulator:textures/field/mountain.png
+        ranks:
+          - <<: *rank-1
+            required: 2500000
+            bonusStat:
+              type: percent
+              name: bee-pollen
+              value: 0.01
+          - <<: *rank-2
+            required: 25000000
+            bonusStat:
+              type: percent
+              name: bee-pollen
+              value: 0.02
+          - <<: *rank-3
+            required: 250000000
+            bonusStat:
+              type: percent
+              name: bee-pollen
+              value: 0.03
+          - <<: *rank-4
+            required: 2500000000
+            bonusStat:
+              type: percent
+              name: bee-pollen
+              value: 0.04
+          - <<: *rank-5
+            required: 50000000000
+            bonusStat:
+              type: percent
+              name: bee-pollen
+              value: 0.05

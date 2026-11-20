@@ -1,0 +1,389 @@
+simulator:
+  aura:
+    auras:
+      # Aura gallery 003
+      - name: frost-rosette
+        displayName: 'i18n.simulator.new_year.aura.auras.frost_rosette.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.frost_rosette.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frost-rosette.png?alienMotion=ba0e41ec9688
+          frames: 64
+          fps: 16
+          hash: ba0e41ec96882728a82153725f34339436e0a56e
+        rarity: COMMON
+        stats: &new-year-aura-stats
+          count:
+            min: 1
+            max: 4
+          stats:
+            - type: percent
+              name: income-bonus
+              value:
+                min: 0.05
+                max: 0.10
+
+            - type: percent
+              name: snowflake-bonus
+              value:
+                min: 0.05
+                max: 0.10
+
+            - type: percent
+              name: harvest-speed
+              value:
+                min: 0.05
+                max: 0.10
+
+            - type: percent
+              name: speed
+              value:
+                min: 0.02
+                max: 0.05
+
+      # Aura gallery 004
+      - name: polar-star
+        displayName: 'i18n.simulator.new_year.aura.auras.polar_star.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.polar_star.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/polar-star.png?alienMotion=b282995d7ce8
+          frames: 64
+          fps: 16
+          hash: b282995d7ce82f48769fdefd5b9bff3a4268dc03
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 006
+      - name: ice-crown
+        displayName: 'i18n.simulator.new_year.aura.auras.ice_crown.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.ice_crown.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/ice-crown.png?alienMotion=feb2e18bca62
+          frames: 64
+          fps: 16
+          hash: feb2e18bca6216e83ba69ee7abc6840e82418707
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 007
+      - name: frozen-lake
+        displayName: 'i18n.simulator.new_year.aura.auras.frozen_lake.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.frozen_lake.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frozen-lake.png?alienMotion=6ae33d5f3413
+          frames: 64
+          fps: 16
+          hash: 6ae33d5f34138725889ae69ad4f032146bf3d402
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 008
+      - name: icicle-wheel
+        displayName: 'i18n.simulator.new_year.aura.auras.icicle_wheel.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.icicle_wheel.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/icicle-wheel.png?alienMotion=d66254f33b07
+          frames: 64
+          fps: 16
+          hash: d66254f33b07fe1c46de46584dd6fec696756798
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 024
+      - name: comet-wishes
+        displayName: 'i18n.simulator.new_year.aura.auras.comet_wishes.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.comet_wishes.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/comet-wishes.png?alienMotion=9a848821f698
+          frames: 64
+          fps: 16
+          hash: 9a848821f698a1176ca5481edcd73083e102f0b1
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 028
+      - name: ice-palace
+        displayName: 'i18n.simulator.new_year.aura.auras.ice_palace.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.ice_palace.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/ice-palace.png?alienMotion=328c4e6f6780
+          frames: 64
+          fps: 16
+          hash: 328c4e6f67806ad0f391115829a55d3d02685c44
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 029
+      - name: festive-confetti
+        displayName: 'i18n.simulator.new_year.aura.auras.festive_confetti.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.festive_confetti.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/festive-confetti.png?alienMotion=a2e98e765377
+          frames: 64
+          fps: 16
+          hash: a2e98e7653771ce91ed7370e803178a33d2c34af
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 035
+      - name: glacier-lotus
+        displayName: 'i18n.simulator.new_year.aura.auras.glacier_lotus.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.glacier_lotus.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/glacier-lotus.png?alienMotion=f43ea9c79516
+          frames: 64
+          fps: 16
+          hash: f43ea9c79516d9daa61bde8bc088988628abd1f3
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 036
+      - name: snow-spiral-stair
+        displayName: 'i18n.simulator.new_year.aura.auras.snow_spiral_stair.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.snow_spiral_stair.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/snow-spiral-stair.png?alienMotion=a1f6d6c84fdd
+          frames: 64
+          fps: 16
+          hash: a1f6d6c84fddf7df4f19e1520ea800a3b45c9194
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 038
+      - name: frost-butterfly
+        displayName: 'i18n.simulator.new_year.aura.auras.frost_butterfly.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.frost_butterfly.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frost-butterfly.png?alienMotion=26a7f60c61d0
+          frames: 64
+          fps: 16
+          hash: 26a7f60c61d011d2a89d0e8ec11ab5abc6ec2347
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 040
+      - name: iceberg-cluster
+        displayName: 'i18n.simulator.new_year.aura.auras.iceberg_cluster.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.iceberg_cluster.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/iceberg-cluster.png?alienMotion=fbd0765fa295
+          frames: 64
+          fps: 16
+          hash: fbd0765fa295672fd47dd6e8c866350297449734
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 046
+      - name: frozen-roots
+        displayName: 'i18n.simulator.new_year.aura.auras.frozen_roots.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.frozen_roots.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frozen-roots.png?alienMotion=72eda406f753
+          frames: 64
+          fps: 16
+          hash: 72eda406f7530a9932884b0e042e893ee4c2d67d
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 049
+      - name: frozen-tide
+        displayName: 'i18n.simulator.new_year.aura.auras.frozen_tide.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.frozen_tide.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frozen-tide.png?alienMotion=1d6af4ca88c9
+          frames: 64
+          fps: 16
+          hash: 1d6af4ca88c9f72531af1a7bbdcf0e08dad9a975
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 050
+      - name: winter-sun
+        displayName: 'i18n.simulator.new_year.aura.auras.winter_sun.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.winter_sun.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/winter-sun.png?alienMotion=3e60f0025a33
+          frames: 64
+          fps: 16
+          hash: 3e60f0025a336b335dbcb461e94873a73b115619
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 063
+      - name: ribbon-diamonds
+        displayName: 'i18n.simulator.new_year.aura.auras.ribbon_diamonds.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.ribbon_diamonds.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/ribbon-diamonds.png?alienMotion=8b98ecb9420f
+          frames: 64
+          fps: 16
+          hash: 8b98ecb9420fe8e78065d397fec9dc22596c16ff
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 064
+      - name: glass-teardrops
+        displayName: 'i18n.simulator.new_year.aura.auras.glass_teardrops.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.glass_teardrops.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/glass-teardrops.png?alienMotion=8df8dd88adf9
+          frames: 64
+          fps: 16
+          hash: 8df8dd88adf9872f8bc5e4baab88f76d8f2eb632
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 069
+      - name: frost-lace
+        displayName: 'i18n.simulator.new_year.aura.auras.frost_lace.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.frost_lace.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/frost-lace.png?alienMotion=b71c0bb2d65c
+          frames: 64
+          fps: 16
+          hash: b71c0bb2d65c994cc54941cb2cfc6a95e6983065
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 070
+      - name: tree-topper
+        displayName: 'i18n.simulator.new_year.aura.auras.tree_topper.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.tree_topper.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/tree-topper.png?alienMotion=6f6be3a75034
+          frames: 64
+          fps: 16
+          hash: 6f6be3a7503404f51b95dc17fbf28983b01af04e
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 075
+      - name: spool-of-wishes
+        displayName: 'i18n.simulator.new_year.aura.auras.spool_of_wishes.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.spool_of_wishes.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/spool-of-wishes.png?alienMotion=9a8205d6ae7e
+          frames: 64
+          fps: 16
+          hash: 9a8205d6ae7ef37488dbdf34ec2aa28196b77b49
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 077
+      - name: music-box
+        displayName: 'i18n.simulator.new_year.aura.auras.music_box.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.music_box.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/music-box.png?alienMotion=f53151c5b6cf
+          frames: 64
+          fps: 16
+          hash: f53151c5b6cff491929ec4b9ffc8f4c0b2f6b4f7
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 084
+      - name: winter-starfall
+        displayName: 'i18n.simulator.new_year.aura.auras.winter_starfall.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.winter_starfall.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/winter-starfall.png?alienMotion=67c12d296710
+          frames: 64
+          fps: 16
+          hash: 67c12d296710512763debfb0be0b420d9578cbe8
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 086
+      - name: seven-wishes
+        displayName: 'i18n.simulator.new_year.aura.auras.seven_wishes.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.seven_wishes.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/seven-wishes.png?alienMotion=475a54be16a2
+          frames: 64
+          fps: 16
+          hash: 475a54be16a289c85e75334e9800290abeaae748
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 088
+      - name: winter-nebula
+        displayName: 'i18n.simulator.new_year.aura.auras.winter_nebula.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.winter_nebula.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/winter-nebula.png?alienMotion=81f2c41a0f20
+          frames: 64
+          fps: 16
+          hash: 81f2c41a0f202624c60ce9486e06c892c5df7836
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 090
+      - name: north-portal
+        displayName: 'i18n.simulator.new_year.aura.auras.north_portal.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.north_portal.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/north-portal.png?alienMotion=d3228d22bbdd
+          frames: 64
+          fps: 16
+          hash: d3228d22bbddb8d4ace51b319a67e9d98c86d7a8
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 094
+      - name: confetti-vortex
+        displayName: 'i18n.simulator.new_year.aura.auras.confetti_vortex.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.confetti_vortex.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/confetti-vortex.png?alienMotion=18dcf24a50d7
+          frames: 64
+          fps: 16
+          hash: 18dcf24a50d731afa4bdcfcbb102ead1444b7670
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 096
+      - name: golden-hourglass
+        displayName: 'i18n.simulator.new_year.aura.auras.golden_hourglass.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.golden_hourglass.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/golden-hourglass.png?alienMotion=a0a1a3b59794
+          frames: 64
+          fps: 16
+          hash: a0a1a3b597945069ca72432dbf69298b3cbed03e
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 098
+      - name: festive-mandala
+        displayName: 'i18n.simulator.new_year.aura.auras.festive_mandala.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.festive_mandala.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/festive-mandala.png?alienMotion=6800f4e824a3
+          frames: 64
+          fps: 16
+          hash: 6800f4e824a34464c4a07da33cd858adb330b2bb
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 099
+      - name: winter-heart
+        displayName: 'i18n.simulator.new_year.aura.auras.winter_heart.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.winter_heart.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/winter-heart.png?ornament=5602791d8f51
+          frames: 64
+          fps: 16
+          hash: 5602791d8f51178b5658af343a057a362d201e68
+        rarity: COMMON
+        stats: *new-year-aura-stats
+
+      # Aura gallery 100
+      - name: hundred-wishes-tree
+        displayName: 'i18n.simulator.new_year.aura.auras.hundred_wishes_tree.display_name'
+        description: 'i18n.simulator.new_year.aura.auras.hundred_wishes_tree.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/aura/animated/hundred-wishes-tree.png?alienMotion=f23f240014b8
+          frames: 64
+          fps: 16
+          hash: f23f240014b8936e06c7f5e473faba0410efcc95
+        rarity: COMMON
+        stats: *new-year-aura-stats

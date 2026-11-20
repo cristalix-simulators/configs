@@ -1,0 +1,20 @@
+simulator:
+  battlePass:
+    questCategories:
+      - id: daily
+        displayName: 'i18n.simulator.new_year.battle_pass.quest_categories.daily.display_name'
+        updateInterval: PT24H
+        quests:
+          - xpReward: 100
+            requirement:
+              type: resource
+              id: ny-bp-daily-money
+              resourceName: money
+              value: 1500
+
+          - xpReward: 100
+            requirement:
+              type: resource
+              id: ny-bp-daily-snowflakes
+              resourceName: snowflakes
+              value: 10

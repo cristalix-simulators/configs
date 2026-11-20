@@ -1,0 +1,1060 @@
+simulator:
+  alien:
+    sellEthereumSound:
+      url: minecraft:alien_ether_sell
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    aliensInventoryLimit: 100
+    autoGrowerAliensLimit: 200
+    maxTier: 15
+    alienTierUpgradeStatPercent: 0
+    evolutionTierUpgradeStatPercent: 0
+    offlineProductionPercent: 0.5
+    maxEvolutionsByRarity:
+      COMMON:
+        min: 0
+        max: 1
+      RARE:
+        min: 0
+        max: 3
+      EPIC:
+        min: 0
+        max: 4
+      LEGENDARY:
+        min: 0
+        max: 5
+      MYTHIC:
+        min: 0
+        max: 6
+    aliens:
+      - name: common-alien-0
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/01_lime_scientist.png
+        displayName: 'i18n.simulator.alien.alien.aliens.common_alien_0.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.common_alien_0.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_1.model
+          texturePath: texture
+          rotation: &alien-rotation
+            - 0
+            - 30
+            - 0
+          pos: &alien-pos-3
+            - 0
+            - 15
+            - 0
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
+          baseSize: 40
+        rarity: COMMON
+        productionAmount: 100.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: rare-alien-0
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/02_grey_researcher.png
+        displayName: 'i18n.simulator.alien.alien.aliens.rare_alien_0.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.rare_alien_0.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_1.model
+          texturePath: texture_rare
+          rotation: *alien-rotation
+          pos: &alien-pos-2
+            - 0
+            - 15
+            - 0
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
+          baseSize: 40
+        rarity: RARE
+        productionAmount: 190.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: epic-alien-0
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/03_prismatic_technician.png
+        displayName: 'i18n.simulator.alien.alien.aliens.epic_alien_0.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.epic_alien_0.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_1.model
+          texturePath: texture_epic
+          rotation: *alien-rotation
+          pos: &alien-pos
+            - 0
+            - 15
+            - 0
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
+          baseSize: 40
+        rarity: EPIC
+        productionAmount: 380.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: legendary-alien-0
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/04_mint_traveler.png
+        displayName: 'i18n.simulator.alien.alien.aliens.legendary_alien_0.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.legendary_alien_0.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_1.model
+          texturePath: texture_legendary
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
+          baseSize: 40
+        rarity: LEGENDARY
+        productionAmount: 750.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: mythic-alien-0
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/05_turquoise_guardian.png
+        displayName: 'i18n.simulator.alien.alien.aliens.mythic_alien_0.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.mythic_alien_0.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_1.model
+          texturePath: texture_mythic
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 1.54
+            - 2.45
+            - 1.97
+          baseSize: 40
+        rarity: MYTHIC
+        productionAmount: 1500.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: common-alien-1
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/06_violet_creature.png
+        displayName: 'i18n.simulator.alien.alien.aliens.common_alien_1.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.common_alien_1.description'
+        modelDisplay:
+          path: bedrock/alien/brainrot_bombardino_cocodrilo.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos:
+            - 0
+            - 20
+            - 0
+          size:
+            - 1.92
+            - 1.32
+            - 2.19
+          baseSize: 40
+        rarity: COMMON
+        productionAmount: 135.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: rare-alien-1
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/07_blue_explorer.png
+        displayName: 'i18n.simulator.alien.alien.aliens.rare_alien_1.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.rare_alien_1.description'
+        modelDisplay:
+          path: bedrock/alien/brainrot_tralalero_tralala.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos-2
+          size:
+            - 1.3
+            - 1.35
+            - 1.57
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 256.5
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: epic-alien-1
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/08_pink_astronaut.png
+        displayName: 'i18n.simulator.alien.alien.aliens.epic_alien_1.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.epic_alien_1.description'
+        modelDisplay:
+          path: bedrock/alien/brainrot_ballerina_capuchina.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 1.82
+            - 2.3
+            - 1.55
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 513.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: legendary-alien-1
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/09_heterochromic_alien.png
+        displayName: 'i18n.simulator.alien.alien.aliens.legendary_alien_1.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.legendary_alien_1.description'
+        modelDisplay:
+          path: bedrock/alien/brainrot_brr_brr_patapim.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 1.55
+            - 2.3
+            - 1.55
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 1012.5
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: mythic-alien-1
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/10_hooded_traveler.png
+        displayName: 'i18n.simulator.alien.alien.aliens.mythic_alien_1.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.mythic_alien_1.description'
+        modelDisplay:
+          path: bedrock/alien/brainrot_tung_tung_tung_sahur.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 1.18
+            - 2.3
+            - 1.77
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 2025.0
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: common-alien-2
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/11_lime_alien.png
+        displayName: SCP-096
+        description: 'i18n.simulator.alien.alien.aliens.common_alien_2.description'
+        modelDisplay:
+          path: bedrock/alien/scp-096.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos:
+            - 0
+            - 20
+            - 0
+          size:
+            - 1.71
+            - 3.28
+            - 0.84
+          baseSize: 50
+        rarity: COMMON
+        productionAmount: 182.25
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: rare-alien-2
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/12_emerald_scientist.png
+        displayName: SCP-939
+        description: 'i18n.simulator.alien.alien.aliens.rare_alien_2.description'
+        modelDisplay:
+          path: bedrock/alien/scp-939.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos-2
+          size:
+            - 1
+            - 2.25
+            - 0.87
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 346.275
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: epic-alien-2
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/13_cyber_guardian.png
+        displayName: SCP-049
+        description: 'i18n.simulator.alien.alien.aliens.epic_alien_2.description'
+        modelDisplay:
+          path: bedrock/alien/scp-049.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 1.3
+            - 2.55
+            - 1.16
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 692.55
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: legendary-alien-2
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/14_turquoise_cowboy.png
+        displayName: SCP-173
+        description: 'i18n.simulator.alien.alien.aliens.legendary_alien_2.description'
+        modelDisplay:
+          path: bedrock/alien/scp-173.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 1.71
+            - 2.42
+            - 0.8
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 1366.875
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: mythic-alien-2
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/15_grey_diplomat.png
+        displayName: SCP-106
+        description: 'i18n.simulator.alien.alien.aliens.mythic_alien_2.description'
+        modelDisplay:
+          path: bedrock/alien/scp-106.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 1.3
+            - 2.3
+            - 0.82
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 2733.75
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: common-alien-3
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/16_green_diplomat.png
+        displayName: 'i18n.simulator.alien.alien.aliens.common_alien_3.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.common_alien_3.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos-3
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
+          baseSize: 40
+        rarity: COMMON
+        productionAmount: 246.0375
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: rare-alien-3
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/17_blue_agent.png
+        displayName: 'i18n.simulator.alien.alien.aliens.rare_alien_3.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.rare_alien_3.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture_rare
+          rotation: *alien-rotation
+          pos: *alien-pos-2
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 467.47125
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: epic-alien-3
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/18_magenta_agent.png
+        displayName: 'i18n.simulator.alien.alien.aliens.epic_alien_3.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.epic_alien_3.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture_epic
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 934.9425
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: legendary-alien-3
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/19_crimson_envoy.png
+        displayName: 'i18n.simulator.alien.alien.aliens.legendary_alien_3.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.legendary_alien_3.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture_legendary
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 1845.28125
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: mythic-alien-3
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/20_ivory_alien.png
+        displayName: 'i18n.simulator.alien.alien.aliens.mythic_alien_3.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.mythic_alien_3.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_2.model
+          texturePath: texture_mythic
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 0.97
+            - 1.61
+            - 1.6
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 3690.5625
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: common-alien-4
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/21_cyan_diplomat.png
+        displayName: 'i18n.simulator.alien.alien.aliens.common_alien_4.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.common_alien_4.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
+          baseSize: 48
+        rarity: COMMON
+        productionAmount: 332.150625
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: rare-alien-4
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/22_olive_astronaut.png
+        displayName: 'i18n.simulator.alien.alien.aliens.rare_alien_4.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.rare_alien_4.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture_rare
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
+          baseSize: 48
+        rarity: RARE
+        productionAmount: 631.086188
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: epic-alien-4
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/23_blue_uniform.png
+        displayName: 'i18n.simulator.alien.alien.aliens.epic_alien_4.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.epic_alien_4.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture_epic
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
+          baseSize: 48
+        rarity: EPIC
+        productionAmount: 1262.172375
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: legendary-alien-4
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/24_green_uniform.png
+        displayName: 'i18n.simulator.alien.alien.aliens.legendary_alien_4.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.legendary_alien_4.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture_legendary
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
+          baseSize: 48
+        rarity: LEGENDARY
+        productionAmount: 2491.129688
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: mythic-alien-4
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/25_purple_uniform.png
+        displayName: 'i18n.simulator.alien.alien.aliens.mythic_alien_4.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.mythic_alien_4.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_3.model
+          texturePath: texture_mythic
+          rotation: *alien-rotation
+          pos: *alien-pos
+          size:
+            - 0.86
+            - 3.19
+            - 4.07
+          baseSize: 48
+        rarity: MYTHIC
+        productionAmount: 4982.259375
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: common-alien-5
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/26_red_uniform.png
+        displayName: 'i18n.simulator.alien.alien.aliens.common_alien_5.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.common_alien_5.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
+          baseSize: 50
+        rarity: COMMON
+        productionAmount: 448.403344
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: rare-alien-5
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/27_lunar_astronaut.png
+        displayName: 'i18n.simulator.alien.alien.aliens.rare_alien_5.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.rare_alien_5.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture_rare
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
+          baseSize: 50
+        rarity: RARE
+        productionAmount: 851.966353
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: epic-alien-5
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/28_violet_specimen.png
+        displayName: 'i18n.simulator.alien.alien.aliens.epic_alien_5.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.epic_alien_5.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture_epic
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
+          baseSize: 50
+        rarity: EPIC
+        productionAmount: 1703.932706
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: legendary-alien-5
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/29_mint_hoodie.png
+        displayName: 'i18n.simulator.alien.alien.aliens.legendary_alien_5.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.legendary_alien_5.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture_legendary
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
+          baseSize: 50
+        rarity: LEGENDARY
+        productionAmount: 3363.025078
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: mythic-alien-5
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/30_cobalt_alien.png
+        displayName: 'i18n.simulator.alien.alien.aliens.mythic_alien_5.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.mythic_alien_5.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_4.model
+          texturePath: texture_mythic
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.13
+            - 2.07
+          baseSize: 50
+        rarity: MYTHIC
+        productionAmount: 6726.050156
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: common-alien-6
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/31_golden_entity.png
+        displayName: 'i18n.simulator.alien.alien.aliens.common_alien_6.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.common_alien_6.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
+          baseSize: 50
+        rarity: COMMON
+        productionAmount: 605.344514
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: rare-alien-6
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/32_green_voyager.png
+        displayName: 'i18n.simulator.alien.alien.aliens.rare_alien_6.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.rare_alien_6.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture_rare
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
+          baseSize: 50
+        rarity: RARE
+        productionAmount: 1150.154577
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: epic-alien-6
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/33_cosmic_punk.png
+        displayName: 'i18n.simulator.alien.alien.aliens.epic_alien_6.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.epic_alien_6.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture_epic
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
+          baseSize: 50
+        rarity: EPIC
+        productionAmount: 2300.309153
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: legendary-alien-6
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/34_grey_anomaly.png
+        displayName: 'i18n.simulator.alien.alien.aliens.legendary_alien_6.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.legendary_alien_6.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture_legendary
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
+          baseSize: 50
+        rarity: LEGENDARY
+        productionAmount: 4540.083855
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: mythic-alien-6
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/35_augmented_alien.png
+        displayName: 'i18n.simulator.alien.alien.aliens.mythic_alien_6.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.mythic_alien_6.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_5.model
+          texturePath: texture_mythic
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.62
+            - 3.23
+            - 2.37
+          baseSize: 50
+        rarity: MYTHIC
+        productionAmount: 9080.167711
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: common-alien-7
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/36_abyssal_alien.png
+        displayName: 'i18n.simulator.alien.alien.aliens.common_alien_7.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.common_alien_7.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
+          baseSize: 50
+        rarity: COMMON
+        productionAmount: 817.215094
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: rare-alien-7
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/37_silver_alien.png
+        displayName: 'i18n.simulator.alien.alien.aliens.rare_alien_7.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.rare_alien_7.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture_rare
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
+          baseSize: 50
+        rarity: RARE
+        productionAmount: 1552.708679
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: epic-alien-7
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/38_three_eyed_alien.png
+        displayName: 'i18n.simulator.alien.alien.aliens.epic_alien_7.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.epic_alien_7.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture_epic
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
+          baseSize: 50
+        rarity: EPIC
+        productionAmount: 3105.417357
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: legendary-alien-7
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/39_electric_entity.png
+        displayName: 'i18n.simulator.alien.alien.aliens.legendary_alien_7.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.legendary_alien_7.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture_legendary
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
+          baseSize: 50
+        rarity: LEGENDARY
+        productionAmount: 6129.113205
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: mythic-alien-7
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/40_pink_hoodie.png
+        displayName: 'i18n.simulator.alien.alien.aliens.mythic_alien_7.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.mythic_alien_7.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_6.model
+          texturePath: texture_mythic
+          rotation: [0, 30, 0]
+          pos: [0, 25, 0]
+          size:
+            - 1.18
+            - 3.27
+            - 1.54
+          baseSize: 50
+        rarity: MYTHIC
+        productionAmount: 12258.22641
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: common-alien-8
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/41_neon_soldier.png
+        displayName: 'i18n.simulator.alien.alien.aliens.common_alien_8.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.common_alien_8.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture
+          scale: 0.7
+          rotation: [0, 30, 0]
+          pos: [0, 40, 0]
+          size:
+            - 1.63
+            - 3.05
+            - 1.91
+          baseSize: 80
+        rarity: COMMON
+        productionAmount: 1103.240377
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: rare-alien-8
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/42_orange_cyclops.png
+        displayName: 'i18n.simulator.alien.alien.aliens.rare_alien_8.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.rare_alien_8.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture_rare
+          scale: 0.7
+          rotation: [0, 30, 0]
+          pos: [0, 40, 0]
+          size:
+            - 1.63
+            - 3.05
+            - 1.91
+          baseSize: 80
+        rarity: RARE
+        productionAmount: 2096.156716
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: epic-alien-8
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/43_cosmic_eye.png
+        displayName: 'i18n.simulator.alien.alien.aliens.epic_alien_8.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.epic_alien_8.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture_epic
+          scale: 0.7
+          rotation: [0, 30, 0]
+          pos: [0, 40, 0]
+          size:
+            - 1.63
+            - 3.05
+            - 1.91
+          baseSize: 80
+        rarity: EPIC
+        productionAmount: 4192.313432
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: legendary-alien-8
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/44_emerald_robot.png
+        displayName: 'i18n.simulator.alien.alien.aliens.legendary_alien_8.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.legendary_alien_8.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture_legendary
+          scale: 0.7
+          rotation: [0, 30, 0]
+          pos: [0, 40, 0]
+          size:
+            - 1.63
+            - 3.05
+            - 1.91
+          baseSize: 80
+        rarity: LEGENDARY
+        productionAmount: 8274.302827
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+      - name: mythic-alien-8
+        skin:
+          url: ${simulator.storage}/alien/incubator/skins/45_radio_knight.png
+        displayName: 'i18n.simulator.alien.alien.aliens.mythic_alien_8.display_name'
+        description: 'i18n.simulator.alien.alien.aliens.mythic_alien_8.description'
+        modelDisplay:
+          path: bedrock/alien/alien_location_7.model
+          texturePath: texture_mythic
+          scale: 0.7
+          rotation: [0, 30, 0]
+          pos: [0, 40, 0]
+          size:
+            - 1.63
+            - 3.05
+            - 1.91
+          baseSize: 80
+        rarity: MYTHIC
+        productionAmount: 16548.605653
+        stats:
+          count:
+            min: 0
+            max: 0
+          stats: []
+    evolution-cleanser:
+      name: evolution-cleanser
+      displayName: 'i18n.simulator.alien.alien.evolution_cleanser.display_name'
+      description: 'i18n.simulator.alien.alien.evolution_cleanser.description'
+      textureDisplay:
+        path: ${simulator.donate.displays.evolution-cleanser.path}
+    evolution-selector:
+      name: evolution-selector
+      displayName: 'i18n.simulator.alien.alien.evolution_selector.display_name'
+      description: 'i18n.simulator.alien.alien.evolution_selector.description'
+      textureDisplay:
+        path: ${simulator.donate.displays.evolution-selector.path}
+    evolutionCleansers:
+      - ${simulator.alien.evolution-cleanser}
+    evolutionSelectors:
+      - ${simulator.alien.evolution-selector}

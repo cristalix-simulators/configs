@@ -1,0 +1,33 @@
+simulator:
+  beeswarm:
+    mob:
+      mobs:
+        - id: stump-snail
+          displayName: 'Пеньковая улитка'
+          entityTypeId: 30
+          level: 6
+          maxHealth: 2000000000
+          damage: 30
+          speed: 0
+          width: 8.8775
+          height: 7.93
+          modelDisplay:
+            path: bedrock/beeswarm/mob/snail.model
+            texturePath: texture
+            scale: 1.25
+          walkAnimation: walk
+          attackAnimation: bite
+          attackAnimationDuration: PT2S
+          respawnInterval: PT16H
+          spawnZone: stumpsnail
+          spawnPoint: stump-snail
+          rewards:
+            - type: game-object
+              name: ticket
+              quantity: 200
+            - type: game-object
+              name: gumdrops
+              quantity:
+                min: 100
+                max: 700
+              probability: 0.7

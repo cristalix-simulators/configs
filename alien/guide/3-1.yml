@@ -1,0 +1,24 @@
+simulator:
+  guide:
+    stages:
+      - id: earn-second-egg-money
+        relativeTutorials:
+          - eggs
+        displayName: 'i18n.simulator.alien.guide.stages.earn_second_egg_money.display_name'
+        hidden: true
+        requirements:
+          - requirement:
+              type: resource
+              id: earn-second-egg-money
+              resourceName: money
+              value: 1000
+            hints:
+              - type: location
+                handlerId: location
+                text: 'i18n.simulator.alien.guide.hint.sell_ether'
+                objectKey: sell-zone-0
+                size: [ 2.5, 2.5, 2.5 ]
+                showPathArrow: true
+            explanation: 'i18n.simulator.alien.guide.stages.earn_second_egg_money.requirements.0.explanation'
+        next:
+          - stage: buy-second-egg

@@ -1,0 +1,155 @@
+simulator:
+  booster:
+    boosters:
+      - type: stat-booster
+        name: global-profit-booster
+        displayName: 'i18n.simulator.alien.booster.name|!|i18n.simulator.alien.booster.scope_name.global|!|i18n.simulator.alien.booster.effect_name.profit'
+        description: 'i18n.simulator.alien.booster.description_global|!|i18n.simulator.alien.booster.effect_description.profit'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: global-profit-booster
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+        boosterType: GLOBAL
+        stat:
+          type: percent
+          name: money
+          value: 0.25
+        duration: PT30M
+        emoji: 
+      - type: stat-booster
+        name: global-luck-booster
+        displayName: 'i18n.simulator.alien.booster.name|!|i18n.simulator.alien.booster.scope_name.global|!|i18n.simulator.alien.booster.effect_name.luck'
+        description: 'i18n.simulator.alien.booster.description_global|!|i18n.simulator.alien.booster.effect_description.luck'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: global-luck-booster
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+        boosterType: GLOBAL
+        stat:
+          type: percent
+          name: luck
+          value: 0.15
+        duration: PT30M
+        emoji: 
+      - type: stat-booster
+        name: global-mineral-booster
+        displayName: 'i18n.simulator.alien.booster.name|!|i18n.simulator.alien.booster.scope_name.global|!|i18n.simulator.alien.booster.effect_name.minerals'
+        description: 'i18n.simulator.alien.booster.description_global|!|i18n.simulator.alien.booster.effect_description.minerals'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: global-mineral-booster
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+        boosterType: GLOBAL
+        stat:
+          type: percent
+          name: mineral-amount
+          value: 0.15
+        duration: PT30M
+        emoji: 
+      - type: stat-booster
+        name: global-ore-respawn-booster
+        displayName: 'i18n.simulator.alien.booster.name|!|i18n.simulator.alien.booster.scope_name.global|!|i18n.simulator.alien.booster.effect_name.respawn'
+        description: 'i18n.simulator.alien.booster.description_global|!|i18n.simulator.alien.booster.effect_description.respawn'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: global-ore-respawn-booster
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+        boosterType: GLOBAL
+        stat:
+          type: percent
+          name: ore-respawn-speed
+          value: 0.1
+        duration: PT30M
+        emoji: 
+      - type: stat-booster
+        name: local-profit-booster
+        displayName: 'i18n.simulator.alien.booster.name|!|i18n.simulator.alien.booster.scope_name.local|!|i18n.simulator.alien.booster.effect_name.profit'
+        description: 'i18n.simulator.alien.booster.description_local|!|i18n.simulator.alien.booster.effect_description.profit'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: local-profit-booster
+        boosterType: LOCAL
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/profit-booster.png
+        stat:
+          type: percent
+          name: money
+          value: 1.0
+        duration: PT30M
+        emoji: 
+      - type: stat-booster
+        name: local-luck-booster
+        displayName: 'i18n.simulator.alien.booster.name|!|i18n.simulator.alien.booster.scope_name.local|!|i18n.simulator.alien.booster.effect_name.luck'
+        description: 'i18n.simulator.alien.booster.description_local|!|i18n.simulator.alien.booster.effect_description.luck'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: local-luck-booster
+        boosterType: LOCAL
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/luck-booster.png
+        stat:
+          type: percent
+          name: luck
+          value: 0.5
+        duration: PT30M
+        emoji: 
+      - type: stat-booster
+        name: local-mineral-booster
+        displayName: 'i18n.simulator.alien.booster.name|!|i18n.simulator.alien.booster.scope_name.local|!|i18n.simulator.alien.booster.effect_name.minerals'
+        description: 'i18n.simulator.alien.booster.description_local|!|i18n.simulator.alien.booster.effect_description.minerals'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: local-mineral-booster
+        boosterType: LOCAL
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/mineral-booster.png
+        stat:
+          type: percent
+          name: mineral-amount
+          value: 0.5
+        duration: PT30M
+        emoji: 
+      - type: stat-booster
+        name: local-ore-respawn-booster
+        displayName: 'i18n.simulator.alien.booster.name|!|i18n.simulator.alien.booster.scope_name.local|!|i18n.simulator.alien.booster.effect_name.respawn'
+        description: 'i18n.simulator.alien.booster.description_local|!|i18n.simulator.alien.booster.effect_description.respawn'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              aliensimulator: local-ore-respawn-booster
+        boosterType: LOCAL
+        textureDisplay:
+          path: ${simulator.storage}/alien/donate/boosters/ore-respawn-booster.png
+        stat:
+          type: percent
+          name: ore-respawn-speed
+          value: 0.25
+        duration: PT30M
+        emoji: 

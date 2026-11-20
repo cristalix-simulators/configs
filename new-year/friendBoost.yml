@@ -1,0 +1,37 @@
+newYear:
+  friendBoost:
+    enabled: true
+
+    realmTypes:
+      - NYE
+    excludedRealmIds: []
+    excludeLobbyRealms: false
+
+    bonusPerFriend: 0.05
+    maxFriends: 10
+
+    stats:
+      - income-bonus
+      - snowflake-bonus
+
+    refreshSeconds: 15
+    requestTimeoutSeconds: 8
+    staleAfterSeconds: 30
+    friendsCacheSeconds: 60
+
+    pageSize: 100
+    maxPages: 100
+
+    display:
+      enabled: true
+      title: "×{multiplier}"
+      ownerName: 'i18n.simulator.new_year.friend_boost.display.owner_name'
+      description: 'i18n.simulator.new_year.friend.friend_boost_config.description'
+      color: GREEN
+      texture: ""
+profiles:
+  test:
+    newYear:
+      friendBoost:
+        realmTypes:
+          - TEST

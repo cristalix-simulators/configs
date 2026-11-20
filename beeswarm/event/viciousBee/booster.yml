@@ -1,0 +1,37 @@
+simulator:
+  event:
+    viciousBee:
+      booster:
+        spawnPoint: 'booster'
+        spawnInterval: pt1m
+        maxActiveBoosters: 4
+        pickupRadius: 2.5
+        boosters:
+          - id: swarm-speed
+            modelDisplay:
+              path: bedrock/beeswarm/token.model
+              texturePath: pollen-mark
+              baseSize: 10
+              pos:
+                - -2.5
+                - 7
+                - 1
+            reward:
+              type: effect
+              effectType: SPEED
+              duration: pt1h
+              amplifier: 2
+          - id: swarm-protection
+            modelDisplay:
+              path: bedrock/beeswarm/token.model
+              texturePath: pollen-mark
+              baseSize: 10
+              pos:
+                - -2.5
+                - 7
+                - 1
+            reward:
+              type: effect
+              effectType: DAMAGE_RESISTANCE
+              duration: pt1h
+              amplifier: 2

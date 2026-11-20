@@ -1,0 +1,245 @@
+wada:
+  addons:
+    tutorialMenu:
+      settings:
+        palette:
+          backgroundColor: [ 51, 29, 26, 185 ]
+
+          topicsScrollHandleColor: [ 238, 201, 145, 235 ]
+          topicsScrollBarColor: [ 48, 27, 24, 120 ]
+
+          topicButtonBackgroundColor: [ 76, 43, 35, 180 ]
+          topicButtonDisabledColor: [ 70, 40, 34, 130 ]
+          topicButtonOutlineColor: [ 226, 174, 111, 150 ]
+          topicButtonHoverOutlineColor: [ 244, 218, 177, 255 ]
+
+          imageOutlineColor: [ 226, 174, 111, 180 ]
+
+          pageButtonDefaultColor: [ 152, 96, 53, 205 ]
+          pageButtonHoverColor: [ 183, 122, 71, 240 ]
+          pageButtonActiveColor: [ 112, 67, 38, 240 ]
+          pageButtonDisabledColor: [ 105, 83, 66, 130 ]
+
+          pageIndicatorColor: [ 70, 40, 34, 160 ]
+          pageIndicatorSelectedColor: [ 226, 174, 111, 245 ]
+
+        sections:
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.section_name'
+            topics:
+              - id: tool-upgrades
+                title: 'i18n.simulator.new_year.donate_menu.settings.categories.0.name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/tool-upgrades.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.tool_upgrades.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/tool-upgrades.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.tool_upgrades.pages.1.text'
+              - id: flower-harvesting
+                title: 'i18n.simulator.new_year.guide.stages.flowers.display_name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/flower-harvesting.png?v=c36cab3c3a79
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.flower_harvesting.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/flower-harvesting-highlight.png?v=3cd4195ab3eb
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.flower_harvesting.pages.1.text'
+                  - image: ${simulator.storage}/new-year/tutorial/flower-harvesting-highlight.png?v=3cd4195ab3eb
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.flower_harvesting.pages.2.text'
+              - id: wood-harvesting
+                title: 'i18n.simulator.new_year.guide.stages.wood.display_name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/wood-harvesting.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_harvesting.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/wood-harvesting.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_harvesting.pages.1.text'
+                  - image: ${simulator.storage}/new-year/tutorial/wood-harvesting.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_harvesting.pages.2.text'
+              - id: wood-processing
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_processing.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/wood-processing.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_processing.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/wood-processing.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.wood_processing.pages.1.text'
+              - id: recycler-speed-x2
+                title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/wood-processing.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.recycler_speed_x2.pages.0.text'
+              - id: elf-hiring
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.pages.1.text'
+                  - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.pages.2.text'
+                  - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.elf_hiring.pages.3.text'
+              - id: tireless-elves
+                title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.tireless_elves.name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/elf-hiring.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.0.topics.tireless_elves.pages.0.text'
+          - sectionName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.display_name'
+            topics:
+              - id: toy-machines
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_machines.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/toy-machines.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_machines.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/toy-machines.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_machines.pages.1.text'
+              - id: toy-rarity
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_rarity.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/toy-rarity.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_rarity.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/toy-rarity.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.toy_rarity.pages.1.text'
+              - id: wrapping-paper
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.wrapping_paper.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/wrapping-paper.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.wrapping_paper.pages.0.text'
+              - id: gift-assembly
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_assembly.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/gift-assembly.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_assembly.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/gift-assembly.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_assembly.pages.1.text'
+                  - image: ${simulator.storage}/new-year/tutorial/gift-assembly.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_assembly.pages.2.text'
+              - id: gift-storage
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_storage.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/gift-storage.png?v=897f79805fc8
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_storage.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/gift-storage.png?v=897f79805fc8
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.1.topics.gift_storage.pages.1.text'
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.section_name'
+            topics:
+              - id: day-night
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.day_night.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/day-night.png?v=58cdcf296d9c
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.day_night.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/day-night.png?v=58cdcf296d9c
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.day_night.pages.1.text'
+              - id: delivery-markers
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_markers.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/delivery-markers.png?v=e40f82f6e635
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_markers.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/delivery-markers.png?v=e40f82f6e635
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_markers.pages.1.text'
+              - id: sleigh-flight
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.sleigh_flight.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/night-delivery.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.sleigh_flight.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/night-delivery.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.sleigh_flight.pages.1.text'
+                  - image: ${simulator.storage}/new-year/tutorial/night-delivery.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.sleigh_flight.pages.2.text'
+              - id: delivery-orders
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_orders.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/delivery-orders.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_orders.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/delivery-orders.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.2.topics.delivery_orders.pages.1.text'
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.section_name'
+            topics:
+              - id: pets
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.section_name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/pets.png?v=55fc28c9cf1f
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.pets.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/pets.png?v=55fc28c9cf1f
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.pets.pages.1.text'
+              - id: auras
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.auras.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/auras.png?v=a879bf93552a
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.auras.pages.0.text'
+              - id: lootboxes
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.lootboxes.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/lootboxes.png?v=db7c4419518a
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.lootboxes.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/lootboxes.png?v=db7c4419518a
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.lootboxes.pages.1.text'
+              - id: awakening
+                title: 'i18n.simulator.new_year.guide.stages.awakening.display_name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/awakening.png?v=b91ebc882d69
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.awakening.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/awakening.png?v=b91ebc882d69
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.awakening.pages.1.text'
+              - id: awakening-protection
+                title: 'i18n.simulator.new_year.awakening.protection_catalyst.display_name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/awakening-protection.png?v=a518f038c95d
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.3.topics.awakening_protection.pages.0.text'
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.section_name'
+            topics:
+              - id: santa-bag
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_bag.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/santa-bag.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_bag.pages.0.text'
+              - id: santa-flight
+                title: 'i18n.simulator.new_year.cats.cats.santa.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/santa-flight.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_flight.pages.0.text'
+              - id: santa-presents
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_presents.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/santa-presents.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_presents.pages.0.text'
+                  - text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_presents.pages.1.text'
+                  - image: ${simulator.storage}/new-year/tutorial/santa-presents.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.santa_presents.pages.2.text'
+              - id: auto-event-gift-collection
+                title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.auto_event_gift_collection.name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/santa-presents.jpg
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.4.topics.auto_event_gift_collection.pages.0.text'
+          - sectionName: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.section_name'
+            topics:
+              - id: patrons
+                title: 'i18n.simulator.new_year.guide.stages.patrons.display_name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/patrons.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.patrons.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/patrons.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.patrons.pages.1.text'
+              - id: upgrade-tree
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.upgrade_tree.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/upgrade-tree.png?v=13d86a731b08
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.upgrade_tree.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/upgrade-tree.png?v=13d86a731b08
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.upgrade_tree.pages.1.text'
+              - id: daily-rewards
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.daily_rewards.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/daily-rewards.png?v=fc68ba4357c9
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.daily_rewards.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/daily-rewards.png?v=fc68ba4357c9
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.daily_rewards.pages.1.text'
+              - id: cats
+                title: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.cats.title'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/cats.png?v=701fb028a749
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.cats.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/cats.png?v=701fb028a749
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.cats.pages.1.text'
+              - id: gift-upgrade
+                title: 'i18n.simulator.new_year.guide.stages.gift_upgrade.display_name'
+                pages:
+                  - image: ${simulator.storage}/new-year/tutorial/gift-upgrade.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.gift_upgrade.pages.0.text'
+                  - image: ${simulator.storage}/new-year/tutorial/gift-upgrade.png
+                    text: 'i18n.simulator.new_year.tutorial_menu.settings.sections.5.topics.gift_upgrade.pages.1.text'

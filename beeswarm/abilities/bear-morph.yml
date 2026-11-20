@@ -1,0 +1,90 @@
+# Migrated from the legacy bearMorph.yml. The legacy buffs were multipliers of the stat's total
+# (x2 pollen, ...); the stat system is additive, so a multiplier m is a bonus of m - 1.
+simulator:
+  beeswarm:
+    bee:
+      abilities:
+        - type: bear-morph
+          name: black-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: black-bear-morph
+          buffTextureDisplay:
+            path: simulator:textures/buff/ability/morph/black-bear-morph.png
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          skinUrl: ${simulator.storage}/beeswarm/skin/bear/black-bear.png
+          stats:
+            pollen: 1
+            bee-pollen: 1
+            tool-pollen: 1
+          duration: PT30S
+          maxStacks: 1
+        - type: bear-morph
+          name: brown-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: brown-bear-morph
+          buffTextureDisplay:
+            path: simulator:textures/buff/ability/morph/brown-bear-morph.png
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          skinUrl: ${simulator.storage}/beeswarm/skin/bear/brown-bear.png
+          stats:
+            pollen: 1
+            bomb-pollen: 1
+            tool-pollen: 1
+          duration: PT30S
+          maxStacks: 1
+        - type: bear-morph
+          name: panda-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: panda-bear-morph
+          buffTextureDisplay:
+            path: simulator:textures/buff/ability/morph/panda-bear-morph.png
+          tokenLifetime: PT15S
+          spawnTypes: [ATTACKING]
+          skinUrl: ${simulator.storage}/beeswarm/skin/bear/panda-bear.png
+          stats:
+            move-speed: 0.07
+            defense: 0.5
+            bee-attack: 1
+          duration: PT30S
+          maxStacks: 1
+        - type: bear-morph
+          name: polar-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: polar-bear-morph
+          buffTextureDisplay:
+            path: simulator:textures/buff/ability/morph/polar-bear-morph.png
+          tokenLifetime: PT15S
+          spawnTypes: [ATTACKING]
+          skinUrl: ${simulator.storage}/beeswarm/skin/bear/polar-bear.png
+          stats:
+            critical-chance: 0.1
+            critical-power: 1
+          duration: PT30S
+          maxStacks: 1
+        - type: bear-morph
+          name: science-bear-morph
+          displayName: 'Медвежье воплощение'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: science-bear-morph
+          buffTextureDisplay:
+            path: simulator:textures/buff/ability/morph/science-bear-morph.png
+          tokenLifetime: PT15S
+          spawnTypes: [GATHERING]
+          skinUrl: ${simulator.storage}/beeswarm/skin/bear/science-bear.png
+          stats:
+            instant-conversion: 0.1
+            instant-bomb-conversion: 0.1
+            pollen: 1.5
+          duration: PT30S
+          maxStacks: 1

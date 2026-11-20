@@ -1,0 +1,61 @@
+simulator:
+  beeswarm:
+    mob:
+      mobs:
+        - id: werewolf-1
+          displayName: 'Оборотень'
+          entityTypeId: 54
+          level: 7
+          maxHealth: 150
+          damage: 35
+          speed: 3.9
+          width: 0.3
+          height: 2.5
+          modelDisplay:
+            texturePath: simulator:textures/entity/mob/werewolf.png
+            scale: 0.5
+          respawnInterval: PT20M
+          spawnZone: cactus
+          spawnPoint: werewolf-1
+          rewards:
+            - type: game-object
+              name: treat
+              quantity:
+                min: 1
+                max: 15
+            - type: game-object
+              name: sunflower-seed
+              quantity:
+                min: 1
+                max: 6
+              probability: 0.6
+            - type: game-object
+              name: pineapple
+              quantity:
+                min: 1
+                max: 6
+              probability: 0.6
+            - type: game-object
+              name: royal-jelly
+              quantity:
+                min: 1
+                max: 6
+              probability: 0.3
+            - type: game-object
+              name: sprout-bean
+              quantity:
+                min: 1
+                max: 3
+              probability: 0.1
+            - type: game-object
+              name: ticket
+              quantity:
+                min: 1
+                max: 5
+              probability: 0.2
+            - type: game-object
+              name: stinger
+              quantity:
+                min: 1
+                max: 5
+              probability: 0.6

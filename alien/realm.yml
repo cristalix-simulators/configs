@@ -1,0 +1,19 @@
+core:
+  realm:
+    maxPlayers: 150
+    readableName: 'Симулятор пришельцев #%REALM_ID%'
+    canReconnect: true
+profiles:
+  dev:
+    core:
+      realm:
+        lobbyFallback: YASQ-1
+  test:
+    core:
+      realm:
+        lobbyFallback: TEST-9000
+  prod:
+    core:
+      realm:
+        groupName: Симулятор Пришельцев
+        lobbyFallback: YASQ-1

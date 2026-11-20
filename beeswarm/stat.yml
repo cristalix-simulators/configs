@@ -1,0 +1,176 @@
+simulator:
+  stat:
+    stats:
+      - type: flat
+        name: capacity
+        displayName: 'Вместимость'
+        description: 'Увеличивает вместимость рюкзака для пыльцы'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: pollen
+        displayName: 'Пыльца'
+        description: 'Увеличивает количество собираемой пыльцы'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: critical-chance
+        displayName: 'Шанс крита'
+        description: 'Увеличивает шанс критического сбора пыльцы'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+        maxValue: 1
+      - type: percent
+        name: critical-power
+        displayName: 'Сила крита'
+        description: 'Увеличивает количество пыльцы при критическом сборе'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: instant-conversion
+        displayName: 'Мгновенная переработка'
+        description: 'Доля собранной пыльцы, сразу превращаемая в мед'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+        maxValue: 1
+      - type: percent
+        name: conversion-multiplier
+        displayName: 'Множитель конвертации'
+        description: 'todo: write later'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+      - type: percent
+        name: capacity-multiplier
+        displayName: 'Множитель вместимости'
+        description: 'Увеличивает вместимость рюкзака для пыльцы в процентах от текущей'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+        maxValue: 1
+      - type: percent
+        name: white-pollen
+        displayName: 'Белая пыльца'
+        description: 'Увеличивает количество пыльцы, собираемой с белых цветов'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: red-pollen
+        displayName: 'Красная пыльца'
+        description: 'Увеличивает количество пыльцы, собираемой с красных цветов'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: blue-pollen
+        displayName: 'Синяя пыльца'
+        description: 'Увеличивает количество пыльцы, собираемой с синих цветов'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: bee-pollen
+        displayName: 'Пыльца с пчел'
+        description: 'Увеличивает количество пыльцы, собираемой пчелами и их способностями'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: tool-pollen
+        displayName: 'Пыльца с инструментов'
+        description: 'Увеличивает количество пыльцы, собираемой инструментом'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: bomb-pollen
+        displayName: 'Пыльца с бомб'
+        description: 'Увеличивает количество пыльцы, собираемой бомбами'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: instant-bomb-conversion
+        displayName: 'Моментальная конвертация пыльцы с бомб'
+        description: 'Доля пыльцы, собранной бомбами, сразу превращаемая в мед'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+        maxValue: 1
+      - type: percent
+        name: move-speed
+        displayName: 'Скорость'
+        description: 'Увеличивает скорость передвижения'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: -1
+      - type: percent
+        name: luck
+        displayName: 'Удача'
+        description: 'Повышает шанс получить редкую добычу'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: bee-attack
+        displayName: 'Урон пчел'
+        description: 'Увеличивает урон, наносимый пчелами'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: defense
+        displayName: 'Защита'
+        description: 'Уменьшает получаемый урон'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+        maxValue: 1
+      - type: percent
+        name: honey-per-pollen
+        displayName: 'Меда за единицу пыльцы'
+        description: 'Увеличивает количество меда, получаемого из пыльцы'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+      - type: percent
+        name: goo
+        displayName: 'Слизь'
+        description: 'Дополнительный мед при сборе пыльцы с цветов, покрытых липкой слизью'
+        textDisplay:
+          text: '+'
+        defaultValue: 1.4
+        minValue: 0
+      - type: percent
+        name: mob-respawn-time
+        displayName: 'Возрождение мобов'
+        description: 'Сокращает время возрождения мобов'
+        textDisplay:
+          text: '+'
+        defaultValue: 0
+        minValue: 0
+        maxValue: 1

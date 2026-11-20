@@ -1,0 +1,20 @@
+simulator:
+  event:
+    events:
+      - type: new-year
+        id: bootstrap-event
+        displayName: 'i18n.simulator.new_year.event.events.bootstrap_event.display_name'
+        description: 'i18n.simulator.new_year.event.events.bootstrap_event.display_name'
+        minPlayers: 1
+        maxPlayers: 150
+        duration: PT15M
+        participationPointsReward: 0
+        pointsReward:
+          '1': 1
+        previewTexture: simulator:textures/resource/money.png
+        tags:
+          - 'i18n.simulator.new_year.event.events.bootstrap_event.tags.0'
+        times:
+          - '23:59'
+        titleItemStack:
+          material: SNOW_BALL

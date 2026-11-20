@@ -1,0 +1,43 @@
+wada:
+  npc:
+    npcs:
+      - &npc-glossary
+        location: bestiary-npc0
+        hitboxWidth: 1.1
+        hitboxHeight: 1.65
+        modelResourcePath: bedrock/npc/npc_bestiary.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: idle
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.bestiary|!|i18n.simulator.alien.npc.roles.bestiary'
+        metadata:
+          glossary-menu: true
+          worldEntity: bestiary-npc
+      - <<: *npc-glossary
+        location: bestiary-npc1
+      - <<: *npc-glossary
+        location: bestiary-npc2
+      - <<: *npc-glossary
+        location: bestiary-npc3
+      - <<: *npc-glossary
+        location: bestiary-npc4
+      - <<: *npc-glossary
+        location: bestiary-npc5
+      - <<: *npc-glossary
+        location: bestiary-npc6
+      - <<: *npc-glossary
+        location: bestiary-npc7
+      - <<: *npc-glossary
+        location: bestiary-npc8
+simulator:
+  bestiary:
+    menu:
+      path: bedrock/alien/alien_location_3.model
+      pos:
+        - 0
+        - 22
+        - 0
+      baseSize: 50
+      rotation:
+        - 0
+        - 30
+        - 0

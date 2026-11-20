@@ -1,0 +1,243 @@
+wada:
+  tycoonPlate:
+    tycoonPlates:
+      - &plate-1
+        key: sell-zone-0
+        location: sell-zone0
+        label: 'i18n.simulator.alien.incubator.tycoon_plates.sell_zone0.label'
+        hitboxHeight: 2.5
+        size: [2.5, 2.5, 2.5]
+        metadata:
+          sell-zone: true
+      - <<: *plate-1
+        key: sell-zone-1
+        location: sell-zone1
+      - <<: *plate-1
+        key: sell-zone-2
+        location: sell-zone2
+      - <<: *plate-1
+        key: sell-zone-3
+        location: sell-zone3
+      - <<: *plate-1
+        key: sell-zone-4
+        location: sell-zone4
+      - <<: *plate-1
+        key: sell-zone-5
+        location: sell-zone5
+      - <<: *plate-1
+        key: sell-zone-6
+        location: sell-zone6
+      - <<: *plate-1
+        key: sell-zone-7
+        location: sell-zone7
+      - <<: *plate-1
+        key: sell-zone-8
+        location: sell-zone8
+simulator:
+  incubator:
+    placeOccupantSound:
+      url: minecraft:alien_slot_place
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    removeOccupantSound:
+      url: minecraft:alien_slot_remove
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    alienMergeSound:
+      url: minecraft:alien_merge_success
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    autoGrower:
+      inputEggsLimit: 100
+    autoIncubatorSlots:
+      '1':
+        auto-incubator:
+          - eggsLimit: 10
+            aliensLimit: 20
+          - requirements:
+              - id: auto-incubator-1-1-requirement-1
+                type: rebirth
+                value: 3
+            eggsLimit: 15
+            aliensLimit: 20
+      '2':
+        auto-incubator:
+          - eggsLimit: 10
+            aliensLimit: 20
+          - requirements:
+              - id: auto-incubator-2-1-requirement-1
+                type: rebirth
+                value: 3
+            eggsLimit: 15
+            aliensLimit: 20
+      '3':
+        auto-incubator:
+          - eggsLimit: 10
+            aliensLimit: 20
+          - requirements:
+              - id: auto-incubator-3-1-requirement-1
+                type: rebirth
+                value: 3
+            eggsLimit: 15
+            aliensLimit: 20
+      '4':
+        auto-incubator:
+          - eggsLimit: 10
+            aliensLimit: 20
+          - requirements:
+              - id: auto-incubator-4-1-requirement-1
+                type: rebirth
+                value: 3
+            eggsLimit: 15
+            aliensLimit: 20
+      '5':
+        auto-incubator:
+          - eggsLimit: 10
+            aliensLimit: 20
+          - requirements:
+              - id: auto-incubator-5-1-requirement-1
+                type: rebirth
+                value: 3
+            eggsLimit: 15
+            aliensLimit: 20
+      '6':
+        auto-incubator:
+          - eggsLimit: 10
+            aliensLimit: 20
+          - requirements:
+              - id: auto-incubator-6-1-requirement-1
+                type: rebirth
+                value: 3
+            eggsLimit: 15
+            aliensLimit: 20
+      '7':
+        auto-incubator:
+          - eggsLimit: 10
+            aliensLimit: 20
+          - requirements:
+              - id: auto-incubator-7-1-requirement-1
+                type: rebirth
+                value: 3
+            eggsLimit: 15
+            aliensLimit: 20
+      '8':
+        auto-incubator:
+          - eggsLimit: 10
+            aliensLimit: 20
+          - requirements:
+              - id: auto-incubator-8-1-requirement-1
+                type: rebirth
+                value: 3
+            eggsLimit: 15
+            aliensLimit: 20
+      '9':
+        auto-incubator:
+          - eggsLimit: 10
+            aliensLimit: 20
+          - requirements:
+              - id: auto-incubator-9-1-requirement-1
+                type: rebirth
+                value: 3
+            eggsLimit: 15
+            aliensLimit: 20
+    initialSlots:
+      '1':
+        don-incubator: 7
+        base-incubator: 7
+      '2':
+        don-incubator: 8
+        base-incubator: 8
+      '3':
+        don-incubator: 7
+        base-incubator: 7
+      '4':
+        don-incubator: 8
+        base-incubator: 8
+      '5':
+        don-incubator: 7
+        base-incubator: 7
+      '6':
+        don-incubator: 8
+        base-incubator: 8
+      '7':
+        don-incubator: 7
+        base-incubator: 7
+      '8':
+        don-incubator: 7
+        base-incubator: 7
+      '9':
+        don-incubator: 6
+        base-incubator: 6
+    factorySlots:
+      '1':
+        don-factory: 7
+        base-factory: 7
+      '2':
+        don-factory: 7
+        base-factory: 7
+      '3':
+        don-factory: 7
+        base-factory: 7
+      '4':
+        don-factory: 7
+        base-factory: 7
+      '5':
+        don-factory: 7
+        base-factory: 7
+      '6':
+        don-factory: 7
+        base-factory: 7
+      '7':
+        don-factory: 7
+        base-factory: 7
+      '8':
+        don-factory: 7
+        base-factory: 7
+      '9':
+        don-factory: 6
+        base-factory: 6
+    slots:
+      - id: don-incubator
+        displayName: 'i18n.simulator.alien.incubator.slots.donate.display_name'
+        allowedPlaceTypes:
+          - egg
+        modelDisplay:
+          path: bedrock/incubator/incubator_platform.model
+          texturePath: texture_2
+      - id: base-incubator
+        displayName: 'i18n.simulator.alien.incubator.slots.base.display_name'
+        allowedPlaceTypes:
+          - egg
+        modelDisplay:
+          path: bedrock/incubator/incubator_platform.model
+          texturePath: texture
+        free: true
+      - id: auto-incubator
+        displayName: 'i18n.simulator.alien.incubator.slots.auto.display_name'
+        allowedPlaceTypes:
+          - egg
+        modelDisplay:
+          path: bedrock/incubator/incubator_bad.model
+          texturePath: texture
+        free: true
+      - id: don-factory
+        displayName: 'i18n.simulator.alien.incubator.slots.donate.display_name'
+        allowedPlaceTypes:
+          - alien
+        modelDisplay:
+          path: bedrock/incubator/incubator_platform.model
+          texturePath: texture_2
+      - id: base-factory
+        displayName: 'i18n.simulator.alien.incubator.slots.base.display_name'
+        allowedPlaceTypes:
+          - alien
+        modelDisplay:
+          path: bedrock/incubator/incubator_platform.model
+          texturePath: texture
+        free: true

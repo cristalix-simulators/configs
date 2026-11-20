@@ -1,0 +1,25 @@
+simulator:
+  beeswarm:
+    bee:
+      abilities:
+        - type: bomb
+          name: pollen-bomb
+          displayName: 'Пыльцевая бомба'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: buzz-bomb
+          tokenLifetime: PT8S
+          collectPattern:
+            type: static
+            pattern:
+              - '--+++--'
+              - '-+++++-'
+              - '+++++++'
+              - '+++++++'
+              - '+++++++'
+              - '-+++++-'
+              - '--+++--'
+          flowerColors:
+            WHITE: 1.0
+            RED: 0.5
+            BLUE: 0.5

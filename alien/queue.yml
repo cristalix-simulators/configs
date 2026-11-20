@@ -1,0 +1,29 @@
+simulator:
+  queue:
+    titles:
+      default:
+        title: '§9Симулятор пришельцев'
+        subtitle: "§cИщем свободные сервера"
+      restarting:
+        title: '§9Симулятор пришельцев'
+        subtitle: "§c Перезагрузка серверов"
+      maintenance:
+        title: '§9Симулятор пришельцев'
+        subtitle: "§cНа тех. работах!"
+
+profiles:
+  dev:
+    simulator:
+      queue:
+        realmType: YAST
+        bounds: [500, 1000]
+  test:
+    simulator:
+      queue:
+        realmType: YAST
+        bounds: [200, 400]
+  prod:
+    simulator:
+      queue:
+        realmType: YAS
+        bounds: [0, 100]

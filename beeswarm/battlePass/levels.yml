@@ -1,0 +1,833 @@
+simulator:
+  battlePass:
+    rewardQuality:
+      common: &common-quality
+        id: common
+      rare: &rare-quality
+        id: rare
+      epic: &epic-quality
+        id: epic
+      legendary: &legendary-quality
+        id: legendary
+
+    levels:
+      # 1
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-01-01
+              name: treat
+              quantity: 5
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/treat.png
+              scale: 1.0
+            quality: *common-quality
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 2
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-02-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 3
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 4
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-04-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 5
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-05-01
+              name: sprout-bean
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/magic-bean.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 6
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-06-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 7
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 8
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-08-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 9
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-09-01
+              name: neon-berry
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/neon-berry.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-09-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 10
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-10-01
+              name: sprout-bean
+              quantity: 5
+            icon:
+              type: textured
+              texture: simulator:textures/item/magic-bean.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-10-01
+              name: star-treat
+              quantity: 1
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/star-treat.png
+              scale: 1.0
+            quality: *legendary-quality
+      # 11
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-11-01
+              name: strawberry
+              quantity: 500
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/strawberry.png
+              scale: 1.0
+            quality: *common-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-11-01
+              name: glue
+              quantity: 15
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/glue.png
+              scale: 1.0
+            quality: *rare-quality
+      # 12
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-12-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 13
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 14
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-14-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 15
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-15-01
+              name: sprout-bean
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/magic-bean.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 16
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-16-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 17
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 18
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-18-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 19
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-19-01
+              name: neon-berry
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/neon-berry.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-19-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 20
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-20-01
+              name: sprout-bean
+              quantity: 5
+            icon:
+              type: textured
+              texture: simulator:textures/item/magic-bean.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-20-01
+              name: star-treat
+              quantity: 1
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/star-treat.png
+              scale: 1.0
+            quality: *legendary-quality
+      # 21
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-21-01
+              name: strawberry
+              quantity: 500
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/strawberry.png
+              scale: 1.0
+            quality: *common-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-21-01
+              name: glue
+              quantity: 15
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/glue.png
+              scale: 1.0
+            quality: *rare-quality
+      # 22
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-22-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 23
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 24
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-24-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 25
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-25-01
+              name: sprout-bean
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/magic-bean.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 26
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-26-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 27
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 28
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-28-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 29
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-29-01
+              name: neon-berry
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/neon-berry.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-29-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 30
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-30-01
+              name: sprout-bean
+              quantity: 5
+            icon:
+              type: textured
+              texture: simulator:textures/item/magic-bean.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-30-01
+              name: star-treat
+              quantity: 1
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/star-treat.png
+              scale: 1.0
+            quality: *legendary-quality
+      # 31
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-31-01
+              name: strawberry
+              quantity: 500
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/strawberry.png
+              scale: 1.0
+            quality: *common-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-31-01
+              name: glue
+              quantity: 15
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/glue.png
+              scale: 1.0
+            quality: *rare-quality
+      # 32
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-32-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 33
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 34
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-34-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 35
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-35-01
+              name: sprout-bean
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/magic-bean.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 36
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-36-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 37
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 38
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-38-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 39
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-39-01
+              name: neon-berry
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/neon-berry.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-39-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 40
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-40-01
+              name: sprout-bean
+              quantity: 5
+            icon:
+              type: textured
+              texture: simulator:textures/item/magic-bean.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-40-01
+              name: star-treat
+              quantity: 1
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/star-treat.png
+              scale: 1.0
+            quality: *legendary-quality
+      # 41
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-41-01
+              name: strawberry
+              quantity: 500
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/strawberry.png
+              scale: 1.0
+            quality: *common-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-41-01
+              name: glue
+              quantity: 15
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/glue.png
+              scale: 1.0
+            quality: *rare-quality
+      # 42
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-42-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 43
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 44
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-44-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 45
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-45-01
+              name: sprout-bean
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/magic-bean.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 46
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-46-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 47
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []
+      # 48
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-48-01
+              name: super-smoothie
+              quantity: 3
+            icon:
+              type: textured
+              texture: simulator:textures/item/buff-item/super-smoothie.png
+              scale: 1.0
+            quality: *epic-quality
+      # 49
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards:
+          - reward:
+              type: game-object
+              id: bp-free-49-01
+              name: neon-berry
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/treat/neon-berry.png
+              scale: 1.0
+            quality: *rare-quality
+        premiumRewardType: PICKED
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: bp-premium-49-01
+              name: instant-converter
+              quantity: 10
+            icon:
+              type: textured
+              texture: simulator:textures/item/micro-converter.png
+              scale: 1.0
+            quality: *rare-quality
+      # 50
+      - requiredXp: 1000
+        rewardType: PICKED
+        rewards: []
+        premiumRewardType: PICKED
+        premiumRewards: []

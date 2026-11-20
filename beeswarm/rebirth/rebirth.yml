@@ -1,0 +1,23 @@
+simulator:
+  rebirth:
+    levels:
+      - rebirth: 1
+        mainRequirement:
+          type: resource
+          resourceName: honey
+          value: 100000
+        requirements: []
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: pollen
+              value: 0.0
+    talentNodes:
+      '1':
+        rewards:
+          - type: stat
+            stat:
+              type: percent
+              name: pollen
+              value: 0.01

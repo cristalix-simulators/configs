@@ -1,0 +1,47 @@
+simulator:
+  guide:
+    stages:
+      - id: alien-evolution
+        relativeTutorials:
+          - evolite
+        displayName: 'i18n.simulator.alien.guide.stages.alien_evolution.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-guide-7
+              npcKey: guide-7
+              dialog:
+                title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
+                dialogLines:
+                  - &guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.0.dialog.dialog_lines.0.text'
+                    dialogIcon: ${simulator.guide.dialogLine.dialogIcon}
+                    iconValue: ${simulator.guide.dialogLine.iconValue}
+                postClickDialogLines:
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.0.dialog.post_click_dialog_lines.0.text'
+                  - <<: *guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.0.dialog.post_click_dialog_lines.1.text'
+                answerOptions:
+                  - text: 'i18n.simulator.alien.guide.answer_options.understood'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
+                objectKey: guide-7
+            explanation: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.0.explanation'
+          - requirement:
+              type: apply-evolite
+              id: apply-evolite
+              quantity: 1
+            hints:
+              - type: incubator-slot
+                handlerId: incubator-slot
+                text: 'i18n.simulator.alien.guide.hint.open_slot'
+                empty: false
+                slotType: FACTORY
+                anyIfNotFound: false
+            explanation: 'i18n.simulator.alien.guide.stages.alien_evolution.requirements.1.explanation'
+        next:
+          - stage: quests

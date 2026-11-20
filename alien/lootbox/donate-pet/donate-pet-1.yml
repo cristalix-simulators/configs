@@ -1,0 +1,59 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: loot-box-donate-pet1
+        location: t-donate-pet1
+        text: ${simulator.lootBox.pet.text}
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: donate-pet1
+        display: ${simulator.lootBox.donatePet.display}
+        location: lb-donate-pet1
+        textKey: loot-box-donate-pet1
+        currency: donate
+        price:
+          '1': ${simulator.donate.prices.donate-pet-loot-box-1.1}
+          '3': ${simulator.donate.prices.donate-pet-loot-box-1.3}
+          '5': ${simulator.donate.prices.donate-pet-loot-box-1.5}
+        rewards:
+          - gameObjectId: dust-blob
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: ruin-grub
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: dust-mite
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: rust-pebble
+            probability: 0.12
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: survey-drone
+            probability: 0.09
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: rose-martian
+            probability: 0.09
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: ruin-shapeshifter
+            probability: 0.09
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: sporeling
+            probability: 0.07
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: crimson-seer
+            probability: 0.07
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: rift-martian
+            probability: 0.06
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: ancient-sentinel
+            probability: 0.04
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
+          - gameObjectId: psionic-larva
+            probability: 0.01
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
+        settings:
+          title: ${simulator.lootBox.pet.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          options: ${simulator.lootBox.settings.options}

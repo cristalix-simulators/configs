@@ -1,0 +1,784 @@
+newYear:
+  elf:
+    currencyResourceName: snowflakes
+
+    menu:
+      backgroundPath: ${simulator.storage}/new-year/menu/elf-menu-background.png?t=1
+
+    tickInterval: PT1S
+    maximumCompletionsPerTick: 100
+
+    energy:
+      initial: 100
+      maximum: 100
+      regenerationPerMinute: 10
+      restartThreshold: 30
+
+    donate:
+      offlineWorkPerkId: offline-elf-income
+      extraEnergyPerkId: extra-energy
+      energyCapacityMultiplier: 2
+      fastEnergyRecoveryPerkId: fast-energy-recovery
+      energyRecoveryMultiplier: 2.0
+      extraSlotPerkId: extra-elf-slot
+      additionalSlotsPerSection: 1
+
+    locations:
+      - worldId: '1'
+        enabled: true
+
+        sections:
+          GIFTS:
+            enabled: true
+            depositPoint: gift-craft-l1
+            idleAnimation: idle
+            walkAnimation: walk
+            workAnimation: idle
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_description'
+            resourceLevel: 1
+            regularSlots: 1
+            energyPerCycle: 3
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT20S
+            initialDeliveryDuration: PT1S
+            elfPurchaseCosts: [1000, 10000]
+            slotPurchaseCosts: [1000]
+            slots:
+              - spawnPoint: gift-craft-l1
+                spawnOffsetX: -2
+                spawnOffsetZ: 2
+                mapX: 588
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf3.png
+                modelDisplay:
+                  path: bedrock/npcs/elf3.model
+                  animation: idle
+              - spawnPoint: gift-craft-l1
+                spawnOffsetX: 2
+                spawnOffsetZ: 2
+                mapX: 588
+                mapY: 402
+                slotTexturePath: ${simulator.storage}/new-year/donate/elves/elf3_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf3.model
+                  animation: idle
+            upgrades:
+              EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.description'
+                levels:
+                  - {level: 1, value: 2, cost: 500}
+                  - {level: 2, value: 3, cost: 1500}
+                  - {level: 3, value: 4, cost: 4500}
+                  - {level: 4, value: 5, cost: 12000}
+              SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.description'
+                levels:
+                  - {level: 1, value: 16, cost: 500}
+                  - {level: 2, value: 12, cost: 1500}
+                  - {level: 3, value: 9, cost: 4500}
+                  - {level: 4, value: 6, cost: 12000}
+              ENERGY_EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.description'
+                levels:
+                  - {level: 1, value: 2.5, cost: 500}
+                  - {level: 2, value: 2, cost: 1500}
+                  - {level: 3, value: 1.5, cost: 4500}
+                  - {level: 4, value: 1, cost: 12000}
+
+          WOOD:
+            enabled: true
+            depositPoint: wd-rec-plate-1
+            idleAnimation: idle.wood
+            walkAnimation: walk.wood
+            workAnimation: work.wood
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_description'
+
+            resourceLevel: 1
+            regularSlots: 2
+            energyPerCycle: 3
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT12S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-wood-sp-1-1
+                mapX: 40
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-1-2
+                mapX: 152
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-1-3
+                mapX: 40
+                mapY: 402
+                slotTexturePath: ${simulator.storage}/new-year/donate/elves/elf1_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.description'
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.description'
+                levels:
+                  - {level: 1, value: 10, cost: 150}
+                  - {level: 2, value: 8, cost: 500}
+                  - {level: 3, value: 6, cost: 1500}
+                  - {level: 4, value: 4, cost: 4500}
+                  - {level: 5, value: 3, cost: 12000}
+
+              CAPACITY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.description'
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.description'
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+          FLOWERS:
+            enabled: true
+            depositPoint: fl-rec-plate-1
+            idleAnimation: idle.flower
+            walkAnimation: walk.flower
+            workAnimation: work.flower
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_description'
+
+            resourceLevel: 1
+            regularSlots: 2
+            energyPerCycle: 2
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT10S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-fl-sp-1-1
+                mapX: 314
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-1-2
+                mapX: 426
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-1-3
+                mapX: 314
+                mapY: 402
+                slotTexturePath: ${simulator.storage}/new-year/donate/elves/elf2_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.efficiency.description'
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.speed.description'
+                levels:
+                  - {level: 1, value: 8, cost: 150}
+                  - {level: 2, value: 6, cost: 500}
+                  - {level: 3, value: 4, cost: 1500}
+                  - {level: 4, value: 3, cost: 4500}
+                  - {level: 5, value: 2, cost: 12000}
+
+              CAPACITY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.capacity.description'
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.delivery_speed.description'
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+      - worldId: '2'
+        enabled: true
+
+        sections:
+          GIFTS:
+            enabled: true
+            depositPoint: gift-craft-l2
+            idleAnimation: idle
+            walkAnimation: walk
+            workAnimation: idle
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_description'
+            resourceLevel: 2
+            regularSlots: 1
+            energyPerCycle: 3
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT20S
+            initialDeliveryDuration: PT1S
+            elfPurchaseCosts: [1000, 10000]
+            slotPurchaseCosts: [1000]
+            slots:
+              - spawnPoint: gift-craft-l2
+                spawnOffsetX: -2
+                spawnOffsetZ: 2
+                mapX: 588
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf3.png
+                modelDisplay:
+                  path: bedrock/npcs/elf3.model
+                  animation: idle
+              - spawnPoint: gift-craft-l2
+                spawnOffsetX: 2
+                spawnOffsetZ: 2
+                mapX: 588
+                mapY: 402
+                slotTexturePath: ${simulator.storage}/new-year/donate/elves/elf3_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf3.model
+                  animation: idle
+            upgrades:
+              EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.description'
+                levels:
+                  - {level: 1, value: 2, cost: 1000}
+                  - {level: 2, value: 3, cost: 3000}
+                  - {level: 3, value: 4, cost: 9000}
+                  - {level: 4, value: 5, cost: 24000}
+              SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.description'
+                levels:
+                  - {level: 1, value: 16, cost: 1000}
+                  - {level: 2, value: 12, cost: 3000}
+                  - {level: 3, value: 9, cost: 9000}
+                  - {level: 4, value: 6, cost: 24000}
+              ENERGY_EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.description'
+                levels:
+                  - {level: 1, value: 2.5, cost: 1000}
+                  - {level: 2, value: 2, cost: 3000}
+                  - {level: 3, value: 1.5, cost: 9000}
+                  - {level: 4, value: 1, cost: 24000}
+
+          WOOD:
+            enabled: true
+            depositPoint: wd-rec-plate-2
+            idleAnimation: idle.wood
+            walkAnimation: walk.wood
+            workAnimation: work.wood
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_description'
+
+            resourceLevel: 2
+            regularSlots: 2
+            energyPerCycle: 3
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT12S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-wood-sp-2-1
+                mapX: 40
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-2-2
+                mapX: 152
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-2-3
+                mapX: 40
+                mapY: 402
+                slotTexturePath: ${simulator.storage}/new-year/donate/elves/elf1_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.description'
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.description'
+                levels:
+                  - {level: 1, value: 10, cost: 150}
+                  - {level: 2, value: 8, cost: 500}
+                  - {level: 3, value: 6, cost: 1500}
+                  - {level: 4, value: 4, cost: 4500}
+                  - {level: 5, value: 3, cost: 12000}
+
+              CAPACITY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.description'
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.description'
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+          FLOWERS:
+            enabled: true
+            depositPoint: fl-rec-plate-2
+            idleAnimation: idle.flower
+            walkAnimation: walk.flower
+            workAnimation: work.flower
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_description'
+
+            resourceLevel: 2
+            regularSlots: 2
+            energyPerCycle: 2
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT10S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-fl-sp-2-1
+                mapX: 314
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-2-2
+                mapX: 426
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-2-3
+                mapX: 314
+                mapY: 402
+                slotTexturePath: ${simulator.storage}/new-year/donate/elves/elf2_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.efficiency.description'
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.speed.description'
+                levels:
+                  - {level: 1, value: 8, cost: 150}
+                  - {level: 2, value: 6, cost: 500}
+                  - {level: 3, value: 4, cost: 1500}
+                  - {level: 4, value: 3, cost: 4500}
+                  - {level: 5, value: 2, cost: 12000}
+
+              CAPACITY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.capacity.description'
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.delivery_speed.description'
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+      - worldId: '3'
+        enabled: true
+
+        sections:
+          GIFTS:
+            enabled: true
+            depositPoint: gift-craft-l3
+            idleAnimation: idle
+            walkAnimation: walk
+            workAnimation: idle
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.elf_description'
+            resourceLevel: 3
+            regularSlots: 1
+            energyPerCycle: 3
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT20S
+            initialDeliveryDuration: PT1S
+            elfPurchaseCosts: [1000, 10000]
+            slotPurchaseCosts: [1000]
+            slots:
+              - spawnPoint: gift-craft-l3
+                spawnOffsetX: -2
+                spawnOffsetZ: 2
+                mapX: 588
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf3.png
+                modelDisplay:
+                  path: bedrock/npcs/elf3.model
+                  animation: idle
+              - spawnPoint: gift-craft-l3
+                spawnOffsetX: 2
+                spawnOffsetZ: 2
+                mapX: 588
+                mapY: 402
+                slotTexturePath: ${simulator.storage}/new-year/donate/elves/elf3_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf3.model
+                  animation: idle
+            upgrades:
+              EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.efficiency.description'
+                levels:
+                  - {level: 1, value: 2, cost: 1500}
+                  - {level: 2, value: 3, cost: 4500}
+                  - {level: 3, value: 4, cost: 13500}
+                  - {level: 4, value: 5, cost: 36000}
+              SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.speed.description'
+                levels:
+                  - {level: 1, value: 16, cost: 1500}
+                  - {level: 2, value: 12, cost: 4500}
+                  - {level: 3, value: 9, cost: 13500}
+                  - {level: 4, value: 6, cost: 36000}
+              ENERGY_EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.gifts.upgrades.energy_efficiency.description'
+                levels:
+                  - {level: 1, value: 2.5, cost: 1500}
+                  - {level: 2, value: 2, cost: 4500}
+                  - {level: 3, value: 1.5, cost: 13500}
+                  - {level: 4, value: 1, cost: 36000}
+
+          WOOD:
+            enabled: true
+            depositPoint: wd-rec-plate-3
+            idleAnimation: idle.wood
+            walkAnimation: walk.wood
+            workAnimation: work.wood
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.wood.elf_description'
+
+            resourceLevel: 3
+            regularSlots: 2
+            energyPerCycle: 3
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT12S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-wood-sp-3-1
+                mapX: 40
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-3-2
+                mapX: 152
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf1.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+              - spawnPoint: elf-wood-sp-3-3
+                mapX: 40
+                mapY: 402
+                slotTexturePath: ${simulator.storage}/new-year/donate/elves/elf1_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf1.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.description'
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.description'
+                levels:
+                  - {level: 1, value: 10, cost: 150}
+                  - {level: 2, value: 8, cost: 500}
+                  - {level: 3, value: 6, cost: 1500}
+                  - {level: 4, value: 4, cost: 4500}
+                  - {level: 5, value: 3, cost: 12000}
+
+              CAPACITY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.description'
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.description'
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}
+
+          FLOWERS:
+            enabled: true
+            depositPoint: fl-rec-plate-3
+            idleAnimation: idle.flower
+            walkAnimation: walk.flower
+            workAnimation: work.flower
+            displayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.display_name'
+            elfDisplayName: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_display_name'
+            elfDescription: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.elf_description'
+
+            resourceLevel: 3
+            regularSlots: 2
+            energyPerCycle: 2
+            initialEfficiency: 1
+            initialCapacity: 5
+            initialCycleDuration: PT10S
+            initialDeliveryDuration: PT30S
+
+            elfPurchaseCosts:
+              - 250
+              - 750
+              - 2500
+
+            slotPurchaseCosts:
+              - 500
+              - 5000
+
+            slots:
+              - spawnPoint: elf-fl-sp-3-1
+                mapX: 314
+                mapY: 126
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-3-2
+                mapX: 426
+                mapY: 266
+                slotTexturePath: simulator:textures/menu/elf_heads/elf2.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+              - spawnPoint: elf-fl-sp-3-3
+                mapX: 314
+                mapY: 402
+                slotTexturePath: ${simulator.storage}/new-year/donate/elves/elf2_donate.png
+                modelDisplay:
+                  path: bedrock/npcs/elf2.model
+                  animation: idle
+
+            upgrades:
+              EFFICIENCY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.efficiency.description'
+                levels:
+                  - {level: 1, value: 2, cost: 100}
+                  - {level: 2, value: 3, cost: 300}
+                  - {level: 3, value: 5, cost: 900}
+                  - {level: 4, value: 8, cost: 2500}
+                  - {level: 5, value: 12, cost: 7000}
+
+              SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.speed.description'
+                levels:
+                  - {level: 1, value: 8, cost: 150}
+                  - {level: 2, value: 6, cost: 500}
+                  - {level: 3, value: 4, cost: 1500}
+                  - {level: 4, value: 3, cost: 4500}
+                  - {level: 5, value: 2, cost: 12000}
+
+              CAPACITY:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.capacity.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.capacity.description'
+                levels:
+                  - {level: 1, value: 10, cost: 100}
+                  - {level: 2, value: 20, cost: 400}
+                  - {level: 3, value: 40, cost: 1200}
+                  - {level: 4, value: 75, cost: 3500}
+                  - {level: 5, value: 125, cost: 10000}
+
+              DELIVERY_SPEED:
+                displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.delivery_speed.display_name'
+                description: 'i18n.simulator.new_year.elf.locations.0.sections.flowers.upgrades.delivery_speed.description'
+                levels:
+                  - {level: 1, value: 24, cost: 100}
+                  - {level: 2, value: 18, cost: 400}
+                  - {level: 3, value: 13, cost: 1200}
+                  - {level: 4, value: 9, cost: 3500}
+                  - {level: 5, value: 6, cost: 10000}

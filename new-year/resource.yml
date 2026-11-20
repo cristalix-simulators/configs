@@ -1,0 +1,33 @@
+simulator:
+  resource:
+    resources:
+      - name: money
+        displayName: 'i18n.simulator.new_year.board.boards.lb_money1.columns.1.name'
+        description: 'i18n.simulator.new_year.resource.resources.money.description'
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+        textDisplay:
+          text: 
+        shortFormat: true
+      - name: snowflakes
+        displayName: 'i18n.simulator.new_year.resource.resources.snowflakes.display_name'
+        description: 'i18n.simulator.new_year.resource.resources.snowflakes.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/quest/v1/icons/snowflakes.png
+        textDisplay:
+          text: 
+        shortFormat: true
+
+      - name: rezonit
+        displayName: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.crystal.title'
+        description: 'i18n.simulator.new_year.resource.resources.rezonit.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+        textDisplay:
+          text: 
+        shortFormat: false
+
+    initialResources:
+      money: 1000
+      snowflakes: 0
+      rezonit: 0

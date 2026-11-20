@@ -1,0 +1,44 @@
+wada:
+  npc:
+    npcs:
+      - &shop-pickaxe-shop
+        location: pickaxe-shop0
+        hitboxWidth: 1
+        hitboxHeight: 1.9
+        modelResourcePath: bedrock/npc/npc_pickaxe.model
+        modelVersion: bedrockModel2
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.shop_pickaxe|!|i18n.simulator.alien.shop.pickaxe.shops.pickaxe_shop.display_name'
+        metadata:
+          shop: pickaxe-shop
+          worldEntity: pickaxe-shop
+          hint: pickaxe-shop
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop1
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop2
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop3
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop4
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop5
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop6
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop7
+      - <<: *shop-pickaxe-shop
+        location: pickaxe-shop8
+simulator:
+  shop:
+    shops:
+      - id: pickaxe-shop
+        displayName: 'i18n.simulator.alien.shop.pickaxe.shops.pickaxe_shop.display_name'
+        paymentResources:
+          - money
+        categories:
+          - displayName: 'i18n.simulator.alien.shop.pickaxe.shops.pickaxe_shop.categories.0.display_name'
+            products:
+              - name: default-pickaxe
+                price:
+                  money: 5000
+                limit: 1

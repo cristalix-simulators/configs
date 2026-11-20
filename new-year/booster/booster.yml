@@ -1,0 +1,104 @@
+simulator:
+  booster:
+    boosters:
+      - &income-booster
+        type: stat-booster
+        name: local-profit-booster
+        displayName: 'i18n.simulator.new_year.booster.boosters.local_profit_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.local_profit_booster.description'
+        textureDisplay:
+          path: ${simulator.donate.displays.local-profit-booster.path}
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: booster_profit
+        boosterType: LOCAL
+        stat:
+          type: percent
+          name: income-bonus
+          value: 1.5
+        duration: PT30M
+        emoji: 
+
+      - <<: *income-booster
+        name: global-profit-booster
+        displayName: 'i18n.simulator.new_year.booster.boosters.global_profit_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.global_profit_booster.description'
+        boosterType: GLOBAL
+
+      - &production-booster
+        <<: *income-booster
+        name: local-production-booster
+        displayName: 'i18n.simulator.new_year.booster.boosters.local_production_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.local_production_booster.description'
+        textureDisplay:
+          path: ${simulator.donate.displays.local-production-booster.path}
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: booster_production
+        stat:
+          type: percent
+          name: production-bonus
+          value: 1.5
+        emoji: 
+
+      - <<: *production-booster
+        name: global-production-booster
+        displayName: 'i18n.simulator.new_year.booster.boosters.global_production_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.global_production_booster.description'
+        boosterType: GLOBAL
+
+      - &harvest-booster
+        <<: *income-booster
+        name: local-harvest-speed-booster
+        displayName: 'i18n.simulator.new_year.booster.boosters.local_harvest_speed_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.local_harvest_speed_booster.description'
+        textureDisplay:
+          path: ${simulator.donate.displays.local-harvest-speed-booster.path}
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: booster_harvest_speed
+        stat:
+          type: percent
+          name: harvest-speed
+          value: 1.5
+        emoji: 
+
+      - <<: *harvest-booster
+        name: global-harvest-speed-booster
+        displayName: 'i18n.simulator.new_year.booster.boosters.global_harvest_speed_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.global_harvest_speed_booster.description'
+        boosterType: GLOBAL
+
+      - &snowflake-booster
+        <<: *income-booster
+        name: local-snowflake-booster
+        displayName: 'i18n.simulator.new_year.booster.boosters.local_snowflake_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.local_snowflake_booster.description'
+        textureDisplay:
+          path: ${simulator.donate.displays.local-snowflake-booster.path}
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: CLAY_BALL
+            nbt:
+              nye: booster_snowflake
+        stat:
+          type: percent
+          name: snowflake-bonus
+          value: 1.5
+        emoji: 
+
+      - <<: *snowflake-booster
+        name: global-snowflake-booster
+        displayName: 'i18n.simulator.new_year.booster.boosters.global_snowflake_booster.display_name'
+        description: 'i18n.simulator.new_year.booster.boosters.global_snowflake_booster.description'
+        boosterType: GLOBAL

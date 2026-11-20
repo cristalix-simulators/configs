@@ -1,0 +1,418 @@
+wada:
+  tycoonPlate:
+    tycoonPlates:
+      - &plate-1
+        key: ore-in-plate-0
+        location: ore-in-plate0
+        label: 'i18n.simulator.alien.ore.tycoon_plates.ore_in_plate0.label'
+        hitboxHeight: 2
+        size: [2, 2, 2]
+        metadata:
+          ore-input-zone: true
+      - <<: *plate-1
+        key: ore-in-plate-1
+        location: ore-in-plate1
+      - <<: *plate-1
+        key: ore-in-plate-2
+        location: ore-in-plate2
+      - <<: *plate-1
+        key: ore-in-plate-3
+        location: ore-in-plate3
+      - <<: *plate-1
+        key: ore-in-plate-4
+        location: ore-in-plate4
+      - <<: *plate-1
+        key: ore-in-plate-5
+        location: ore-in-plate5
+      - <<: *plate-1
+        key: ore-in-plate-6
+        location: ore-in-plate6
+      - <<: *plate-1
+        key: ore-in-plate-7
+        location: ore-in-plate7
+      - <<: *plate-1
+        key: ore-in-plate-8
+        location: ore-in-plate8
+  zone:
+    zones:
+      - &plate-ORANGE
+        location: r-afk-zone-0
+        size: 4
+        height: 3
+        color: ORANGE
+        metadata:
+          ore-recycler-afk-zone: true
+      - <<: *plate-ORANGE
+        location: r-afk-zone-1
+      - <<: *plate-ORANGE
+        location: r-afk-zone-2
+      - <<: *plate-ORANGE
+        location: r-afk-zone-3
+      - <<: *plate-ORANGE
+        location: r-afk-zone-4
+      - <<: *plate-ORANGE
+        location: r-afk-zone-5
+      - <<: *plate-ORANGE
+        location: r-afk-zone-6
+      - <<: *plate-ORANGE
+        location: r-afk-zone-7
+      - <<: *plate-ORANGE
+        location: r-afk-zone-8
+  worldText:
+    worldTexts:
+      - location: r-afk-text-0
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
+      - location: r-afk-text-1
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
+      - location: r-afk-text-2
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
+      - location: r-afk-text-3
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
+      - location: r-afk-text-4
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
+      - location: r-afk-text-5
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
+      - location: r-afk-text-6
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
+      - location: r-afk-text-7
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
+      - location: r-afk-text-8
+        text: 'i18n.simulator.alien.ore.world_texts.afk_zone.text'
+simulator:
+  ore:
+    oreMineSound:
+      url: minecraft:alien_mining_hit
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    addInputOresSound:
+      url: minecraft:alien_ore_load
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    successRecycleSound:
+      url: minecraft:alien_recycler_success
+      volume: 100.0
+      pitch: 1.0
+      attenuation: LINEAR
+      skipIfAlreadyPlaying: true
+    offlineRecyclingPercent: 0.6
+    mineralDoublerChance: 0.5
+    ores:
+      - name: green-crystal
+        materials:
+          - GREEN_CRYSTAL_BLOCK
+        displayName: 'i18n.simulator.alien.ore.ores.green_crystal.display_name'
+        respawnInterval: pt5m
+        hardness: 0.25
+        loot:
+          mysterious-green-crystal: 1
+      - name: purple-crystal
+        materials:
+          - PURPLE_CRYSTAL_BLOCK
+        displayName: 'i18n.simulator.alien.ore.ores.purple_crystal.display_name'
+        respawnInterval: pt5m
+        hardness: 0.4
+        loot:
+          mysterious-purple-crystal: 1
+      - name: red-crystal
+        materials:
+          - RED_CRYSTAL_BLOCK
+        displayName: 'i18n.simulator.alien.ore.ores.red_crystal.display_name'
+        respawnInterval: pt5m
+        hardness: 0.6
+        loot:
+          mysterious-red-crystal: 1
+      - name: white-crystal
+        materials:
+          - WHITE_CRYSTAL_BLOCK
+        displayName: 'i18n.simulator.alien.ore.ores.white_crystal.display_name'
+        respawnInterval: pt5m
+        hardness: 0.8
+        loot:
+          mysterious-white-crystal: 1
+      - name: yellow-crystal
+        materials:
+          - YELLOW_CRYSTAL_BLOCK
+        displayName: 'i18n.simulator.alien.ore.ores.yellow_crystal.display_name'
+        respawnInterval: pt5m
+        hardness: 1.0
+        loot:
+          mysterious-yellow-crystal: 1
+    rawOres:
+      - name: mysterious-green-crystal
+        displayName: 'i18n.simulator.alien.ore.ores.green_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture
+      - name: mysterious-purple-crystal
+        displayName: 'i18n.simulator.alien.ore.ores.purple_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture_2
+      - name: mysterious-red-crystal
+        displayName: 'i18n.simulator.alien.ore.ores.red_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture_3
+      - name: mysterious-white-crystal
+        displayName: 'i18n.simulator.alien.ore.ores.white_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture_4
+      - name: mysterious-yellow-crystal
+        displayName: 'i18n.simulator.alien.ore.ores.yellow_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture_5
+    pickaxes:
+      - name: bad-pickaxe
+        displayName: 'i18n.simulator.alien.ore.pickaxes.bad_pickaxe.display_name'
+        description: 'i18n.simulator.alien.ore.pickaxes.bad_pickaxe.description'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            displayName: 'i18n.simulator.alien.common.colored_name|!|§7|!|i18n.simulator.alien.ore.pickaxes.bad_pickaxe.display_name'
+            material: IRON_PICKAXE
+            nbt:
+              sim_pickaxe: bad_pickaxe
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 0
+      - name: default-pickaxe
+        displayName: 'i18n.simulator.alien.ore.pickaxes.default_pickaxe.display_name'
+        description: 'i18n.simulator.alien.ore.pickaxes.bad_pickaxe.description'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            displayName: 'i18n.simulator.alien.common.colored_name|!|§b|!|i18n.simulator.alien.ore.pickaxes.default_pickaxe.display_name'
+            material: IRON_PICKAXE
+            nbt:
+              sim_pickaxe: pickaxe
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 0
+      - name: donate-pickaxe
+        displayName: 'i18n.simulator.alien.ore.pickaxes.donate_pickaxe.display_name'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            displayName: 'i18n.simulator.alien.common.colored_name|!|§e|!|i18n.simulator.alien.ore.pickaxes.donate_pickaxe.display_name'
+            material: DIAMOND_PICKAXE
+            nbt:
+              sim_pickaxe: donate_pickaxe
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 1
+    ufos:
+      - name: ufo
+        displayName: 'i18n.simulator.alien.ore.ufos.ufo.display_name'
+        modelDisplay:
+          path: bedrock/ufo/ufo.model
+        bagCapacity: 6
+        miningSpeed: pt3s
+        movementSpeed: 2
+        width: 2
+        height: 1.5
+    evolites:
+      - name: common-evolite
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.common'
+        rarity: COMMON
+        evolutions:
+          - greed
+          - fragile
+          - common-extraction
+          - fortune
+          - impulse
+          - recovery
+        textureDisplay:
+          path: simulator:textures/menu/evolite.png
+      - name: rare-evolite
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.rare'
+        rarity: RARE
+        evolutions:
+          - extraction
+          - accumulation
+          - lucky-orbit
+          - momentum
+          - enrichment
+          - reactivation
+        textureDisplay:
+          path: simulator:textures/menu/evolite_rare.png
+      - name: epic-evolite
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.epic'
+        rarity: EPIC
+        evolutions:
+          - aurora
+          - monolith
+          - plasmoid
+          - acceleration
+          - crystallization
+          - resurgence
+        textureDisplay:
+          path: simulator:textures/menu/evolite_epic.png
+      - name: legendary-evolite
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.legendary'
+        rarity: LEGENDARY
+        evolutions:
+          - singularity
+          - eclipse
+          - stellar-fortune
+          - warp
+          - prism
+          - pulsar
+        textureDisplay:
+          path: simulator:textures/menu/evolite_legendary.png
+      - name: mythic-evolite
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.mythic'
+        rarity: MYTHIC
+        evolutions:
+          - absolute-zero
+          - genesis
+          - quasar
+          - recursion
+          - hyperspace
+          - transmutation
+        textureDisplay:
+          path: simulator:textures/menu/evolite_mythic.png
+    recycler:
+      afkSpeedMultiplier: 2.0
+      recipes:
+        - inputItemName: mysterious-green-crystal
+          outputItemName: common-evolite
+          processDuration: pt3s
+        - inputItemName: mysterious-purple-crystal
+          outputItemName: rare-evolite
+          processDuration: pt3s
+        - inputItemName: mysterious-red-crystal
+          outputItemName: epic-evolite
+          processDuration: pt3s
+        - inputItemName: mysterious-white-crystal
+          outputItemName: legendary-evolite
+          processDuration: pt3s
+        - inputItemName: mysterious-yellow-crystal
+          outputItemName: mythic-evolite
+          processDuration: pt3s
+      bars:
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-0
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-1
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-2
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-3
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-4
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-5
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-6
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-7
+        - size:
+            - 3.5
+            - 0.5
+          location: recycler-bar-8
+    mineRefreshers:
+      - name: mine-refresher
+        displayName: 'i18n.simulator.alien.ore.mine_refreshers.mine_refresher.display_name'
+        description: 'i18n.simulator.alien.ore.mine_refreshers.mine_refresher.description'
+        textureDisplay:
+          path: ${simulator.donate.displays.mine-refresher.path}

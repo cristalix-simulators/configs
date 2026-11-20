@@ -1,0 +1,43 @@
+simulator:
+  guide:
+    stages:
+      - id: quests
+        displayName: 'i18n.simulator.alien.guide.stages.quests.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-quest
+              npcKey: guide-9
+              dialog:
+                title: 'i18n.simulator.alien.guide.stages.introduction.requirements.0.dialog.title'
+                dialogLines:
+                  - &guide-dialog-line
+                    text: 'i18n.simulator.alien.guide.stages.quests.requirements.0.dialog.dialog_lines.0.text'
+                    dialogIcon: ${simulator.guide.dialogLine.dialogIcon}
+                    iconValue: ${simulator.guide.dialogLine.iconValue}
+                answerOptions:
+                  - text: 'i18n.simulator.alien.guide.answer_options.understood'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.talk_with_npc'
+                objectKey: guide-9
+            explanation: 'i18n.simulator.alien.guide.stages.quests.requirements.0.explanation'
+          - requirement:
+              type: complete-quest
+              id: complete-quest
+              branchId: location-0
+              quantity: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.alien.guide.hint.open_quests'
+                metadataValue: quest
+              - type: element
+                handlerId: quest-menu
+                sequenceId: quest-menu
+            explanation: 'i18n.simulator.alien.guide.stages.quests.requirements.1.explanation'
+        next:
+          - stage: rebirth

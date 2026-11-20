@@ -1,0 +1,41 @@
+simulator:
+  beeswarm:
+    bee:
+      abilities:
+        - type: red-pulse
+          name: red-pulse
+          displayName: 'Красный импульс'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: red-pulse
+          tokenLifetime: PT8S
+          maxHops: 12
+          hopRange: 12
+          hopInterval: PT0.2S
+          perLevelBonus: 0.05
+          collectPattern: &pulse-pattern
+            type: static
+            pattern:
+              - '-+-'
+              - '+++'
+              - '-+-'
+          flowerColors:
+            RED: 1.0
+            WHITE: 0.5
+            BLUE: 0.25
+        - type: blue-pulse
+          name: blue-pulse
+          displayName: 'Синий импульс'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: blue-pulse
+          tokenLifetime: PT8S
+          maxHops: 12
+          hopRange: 12
+          hopInterval: PT0.2S
+          perLevelBonus: 0.05
+          collectPattern: *pulse-pattern
+          flowerColors:
+            BLUE: 1.0
+            WHITE: 0.5
+            RED: 0.25

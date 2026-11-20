@@ -1,0 +1,30 @@
+simulator:
+  beeswarm:
+    bee:
+      abilities:
+        - type: buff
+          name: focus
+          displayName: 'Фокус'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: focus
+          buffTextureDisplay:
+            path: simulator:textures/buff/ability/focus.png
+          tokenLifetime: PT8S
+          stats:
+            critical-chance: 0.03
+          duration: PT15S
+          maxStacks: 10
+        - type: buff
+          name: melody
+          displayName: 'Мелодия'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: melody
+          buffTextureDisplay:
+            path: simulator:textures/buff/ability/melody.png
+          tokenLifetime: PT8S
+          stats:
+            pollen: 0.1
+          duration: PT20S
+          maxStacks: 5

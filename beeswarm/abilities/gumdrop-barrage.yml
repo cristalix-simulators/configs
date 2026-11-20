@@ -1,0 +1,25 @@
+simulator:
+  beeswarm:
+    bee:
+      abilities:
+        - type: gumdrop-barrage
+          name: gumdrop-barrage
+          displayName: 'Мармеладный обстрел'
+          modelDisplay:
+            path: bedrock/beeswarm/token.model
+            texturePath: gumdrop-barrage
+          tokenLifetime: PT8S
+          count: 8
+          spreadRadius: 8
+          blobRadius: 2.5
+          gooDuration: PT20S
+          fallHeight: 12
+          fallTime: PT0.8S
+          dropInterval: PT0.1S
+          textures:
+            - MEDIUM_SLIME_BLOB_0
+            - MEDIUM_SLIME_BLOB_1
+            - MEDIUM_SLIME_BLOB_2
+            - MEDIUM_SLIME_BLOB_3
+          size: 2
+          splashParticle: SLIME

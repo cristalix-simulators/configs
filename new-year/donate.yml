@@ -1,0 +1,773 @@
+simulator:
+  donate:
+    season: season-1
+    globalDiscount: 0
+    tags:
+      value:
+        emoji: "§f★"
+        color: '#35634bff'
+        text: 'i18n.simulator.new_year.donate.tags.value.text'
+        tooltip: 'i18n.simulator.new_year.donate.tags.value.tooltip'
+      new:
+        emoji: "§f"
+        color: '#345f88ff'
+        text: 'i18n.simulator.new_year.donate.tags.new.text'
+        tooltip: 'i18n.simulator.new_year.donate.tags.new.tooltip'
+      booster:
+        emoji: "§f✦"
+        color: '#694982ff'
+        text: 'i18n.simulator.new_year.donate.tags.booster.text'
+        tooltip: 'i18n.simulator.new_year.donate.tags.booster.tooltip'
+      exclusive:
+        emoji: "§f✧"
+        color: '#873e55ff'
+        text: 'i18n.simulator.new_year.donate.tags.exclusive.text'
+        tooltip: 'i18n.simulator.new_year.donate.tags.exclusive.tooltip'
+      automation:
+        emoji: "§f⚙"
+        color: '#286a70ff'
+        text: 'i18n.simulator.new_year.donate.tags.automation.text'
+        tooltip: 'i18n.simulator.new_year.donate.tags.automation.tooltip'
+      offline:
+        emoji: "§f☾"
+        color: '#505969ff'
+        text: 'i18n.simulator.new_year.donate.tags.offline.text'
+        tooltip: 'i18n.simulator.new_year.donate.tags.offline.tooltip'
+    prices:
+      patron-key:
+        '1': 149
+      patron-slot:
+        '1': 499
+      upgrade-tree-reset:
+        '1': 149
+      pet-slot-1:
+        '1': 499
+      pet-slot-2:
+        '1': 599
+      gift-storage-donate-slots:
+        '1': 249
+      inventory-donate-slots:
+        '1': 349
+      gift-inventory-donate-slots:
+        '1': 299
+      loot-box-fast-open:
+        '1': 499
+      loot-box-auto-open:
+        '1': 499
+      loot-box-x5-open:
+        '1': 399
+      gift-sack:
+        '1': 99
+      legendary-shears:
+        '1': 399
+      legendary-axe:
+        '1': 399
+      toy-machine-l1:
+        '1': 199
+      toy-machine-l2:
+        '1': 299
+
+      toy-machine-l3:
+        '1': 299
+
+      local-profit-booster:
+        '1': 129
+        '5': 625
+        '10': 1225
+      local-production-booster:
+        '1': 129
+        '5': 625
+        '10': 1225
+      local-harvest-speed-booster:
+        '1': 129
+        '5': 625
+        '10': 1225
+      local-snowflake-booster:
+        '1': 129
+        '5': 625
+        '10': 1225
+      local-booster-pack:
+        '1': 449
+        '5': 2149
+        '10': 4149
+      global-booster-pack:
+        '1': 699
+        '5': 3299
+        '10': 6449
+      game-object-sorter:
+        '1': 349
+      offline-elf-income:
+        '1': 499
+      cargo-module:
+        '1': 299
+      auto-event-gift-collection:
+        '1': 249
+      global-profit-booster:
+        '1': 199
+        '5': 965
+        '10': 1890
+      global-production-booster:
+        '1': 199
+        '5': 965
+        '10': 1890
+      global-harvest-speed-booster:
+        '1': 199
+        '5': 965
+        '10': 1890
+      global-snowflake-booster:
+        '1': 199
+        '5': 965
+        '10': 1890
+      legendary-tool-pack:
+        '1': 649
+      starter-pack:
+        '1': 749
+      advanced-pack:
+        '1': 1049
+      infinite-sleigh-fuel:
+        '1': 699
+      fast-nature-respawn:
+        '1': 499
+      rare-flower-luck:
+        '1': 249
+      awakening-crystal:
+        '1': 49
+        '5': 238
+        '10': 465
+      pet-protection-catalyst:
+        '1': 69
+        '5': 334
+        '10': 655
+      tireless-elves:
+        '1': 699
+      extra-energy:
+        '1': 299
+      fast-energy-recovery:
+        '1': 299
+      extra-elf-slot:
+        '1': 399
+      elf-skin:
+        '1': 399
+      fast-order-refresh:
+        '1': 199
+      offline-processing:
+        '1': 299
+      recycler-speed-x2:
+        '1': 399
+      premium-battle-pass:
+        '1': 399
+      gift-battle-pass:
+        '1': 349
+      special-battle-pass:
+        '1': 899
+      battle-pass-skip-level:
+        '1': 1
+    displays:
+      patron-key:
+        type: text
+        text: ""
+      patron-slot:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/patron-slot.png
+      upgrade-tree-reset:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/menu/upgrade-tree-reset.png
+      gift-storage-donate-slots:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/gift-storage-plus100.png
+      inventory-donate-slots:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/toy-inventory-plus100.png
+      gift-inventory-donate-slots:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/gift-inventory-x2.png
+      legendary-shears:
+        type: model
+        path: bedrock/tools/peppermint_shears.model
+        texturePath: texture
+        animation: idle
+        rotation:
+          - 0
+          - 0
+          - 30
+        pos:
+          - -5
+          - 14
+          - 0
+        baseSize: 24
+      legendary-tool-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/tools/legendary-tool-pack.png
+      pet-slot-1:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/pets/pet-slot-1.png
+      pet-slot-2:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/pets/pet-slot-2.png
+      loot-box-fast-open:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/cases/loot-box-fast-open.png
+      loot-box-auto-open:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/cases/loot-box-auto-open.png
+      loot-box-x5-open:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/cases/loot-box-x5-open.png
+      gift-sack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/cases/gift-sack.png
+      local-profit-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png?t=1
+      local-production-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/production-booster.png?t=1
+      local-harvest-speed-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png?t=1
+      local-snowflake-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/snowflake-booster.png?t=1
+      local-booster-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/local-booster-pack.png?t=1
+      global-booster-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/global-booster-pack.png?t=1
+      game-object-sorter:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/best-pet-sorter.png
+      offline-elf-income:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/offline-income.png
+      cargo-module:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/cargo-module.png
+      auto-event-gift-collection:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/auto-event-gift-collection.png
+      global-profit-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/profit-booster.png?t=1
+      global-production-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/production-booster.png?t=1
+      global-harvest-speed-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/ore-respawn-booster.png?t=1
+      global-snowflake-booster:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/boosters/snowflake-booster.png?t=1
+      starter-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/starter-pack.png
+      advanced-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/advanced-pack.png
+      infinite-sleigh-fuel:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/perks/angel-wings.png
+      fast-nature-respawn:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/perks/fast-nature-respawn.png
+      rare-flower-luck:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/perks/rare-flower-luck.png
+      awakening-crystal:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+      pet-protection-catalyst:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/pets/pet-protection-catalyst.png
+      tireless-elves:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/tireless-elves.png
+      extra-energy:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-x2.png
+      fast-energy-recovery:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-recovery.png
+      extra-elf-slot:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-slot.png
+      elf-skin:
+        type: model
+        path: bedrock/npcs/elf6.model
+        texturePath: texture
+        animation: idle
+        pos:
+          - 0
+          - 15
+          - 0
+        baseSize: 30
+        rotation:
+          - 0
+          - 200
+          - 0
+      fast-order-refresh:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/travel/fast-order-refresh.png?t=3
+      offline-processing:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/offline-processing.png
+      recycler-speed-x2:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/workshop/recycler-speed-x2.png
+    products:
+    - id: cat-dragon
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/menu/menu_pet.png
+      price:
+        '1': 199
+      category: GAME_ITEM
+      humanDescription: Косметический котик Дракон над хотбаром
+      limit: 1
+
+    - id: cat-astronaut
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/menu/menu_pet.png
+      price:
+        '1': 249
+      category: GAME_ITEM
+      humanDescription: Косметический котик Космонавт над хотбаром
+      limit: 1
+
+    - id: cat-king
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/menu/menu_pet.png
+      price:
+        '1': 299
+      category: GAME_ITEM
+      humanDescription: Косметический котик Король над хотбаром
+      limit: 1
+
+    - id: cat-sakura
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/menu/menu_pet.png
+      price:
+        '1': 199
+      category: GAME_ITEM
+      humanDescription: Косметический котик Сакура над хотбаром
+      limit: 1
+    - id: patron-key
+      display: ${simulator.donate.displays.patron-key}
+      price:
+        '1': ${simulator.donate.prices.patron-key.1}
+      category: LOOT_BOX
+      allowBonuses: false
+      humanDescription: Ключ призыва покровителя
+      limit: -1
+    - id: patron-slot
+      display: ${simulator.donate.displays.patron-slot}
+      price:
+        '1': ${simulator.donate.prices.patron-slot.1}
+      category: GAME_ITEM
+      humanDescription: Дополнительный активный слот для покровителя
+      limit: 1
+    - id: pet-slot-1
+      display: ${simulator.donate.displays.pet-slot-1}
+      price:
+        '1': ${simulator.donate.prices.pet-slot-1.1}
+      category: GAME_ITEM
+      humanDescription: Первый дополнительный активный слот питомца
+      limit: 1
+    - id: pet-slot-2
+      display: ${simulator.donate.displays.pet-slot-2}
+      price:
+        '1': ${simulator.donate.prices.pet-slot-2.1}
+      category: GAME_ITEM
+      humanDescription: Второй дополнительный активный слот питомца
+      limit: 1
+    - id: inventory-donate-slots
+      display: ${simulator.donate.displays.inventory-donate-slots}
+      price:
+        '1': ${simulator.donate.prices.inventory-donate-slots.1}
+      category: GAME_ITEM
+      humanDescription: "Добавляет по 100 мест для игрушек, питомцев и аур"
+      limit: 1
+    - id: loot-box-fast-open
+      display: ${simulator.donate.displays.loot-box-fast-open}
+      price:
+        '1': ${simulator.donate.prices.loot-box-fast-open.1}
+      category: GAME_ITEM
+      humanDescription: Быстрое открытие новогодних кейсов
+    - id: loot-box-auto-open
+      display: ${simulator.donate.displays.loot-box-auto-open}
+      price:
+        '1': ${simulator.donate.prices.loot-box-auto-open.1}
+      category: GAME_ITEM
+      humanDescription: Автоматическое открытие новогодних кейсов
+    - id: loot-box-x5-open
+      display: ${simulator.donate.displays.loot-box-x5-open}
+      price:
+        '1': ${simulator.donate.prices.loot-box-x5-open.1}
+      category: GAME_ITEM
+      humanDescription: Открытие пяти новогодних кейсов одновременно
+    - id: gift-sack
+      display: ${simulator.donate.displays.gift-sack}
+      price:
+        '1': ${simulator.donate.prices.gift-sack.1}
+      category: GAME_ITEM
+      humanDescription: Пять случайных подарков максимальной открытой локации. Выдаются сразу после покупки
+    - id: legendary-shears
+      display: ${simulator.donate.displays.legendary-shears}
+      price:
+        '1': ${simulator.donate.prices.legendary-shears.1}
+      category: GAME_ITEM
+      humanDescription: Легендарные праздничные ножницы
+    - id: legendary-axe
+      price:
+        '1': ${simulator.donate.prices.legendary-axe.1}
+      category: GAME_ITEM
+      humanDescription: Легендарный новогодний топор
+      display:
+        type: bukkit-item
+        itemStack:
+          material: DIAMOND_AXE
+          unbreakable: true
+          nbt:
+            nye: axe_donate
+            NoEquipped: '1'
+            CanDestroy:
+            - minecraft:log
+            - minecraft:log2
+
+    - id: reset-rebirth-talent-tree
+      display: ${simulator.donate.displays.upgrade-tree-reset}
+      price:
+        '1': ${simulator.donate.prices.upgrade-tree-reset.1}
+      category: GAME_ITEM
+      humanDescription: Сброс ветки улучшений с возвратом потраченных очков
+      limit: -1
+
+    - id: toy-machine-l1
+      price:
+        '1': ${simulator.donate.prices.toy-machine-l1.1}
+      category: GAME_ITEM
+      humanDescription: Доступ к автомату игрушек первого уровня
+      limit: 1
+      display:
+        type: model
+        path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+        animation: idle
+        baseSize: 45
+
+    - id: toy-machine-l2
+      price:
+        '1': ${simulator.donate.prices.toy-machine-l2.1}
+      category: GAME_ITEM
+      humanDescription: Доступ к автомату игрушек второго уровня
+      limit: 1
+      display:
+        type: model
+        path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+        animation: idle
+        baseSize: 45
+
+    - id: toy-machine-l3
+      price:
+        '1': ${simulator.donate.prices.toy-machine-l3.1}
+      category: GAME_ITEM
+      humanDescription: Доступ к автомату игрушек третьего уровня
+      limit: 1
+      display:
+        type: model
+        path: bedrock/decorations/winner_claw_machine_v12_gold_vip_holiday.model
+        animation: idle
+        baseSize: 45
+
+    - id: local-profit-booster
+      display: ${simulator.donate.displays.local-profit-booster}
+      price:
+        '1': ${simulator.donate.prices.local-profit-booster.1}
+        '5': ${simulator.donate.prices.local-profit-booster.5}
+        '10': ${simulator.donate.prices.local-profit-booster.10}
+      category: BOOSTER
+      humanDescription: "Личный бустер дохода"
+      limit: -1
+    - id: local-production-booster
+      display: ${simulator.donate.displays.local-production-booster}
+      price:
+        '1': ${simulator.donate.prices.local-production-booster.1}
+        '5': ${simulator.donate.prices.local-production-booster.5}
+        '10': ${simulator.donate.prices.local-production-booster.10}
+      category: BOOSTER
+      humanDescription: "Личный бустер добычи"
+      limit: -1
+    - id: local-harvest-speed-booster
+      display: ${simulator.donate.displays.local-harvest-speed-booster}
+      price:
+        '1': ${simulator.donate.prices.local-harvest-speed-booster.1}
+        '5': ${simulator.donate.prices.local-harvest-speed-booster.5}
+        '10': ${simulator.donate.prices.local-harvest-speed-booster.10}
+      category: BOOSTER
+      humanDescription: "Личный бустер скорости добычи"
+      limit: -1
+    - id: local-snowflake-booster
+      display: ${simulator.donate.displays.local-snowflake-booster}
+      price:
+        '1': ${simulator.donate.prices.local-snowflake-booster.1}
+        '5': ${simulator.donate.prices.local-snowflake-booster.5}
+        '10': ${simulator.donate.prices.local-snowflake-booster.10}
+      category: BOOSTER
+      humanDescription: "Личный бустер снежинок"
+      limit: -1
+    - id: local-booster-pack
+      display: ${simulator.donate.displays.local-booster-pack}
+      price:
+        '1': ${simulator.donate.prices.local-booster-pack.1}
+        '5': ${simulator.donate.prices.local-booster-pack.5}
+        '10': ${simulator.donate.prices.local-booster-pack.10}
+      category: BOOSTER
+      humanDescription: "Набор личных бустеров"
+      limit: -1
+    - id: global-booster-pack
+      display: ${simulator.donate.displays.global-booster-pack}
+      price:
+        '1': ${simulator.donate.prices.global-booster-pack.1}
+        '5': ${simulator.donate.prices.global-booster-pack.5}
+        '10': ${simulator.donate.prices.global-booster-pack.10}
+      category: BOOSTER
+      humanDescription: Набор глобальных бустеров
+      limit: -1
+    - id: game-object-sorter
+      display: ${simulator.donate.displays.game-object-sorter}
+      price:
+        '1': ${simulator.donate.prices.game-object-sorter.1}
+      category: GAME_ITEM
+      humanDescription: Сортировка питомцев по редкости и характеристикам
+      limit: 1
+    - id: offline-elf-income
+      display: ${simulator.donate.displays.offline-elf-income}
+      price:
+        '1': ${simulator.donate.prices.offline-elf-income.1}
+      category: GAME_ITEM
+      humanDescription: "Эльфы работают вне игры с половиной обычной скорости"
+      limit: 1
+
+    - id: extra-energy
+      display: ${simulator.donate.displays.extra-energy}
+      price:
+        '1': ${simulator.donate.prices.extra-energy.1}
+      category: GAME_ITEM
+      humanDescription: Удвоенный максимальный запас энергии эльфов
+      limit: 1
+
+    - id: fast-energy-recovery
+      display: ${simulator.donate.displays.fast-energy-recovery}
+      price:
+        '1': ${simulator.donate.prices.fast-energy-recovery.1}
+      category: GAME_ITEM
+      humanDescription: Удвоенная скорость восстановления энергии эльфов
+      limit: 1
+
+    - id: auto-event-gift-collection
+      limit: 1
+      display: ${simulator.donate.displays.auto-event-gift-collection}
+      price:
+        '1': ${simulator.donate.prices.auto-event-gift-collection.1}
+      category: GAME_ITEM
+      humanDescription: Автоматический сбор подарков новогодних событий
+    - id: global-profit-booster
+      display: ${simulator.donate.displays.global-profit-booster}
+      price:
+        '1': ${simulator.donate.prices.global-profit-booster.1}
+        '5': ${simulator.donate.prices.global-profit-booster.5}
+        '10': ${simulator.donate.prices.global-profit-booster.10}
+      category: BOOSTER
+      humanDescription: Глобальный бустер дохода
+      limit: -1
+    - id: global-production-booster
+      display: ${simulator.donate.displays.global-production-booster}
+      price:
+        '1': ${simulator.donate.prices.global-production-booster.1}
+        '5': ${simulator.donate.prices.global-production-booster.5}
+        '10': ${simulator.donate.prices.global-production-booster.10}
+      category: BOOSTER
+      humanDescription: Глобальный бустер добычи
+      limit: -1
+    - id: global-harvest-speed-booster
+      display: ${simulator.donate.displays.global-harvest-speed-booster}
+      price:
+        '1': ${simulator.donate.prices.global-harvest-speed-booster.1}
+        '5': ${simulator.donate.prices.global-harvest-speed-booster.5}
+        '10': ${simulator.donate.prices.global-harvest-speed-booster.10}
+      category: BOOSTER
+      humanDescription: Глобальный бустер скорости добычи
+      limit: -1
+    - id: global-snowflake-booster
+      display: ${simulator.donate.displays.global-snowflake-booster}
+      price:
+        '1': ${simulator.donate.prices.global-snowflake-booster.1}
+        '5': ${simulator.donate.prices.global-snowflake-booster.5}
+        '10': ${simulator.donate.prices.global-snowflake-booster.10}
+      category: BOOSTER
+      humanDescription: Глобальный бустер снежинок
+      limit: -1
+    - id: legendary-tool-pack
+      limit: 1
+      display: ${simulator.donate.displays.legendary-tool-pack}
+      price:
+        '1': ${simulator.donate.prices.legendary-tool-pack.1}
+      category: GAME_ITEM
+      humanDescription: Набор легендарных новогодних инструментов
+    - id: starter-pack
+      display: ${simulator.donate.displays.starter-pack}
+      price:
+        '1': ${simulator.donate.prices.starter-pack.1}
+      category: GAME_ITEM
+      humanDescription: Набор энергии, восстановления и рабочих мест для эльфов
+    - id: advanced-pack
+      display: ${simulator.donate.displays.advanced-pack}
+      price:
+        '1': ${simulator.donate.prices.advanced-pack.1}
+      category: GAME_ITEM
+      humanDescription: Набор открытия кейсов x5, быстрого и автоматического открытия
+    - id: infinite-sleigh-fuel
+      limit: 1
+      display: ${simulator.donate.displays.infinite-sleigh-fuel}
+      price:
+        '1': ${simulator.donate.prices.infinite-sleigh-fuel.1}
+      category: GAME_ITEM
+      humanDescription: "Бездонный бак: полеты на санях без расхода топлива и заправки до конца сезона"
+    - id: fast-nature-respawn
+      limit: 1
+      display: ${simulator.donate.displays.fast-nature-respawn}
+      price:
+        '1': ${simulator.donate.prices.fast-nature-respawn.1}
+      category: GAME_ITEM
+      humanDescription: "Ускоряет восстановление цветов и деревьев"
+    - id: rare-flower-luck
+      display: ${simulator.donate.displays.rare-flower-luck}
+      price:
+        '1': ${simulator.donate.prices.rare-flower-luck.1}
+      category: GAME_ITEM
+      humanDescription: Повышенный шанс появления редких цветов
+    - id: awakening-crystal
+      display: ${simulator.donate.displays.awakening-crystal}
+      price:
+        '1': ${simulator.donate.prices.awakening-crystal.1}
+        '5': ${simulator.donate.prices.awakening-crystal.5}
+        '10': ${simulator.donate.prices.awakening-crystal.10}
+      category: GAME_ITEM
+      humanDescription: "Резонит для пробуждения питомцев"
+    - id: awakening-protection-catalyst
+      limit: -1
+      display: ${simulator.donate.displays.pet-protection-catalyst}
+      price:
+        '1': ${simulator.donate.prices.pet-protection-catalyst.1}
+        '5': ${simulator.donate.prices.pet-protection-catalyst.5}
+        '10': ${simulator.donate.prices.pet-protection-catalyst.10}
+      category: GAME_ITEM
+      humanDescription: Защита питомца при пробуждении или подарка при улучшении. Расходуется за каждую защищенную попытку
+    - id: tireless-elves
+      limit: 1
+      display: ${simulator.donate.displays.tireless-elves}
+      price:
+        '1': ${simulator.donate.prices.tireless-elves.1}
+      category: GAME_ITEM
+      humanDescription: Эльфы работают без накопления усталости
+    - id: extra-energy
+      display: ${simulator.donate.displays.extra-energy}
+      price:
+        '1': ${simulator.donate.prices.extra-energy.1}
+      category: GAME_ITEM
+      humanDescription: Увеличенный запас энергии для заданий эльфов
+    - id: fast-energy-recovery
+      display: ${simulator.donate.displays.fast-energy-recovery}
+      price:
+        '1': ${simulator.donate.prices.fast-energy-recovery.1}
+      category: GAME_ITEM
+      humanDescription: Ускоренное восстановление энергии заданий
+    - id: extra-elf-slot
+      display: ${simulator.donate.displays.extra-elf-slot}
+      price:
+        '1': ${simulator.donate.prices.extra-elf-slot.1}
+      category: GAME_ITEM
+      humanDescription: Дополнительное рабочее место для эльфа в каждой секции каждой локации
+      limit: 1
+    - id: fast-order-refresh
+      display: ${simulator.donate.displays.fast-order-refresh}
+      price:
+        '1': ${simulator.donate.prices.fast-order-refresh.1}
+      category: GAME_ITEM
+      humanDescription: Ускоренное появление новых предложений заказов
+    - id: offline-processing
+      display: ${simulator.donate.displays.offline-processing}
+      price:
+        '1': ${simulator.donate.prices.offline-processing.1}
+      category: GAME_ITEM
+      humanDescription: Переработка материалов во время отсутствия игрока
+    - id: recycler-speed-x2
+      display: ${simulator.donate.displays.recycler-speed-x2}
+      price:
+        '1': ${simulator.donate.prices.recycler-speed-x2.1}
+      category: GAME_ITEM
+      humanDescription: Удвоенная скорость переработки дерева и цветов
+      limit: 1
+    - id: premium-battle-pass
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/menu/money.png
+      price:
+        '1': ${simulator.donate.prices.premium-battle-pass.1}
+      category: GAME_ITEM
+      humanDescription: "Премиум боевого пропуска"
+
+    - id: special-battle-pass
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/menu/money.png
+      price:
+        '1': ${simulator.donate.prices.special-battle-pass.1}
+      category: GAME_ITEM
+      humanDescription: "Премиум боевого пропуска с дополнительным уровнем"
+
+    - id: gift-battle-pass
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/menu/money.png
+      price:
+        '1': ${simulator.donate.prices.gift-battle-pass.1}
+      category: GAME_ITEM
+      humanDescription: "Боевой пропуск в подарок"
+
+    - id: battle-pass-skip-level
+      display:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/menu/money.png
+      price:
+        '1': ${simulator.donate.prices.battle-pass-skip-level.1}
+      category: GAME_ITEM
+      humanDescription: "Добавляет один уровень боевого пропуска"
+    bundles:
+      - id: starter-pack
+        products:
+          extra-energy: 1
+          fast-energy-recovery: 1
+          extra-elf-slot: 1
+
+      - id: advanced-pack
+        products:
+          loot-box-x5-open: 1
+          loot-box-fast-open: 1
+          loot-box-auto-open: 1
+
+      - id: local-booster-pack
+        products:
+          local-profit-booster: 1
+          local-production-booster: 1
+          local-harvest-speed-booster: 1
+          local-snowflake-booster: 1
+
+      - id: global-booster-pack
+        products:
+          global-profit-booster: 1
+          global-production-booster: 1
+          global-harvest-speed-booster: 1
+          global-snowflake-booster: 1

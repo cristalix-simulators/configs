@@ -1,0 +1,268 @@
+wada:
+  npc:
+    npcs:
+      - &npc-location
+        location: location-npc0
+        hitboxWidth: 1.0
+        hitboxHeight: 1.65
+        modelResourcePath: bedrock/npc/npc_location.model
+        modelVersion: bedrockModel2
+        currentModelAnimationId: animation.ac.bob
+        customName: 'i18n.simulator.alien.npc.label|!|i18n.simulator.alien.npc.names.world_world|!|i18n.simulator.alien.control_panel.locations_block'
+        metadata:
+          teleport-world-menu: true
+          worldEntity: location-npc
+          hint: world-teleport
+      - <<: *npc-location
+        location: location-npc1
+      - <<: *npc-location
+        location: location-npc2
+      - <<: *npc-location
+        location: location-npc3
+      - <<: *npc-location
+        location: location-npc4
+      - <<: *npc-location
+        location: location-npc5
+      - <<: *npc-location
+        location: location-npc6
+      - <<: *npc-location
+        location: location-npc7
+      - <<: *npc-location
+        location: location-npc8
+simulator:
+  world:
+    startingWorldId: '1'
+    worlds:
+      - id: '1'
+        teleportY: 0
+        displayName: 'i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        description: 'i18n.simulator.alien.world.worlds.lunar_outpost.description'
+        previewTexture:
+          path: ${simulator.storage}/alien/locations/1.png
+        constantTime: 1000
+        map:
+          group: AlienSimulator
+          name: '1'
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.location}
+          - ${simulator.world.entityMetadata.npc.awakening}
+          - ${simulator.world.entityMetadata.npc.glossary}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.eggShop}
+          - ${simulator.world.entityMetadata.npc.eventShop}
+          - ${simulator.world.entityMetadata.npc.pickaxeShop}
+          - ${simulator.world.entityMetadata.npc.quest}
+          - ${simulator.world.entityMetadata.npc.rebirth}
+          - ${simulator.world.entityMetadata.npc.scanner}
+          - ${simulator.world.entityMetadata.npc.tutorial}
+      - id: '2'
+        teleportY: 75
+        displayName: 'i18n.simulator.alien.world.worlds.brainrot_planet.display_name'
+        description: 'i18n.simulator.alien.world.worlds.brainrot_planet.description'
+        previewTexture:
+          path: ${simulator.storage}/alien/locations/2.png
+        constantTime: 2000
+        map:
+          group: AlienSimulator
+          name: '2'
+        requirements:
+          - id: world-2-access-requirement-1
+            type: rebirth
+            value: 3
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.location}
+          - ${simulator.world.entityMetadata.npc.awakening}
+          - ${simulator.world.entityMetadata.npc.glossary}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.eggShop}
+          - ${simulator.world.entityMetadata.npc.eventShop}
+          - ${simulator.world.entityMetadata.npc.pickaxeShop}
+          - ${simulator.world.entityMetadata.npc.quest}
+          - ${simulator.world.entityMetadata.npc.rebirth}
+          - ${simulator.world.entityMetadata.npc.scanner}
+          - ${simulator.world.entityMetadata.npc.tutorial}
+      - id: '3'
+        teleportY: 43
+        displayName: 'i18n.simulator.alien.world.worlds.scp_planet.display_name'
+        description: 'i18n.simulator.alien.world.worlds.scp_planet.description'
+        previewTexture:
+          path: ${simulator.storage}/alien/locations/3.png
+        constantTime: 3000
+        map:
+          group: AlienSimulator
+          name: '3'
+        requirements:
+          - id: world-3-access-requirement-1
+            type: rebirth
+            value: 8
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.location}
+          - ${simulator.world.entityMetadata.npc.awakening}
+          - ${simulator.world.entityMetadata.npc.glossary}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.eggShop}
+          - ${simulator.world.entityMetadata.npc.eventShop}
+          - ${simulator.world.entityMetadata.npc.pickaxeShop}
+          - ${simulator.world.entityMetadata.npc.quest}
+          - ${simulator.world.entityMetadata.npc.rebirth}
+          - ${simulator.world.entityMetadata.npc.scanner}
+          - ${simulator.world.entityMetadata.npc.tutorial}
+      - id: '4'
+        teleportY: 60
+        displayName: 'i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        description: 'i18n.simulator.alien.world.worlds.acid_swamps.description'
+        previewTexture:
+          path: ${simulator.storage}/alien/locations/4.png
+        constantTime: 4000
+        map:
+          group: AlienSimulator
+          name: '4'
+        requirements:
+          - id: world-4-access-requirement-1
+            type: rebirth
+            value: 14
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.location}
+          - ${simulator.world.entityMetadata.npc.awakening}
+          - ${simulator.world.entityMetadata.npc.glossary}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.eggShop}
+          - ${simulator.world.entityMetadata.npc.eventShop}
+          - ${simulator.world.entityMetadata.npc.pickaxeShop}
+          - ${simulator.world.entityMetadata.npc.quest}
+          - ${simulator.world.entityMetadata.npc.rebirth}
+          - ${simulator.world.entityMetadata.npc.scanner}
+          - ${simulator.world.entityMetadata.npc.tutorial}
+      - id: '5'
+        teleportY: 60
+        displayName: 'i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        description: 'i18n.simulator.alien.world.worlds.abandoned_ship.description'
+        previewTexture:
+          path: ${simulator.storage}/alien/locations/5.png
+        constantTime: 5000
+        map:
+          group: AlienSimulator
+          name: '5'
+        requirements:
+          - id: world-5-access-requirement-1
+            type: rebirth
+            value: 22
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.location}
+          - ${simulator.world.entityMetadata.npc.awakening}
+          - ${simulator.world.entityMetadata.npc.glossary}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.eggShop}
+          - ${simulator.world.entityMetadata.npc.eventShop}
+          - ${simulator.world.entityMetadata.npc.pickaxeShop}
+          - ${simulator.world.entityMetadata.npc.quest}
+          - ${simulator.world.entityMetadata.npc.rebirth}
+          - ${simulator.world.entityMetadata.npc.scanner}
+          - ${simulator.world.entityMetadata.npc.tutorial}
+      - id: '6'
+        teleportY: 70
+        displayName: 'i18n.simulator.alien.world.worlds.ice_station.display_name'
+        description: 'i18n.simulator.alien.world.worlds.ice_station.description'
+        previewTexture:
+          path: ${simulator.storage}/alien/locations/6.png
+        constantTime: 6000
+        map:
+          group: AlienSimulator
+          name: '6'
+        requirements:
+          - id: world-6-access-requirement-1
+            type: rebirth
+            value: 31
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.location}
+          - ${simulator.world.entityMetadata.npc.awakening}
+          - ${simulator.world.entityMetadata.npc.glossary}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.eggShop}
+          - ${simulator.world.entityMetadata.npc.eventShop}
+          - ${simulator.world.entityMetadata.npc.pickaxeShop}
+          - ${simulator.world.entityMetadata.npc.quest}
+          - ${simulator.world.entityMetadata.npc.rebirth}
+          - ${simulator.world.entityMetadata.npc.scanner}
+          - ${simulator.world.entityMetadata.npc.tutorial}
+      - id: '7'
+        teleportY: 55
+        displayName: 'i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        description: 'i18n.simulator.alien.world.worlds.martian_ruins.description'
+        previewTexture:
+          path: ${simulator.storage}/alien/locations/7.png
+        constantTime: 7000
+        map:
+          group: AlienSimulator
+          name: '7'
+        requirements:
+          - id: world-7-access-requirement-1
+            type: rebirth
+            value: 40
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.location}
+          - ${simulator.world.entityMetadata.npc.awakening}
+          - ${simulator.world.entityMetadata.npc.glossary}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.eggShop}
+          - ${simulator.world.entityMetadata.npc.eventShop}
+          - ${simulator.world.entityMetadata.npc.pickaxeShop}
+          - ${simulator.world.entityMetadata.npc.quest}
+          - ${simulator.world.entityMetadata.npc.rebirth}
+          - ${simulator.world.entityMetadata.npc.scanner}
+          - ${simulator.world.entityMetadata.npc.tutorial}
+      - id: '8'
+        teleportY: 60
+        displayName: 'i18n.simulator.alien.world.worlds.supernova.display_name'
+        description: 'i18n.simulator.alien.world.worlds.supernova.description'
+        previewTexture:
+          path: ${simulator.storage}/alien/locations/8.png
+        constantTime: 8000
+        map:
+          group: AlienSimulator
+          name: '8'
+        requirements:
+          - id: world-8-access-requirement-1
+            type: rebirth
+            value: 50
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.location}
+          - ${simulator.world.entityMetadata.npc.awakening}
+          - ${simulator.world.entityMetadata.npc.glossary}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.eggShop}
+          - ${simulator.world.entityMetadata.npc.eventShop}
+          - ${simulator.world.entityMetadata.npc.pickaxeShop}
+          - ${simulator.world.entityMetadata.npc.quest}
+          - ${simulator.world.entityMetadata.npc.rebirth}
+          - ${simulator.world.entityMetadata.npc.scanner}
+          - ${simulator.world.entityMetadata.npc.tutorial}
+      - id: '9'
+        teleportY: 80
+        displayName: 'i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        description: 'i18n.simulator.alien.world.worlds.hive_planet.description'
+        previewTexture:
+          path: ${simulator.storage}/alien/locations/9.png
+        constantTime: 9000
+        map:
+          group: AlienSimulator
+          name: '9'
+        requirements:
+          - id: world-9-access-requirement-1
+            type: rebirth
+            value: 60
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.location}
+          - ${simulator.world.entityMetadata.npc.awakening}
+          - ${simulator.world.entityMetadata.npc.glossary}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.eggShop}
+          - ${simulator.world.entityMetadata.npc.eventShop}
+          - ${simulator.world.entityMetadata.npc.pickaxeShop}
+          - ${simulator.world.entityMetadata.npc.quest}
+          - ${simulator.world.entityMetadata.npc.rebirth}
+          - ${simulator.world.entityMetadata.npc.scanner}
+          - ${simulator.world.entityMetadata.npc.tutorial}
+    entityGroups:
+      npc: 'i18n.simulator.alien.world.entity_groups.npc'
+      lootbox: 'i18n.simulator.alien.menu.donate.addons.donate_menu.settings.categories.loot_boxes.name'

@@ -1,0 +1,56 @@
+wada:
+  npc:
+    npcs:
+      - &patron-npc
+        location: patron-npc-1
+
+        shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 16
+
+        modelResourcePath: bedrock/npcs/npc_rebirth.model
+        modelVersion: bedrockModel2
+        hitboxWidth: 1.2
+        hitboxHeight: 2.2
+        currentModelAnimationId: idle
+
+        customName: 'i18n.simulator.new_year.npc.label|!|i18n.simulator.new_year.npc.names.patrons|!|i18n.simulator.new_year.npc.roles.patrons'
+
+        metadata:
+          patron-menu: "true"
+          hint: patron
+
+      - &patron-npc-l2
+        location: patron-npc-2
+
+        shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 16
+
+        modelResourcePath: bedrock/npcs/npc_rebirth.model
+        modelVersion: bedrockModel2
+        hitboxWidth: 1.2
+        hitboxHeight: 2.2
+        currentModelAnimationId: idle
+
+        customName: 'i18n.simulator.new_year.npc.label|!|i18n.simulator.new_year.npc.names.patrons|!|i18n.simulator.new_year.npc.roles.patrons'
+
+        metadata:
+          patron-menu: "true"
+          hint: patron
+
+      - &patron-npc-l3
+        location: patron-npc-3
+
+        shouldLookAtPlayer: true
+        lookAtPlayerDistanceLimit: 16
+
+        modelResourcePath: bedrock/npcs/npc_rebirth.model
+        modelVersion: bedrockModel2
+        hitboxWidth: 1.2
+        hitboxHeight: 2.2
+        currentModelAnimationId: idle
+
+        customName: 'i18n.simulator.new_year.npc.label|!|i18n.simulator.new_year.npc.names.patrons|!|i18n.simulator.new_year.npc.roles.patrons'
+
+        metadata:
+          patron-menu: "true"
+          hint: patron

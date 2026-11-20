@@ -1,0 +1,2298 @@
+simulator:
+  rebirth:
+    onRebornSound:
+      url: ${simulator.storage}/new-year/sounds/nye/rebirth.ogg
+      volume: 100.0
+      pitch: 1.0
+      attenuation: NONE
+      skipIfAlreadyPlaying: true
+    levels:
+      - rebirth: 1
+        mainRequirement:
+          type: resource
+          id: first-rebirth
+          resourceName: money
+          value: 10000
+        requirements: []
+        rewards:
+          - type: stat
+            id: first-rebirth-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: first-rebirth-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: first-rebirth-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 2
+        mainRequirement:
+          type: resource
+          id: second-rebirth
+          resourceName: money
+          value: 25000
+        requirements: [ ]
+        rewards:
+          - type: stat
+            id: second-rebirth-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: second-rebirth-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: second-rebirth-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 3
+        mainRequirement:
+          type: resource
+          id: rebirth-3-requirement
+          resourceName: money
+          value: 40000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-3-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-3-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-3-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 4
+        mainRequirement:
+          type: resource
+          id: rebirth-4-requirement
+          resourceName: money
+          value: 64000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-4-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-4-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-4-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 5
+        mainRequirement:
+          type: resource
+          id: rebirth-5-requirement
+          resourceName: money
+          value: 100000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-5-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-5-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-5-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 6
+        mainRequirement:
+          type: resource
+          id: rebirth-6-requirement
+          resourceName: money
+          value: 160000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-6-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-6-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-6-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 7
+        mainRequirement:
+          type: resource
+          id: rebirth-7-requirement
+          resourceName: money
+          value: 260000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-7-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-7-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-7-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 8
+        mainRequirement:
+          type: resource
+          id: rebirth-8-requirement
+          resourceName: money
+          value: 420000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-8-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-8-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-8-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 9
+        mainRequirement:
+          type: resource
+          id: rebirth-9-requirement
+          resourceName: money
+          value: 670000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-9-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-9-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-9-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 10
+        mainRequirement:
+          type: resource
+          id: rebirth-10-requirement
+          resourceName: money
+          value: 1100000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-10-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-10-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-10-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 11
+        mainRequirement:
+          type: resource
+          id: rebirth-11-requirement
+          resourceName: money
+          value: 1800000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-11-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-11-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-11-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 12
+        mainRequirement:
+          type: resource
+          id: rebirth-12-requirement
+          resourceName: money
+          value: 2900000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-12-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-12-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-12-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 13
+        mainRequirement:
+          type: resource
+          id: rebirth-13-requirement
+          resourceName: money
+          value: 4600000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-13-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-13-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-13-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 14
+        mainRequirement:
+          type: resource
+          id: rebirth-14-requirement
+          resourceName: money
+          value: 7400000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-14-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-14-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-14-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 15
+        mainRequirement:
+          type: resource
+          id: rebirth-15-requirement
+          resourceName: money
+          value: 12000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-15-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-15-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-15-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 16
+        mainRequirement:
+          type: resource
+          id: rebirth-16-requirement
+          resourceName: money
+          value: 19000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-16-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-16-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-16-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 17
+        mainRequirement:
+          type: resource
+          id: rebirth-17-requirement
+          resourceName: money
+          value: 30000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-17-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-17-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-17-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 18
+        mainRequirement:
+          type: resource
+          id: rebirth-18-requirement
+          resourceName: money
+          value: 48000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-18-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-18-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-18-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 19
+        mainRequirement:
+          type: resource
+          id: rebirth-19-requirement
+          resourceName: money
+          value: 77000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-19-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-19-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-19-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 20
+        mainRequirement:
+          type: resource
+          id: rebirth-20-requirement
+          resourceName: money
+          value: 120000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-20-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-20-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-20-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 21
+        mainRequirement:
+          type: resource
+          id: rebirth-21-requirement
+          resourceName: money
+          value: 190000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-21-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-21-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-21-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 22
+        mainRequirement:
+          type: resource
+          id: rebirth-22-requirement
+          resourceName: money
+          value: 300000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-22-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-22-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-22-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 23
+        mainRequirement:
+          type: resource
+          id: rebirth-23-requirement
+          resourceName: money
+          value: 480000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-23-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-23-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-23-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 24
+        mainRequirement:
+          type: resource
+          id: rebirth-24-requirement
+          resourceName: money
+          value: 770000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-24-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-24-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-24-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 25
+        mainRequirement:
+          type: resource
+          id: rebirth-25-requirement
+          resourceName: money
+          value: 1200000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-25-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-25-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-25-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 26
+        mainRequirement:
+          type: resource
+          id: rebirth-26-requirement
+          resourceName: money
+          value: 1900000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-26-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-26-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-26-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 27
+        mainRequirement:
+          type: resource
+          id: rebirth-27-requirement
+          resourceName: money
+          value: 3000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-27-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-27-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-27-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 28
+        mainRequirement:
+          type: resource
+          id: rebirth-28-requirement
+          resourceName: money
+          value: 4800000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-28-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-28-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-28-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 29
+        mainRequirement:
+          type: resource
+          id: rebirth-29-requirement
+          resourceName: money
+          value: 7700000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-29-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-29-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-29-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 30
+        mainRequirement:
+          type: resource
+          id: rebirth-30-requirement
+          resourceName: money
+          value: 12000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-30-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-30-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-30-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 31
+        mainRequirement:
+          type: resource
+          id: rebirth-31-requirement
+          resourceName: money
+          value: 19000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-31-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-31-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-31-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 32
+        mainRequirement:
+          type: resource
+          id: rebirth-32-requirement
+          resourceName: money
+          value: 30000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-32-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-32-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-32-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 33
+        mainRequirement:
+          type: resource
+          id: rebirth-33-requirement
+          resourceName: money
+          value: 48000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-33-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-33-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-33-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 34
+        mainRequirement:
+          type: resource
+          id: rebirth-34-requirement
+          resourceName: money
+          value: 77000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-34-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-34-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-34-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 35
+        mainRequirement:
+          type: resource
+          id: rebirth-35-requirement
+          resourceName: money
+          value: 120000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-35-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-35-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-35-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 36
+        mainRequirement:
+          type: resource
+          id: rebirth-36-requirement
+          resourceName: money
+          value: 190000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-36-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-36-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-36-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 37
+        mainRequirement:
+          type: resource
+          id: rebirth-37-requirement
+          resourceName: money
+          value: 300000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-37-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-37-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-37-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 38
+        mainRequirement:
+          type: resource
+          id: rebirth-38-requirement
+          resourceName: money
+          value: 480000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-38-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-38-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-38-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 39
+        mainRequirement:
+          type: resource
+          id: rebirth-39-requirement
+          resourceName: money
+          value: 770000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-39-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-39-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-39-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 40
+        mainRequirement:
+          type: resource
+          id: rebirth-40-requirement
+          resourceName: money
+          value: 1200000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-40-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-40-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-40-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 41
+        mainRequirement:
+          type: resource
+          id: rebirth-41-requirement
+          resourceName: money
+          value: 1900000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-41-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-41-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-41-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 42
+        mainRequirement:
+          type: resource
+          id: rebirth-42-requirement
+          resourceName: money
+          value: 3000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-42-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-42-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-42-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 43
+        mainRequirement:
+          type: resource
+          id: rebirth-43-requirement
+          resourceName: money
+          value: 4800000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-43-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-43-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-43-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 44
+        mainRequirement:
+          type: resource
+          id: rebirth-44-requirement
+          resourceName: money
+          value: 7700000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-44-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-44-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-44-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 45
+        mainRequirement:
+          type: resource
+          id: rebirth-45-requirement
+          resourceName: money
+          value: 12000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-45-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-45-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-45-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 46
+        mainRequirement:
+          type: resource
+          id: rebirth-46-requirement
+          resourceName: money
+          value: 19000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-46-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-46-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-46-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 47
+        mainRequirement:
+          type: resource
+          id: rebirth-47-requirement
+          resourceName: money
+          value: 30000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-47-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-47-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-47-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 48
+        mainRequirement:
+          type: resource
+          id: rebirth-48-requirement
+          resourceName: money
+          value: 48000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-48-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-48-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-48-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 49
+        mainRequirement:
+          type: resource
+          id: rebirth-49-requirement
+          resourceName: money
+          value: 77000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-49-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-49-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-49-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 50
+        mainRequirement:
+          type: resource
+          id: rebirth-50-requirement
+          resourceName: money
+          value: 120000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-50-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-50-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-50-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 51
+        mainRequirement:
+          type: resource
+          id: rebirth-51-requirement
+          resourceName: money
+          value: 190000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-51-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-51-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-51-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 52
+        mainRequirement:
+          type: resource
+          id: rebirth-52-requirement
+          resourceName: money
+          value: 300000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-52-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-52-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-52-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 53
+        mainRequirement:
+          type: resource
+          id: rebirth-53-requirement
+          resourceName: money
+          value: 480000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-53-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-53-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-53-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 54
+        mainRequirement:
+          type: resource
+          id: rebirth-54-requirement
+          resourceName: money
+          value: 770000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-54-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-54-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-54-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 55
+        mainRequirement:
+          type: resource
+          id: rebirth-55-requirement
+          resourceName: money
+          value: 1200000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-55-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-55-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-55-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 56
+        mainRequirement:
+          type: resource
+          id: rebirth-56-requirement
+          resourceName: money
+          value: 1900000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-56-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-56-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-56-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 57
+        mainRequirement:
+          type: resource
+          id: rebirth-57-requirement
+          resourceName: money
+          value: 3000000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-57-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-57-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-57-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 58
+        mainRequirement:
+          type: resource
+          id: rebirth-58-requirement
+          resourceName: money
+          value: 4800000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-58-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-58-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-58-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 59
+        mainRequirement:
+          type: resource
+          id: rebirth-59-requirement
+          resourceName: money
+          value: 7700000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-59-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-59-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-59-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 60
+        mainRequirement:
+          type: resource
+          id: rebirth-60-requirement
+          resourceName: money
+          value: 12000000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-60-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-60-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-60-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 61
+        mainRequirement:
+          type: resource
+          id: rebirth-61-requirement
+          resourceName: money
+          value: 19000000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-61-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-61-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-61-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 62
+        mainRequirement:
+          type: resource
+          id: rebirth-62-requirement
+          resourceName: money
+          value: 30000000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-62-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-62-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-62-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 63
+        mainRequirement:
+          type: resource
+          id: rebirth-63-requirement
+          resourceName: money
+          value: 48000000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-63-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-63-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-63-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 64
+        mainRequirement:
+          type: resource
+          id: rebirth-64-requirement
+          resourceName: money
+          value: 77000000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-64-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-64-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-64-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 65
+        mainRequirement:
+          type: resource
+          id: rebirth-65-requirement
+          resourceName: money
+          value: 120000000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-65-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-65-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-65-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 66
+        mainRequirement:
+          type: resource
+          id: rebirth-66-requirement
+          resourceName: money
+          value: 190000000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-66-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-66-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-66-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+      - rebirth: 67
+        mainRequirement:
+          type: resource
+          id: rebirth-67-requirement
+          resourceName: money
+          value: 300000000000000000
+        requirements: []
+        rewards:
+          - type: stat
+            id: rebirth-67-income
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-67-snowflakes
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.10
+
+          - type: stat
+            id: rebirth-67-harvest
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.05
+
+    talentNodes:
+      '1':
+        rewards:
+          - type: stat
+            id: rebirth-talent-start
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.01
+
+      '101':
+        rewards:
+          - type: stat
+            id: rebirth-talent-101
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.06
+      '102':
+        rewards:
+          - type: stat
+            id: rebirth-talent-102
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.02
+      '103':
+        rewards:
+          - type: stat
+            id: rebirth-talent-103
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.06
+      '104':
+        rewards:
+          - type: stat
+            id: rebirth-talent-104
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.02
+      '105':
+        rewards:
+          - type: stat
+            id: rebirth-talent-105
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.02
+      '106':
+        rewards:
+          - type: stat
+            id: rebirth-talent-106
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.02
+      '107':
+        rewards:
+          - type: stat
+            id: rebirth-talent-107
+            stat:
+              type: percent
+              name: income-bonus
+              value: 0.02
+      '201':
+        rewards:
+          - type: stat
+            id: rebirth-talent-201
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.06
+      '202':
+        rewards:
+          - type: stat
+            id: rebirth-talent-202
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.02
+      '203':
+        rewards:
+          - type: stat
+            id: rebirth-talent-203
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.06
+      '204':
+        rewards:
+          - type: stat
+            id: rebirth-talent-204
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.02
+      '205':
+        rewards:
+          - type: stat
+            id: rebirth-talent-205
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.02
+      '206':
+        rewards:
+          - type: stat
+            id: rebirth-talent-206
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.02
+      '207':
+        rewards:
+          - type: stat
+            id: rebirth-talent-207
+            stat:
+              type: percent
+              name: snowflake-bonus
+              value: 0.02
+      '301':
+        rewards:
+          - type: stat
+            id: rebirth-talent-301
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.06
+      '302':
+        rewards:
+          - type: stat
+            id: rebirth-talent-302
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.02
+      '303':
+        rewards:
+          - type: stat
+            id: rebirth-talent-303
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.06
+      '304':
+        rewards:
+          - type: stat
+            id: rebirth-talent-304
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.02
+      '305':
+        rewards:
+          - type: stat
+            id: rebirth-talent-305
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.02
+      '306':
+        rewards:
+          - type: stat
+            id: rebirth-talent-306
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.02
+      '307':
+        rewards:
+          - type: stat
+            id: rebirth-talent-307
+            stat:
+              type: percent
+              name: harvest-speed
+              value: 0.02
+      '401':
+        rewards:
+          - type: stat
+            id: rebirth-talent-401
+            stat:
+              type: percent
+              name: production-bonus
+              value: 0.06
+      '402':
+        rewards:
+          - type: stat
+            id: rebirth-talent-402
+            stat:
+              type: percent
+              name: production-bonus
+              value: 0.02
+      '403':
+        rewards:
+          - type: stat
+            id: rebirth-talent-403
+            stat:
+              type: percent
+              name: production-bonus
+              value: 0.06
+      '404':
+        rewards:
+          - type: stat
+            id: rebirth-talent-404
+            stat:
+              type: percent
+              name: production-bonus
+              value: 0.02
+      '405':
+        rewards:
+          - type: stat
+            id: rebirth-talent-405
+            stat:
+              type: percent
+              name: production-bonus
+              value: 0.02
+      '406':
+        rewards:
+          - type: stat
+            id: rebirth-talent-406
+            stat:
+              type: percent
+              name: production-bonus
+              value: 0.02
+      '407':
+        rewards:
+          - type: stat
+            id: rebirth-talent-407
+            stat:
+              type: percent
+              name: production-bonus
+              value: 0.02
+      '501':
+        rewards:
+          - type: stat
+            id: rebirth-talent-501
+            stat:
+              type: percent
+              name: speed
+              value: 0.06
+      '502':
+        rewards:
+          - type: stat
+            id: rebirth-talent-502
+            stat:
+              type: percent
+              name: speed
+              value: 0.02
+      '503':
+        rewards:
+          - type: stat
+            id: rebirth-talent-503
+            stat:
+              type: percent
+              name: speed
+              value: 0.06
+      '504':
+        rewards:
+          - type: stat
+            id: rebirth-talent-504
+            stat:
+              type: percent
+              name: speed
+              value: 0.02
+      '505':
+        rewards:
+          - type: stat
+            id: rebirth-talent-505
+            stat:
+              type: percent
+              name: speed
+              value: 0.02
+      '506':
+        rewards:
+          - type: stat
+            id: rebirth-talent-506
+            stat:
+              type: percent
+              name: speed
+              value: 0.02
+      '507':
+        rewards:
+          - type: stat
+            id: rebirth-talent-507
+            stat:
+              type: percent
+              name: speed
+              value: 0.02
+      '601':
+        rewards:
+          - type: stat
+            id: rebirth-talent-601
+            stat:
+              type: percent
+              name: energy-recovery
+              value: 0.06
+      '602':
+        rewards:
+          - type: stat
+            id: rebirth-talent-602
+            stat:
+              type: percent
+              name: energy-recovery
+              value: 0.02
+      '603':
+        rewards:
+          - type: stat
+            id: rebirth-talent-603
+            stat:
+              type: percent
+              name: energy-recovery
+              value: 0.06
+      '604':
+        rewards:
+          - type: stat
+            id: rebirth-talent-604
+            stat:
+              type: percent
+              name: energy-recovery
+              value: 0.02
+      '605':
+        rewards:
+          - type: stat
+            id: rebirth-talent-605
+            stat:
+              type: percent
+              name: energy-recovery
+              value: 0.02
+      '606':
+        rewards:
+          - type: stat
+            id: rebirth-talent-606
+            stat:
+              type: percent
+              name: energy-recovery
+              value: 0.02
+      '607':
+        rewards:
+          - type: stat
+            id: rebirth-talent-607
+            stat:
+              type: percent
+              name: energy-recovery
+              value: 0.02

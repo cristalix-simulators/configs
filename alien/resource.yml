@@ -1,0 +1,41 @@
+simulator:
+  resource:
+    resources:
+      - name: donate
+        displayName: 'i18n.simulator.alien.resource.resources.donate.display_name'
+        description: 'i18n.simulator.alien.resource.resources.donate.display_name'
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+        textDisplay:
+          text: 
+        shortFormat: false
+      - name: money
+        displayName: 'i18n.simulator.alien.hud.money'
+        description: 'i18n.simulator.alien.resource.resources.money.description'
+        textureDisplay:
+          path: simulator:textures/resource/money.png
+        textDisplay:
+          text: 
+      - name: ethereum
+        displayName: 'i18n.simulator.alien.resource.resources.ethereum.display_name'
+        description: 'i18n.simulator.alien.resource.resources.ethereum.description'
+        textureDisplay:
+          path: simulator:textures/resource/ethereum.png
+        textDisplay:
+          text: 
+      - name: rezonit
+        displayName: 'i18n.simulator.alien.resource.resources.rezonit.display_name'
+        description: 'i18n.simulator.alien.resource.resources.rezonit.description'
+        textureDisplay:
+          path: simulator:textures/resource/rezonit.png
+        textDisplay:
+          text: 
+      - name: event-points
+        displayName: 'i18n.simulator.alien.resource.resources.event_points.display_name'
+        description: 'i18n.simulator.alien.resource.resources.event_points.description'
+        textureDisplay:
+          path: simulator:textures/resource/event-points.png
+        textDisplay:
+          text: 
+    initialResources:
+      money: 1000

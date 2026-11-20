@@ -1,0 +1,76 @@
+simulator:
+  world:
+    startingWorldId: '1'
+    entityGroups:
+      npc: NPC
+      lootbox: Кейсы
+      field: Поля
+    worlds:
+      - id: '1'
+        teleportY: 0
+        displayName: 'Поселок'
+        description: 'Стартовая локация'
+        previewTexture:
+          path: ${simulator.storage}/beeswarm/locations/start-1.png
+        map:
+          group: beeswarm
+          name: 'start-1'
+        entityMetadata:
+          - ${simulator.world.entityMetadata.npc.tutorial}
+          - ${simulator.world.entityMetadata.npc.donate}
+          - ${simulator.world.entityMetadata.npc.battlePass}
+          - ${simulator.world.entityMetadata.npc.glossary}
+      - id: '2'
+        teleportY: 0
+        displayName: 'Логово паука'
+        description: 'Требуется 5 пчел'
+        previewTexture:
+          path: ${simulator.storage}/beeswarm/locations/gate_5.png
+        map:
+          group: beeswarm
+          name: 'gate_5'
+      - id: '3'
+        teleportY: 0
+        displayName: 'Старый пень'
+        description: 'Требуется 10 пчел'
+        previewTexture:
+          path: ${simulator.storage}/beeswarm/locations/gate_10.png
+        map:
+          group: beeswarm
+          name: 'gate_10'
+      - id: '4'
+        teleportY: 0
+        displayName: 'Пещера оборотня'
+        description: 'Требуется 15 пчел'
+        previewTexture:
+          path: ${simulator.storage}/beeswarm/locations/gate_15.png
+        map:
+          group: beeswarm
+          name: 'gate_15'
+      - id: '5'
+        teleportY: 0
+        displayName: 'Муравейник'
+        description: 'Требуется 20 пчел'
+        previewTexture:
+          path: ${simulator.storage}/beeswarm/locations/gate_20.png
+        map:
+          group: beeswarm
+          name: 'gate_20'
+      - id: '6'
+        teleportY: 0
+        displayName: 'Великая гора'
+        description: 'Требуется 25 пчел'
+        previewTexture:
+          path: ${simulator.storage}/beeswarm/locations/gate_25.png
+        map:
+          group: beeswarm
+          name: 'gate_25'
+      - id: '7'
+        teleportY: 0
+        displayName: 'Зал славы'
+        description: 'Требуется 30 пчел'
+        previewTexture:
+          path: ${simulator.storage}/beeswarm/locations/gate_30.png
+        map:
+          group: beeswarm
+          name: 'gate_30'

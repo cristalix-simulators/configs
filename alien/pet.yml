@@ -1,0 +1,4759 @@
+simulator:
+  pet:
+    maxActivePets: 5
+    pets:
+      - name: lunar-fennec
+        displayName: 'i18n.simulator.alien.pet.pets.lunar_fennec.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture
+          baseSize: 20
+          pos: &pet-pos
+            - -0.25
+            - -2
+            - 1
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.045
+                max: 0.055
+            - type: percent
+              name: speed
+              value:
+                min: 0.00675
+                max: 0.00825
+            - type: percent
+              name: luck
+              value:
+                min: 0.00045
+                max: 0.00055
+            - type: percent
+              name: double-chance
+              value:
+                min: 9e-05
+                max: 0.00011
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00135
+                max: 0.00165
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000675
+                max: 0.000825
+      - name: moon-sprite
+        displayName: 'i18n.simulator.alien.pet.pets.moon_sprite.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_2
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.045
+                max: 0.055
+            - type: percent
+              name: speed
+              value:
+                min: 0.00675
+                max: 0.00825
+            - type: percent
+              name: luck
+              value:
+                min: 0.00045
+                max: 0.00055
+            - type: percent
+              name: double-chance
+              value:
+                min: 9e-05
+                max: 0.00011
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00135
+                max: 0.00165
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000675
+                max: 0.000825
+      - name: orbit-imp
+        displayName: 'i18n.simulator.alien.pet.pets.orbit_imp.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_3
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.045
+                max: 0.055
+            - type: percent
+              name: speed
+              value:
+                min: 0.00675
+                max: 0.00825
+            - type: percent
+              name: luck
+              value:
+                min: 0.00045
+                max: 0.00055
+            - type: percent
+              name: double-chance
+              value:
+                min: 9e-05
+                max: 0.00011
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00135
+                max: 0.00165
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000675
+                max: 0.000825
+      - name: starless-wisp
+        displayName: 'i18n.simulator.alien.pet.pets.starless_wisp.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_4
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.045
+                max: 0.055
+            - type: percent
+              name: speed
+              value:
+                min: 0.00675
+                max: 0.00825
+            - type: percent
+              name: luck
+              value:
+                min: 0.00045
+                max: 0.00055
+            - type: percent
+              name: double-chance
+              value:
+                min: 9e-05
+                max: 0.00011
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00135
+                max: 0.00165
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000675
+                max: 0.000825
+      - name: eclipse-cub
+        displayName: 'i18n.simulator.alien.pet.pets.eclipse_cub.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_5
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.072
+                max: 0.088
+            - type: percent
+              name: speed
+              value:
+                min: 0.0108
+                max: 0.0132
+            - type: percent
+              name: luck
+              value:
+                min: 0.00072
+                max: 0.00088
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000144
+                max: 0.000176
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00216
+                max: 0.00264
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00108
+                max: 0.00132
+      - name: dark-comet
+        displayName: 'i18n.simulator.alien.pet.pets.dark_comet.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_6
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.072
+                max: 0.088
+            - type: percent
+              name: speed
+              value:
+                min: 0.0108
+                max: 0.0132
+            - type: percent
+              name: luck
+              value:
+                min: 0.00072
+                max: 0.00088
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000144
+                max: 0.000176
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00216
+                max: 0.00264
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00108
+                max: 0.00132
+      - name: moonshade
+        displayName: 'i18n.simulator.alien.pet.pets.moonshade.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_7
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.072
+                max: 0.088
+            - type: percent
+              name: speed
+              value:
+                min: 0.0108
+                max: 0.0132
+            - type: percent
+              name: luck
+              value:
+                min: 0.00072
+                max: 0.00088
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000144
+                max: 0.000176
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00216
+                max: 0.00264
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00108
+                max: 0.00132
+      - name: nebula-slime
+        displayName: 'i18n.simulator.alien.pet.pets.nebula_slime.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_8
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.108
+                max: 0.132
+            - type: percent
+              name: speed
+              value:
+                min: 0.0162
+                max: 0.0198
+            - type: percent
+              name: luck
+              value:
+                min: 0.00108
+                max: 0.00132
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000216
+                max: 0.000264
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00324
+                max: 0.00396
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00162
+                max: 0.00198
+      - name: aurora-specter
+        displayName: 'i18n.simulator.alien.pet.pets.aurora_specter.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_9
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.108
+                max: 0.132
+            - type: percent
+              name: speed
+              value:
+                min: 0.0162
+                max: 0.0198
+            - type: percent
+              name: luck
+              value:
+                min: 0.00108
+                max: 0.00132
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000216
+                max: 0.000264
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00324
+                max: 0.00396
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00162
+                max: 0.00198
+      - name: void-rover
+        displayName: 'i18n.simulator.alien.pet.pets.void_rover.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.legendary|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_10
+          baseSize: 20
+          pos: *pet-pos
+        rarity: LEGENDARY
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.162
+                max: 0.198
+            - type: percent
+              name: speed
+              value:
+                min: 0.0243
+                max: 0.0297
+            - type: percent
+              name: luck
+              value:
+                min: 0.00162
+                max: 0.00198
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000324
+                max: 0.000396
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00486
+                max: 0.00594
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00243
+                max: 0.00297
+      - name: lunar-invader
+        displayName: 'i18n.simulator.alien.pet.pets.lunar_invader.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.mythic|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_11
+          baseSize: 20
+          pos: *pet-pos
+        rarity: MYTHIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.234
+                max: 0.286
+            - type: percent
+              name: speed
+              value:
+                min: 0.0351
+                max: 0.0429
+            - type: percent
+              name: luck
+              value:
+                min: 0.00234
+                max: 0.00286
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000468
+                max: 0.000572
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00702
+                max: 0.00858
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00351
+                max: 0.00429
+      - name: red-eye-singularity
+        displayName: 'i18n.simulator.alien.evolution.evolutions.singularity.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.secret|!|i18n.simulator.alien.world.worlds.lunar_outpost.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_12
+          baseSize: 20
+          pos: *pet-pos
+        rarity: SECRET
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.342
+                max: 0.418
+            - type: percent
+              name: speed
+              value:
+                min: 0.0513
+                max: 0.0627
+            - type: percent
+              name: luck
+              value:
+                min: 0.00342
+                max: 0.00418
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000684
+                max: 0.000836
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.01026
+                max: 0.01254
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00513
+                max: 0.00627
+      - name: dust-blob
+        displayName: 'i18n.simulator.alien.pet.pets.dust_blob.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_13
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0486
+                max: 0.0594
+            - type: percent
+              name: speed
+              value:
+                min: 0.00729
+                max: 0.00891
+            - type: percent
+              name: luck
+              value:
+                min: 0.000486
+                max: 0.000594
+            - type: percent
+              name: double-chance
+              value:
+                min: 9.72e-05
+                max: 0.0001188
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.001458
+                max: 0.001782
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000729
+                max: 0.000891
+      - name: ruin-grub
+        displayName: 'i18n.simulator.alien.pet.pets.ruin_grub.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_14
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0486
+                max: 0.0594
+            - type: percent
+              name: speed
+              value:
+                min: 0.00729
+                max: 0.00891
+            - type: percent
+              name: luck
+              value:
+                min: 0.000486
+                max: 0.000594
+            - type: percent
+              name: double-chance
+              value:
+                min: 9.72e-05
+                max: 0.0001188
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.001458
+                max: 0.001782
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000729
+                max: 0.000891
+      - name: dust-mite
+        displayName: 'i18n.simulator.alien.pet.pets.dust_mite.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_15
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0486
+                max: 0.0594
+            - type: percent
+              name: speed
+              value:
+                min: 0.00729
+                max: 0.00891
+            - type: percent
+              name: luck
+              value:
+                min: 0.000486
+                max: 0.000594
+            - type: percent
+              name: double-chance
+              value:
+                min: 9.72e-05
+                max: 0.0001188
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.001458
+                max: 0.001782
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000729
+                max: 0.000891
+      - name: rust-pebble
+        displayName: 'i18n.simulator.alien.pet.pets.rust_pebble.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_16
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0486
+                max: 0.0594
+            - type: percent
+              name: speed
+              value:
+                min: 0.00729
+                max: 0.00891
+            - type: percent
+              name: luck
+              value:
+                min: 0.000486
+                max: 0.000594
+            - type: percent
+              name: double-chance
+              value:
+                min: 9.72e-05
+                max: 0.0001188
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.001458
+                max: 0.001782
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.000729
+                max: 0.000891
+      - name: survey-drone
+        displayName: 'i18n.simulator.alien.pet.pets.survey_drone.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_17
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.07776
+                max: 0.09504
+            - type: percent
+              name: speed
+              value:
+                min: 0.011664
+                max: 0.014256
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007776
+                max: 0.0009504
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00015552
+                max: 0.00019008
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0023328
+                max: 0.0028512
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0011664
+                max: 0.0014256
+      - name: rose-martian
+        displayName: 'i18n.simulator.alien.pet.pets.rose_martian.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_18
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.07776
+                max: 0.09504
+            - type: percent
+              name: speed
+              value:
+                min: 0.011664
+                max: 0.014256
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007776
+                max: 0.0009504
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00015552
+                max: 0.00019008
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0023328
+                max: 0.0028512
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0011664
+                max: 0.0014256
+      - name: ruin-shapeshifter
+        displayName: 'i18n.simulator.alien.pet.pets.ruin_shapeshifter.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_19
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.07776
+                max: 0.09504
+            - type: percent
+              name: speed
+              value:
+                min: 0.011664
+                max: 0.014256
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007776
+                max: 0.0009504
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00015552
+                max: 0.00019008
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0023328
+                max: 0.0028512
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0011664
+                max: 0.0014256
+      - name: sporeling
+        displayName: 'i18n.simulator.alien.pet.pets.sporeling.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_20
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.11664
+                max: 0.14256
+            - type: percent
+              name: speed
+              value:
+                min: 0.017496
+                max: 0.021384
+            - type: percent
+              name: luck
+              value:
+                min: 0.0011664
+                max: 0.0014256
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00023328
+                max: 0.00028512
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0034992
+                max: 0.0042768
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0017496
+                max: 0.0021384
+      - name: crimson-seer
+        displayName: 'i18n.simulator.alien.pet.pets.crimson_seer.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_21
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.11664
+                max: 0.14256
+            - type: percent
+              name: speed
+              value:
+                min: 0.017496
+                max: 0.021384
+            - type: percent
+              name: luck
+              value:
+                min: 0.0011664
+                max: 0.0014256
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00023328
+                max: 0.00028512
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0034992
+                max: 0.0042768
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0017496
+                max: 0.0021384
+      - name: rift-martian
+        displayName: 'i18n.simulator.alien.pet.pets.rift_martian.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.legendary|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_22
+          baseSize: 20
+          pos: *pet-pos
+        rarity: LEGENDARY
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.17496
+                max: 0.21384
+            - type: percent
+              name: speed
+              value:
+                min: 0.026244
+                max: 0.032076
+            - type: percent
+              name: luck
+              value:
+                min: 0.0017496
+                max: 0.0021384
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00034992
+                max: 0.00042768
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0052488
+                max: 0.0064152
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0026244
+                max: 0.0032076
+      - name: ancient-sentinel
+        displayName: 'i18n.simulator.alien.pet.pets.ancient_sentinel.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.mythic|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_23
+          baseSize: 20
+          pos: *pet-pos
+        rarity: MYTHIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.25272
+                max: 0.30888
+            - type: percent
+              name: speed
+              value:
+                min: 0.037908
+                max: 0.046332
+            - type: percent
+              name: luck
+              value:
+                min: 0.0025272
+                max: 0.0030888
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00050544
+                max: 0.00061776
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0075816
+                max: 0.0092664
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0037908
+                max: 0.0046332
+      - name: psionic-larva
+        displayName: 'i18n.simulator.alien.pet.pets.psionic_larva.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.secret|!|i18n.simulator.alien.world.worlds.martian_ruins.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_24
+          baseSize: 20
+          pos: *pet-pos
+        rarity: SECRET
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.36936
+                max: 0.45144
+            - type: percent
+              name: speed
+              value:
+                min: 0.055404
+                max: 0.067716
+            - type: percent
+              name: luck
+              value:
+                min: 0.0036936
+                max: 0.0045144
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.00073872
+                max: 0.00090288
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0110808
+                max: 0.0135432
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0055404
+                max: 0.0067716
+      - name: acid-slime
+        displayName: 'i18n.simulator.alien.pet.pets.acid_slime.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_25
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.052488
+                max: 0.064152
+            - type: percent
+              name: speed
+              value:
+                min: 0.0078732
+                max: 0.0096228
+            - type: percent
+              name: luck
+              value:
+                min: 0.00052488
+                max: 0.00064152
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000104976
+                max: 0.000128304
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00157464
+                max: 0.00192456
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00078732
+                max: 0.00096228
+      - name: bog-ooze
+        displayName: 'i18n.simulator.alien.pet.pets.bog_ooze.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_26
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.052488
+                max: 0.064152
+            - type: percent
+              name: speed
+              value:
+                min: 0.0078732
+                max: 0.0096228
+            - type: percent
+              name: luck
+              value:
+                min: 0.00052488
+                max: 0.00064152
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000104976
+                max: 0.000128304
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00157464
+                max: 0.00192456
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00078732
+                max: 0.00096228
+      - name: rust-ooze
+        displayName: 'i18n.simulator.alien.pet.pets.rust_ooze.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_27
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.052488
+                max: 0.064152
+            - type: percent
+              name: speed
+              value:
+                min: 0.0078732
+                max: 0.0096228
+            - type: percent
+              name: luck
+              value:
+                min: 0.00052488
+                max: 0.00064152
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000104976
+                max: 0.000128304
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00157464
+                max: 0.00192456
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00078732
+                max: 0.00096228
+      - name: swamp-maw
+        displayName: 'i18n.simulator.alien.pet.pets.swamp_maw.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_28
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.052488
+                max: 0.064152
+            - type: percent
+              name: speed
+              value:
+                min: 0.0078732
+                max: 0.0096228
+            - type: percent
+              name: luck
+              value:
+                min: 0.00052488
+                max: 0.00064152
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000104976
+                max: 0.000128304
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.00157464
+                max: 0.00192456
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00078732
+                max: 0.00096228
+      - name: hazmat-slime
+        displayName: 'i18n.simulator.alien.pet.pets.hazmat_slime.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_29
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0839808
+                max: 0.1026432
+            - type: percent
+              name: speed
+              value:
+                min: 0.01259712
+                max: 0.01539648
+            - type: percent
+              name: luck
+              value:
+                min: 0.000839808
+                max: 0.001026432
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001679616
+                max: 0.0002052864
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.002519424
+                max: 0.003079296
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001259712
+                max: 0.001539648
+      - name: berry-mutant
+        displayName: 'i18n.simulator.alien.pet.pets.berry_mutant.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_30
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0839808
+                max: 0.1026432
+            - type: percent
+              name: speed
+              value:
+                min: 0.01259712
+                max: 0.01539648
+            - type: percent
+              name: luck
+              value:
+                min: 0.000839808
+                max: 0.001026432
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001679616
+                max: 0.0002052864
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.002519424
+                max: 0.003079296
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001259712
+                max: 0.001539648
+      - name: bog-hopper
+        displayName: 'i18n.simulator.alien.pet.pets.bog_hopper.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_31
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0839808
+                max: 0.1026432
+            - type: percent
+              name: speed
+              value:
+                min: 0.01259712
+                max: 0.01539648
+            - type: percent
+              name: luck
+              value:
+                min: 0.000839808
+                max: 0.001026432
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001679616
+                max: 0.0002052864
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.002519424
+                max: 0.003079296
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001259712
+                max: 0.001539648
+      - name: sulfur-cube
+        displayName: 'i18n.simulator.alien.pet.pets.sulfur_cube.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_32
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1259712
+                max: 0.1539648
+            - type: percent
+              name: speed
+              value:
+                min: 0.01889568
+                max: 0.02309472
+            - type: percent
+              name: luck
+              value:
+                min: 0.001259712
+                max: 0.001539648
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002519424
+                max: 0.0003079296
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.003779136
+                max: 0.004618944
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001889568
+                max: 0.002309472
+      - name: frog-alchemist
+        displayName: 'i18n.simulator.alien.pet.pets.frog_alchemist.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_33
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1259712
+                max: 0.1539648
+            - type: percent
+              name: speed
+              value:
+                min: 0.01889568
+                max: 0.02309472
+            - type: percent
+              name: luck
+              value:
+                min: 0.001259712
+                max: 0.001539648
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002519424
+                max: 0.0003079296
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.003779136
+                max: 0.004618944
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001889568
+                max: 0.002309472
+      - name: mutant-gel
+        displayName: 'i18n.simulator.alien.pet.pets.mutant_gel.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.legendary|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_34
+          baseSize: 20
+          pos: *pet-pos
+        rarity: LEGENDARY
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1889568
+                max: 0.2309472
+            - type: percent
+              name: speed
+              value:
+                min: 0.02834352
+                max: 0.03464208
+            - type: percent
+              name: luck
+              value:
+                min: 0.001889568
+                max: 0.002309472
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0003779136
+                max: 0.0004618944
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.005668704
+                max: 0.006928416
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.002834352
+                max: 0.003464208
+      - name: toxic-abomination
+        displayName: 'i18n.simulator.alien.pet.pets.toxic_abomination.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.mythic|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_35
+          baseSize: 20
+          pos: *pet-pos
+        rarity: MYTHIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.2729376
+                max: 0.3335904
+            - type: percent
+              name: speed
+              value:
+                min: 0.04094064
+                max: 0.05003856
+            - type: percent
+              name: luck
+              value:
+                min: 0.002729376
+                max: 0.003335904
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0005458752
+                max: 0.0006671808
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.008188128
+                max: 0.010007712
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.004094064
+                max: 0.005003856
+      - name: croak-king
+        displayName: 'i18n.simulator.alien.pet.pets.croak_king.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.secret|!|i18n.simulator.alien.world.worlds.acid_swamps.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_36
+          baseSize: 20
+          pos: *pet-pos
+        rarity: SECRET
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.3989088
+                max: 0.4875552
+            - type: percent
+              name: speed
+              value:
+                min: 0.05983632
+                max: 0.07313328
+            - type: percent
+              name: luck
+              value:
+                min: 0.003989088
+                max: 0.004875552
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0007978176
+                max: 0.0009751104
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.011967264
+                max: 0.014626656
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.005983632
+                max: 0.007313328
+      - name: frost-penguin
+        displayName: 'i18n.simulator.alien.pet.pets.frost_penguin.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_37
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.05668704
+                max: 0.06928416
+            - type: percent
+              name: speed
+              value:
+                min: 0.008503056
+                max: 0.010392624
+            - type: percent
+              name: luck
+              value:
+                min: 0.0005668704
+                max: 0.0006928416
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001133741
+                max: 0.0001385683
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0017006112
+                max: 0.0020785248
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0008503056
+                max: 0.0010392624
+      - name: frost-sprite
+        displayName: 'i18n.simulator.alien.pet.pets.frost_sprite.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_38
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.05668704
+                max: 0.06928416
+            - type: percent
+              name: speed
+              value:
+                min: 0.008503056
+                max: 0.010392624
+            - type: percent
+              name: luck
+              value:
+                min: 0.0005668704
+                max: 0.0006928416
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001133741
+                max: 0.0001385683
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0017006112
+                max: 0.0020785248
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0008503056
+                max: 0.0010392624
+      - name: snowcap-pebble
+        displayName: 'i18n.simulator.alien.pet.pets.snowcap_pebble.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_39
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.05668704
+                max: 0.06928416
+            - type: percent
+              name: speed
+              value:
+                min: 0.008503056
+                max: 0.010392624
+            - type: percent
+              name: luck
+              value:
+                min: 0.0005668704
+                max: 0.0006928416
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001133741
+                max: 0.0001385683
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0017006112
+                max: 0.0020785248
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0008503056
+                max: 0.0010392624
+      - name: polar-owl
+        displayName: 'i18n.simulator.alien.pet.pets.polar_owl.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_40
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.05668704
+                max: 0.06928416
+            - type: percent
+              name: speed
+              value:
+                min: 0.008503056
+                max: 0.010392624
+            - type: percent
+              name: luck
+              value:
+                min: 0.0005668704
+                max: 0.0006928416
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001133741
+                max: 0.0001385683
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0017006112
+                max: 0.0020785248
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0008503056
+                max: 0.0010392624
+      - name: snow-specter
+        displayName: 'i18n.simulator.alien.pet.pets.snow_specter.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_41
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.090699264
+                max: 0.110854656
+            - type: percent
+              name: speed
+              value:
+                min: 0.0136048896
+                max: 0.0166281984
+            - type: percent
+              name: luck
+              value:
+                min: 0.0009069926
+                max: 0.0011085466
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001813985
+                max: 0.0002217093
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0027209779
+                max: 0.0033256397
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001360489
+                max: 0.0016628198
+      - name: frost-panda
+        displayName: 'i18n.simulator.alien.pet.pets.frost_panda.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_42
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.090699264
+                max: 0.110854656
+            - type: percent
+              name: speed
+              value:
+                min: 0.0136048896
+                max: 0.0166281984
+            - type: percent
+              name: luck
+              value:
+                min: 0.0009069926
+                max: 0.0011085466
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001813985
+                max: 0.0002217093
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0027209779
+                max: 0.0033256397
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001360489
+                max: 0.0016628198
+      - name: black-ice-shade
+        displayName: 'i18n.simulator.alien.pet.pets.black_ice_shade.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_43
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.090699264
+                max: 0.110854656
+            - type: percent
+              name: speed
+              value:
+                min: 0.0136048896
+                max: 0.0166281984
+            - type: percent
+              name: luck
+              value:
+                min: 0.0009069926
+                max: 0.0011085466
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001813985
+                max: 0.0002217093
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0027209779
+                max: 0.0033256397
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.001360489
+                max: 0.0016628198
+      - name: ice-ogre
+        displayName: 'i18n.simulator.alien.pet.pets.ice_ogre.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_44
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.136048896
+                max: 0.166281984
+            - type: percent
+              name: speed
+              value:
+                min: 0.0204073344
+                max: 0.0249422976
+            - type: percent
+              name: luck
+              value:
+                min: 0.001360489
+                max: 0.0016628198
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002720978
+                max: 0.000332564
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0040814669
+                max: 0.0049884595
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0020407334
+                max: 0.0024942298
+      - name: frosthorn
+        displayName: 'i18n.simulator.alien.pet.pets.frosthorn.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_45
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.136048896
+                max: 0.166281984
+            - type: percent
+              name: speed
+              value:
+                min: 0.0204073344
+                max: 0.0249422976
+            - type: percent
+              name: luck
+              value:
+                min: 0.001360489
+                max: 0.0016628198
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002720978
+                max: 0.000332564
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0040814669
+                max: 0.0049884595
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0020407334
+                max: 0.0024942298
+      - name: glacier-elemental
+        displayName: 'i18n.simulator.alien.pet.pets.glacier_elemental.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.legendary|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_46
+          baseSize: 20
+          pos: *pet-pos
+        rarity: LEGENDARY
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.204073344
+                max: 0.249422976
+            - type: percent
+              name: speed
+              value:
+                min: 0.0306110016
+                max: 0.0374134464
+            - type: percent
+              name: luck
+              value:
+                min: 0.0020407334
+                max: 0.0024942298
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0004081467
+                max: 0.000498846
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0061222003
+                max: 0.0074826893
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0030611002
+                max: 0.0037413446
+      - name: cryo-core
+        displayName: 'i18n.simulator.alien.pet.pets.cryo_core.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.mythic|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_47
+          baseSize: 20
+          pos: *pet-pos
+        rarity: MYTHIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.294772608
+                max: 0.360277632
+            - type: percent
+              name: speed
+              value:
+                min: 0.0442158912
+                max: 0.0540416448
+            - type: percent
+              name: luck
+              value:
+                min: 0.0029477261
+                max: 0.0036027763
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0005895452
+                max: 0.0007205553
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0088431782
+                max: 0.010808329
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0044215891
+                max: 0.0054041645
+      - name: aurora-star
+        displayName: 'i18n.simulator.alien.pet.pets.aurora_star.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.secret|!|i18n.simulator.alien.world.worlds.ice_station.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_48
+          baseSize: 20
+          pos: *pet-pos
+        rarity: SECRET
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.430821504
+                max: 0.526559616
+            - type: percent
+              name: speed
+              value:
+                min: 0.0646232256
+                max: 0.0789839424
+            - type: percent
+              name: luck
+              value:
+                min: 0.004308215
+                max: 0.0052655962
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000861643
+                max: 0.0010531192
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0129246451
+                max: 0.0157967885
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0064623226
+                max: 0.0078983942
+      - name: prismarine-slime
+        displayName: 'i18n.simulator.alien.pet.pets.prismarine_slime.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_49
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0612220032
+                max: 0.0748268928
+            - type: percent
+              name: speed
+              value:
+                min: 0.0091833005
+                max: 0.0112240339
+            - type: percent
+              name: luck
+              value:
+                min: 0.00061222
+                max: 0.0007482689
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000122444
+                max: 0.0001496538
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0018366601
+                max: 0.0022448068
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00091833
+                max: 0.0011224034
+      - name: twin-shard
+        displayName: 'i18n.simulator.alien.pet.pets.twin_shard.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_50
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0612220032
+                max: 0.0748268928
+            - type: percent
+              name: speed
+              value:
+                min: 0.0091833005
+                max: 0.0112240339
+            - type: percent
+              name: luck
+              value:
+                min: 0.00061222
+                max: 0.0007482689
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000122444
+                max: 0.0001496538
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0018366601
+                max: 0.0022448068
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00091833
+                max: 0.0011224034
+      - name: citrine-chick
+        displayName: 'i18n.simulator.alien.pet.pets.citrine_chick.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_51
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0612220032
+                max: 0.0748268928
+            - type: percent
+              name: speed
+              value:
+                min: 0.0091833005
+                max: 0.0112240339
+            - type: percent
+              name: luck
+              value:
+                min: 0.00061222
+                max: 0.0007482689
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000122444
+                max: 0.0001496538
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0018366601
+                max: 0.0022448068
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00091833
+                max: 0.0011224034
+      - name: aquamarine-sprite
+        displayName: 'i18n.simulator.alien.pet.pets.aquamarine_sprite.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_52
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0612220032
+                max: 0.0748268928
+            - type: percent
+              name: speed
+              value:
+                min: 0.0091833005
+                max: 0.0112240339
+            - type: percent
+              name: luck
+              value:
+                min: 0.00061222
+                max: 0.0007482689
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000122444
+                max: 0.0001496538
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0018366601
+                max: 0.0022448068
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.00091833
+                max: 0.0011224034
+      - name: amethyst-specter
+        displayName: 'i18n.simulator.alien.pet.pets.amethyst_specter.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_53
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0979552051
+                max: 0.1197230285
+            - type: percent
+              name: speed
+              value:
+                min: 0.0146932808
+                max: 0.0179584543
+            - type: percent
+              name: luck
+              value:
+                min: 0.0009795521
+                max: 0.0011972303
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001959104
+                max: 0.0002394461
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0029386562
+                max: 0.0035916909
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0014693281
+                max: 0.0017958454
+      - name: quartz-hound
+        displayName: 'i18n.simulator.alien.pet.pets.quartz_hound.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_54
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0979552051
+                max: 0.1197230285
+            - type: percent
+              name: speed
+              value:
+                min: 0.0146932808
+                max: 0.0179584543
+            - type: percent
+              name: luck
+              value:
+                min: 0.0009795521
+                max: 0.0011972303
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001959104
+                max: 0.0002394461
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0029386562
+                max: 0.0035916909
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0014693281
+                max: 0.0017958454
+      - name: spectrum-shard
+        displayName: 'i18n.simulator.alien.pet.pets.spectrum_shard.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_55
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0979552051
+                max: 0.1197230285
+            - type: percent
+              name: speed
+              value:
+                min: 0.0146932808
+                max: 0.0179584543
+            - type: percent
+              name: luck
+              value:
+                min: 0.0009795521
+                max: 0.0011972303
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001959104
+                max: 0.0002394461
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0029386562
+                max: 0.0035916909
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0014693281
+                max: 0.0017958454
+      - name: diamond-sentinel
+        displayName: 'i18n.simulator.alien.pet.pets.diamond_sentinel.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_56
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1469328077
+                max: 0.1795845427
+            - type: percent
+              name: speed
+              value:
+                min: 0.0220399212
+                max: 0.0269376814
+            - type: percent
+              name: luck
+              value:
+                min: 0.0014693281
+                max: 0.0017958454
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002938656
+                max: 0.0003591691
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0044079842
+                max: 0.0053875363
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0022039921
+                max: 0.0026937681
+      - name: prism-crown
+        displayName: 'i18n.simulator.alien.pet.pets.prism_crown.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_57
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1469328077
+                max: 0.1795845427
+            - type: percent
+              name: speed
+              value:
+                min: 0.0220399212
+                max: 0.0269376814
+            - type: percent
+              name: luck
+              value:
+                min: 0.0014693281
+                max: 0.0017958454
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002938656
+                max: 0.0003591691
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0044079842
+                max: 0.0053875363
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0022039921
+                max: 0.0026937681
+      - name: cosmic-quartz
+        displayName: 'i18n.simulator.alien.pet.pets.cosmic_quartz.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.legendary|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_58
+          baseSize: 20
+          pos: *pet-pos
+        rarity: LEGENDARY
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.2203992115
+                max: 0.2693768141
+            - type: percent
+              name: speed
+              value:
+                min: 0.0330598817
+                max: 0.0404065221
+            - type: percent
+              name: luck
+              value:
+                min: 0.0022039921
+                max: 0.0026937681
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0004407984
+                max: 0.0005387536
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0066119763
+                max: 0.0080813044
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0033059882
+                max: 0.0040406522
+      - name: geode-core
+        displayName: 'i18n.simulator.alien.pet.pets.geode_core.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.mythic|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_59
+          baseSize: 20
+          pos: *pet-pos
+        rarity: MYTHIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.3183544166
+                max: 0.3890998426
+            - type: percent
+              name: speed
+              value:
+                min: 0.0477531625
+                max: 0.0583649764
+            - type: percent
+              name: luck
+              value:
+                min: 0.0031835442
+                max: 0.0038909984
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0006367088
+                max: 0.0007781997
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0095506325
+                max: 0.0116729953
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0047753162
+                max: 0.0058364976
+      - name: golden-geode
+        displayName: 'i18n.simulator.alien.pet.pets.golden_geode.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.secret|!|i18n.simulator.alien.common.location_names.location_9'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_60
+          baseSize: 20
+          pos: *pet-pos
+        rarity: SECRET
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.4652872243
+                max: 0.5686843853
+            - type: percent
+              name: speed
+              value:
+                min: 0.0697930836
+                max: 0.0853026578
+            - type: percent
+              name: luck
+              value:
+                min: 0.0046528722
+                max: 0.0056868439
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0009305744
+                max: 0.0011373688
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0139586167
+                max: 0.0170605316
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0069793084
+                max: 0.0085302658
+      - name: maintenance-blob
+        displayName: 'i18n.simulator.alien.pet.pets.maintenance_blob.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_61
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0661197635
+                max: 0.0808130442
+            - type: percent
+              name: speed
+              value:
+                min: 0.0099179645
+                max: 0.0121219566
+            - type: percent
+              name: luck
+              value:
+                min: 0.0006611976
+                max: 0.0008081304
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001322395
+                max: 0.0001616261
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0019835929
+                max: 0.0024243913
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0009917965
+                max: 0.0012121957
+      - name: bronze-bot
+        displayName: 'i18n.simulator.alien.pet.pets.bronze_bot.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_62
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0661197635
+                max: 0.0808130442
+            - type: percent
+              name: speed
+              value:
+                min: 0.0099179645
+                max: 0.0121219566
+            - type: percent
+              name: luck
+              value:
+                min: 0.0006611976
+                max: 0.0008081304
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001322395
+                max: 0.0001616261
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0019835929
+                max: 0.0024243913
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0009917965
+                max: 0.0012121957
+      - name: service-terminal
+        displayName: 'i18n.simulator.alien.pet.pets.service_terminal.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_63
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0661197635
+                max: 0.0808130442
+            - type: percent
+              name: speed
+              value:
+                min: 0.0099179645
+                max: 0.0121219566
+            - type: percent
+              name: luck
+              value:
+                min: 0.0006611976
+                max: 0.0008081304
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001322395
+                max: 0.0001616261
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0019835929
+                max: 0.0024243913
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0009917965
+                max: 0.0012121957
+      - name: cargo-drone
+        displayName: 'i18n.simulator.alien.pet.pets.cargo_drone.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_64
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0661197635
+                max: 0.0808130442
+            - type: percent
+              name: speed
+              value:
+                min: 0.0099179645
+                max: 0.0121219566
+            - type: percent
+              name: luck
+              value:
+                min: 0.0006611976
+                max: 0.0008081304
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001322395
+                max: 0.0001616261
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0019835929
+                max: 0.0024243913
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0009917965
+                max: 0.0012121957
+      - name: monitor-drone
+        displayName: 'i18n.simulator.alien.pet.pets.monitor_drone.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_65
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1057916215
+                max: 0.1293008708
+            - type: percent
+              name: speed
+              value:
+                min: 0.0158687432
+                max: 0.0193951306
+            - type: percent
+              name: luck
+              value:
+                min: 0.0010579162
+                max: 0.0012930087
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002115832
+                max: 0.0002586017
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0031737486
+                max: 0.0038790261
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0015868743
+                max: 0.0019395131
+      - name: tv-unit
+        displayName: 'i18n.simulator.alien.pet.pets.tv_unit.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_66
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1057916215
+                max: 0.1293008708
+            - type: percent
+              name: speed
+              value:
+                min: 0.0158687432
+                max: 0.0193951306
+            - type: percent
+              name: luck
+              value:
+                min: 0.0010579162
+                max: 0.0012930087
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002115832
+                max: 0.0002586017
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0031737486
+                max: 0.0038790261
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0015868743
+                max: 0.0019395131
+      - name: reactor-monitor
+        displayName: 'i18n.simulator.alien.pet.pets.reactor_monitor.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_67
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1057916215
+                max: 0.1293008708
+            - type: percent
+              name: speed
+              value:
+                min: 0.0158687432
+                max: 0.0193951306
+            - type: percent
+              name: luck
+              value:
+                min: 0.0010579162
+                max: 0.0012930087
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002115832
+                max: 0.0002586017
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0031737486
+                max: 0.0038790261
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0015868743
+                max: 0.0019395131
+      - name: magenta-drone
+        displayName: 'i18n.simulator.alien.pet.pets.magenta_drone.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_68
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1586874323
+                max: 0.1939513061
+            - type: percent
+              name: speed
+              value:
+                min: 0.0238031148
+                max: 0.0290926959
+            - type: percent
+              name: luck
+              value:
+                min: 0.0015868743
+                max: 0.0019395131
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0003173749
+                max: 0.0003879026
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.004760623
+                max: 0.0058185392
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0023803115
+                max: 0.0029092696
+      - name: security-automaton
+        displayName: 'i18n.simulator.alien.pet.pets.security_automaton.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_69
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1586874323
+                max: 0.1939513061
+            - type: percent
+              name: speed
+              value:
+                min: 0.0238031148
+                max: 0.0290926959
+            - type: percent
+              name: luck
+              value:
+                min: 0.0015868743
+                max: 0.0019395131
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0003173749
+                max: 0.0003879026
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.004760623
+                max: 0.0058185392
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0023803115
+                max: 0.0029092696
+      - name: armored-automaton
+        displayName: 'i18n.simulator.alien.pet.pets.armored_automaton.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.legendary|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_70
+          baseSize: 20
+          pos: *pet-pos
+        rarity: LEGENDARY
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.2380311484
+                max: 0.2909269592
+            - type: percent
+              name: speed
+              value:
+                min: 0.0357046723
+                max: 0.0436390439
+            - type: percent
+              name: luck
+              value:
+                min: 0.0023803115
+                max: 0.0029092696
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0004760623
+                max: 0.0005818539
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0071409345
+                max: 0.0087278088
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0035704672
+                max: 0.0043639044
+      - name: golden-cyclops
+        displayName: 'i18n.simulator.alien.pet.pets.golden_cyclops.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.mythic|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_71
+          baseSize: 20
+          pos: *pet-pos
+        rarity: MYTHIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.34382277
+                max: 0.42022783
+            - type: percent
+              name: speed
+              value:
+                min: 0.0515734155
+                max: 0.0630341745
+            - type: percent
+              name: luck
+              value:
+                min: 0.0034382277
+                max: 0.0042022783
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0006876455
+                max: 0.0008404557
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0103146831
+                max: 0.0126068349
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0051573415
+                max: 0.0063034174
+      - name: berserker-chassis
+        displayName: 'i18n.simulator.alien.pet.pets.berserker_chassis.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.secret|!|i18n.simulator.alien.world.worlds.abandoned_ship.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_72
+          baseSize: 20
+          pos: *pet-pos
+        rarity: SECRET
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.5025102023
+                max: 0.6141791361
+            - type: percent
+              name: speed
+              value:
+                min: 0.0753765303
+                max: 0.0921268704
+            - type: percent
+              name: luck
+              value:
+                min: 0.005025102
+                max: 0.0061417914
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0010050204
+                max: 0.0012283583
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0150753061
+                max: 0.0184253741
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.007537653
+                max: 0.009212687
+      - name: spore-grub
+        displayName: 'i18n.simulator.alien.pet.pets.spore_grub.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_73
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0714093445
+                max: 0.0872780878
+            - type: percent
+              name: speed
+              value:
+                min: 0.0107114017
+                max: 0.0130917132
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007140934
+                max: 0.0008727809
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001428187
+                max: 0.0001745562
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0021422803
+                max: 0.0026183426
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0010711402
+                max: 0.0013091713
+      - name: hive-worker
+        displayName: 'i18n.simulator.alien.pet.pets.hive_worker.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_74
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0714093445
+                max: 0.0872780878
+            - type: percent
+              name: speed
+              value:
+                min: 0.0107114017
+                max: 0.0130917132
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007140934
+                max: 0.0008727809
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001428187
+                max: 0.0001745562
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0021422803
+                max: 0.0026183426
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0010711402
+                max: 0.0013091713
+      - name: burrow-grub
+        displayName: 'i18n.simulator.alien.pet.pets.burrow_grub.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_75
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0714093445
+                max: 0.0872780878
+            - type: percent
+              name: speed
+              value:
+                min: 0.0107114017
+                max: 0.0130917132
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007140934
+                max: 0.0008727809
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001428187
+                max: 0.0001745562
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0021422803
+                max: 0.0026183426
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0010711402
+                max: 0.0013091713
+      - name: drone-cocoon
+        displayName: 'i18n.simulator.alien.pet.pets.drone_cocoon.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_76
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0714093445
+                max: 0.0872780878
+            - type: percent
+              name: speed
+              value:
+                min: 0.0107114017
+                max: 0.0130917132
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007140934
+                max: 0.0008727809
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001428187
+                max: 0.0001745562
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0021422803
+                max: 0.0026183426
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0010711402
+                max: 0.0013091713
+      - name: ember-mantis
+        displayName: 'i18n.simulator.alien.pet.pets.ember_mantis.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_77
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1142549513
+                max: 0.1396449404
+            - type: percent
+              name: speed
+              value:
+                min: 0.0171382427
+                max: 0.0209467411
+            - type: percent
+              name: luck
+              value:
+                min: 0.0011425495
+                max: 0.0013964494
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002285099
+                max: 0.0002792899
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0034276485
+                max: 0.0041893482
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0017138243
+                max: 0.0020946741
+      - name: nectar-mimic
+        displayName: 'i18n.simulator.alien.pet.pets.nectar_mimic.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_78
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1142549513
+                max: 0.1396449404
+            - type: percent
+              name: speed
+              value:
+                min: 0.0171382427
+                max: 0.0209467411
+            - type: percent
+              name: luck
+              value:
+                min: 0.0011425495
+                max: 0.0013964494
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002285099
+                max: 0.0002792899
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0034276485
+                max: 0.0041893482
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0017138243
+                max: 0.0020946741
+      - name: hive-raptor
+        displayName: 'i18n.simulator.alien.pet.pets.hive_raptor.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_79
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1142549513
+                max: 0.1396449404
+            - type: percent
+              name: speed
+              value:
+                min: 0.0171382427
+                max: 0.0209467411
+            - type: percent
+              name: luck
+              value:
+                min: 0.0011425495
+                max: 0.0013964494
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002285099
+                max: 0.0002792899
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0034276485
+                max: 0.0041893482
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0017138243
+                max: 0.0020946741
+      - name: azure-beetle
+        displayName: 'i18n.simulator.alien.pet.pets.azure_beetle.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_80
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1713824269
+                max: 0.2094674106
+            - type: percent
+              name: speed
+              value:
+                min: 0.025707364
+                max: 0.0314201116
+            - type: percent
+              name: luck
+              value:
+                min: 0.0017138243
+                max: 0.0020946741
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0003427649
+                max: 0.0004189348
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0051414728
+                max: 0.0062840223
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0025707364
+                max: 0.0031420112
+      - name: royal-cell
+        displayName: 'i18n.simulator.alien.pet.pets.royal_cell.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_81
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1713824269
+                max: 0.2094674106
+            - type: percent
+              name: speed
+              value:
+                min: 0.025707364
+                max: 0.0314201116
+            - type: percent
+              name: luck
+              value:
+                min: 0.0017138243
+                max: 0.0020946741
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0003427649
+                max: 0.0004189348
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0051414728
+                max: 0.0062840223
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0025707364
+                max: 0.0031420112
+      - name: chitin-oracle
+        displayName: 'i18n.simulator.alien.pet.pets.chitin_oracle.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.legendary|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_82
+          baseSize: 20
+          pos: *pet-pos
+        rarity: LEGENDARY
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.2570736403
+                max: 0.3142011159
+            - type: percent
+              name: speed
+              value:
+                min: 0.038561046
+                max: 0.0471301674
+            - type: percent
+              name: luck
+              value:
+                min: 0.0025707364
+                max: 0.0031420112
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0005141473
+                max: 0.0006284022
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0077122092
+                max: 0.0094260335
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0038561046
+                max: 0.0047130167
+      - name: brood-sovereign
+        displayName: 'i18n.simulator.alien.pet.pets.brood_sovereign.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.mythic|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_83
+          baseSize: 20
+          pos: *pet-pos
+        rarity: MYTHIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.3713285916
+                max: 0.4538460564
+            - type: percent
+              name: speed
+              value:
+                min: 0.0556992887
+                max: 0.0680769085
+            - type: percent
+              name: luck
+              value:
+                min: 0.0037132859
+                max: 0.0045384606
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0007426572
+                max: 0.0009076921
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0111398577
+                max: 0.0136153817
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0055699289
+                max: 0.0068076908
+      - name: amber-broodmother
+        displayName: 'i18n.simulator.alien.pet.pets.amber_broodmother.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.secret|!|i18n.simulator.alien.world.worlds.hive_planet.display_name'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_84
+          baseSize: 20
+          pos: *pet-pos
+        rarity: SECRET
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.5427110184
+                max: 0.663313467
+            - type: percent
+              name: speed
+              value:
+                min: 0.0814066528
+                max: 0.09949702
+            - type: percent
+              name: luck
+              value:
+                min: 0.0054271102
+                max: 0.0066331347
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.001085422
+                max: 0.0013266269
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0162813306
+                max: 0.019899404
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0081406653
+                max: 0.009949702
+      - name: street-bot
+        displayName: 'i18n.simulator.alien.pet.pets.street_bot.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_85
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0771220921
+                max: 0.0942603348
+            - type: percent
+              name: speed
+              value:
+                min: 0.0115683138
+                max: 0.0141390502
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007712209
+                max: 0.0009426033
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001542442
+                max: 0.0001885207
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0023136628
+                max: 0.00282781
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0011568314
+                max: 0.001413905
+      - name: cyan-drone
+        displayName: 'i18n.simulator.alien.pet.pets.cyan_drone.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_86
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0771220921
+                max: 0.0942603348
+            - type: percent
+              name: speed
+              value:
+                min: 0.0115683138
+                max: 0.0141390502
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007712209
+                max: 0.0009426033
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001542442
+                max: 0.0001885207
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0023136628
+                max: 0.00282781
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0011568314
+                max: 0.001413905
+      - name: pixel-duck
+        displayName: 'i18n.simulator.alien.pet.pets.pixel_duck.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_87
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0771220921
+                max: 0.0942603348
+            - type: percent
+              name: speed
+              value:
+                min: 0.0115683138
+                max: 0.0141390502
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007712209
+                max: 0.0009426033
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001542442
+                max: 0.0001885207
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0023136628
+                max: 0.00282781
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0011568314
+                max: 0.001413905
+      - name: orange-byte
+        displayName: 'i18n.simulator.alien.pet.pets.orange_byte.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_88
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0771220921
+                max: 0.0942603348
+            - type: percent
+              name: speed
+              value:
+                min: 0.0115683138
+                max: 0.0141390502
+            - type: percent
+              name: luck
+              value:
+                min: 0.0007712209
+                max: 0.0009426033
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001542442
+                max: 0.0001885207
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0023136628
+                max: 0.00282781
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0011568314
+                max: 0.001413905
+      - name: neon-visor
+        displayName: 'i18n.simulator.alien.pet.pets.neon_visor.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_89
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1233953474
+                max: 0.1508165357
+            - type: percent
+              name: speed
+              value:
+                min: 0.0185093021
+                max: 0.0226224803
+            - type: percent
+              name: luck
+              value:
+                min: 0.0012339535
+                max: 0.0015081654
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002467907
+                max: 0.0003016331
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0037018604
+                max: 0.0045244961
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0018509302
+                max: 0.002262248
+      - name: split-circuit
+        displayName: 'i18n.simulator.alien.pet.pets.split_circuit.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_90
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1233953474
+                max: 0.1508165357
+            - type: percent
+              name: speed
+              value:
+                min: 0.0185093021
+                max: 0.0226224803
+            - type: percent
+              name: luck
+              value:
+                min: 0.0012339535
+                max: 0.0015081654
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002467907
+                max: 0.0003016331
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0037018604
+                max: 0.0045244961
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0018509302
+                max: 0.002262248
+      - name: red-glitch
+        displayName: 'i18n.simulator.alien.pet.pets.red_glitch.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_91
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1233953474
+                max: 0.1508165357
+            - type: percent
+              name: speed
+              value:
+                min: 0.0185093021
+                max: 0.0226224803
+            - type: percent
+              name: luck
+              value:
+                min: 0.0012339535
+                max: 0.0015081654
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0002467907
+                max: 0.0003016331
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0037018604
+                max: 0.0045244961
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0018509302
+                max: 0.002262248
+      - name: shadow-pixel
+        displayName: 'i18n.simulator.alien.pet.pets.shadow_pixel.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_92
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.185093021
+                max: 0.2262248035
+            - type: percent
+              name: speed
+              value:
+                min: 0.0277639532
+                max: 0.0339337205
+            - type: percent
+              name: luck
+              value:
+                min: 0.0018509302
+                max: 0.002262248
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000370186
+                max: 0.0004524496
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0055527906
+                max: 0.0067867441
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0027763953
+                max: 0.0033933721
+      - name: neon-totem
+        displayName: 'i18n.simulator.alien.pet.pets.neon_totem.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_93
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.185093021
+                max: 0.2262248035
+            - type: percent
+              name: speed
+              value:
+                min: 0.0277639532
+                max: 0.0339337205
+            - type: percent
+              name: luck
+              value:
+                min: 0.0018509302
+                max: 0.002262248
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000370186
+                max: 0.0004524496
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0055527906
+                max: 0.0067867441
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0027763953
+                max: 0.0033933721
+      - name: scarlet-mask
+        displayName: 'i18n.simulator.alien.pet.pets.scarlet_mask.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.legendary|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_94
+          baseSize: 20
+          pos: *pet-pos
+        rarity: LEGENDARY
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.2776395315
+                max: 0.3393372052
+            - type: percent
+              name: speed
+              value:
+                min: 0.0416459297
+                max: 0.0509005808
+            - type: percent
+              name: luck
+              value:
+                min: 0.0027763953
+                max: 0.0033933721
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0005552791
+                max: 0.0006786744
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0083291859
+                max: 0.0101801162
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.004164593
+                max: 0.0050900581
+      - name: synth-skull
+        displayName: 'i18n.simulator.alien.pet.pets.synth_skull.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.mythic|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_95
+          baseSize: 20
+          pos: *pet-pos
+        rarity: MYTHIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.4010348789
+                max: 0.4901537409
+            - type: percent
+              name: speed
+              value:
+                min: 0.0601552318
+                max: 0.0735230611
+            - type: percent
+              name: luck
+              value:
+                min: 0.0040103488
+                max: 0.0049015374
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0008020698
+                max: 0.0009803075
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0120310464
+                max: 0.0147046122
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0060155232
+                max: 0.0073523061
+      - name: hollow-mask
+        displayName: 'i18n.simulator.alien.pet.pets.hollow_mask.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.secret|!|i18n.simulator.alien.common.location_names.location_10'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_96
+          baseSize: 20
+          pos: *pet-pos
+        rarity: SECRET
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.5861278999
+                max: 0.7163785443
+            - type: percent
+              name: speed
+              value:
+                min: 0.087919185
+                max: 0.1074567817
+            - type: percent
+              name: luck
+              value:
+                min: 0.005861279
+                max: 0.0071637854
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0011722558
+                max: 0.0014327571
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.017583837
+                max: 0.0214913563
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0087919185
+                max: 0.0107456782
+      - name: ancient-pebble
+        displayName: 'i18n.simulator.alien.pet.pets.ancient_pebble.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_97
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0832918595
+                max: 0.1018011616
+            - type: percent
+              name: speed
+              value:
+                min: 0.0124937789
+                max: 0.0152701742
+            - type: percent
+              name: luck
+              value:
+                min: 0.0008329186
+                max: 0.0010180116
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001665837
+                max: 0.0002036023
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0024987558
+                max: 0.0030540348
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0012493779
+                max: 0.0015270174
+      - name: rune-skull
+        displayName: 'i18n.simulator.alien.pet.pets.rune_skull.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_98
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0832918595
+                max: 0.1018011616
+            - type: percent
+              name: speed
+              value:
+                min: 0.0124937789
+                max: 0.0152701742
+            - type: percent
+              name: luck
+              value:
+                min: 0.0008329186
+                max: 0.0010180116
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001665837
+                max: 0.0002036023
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0024987558
+                max: 0.0030540348
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0012493779
+                max: 0.0015270174
+      - name: stone-idol
+        displayName: 'i18n.simulator.alien.pet.pets.stone_idol.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_99
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0832918595
+                max: 0.1018011616
+            - type: percent
+              name: speed
+              value:
+                min: 0.0124937789
+                max: 0.0152701742
+            - type: percent
+              name: luck
+              value:
+                min: 0.0008329186
+                max: 0.0010180116
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001665837
+                max: 0.0002036023
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0024987558
+                max: 0.0030540348
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0012493779
+                max: 0.0015270174
+      - name: ash-watcher
+        displayName: 'i18n.simulator.alien.pet.pets.ash_watcher.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.common|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_100
+          baseSize: 20
+          pos: *pet-pos
+        rarity: COMMON
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.0832918595
+                max: 0.1018011616
+            - type: percent
+              name: speed
+              value:
+                min: 0.0124937789
+                max: 0.0152701742
+            - type: percent
+              name: luck
+              value:
+                min: 0.0008329186
+                max: 0.0010180116
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0001665837
+                max: 0.0002036023
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0024987558
+                max: 0.0030540348
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0012493779
+                max: 0.0015270174
+      - name: obsidian-seer
+        displayName: 'i18n.simulator.alien.pet.pets.obsidian_seer.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_101
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1332669751
+                max: 0.1628818585
+            - type: percent
+              name: speed
+              value:
+                min: 0.0199900463
+                max: 0.0244322788
+            - type: percent
+              name: luck
+              value:
+                min: 0.0013326698
+                max: 0.0016288186
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000266534
+                max: 0.0003257637
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0039980093
+                max: 0.0048864558
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0019990046
+                max: 0.0024432279
+      - name: ruin-acolyte
+        displayName: 'i18n.simulator.alien.pet.pets.ruin_acolyte.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_102
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1332669751
+                max: 0.1628818585
+            - type: percent
+              name: speed
+              value:
+                min: 0.0199900463
+                max: 0.0244322788
+            - type: percent
+              name: luck
+              value:
+                min: 0.0013326698
+                max: 0.0016288186
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000266534
+                max: 0.0003257637
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0039980093
+                max: 0.0048864558
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0019990046
+                max: 0.0024432279
+      - name: obsidian-mask
+        displayName: 'i18n.simulator.alien.pet.pets.obsidian_mask.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.rare|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_103
+          baseSize: 20
+          pos: *pet-pos
+        rarity: RARE
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1332669751
+                max: 0.1628818585
+            - type: percent
+              name: speed
+              value:
+                min: 0.0199900463
+                max: 0.0244322788
+            - type: percent
+              name: luck
+              value:
+                min: 0.0013326698
+                max: 0.0016288186
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.000266534
+                max: 0.0003257637
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0039980093
+                max: 0.0048864558
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0019990046
+                max: 0.0024432279
+      - name: void-lynx
+        displayName: 'i18n.simulator.alien.pet.pets.void_lynx.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_104
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1999004627
+                max: 0.2443227878
+            - type: percent
+              name: speed
+              value:
+                min: 0.0299850694
+                max: 0.0366484182
+            - type: percent
+              name: luck
+              value:
+                min: 0.0019990046
+                max: 0.0024432279
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0003998009
+                max: 0.0004886456
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0059970139
+                max: 0.0073296836
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0029985069
+                max: 0.0036648418
+      - name: pale-oracle
+        displayName: 'i18n.simulator.alien.pet.pets.pale_oracle.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.epic|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_105
+          baseSize: 20
+          pos: *pet-pos
+        rarity: EPIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.1999004627
+                max: 0.2443227878
+            - type: percent
+              name: speed
+              value:
+                min: 0.0299850694
+                max: 0.0366484182
+            - type: percent
+              name: luck
+              value:
+                min: 0.0019990046
+                max: 0.0024432279
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0003998009
+                max: 0.0004886456
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0059970139
+                max: 0.0073296836
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0029985069
+                max: 0.0036648418
+      - name: rift-bat
+        displayName: 'i18n.simulator.alien.pet.pets.rift_bat.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.legendary|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_106
+          baseSize: 20
+          pos: *pet-pos
+        rarity: LEGENDARY
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.2998506941
+                max: 0.3664841816
+            - type: percent
+              name: speed
+              value:
+                min: 0.0449776041
+                max: 0.0549726272
+            - type: percent
+              name: luck
+              value:
+                min: 0.0029985069
+                max: 0.0036648418
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0005997014
+                max: 0.0007329684
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0089955208
+                max: 0.0109945254
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.0044977604
+                max: 0.0054972627
+      - name: core-devourer
+        displayName: 'i18n.simulator.alien.pet.pets.core_devourer.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.mythic|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_107
+          baseSize: 20
+          pos: *pet-pos
+        rarity: MYTHIC
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.4331176692
+                max: 0.5293660401
+            - type: percent
+              name: speed
+              value:
+                min: 0.0649676504
+                max: 0.079404906
+            - type: percent
+              name: luck
+              value:
+                min: 0.0043311767
+                max: 0.0052936604
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0008662353
+                max: 0.0010587321
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.0129935301
+                max: 0.0158809812
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.006496765
+                max: 0.0079404906
+      - name: core-keeper
+        displayName: 'i18n.simulator.alien.pet.pets.core_keeper.display_name'
+        description: 'i18n.simulator.alien.common.from_location|!|i18n.simulator.alien.pet.description_type.secret|!|i18n.simulator.alien.common.location_names.location_11'
+        modelDisplay:
+          path: bedrock/pets/pet.model
+          texturePath: texture_108
+          baseSize: 20
+          pos: *pet-pos
+        rarity: SECRET
+        stats:
+          count:
+            min: 6
+            max: 6
+          stats:
+            - type: percent
+              name: production-amount
+              value:
+                min: 0.6330181319
+                max: 0.7736888279
+            - type: percent
+              name: speed
+              value:
+                min: 0.0949527198
+                max: 0.1160533242
+            - type: percent
+              name: luck
+              value:
+                min: 0.0063301813
+                max: 0.0077368883
+            - type: percent
+              name: double-chance
+              value:
+                min: 0.0012660363
+                max: 0.0015473777
+            - type: percent
+              name: mineral-amount
+              value:
+                min: 0.018990544
+                max: 0.0232106648
+            - type: percent
+              name: ore-respawn-speed
+              value:
+                min: 0.009495272
+                max: 0.0116053324

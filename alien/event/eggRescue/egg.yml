@@ -1,0 +1,75 @@
+simulator:
+  event:
+    eggRescue:
+      wada:
+        zone:
+          zones:
+            - location: egg-input
+              size: 4
+              height: 3
+              color: GREEN
+              metadata:
+                eggInput: true
+      egg:
+        eggs:
+          - id: common_egg
+            points: 10
+            probability: 0.6
+            respawnInterval: PT30S
+            modelDisplay:
+              path: bedrock/egg/egg1.model
+              texturePath: texture1
+              baseSize: 10
+              pos:
+                - -2.5
+                - 7
+                - 1
+            itemStack:
+              material: CLAY_BALL
+              amount: 1
+              displayName: 'i18n.simulator.alien.egg.name_with_rarity|!|i18n.simulator.alien.egg.name_rarity.common'
+              lore:
+                - 'i18n.simulator.alien.event.egg_rescue.points_description|!|10'
+              nbt:
+                aliensimulator: egg_common
+          - id: rare_egg
+            points: 50
+            probability: 0.3
+            respawnInterval: PT1M
+            modelDisplay:
+              path: bedrock/egg/egg1.model
+              texturePath: texture2
+              baseSize: 10
+              pos:
+                - -2.5
+                - 7
+                - 1
+            itemStack:
+              material: CLAY_BALL
+              amount: 1
+              displayName: 'i18n.simulator.alien.egg.name_with_rarity|!|i18n.simulator.alien.egg.name_rarity.rare'
+              lore:
+                - 'i18n.simulator.alien.event.egg_rescue.points_description|!|50'
+              nbt:
+                aliensimulator: egg_rare
+          - id: legendary_egg
+            points: 100
+            probability: 0.1
+            respawnInterval: PT2M
+            modelDisplay:
+              path: bedrock/egg/egg2.model
+              texturePath: texture1
+              baseSize: 10
+              pos:
+                - -2.5
+                - 7
+                - 1
+            itemStack:
+              material: CLAY_BALL
+              amount: 1
+              displayName: 'i18n.simulator.alien.egg.name_with_rarity|!|i18n.simulator.alien.egg.name_rarity.legendary'
+              lore:
+                - 'i18n.simulator.alien.event.egg_rescue.points_description|!|100'
+              nbt:
+                bedrockModel: bedrock/egg/egg2.model
+                bedrockTexture: texture1
