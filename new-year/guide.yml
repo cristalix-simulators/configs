@@ -73,6 +73,9 @@ wada:
       - <<: *nye-guide-stage
         location: guide-17-npc1
         key: guide-17
+      - <<: *nye-guide-stage
+        location: guide-18-npc1
+        key: guide-18
 
 simulator:
   guide:
@@ -812,6 +815,40 @@ simulator:
                 metadataValue: gift-upgrade
             explanation: 'i18n.simulator.new_year.guide.stages.gift_upgrade.requirements.1.explanation'
         next:
+          - stage: elves
+
+      - id: elves
+        displayName: 'i18n.simulator.new_year.guide.stages.elves.display_name'
+        relativeTutorials:
+          - elf-hiring
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-elves
+              npcKey: guide-17
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-17
+            explanation: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.explanation'
+        next:
           - stage: finale
 
       - id: finale
@@ -820,7 +857,7 @@ simulator:
           - requirement:
               type: talk-with-npc
               id: talk-nye-finale
-              npcKey: guide-17
+              npcKey: guide-18
               dialog:
                 title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
@@ -841,6 +878,6 @@ simulator:
                 handlerId: entity
                 showPathArrow: true
                 text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
-                objectKey: guide-17
+                objectKey: guide-18
             explanation: 'i18n.simulator.new_year.guide.stages.finale.requirements.0.explanation'
         next: []
