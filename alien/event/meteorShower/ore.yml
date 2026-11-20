@@ -1,10 +1,75 @@
 simulator:
+  ore:
+    offlineRecyclingPercent: 0.6
+    mineralDoublerChance: 0.5
+    ores:
+      - name: green-crystal
+        materials:
+          - GREEN_CRYSTAL_BLOCK
+        displayName: 'i18n.simulator.alien.ore.ores.green_crystal.display_name'
+        respawnInterval: pt5m
+        hardness: 0.25
+        loot:
+          mysterious-green-crystal: 1
+    rawOres:
+      - name: mysterious-green-crystal
+        displayName: 'i18n.simulator.alien.ore.ores.green_crystal.display_name'
+        description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
+        recycleProbability: 0.59
+        modelDisplay:
+          path: bedrock/crystals/mysterious_crystal.model
+          pos:
+            - 0
+            - 14
+            - 0
+          baseSize: 30
+          rotation:
+            - 0
+            - 30
+            - 0
+          texturePath: texture
+    ufos:
+      - name: ufo
+        displayName: 'i18n.simulator.alien.ore.ufos.ufo.display_name'
+        modelDisplay:
+          path: bedrock/ufo/ufo.model
+        bagCapacity: 6
+        miningSpeed: pt3s
+        movementSpeed: 2
+        width: 2
+        height: 1.5
+    evolites:
+      - name: common-evolite
+        displayName: 'i18n.simulator.alien.evolite.block'
+        description: 'i18n.simulator.alien.evolite.description|!|i18n.simulator.alien.evolite.rarity_genitive.common'
+        rarity: COMMON
+        evolutions:
+          - greed
+          - fragile
+          - common-extraction
+          - fortune
+          - impulse
+          - recovery
+        textureDisplay:
+          path: simulator:textures/menu/evolite.png
+    recycler:
+      afkSpeedMultiplier: 2.0
+      recipes:
+        - inputItemName: mysterious-green-crystal
+          outputItemName: common-evolite
+          processDuration: pt3s
+    mineRefreshers:
+      - name: mine-refresher
+        displayName: 'i18n.simulator.alien.ore.mine_refreshers.mine_refresher.display_name'
+        description: 'i18n.simulator.alien.ore.mine_refreshers.mine_refresher.description'
+        textureDisplay:
+          path: ${simulator.donate.displays.mine-refresher.path}
+
   event:
     meteorShower:
       ore:
         defaultPickaxe: bad-pickaxe
-        offlineRecyclingPercent: 0.6
-        mineralDoublerChance: 0.5
+
         ores:
           - id: iron_ore
             materials:
@@ -23,20 +88,3 @@ simulator:
               - YELLOW_CRYSTAL_BLOCK
             respawnInterval: PT1M
             points: 50
-        rawOres:
-          - name: mysterious-green-crystal
-            displayName: 'i18n.simulator.alien.ore.ores.green_crystal.display_name'
-            description: 'i18n.simulator.alien.ore.raw_ores.mysterious_crystal.description'
-            recycleProbability: 0.59
-            modelDisplay:
-              path: bedrock/crystals/mysterious_crystal.model
-              pos:
-                - 0
-                - 14
-                - 0
-              baseSize: 30
-              rotation:
-                - 0
-                - 30
-                - 0
-              texturePath: texture
