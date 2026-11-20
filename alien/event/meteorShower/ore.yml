@@ -28,6 +28,63 @@ simulator:
             - 30
             - 0
           texturePath: texture
+    pickaxes:
+      - name: bad-pickaxe
+        displayName: 'i18n.simulator.alien.ore.pickaxes.bad_pickaxe.display_name'
+        description: 'i18n.simulator.alien.ore.pickaxes.bad_pickaxe.description'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            displayName: 'i18n.simulator.alien.common.colored_name|!|§7|!|i18n.simulator.alien.ore.pickaxes.bad_pickaxe.display_name'
+            material: IRON_PICKAXE
+            nbt:
+              sim_pickaxe: bad_pickaxe
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 0
+      - name: default-pickaxe
+        displayName: 'i18n.simulator.alien.ore.pickaxes.default_pickaxe.display_name'
+        description: 'i18n.simulator.alien.ore.pickaxes.bad_pickaxe.description'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            displayName: 'i18n.simulator.alien.common.colored_name|!|§b|!|i18n.simulator.alien.ore.pickaxes.default_pickaxe.display_name'
+            material: IRON_PICKAXE
+            nbt:
+              sim_pickaxe: pickaxe
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 0
+      - name: donate-pickaxe
+        displayName: 'i18n.simulator.alien.ore.pickaxes.donate_pickaxe.display_name'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            displayName: 'i18n.simulator.alien.common.colored_name|!|§e|!|i18n.simulator.alien.ore.pickaxes.donate_pickaxe.display_name'
+            material: DIAMOND_PICKAXE
+            nbt:
+              sim_pickaxe: donate_pickaxe
+              NoEquipped: '1'
+              CanDestroy:
+                - minecraft:green_crystal_block
+                - minecraft:purple_crystal_block
+                - minecraft:red_crystal_block
+                - minecraft:white_crystal_block
+                - minecraft:yellow_crystal_block
+            unbreakable: true
+        radius: 1
     ufos:
       - name: ufo
         displayName: 'i18n.simulator.alien.ore.ufos.ufo.display_name'
