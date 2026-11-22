@@ -10,42 +10,42 @@ wada:
             size: 35
           - name: 'i18n.simulator.alien.guide.stages.rebirth.display_name'
             size: 35
-      - &lb-money
-        key: lb-money0
-        location: lb-money0
-        title: 'i18n.simulator.alien.leaderboard.title|!|i18n.simulator.alien.leaderboard.metric_dative.balance'
-        columns:
-          - name: 'i18n.simulator.alien.leaderboard.boards.common.columns.player.name'
-            size: 35
-          - name: 'i18n.simulator.alien.leaderboard.boards.money.columns.balance.name'
-            size: 35
-      - &lb-playtime
-        key: lb-playtime0
-        location: lb-income0
-        title: 'i18n.simulator.alien.leaderboard.title|!|i18n.simulator.alien.leaderboard.metric_dative.playtime'
-        columns:
-          - name: 'i18n.simulator.alien.leaderboard.boards.common.columns.player.name'
-            size: 35
-          - name: 'i18n.simulator.alien.leaderboard.boards.playtime.columns.playtime.name'
-            size: 35
-      - <<: *lb-playtime
-        key: lb-playtime1
-        location: lb-income1
-      - <<: *lb-playtime
-        key: lb-playtime2
-        location: lb-income2
-      - <<: *lb-playtime
-        key: lb-playtime3
-        location: lb-income3
-      - <<: *lb-money
-        key: lb-money1
-        location: lb-money1
-      - <<: *lb-money
-        key: lb-money2
-        location: lb-money2
-      - <<: *lb-money
-        key: lb-money3
-        location: lb-money3
+#      - &lb-money
+#        key: lb-money0
+#        location: lb-money0
+#        title: 'i18n.simulator.alien.leaderboard.title|!|i18n.simulator.alien.leaderboard.metric_dative.balance'
+#        columns:
+#          - name: 'i18n.simulator.alien.leaderboard.boards.common.columns.player.name'
+#            size: 35
+#          - name: 'i18n.simulator.alien.leaderboard.boards.money.columns.balance.name'
+#            size: 35
+#      - &lb-playtime
+#        key: lb-playtime0
+#        location: lb-income0
+#        title: 'i18n.simulator.alien.leaderboard.title|!|i18n.simulator.alien.leaderboard.metric_dative.playtime'
+#        columns:
+#          - name: 'i18n.simulator.alien.leaderboard.boards.common.columns.player.name'
+#            size: 35
+#          - name: 'i18n.simulator.alien.leaderboard.boards.playtime.columns.playtime.name'
+#            size: 35
+#      - <<: *lb-playtime
+#        key: lb-playtime1
+#        location: lb-income1
+#      - <<: *lb-playtime
+#        key: lb-playtime2
+#        location: lb-income2
+#      - <<: *lb-playtime
+#        key: lb-playtime3
+#        location: lb-income3
+#      - <<: *lb-money
+#        key: lb-money1
+#        location: lb-money1
+#      - <<: *lb-money
+#        key: lb-money2
+#        location: lb-money2
+#      - <<: *lb-money
+#        key: lb-money3
+#        location: lb-money3
       - <<: *lb-rebirth
         key: lb-rebirth1
         location: lb-rebirth1
@@ -55,45 +55,45 @@ wada:
       - <<: *lb-rebirth
         key: lb-rebirth3
         location: lb-rebirth3
-      - <<: *lb-playtime
-        key: lb-playtime4
-        location: lb-income4
-      - <<: *lb-money
-        key: lb-money4
-        location: lb-money4
+#      - <<: *lb-playtime
+#        key: lb-playtime4
+#        location: lb-income4
+#      - <<: *lb-money
+#        key: lb-money4
+#        location: lb-money4
       - <<: *lb-rebirth
         key: lb-rebirth4
         location: lb-rebirth4
-      - <<: *lb-playtime
-        key: lb-playtime5
-        location: lb-income5
-      - <<: *lb-playtime
-        key: lb-playtime6
-        location: lb-income6
-      - <<: *lb-money
-        key: lb-money5
-        location: lb-money5
-      - <<: *lb-money
-        key: lb-money6
-        location: lb-money6
+#      - <<: *lb-playtime
+#        key: lb-playtime5
+#        location: lb-income5
+#      - <<: *lb-playtime
+#        key: lb-playtime6
+#        location: lb-income6
+#      - <<: *lb-money
+#        key: lb-money5
+#        location: lb-money5
+#      - <<: *lb-money
+#        key: lb-money6
+#        location: lb-money6
       - <<: *lb-rebirth
         key: lb-rebirth5
         location: lb-rebirth5
       - <<: *lb-rebirth
         key: lb-rebirth6
         location: lb-rebirth6
-      - <<: *lb-playtime
-        key: lb-playtime7
-        location: lb-income7
-      - <<: *lb-playtime
-        key: lb-playtime8
-        location: lb-income8
-      - <<: *lb-money
-        key: lb-money7
-        location: lb-money7
-      - <<: *lb-money
-        key: lb-money8
-        location: lb-money8
+#      - <<: *lb-playtime
+#        key: lb-playtime7
+#        location: lb-income7
+#      - <<: *lb-playtime
+#        key: lb-playtime8
+#        location: lb-income8
+#      - <<: *lb-money
+#        key: lb-money7
+#        location: lb-money7
+#      - <<: *lb-money
+#        key: lb-money8
+#        location: lb-money8
       - <<: *lb-rebirth
         key: lb-rebirth7
         location: lb-rebirth7
@@ -122,43 +122,43 @@ simulator:
             path: rebirthStore.rebirth
             rank: true
             format: RAW_NUMBER
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
-        boardKeys:
-         - lb-money0
-         - lb-money1
-         - lb-money2
-         - lb-money3
-         - lb-money4
-         - lb-money5
-         - lb-money6
-         - lb-money7
-         - lb-money8
-        columns:
-          - provider: player
-          - provider: player_resource
-            resource: money
-            format: SHORT_NUMBER
-            rank: true
-      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
-        entriesLimit: 100
-        updateInterval: ${simulator.leaderboard.updateInterval}
-        boardKeys:
-         - lb-playtime0
-         - lb-playtime1
-         - lb-playtime2
-         - lb-playtime3
-         - lb-playtime4
-         - lb-playtime5
-         - lb-playtime6
-         - lb-playtime7
-         - lb-playtime8
-        columns:
-          - provider: player
-          - provider: player_document
-            path: statistics.playtime
-            format: TIME
-            period: ALL
-            rank: true
-            bigNumber: true
+#      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+#        entriesLimit: 100
+#        updateInterval: ${simulator.leaderboard.updateInterval}
+#        boardKeys:
+#         - lb-money0
+#         - lb-money1
+#         - lb-money2
+#         - lb-money3
+#         - lb-money4
+#         - lb-money5
+#         - lb-money6
+#         - lb-money7
+#         - lb-money8
+#        columns:
+#          - provider: player
+#          - provider: player_resource
+#            resource: money
+#            format: SHORT_NUMBER
+#            rank: true
+#      - hiddenPlayers: ${simulator.leaderboard.hiddenPlayers}
+#        entriesLimit: 100
+#        updateInterval: ${simulator.leaderboard.updateInterval}
+#        boardKeys:
+#         - lb-playtime0
+#         - lb-playtime1
+#         - lb-playtime2
+#         - lb-playtime3
+#         - lb-playtime4
+#         - lb-playtime5
+#         - lb-playtime6
+#         - lb-playtime7
+#         - lb-playtime8
+#        columns:
+#          - provider: player
+#          - provider: player_document
+#            path: statistics.playtime
+#            format: TIME
+#            period: ALL
+#            rank: true
+#            bigNumber: true
