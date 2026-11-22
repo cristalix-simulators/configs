@@ -315,7 +315,7 @@ simulator:
                 count: 6
             rewards:
               - type: game-object
-                name: loot-box-x3-open
+                name: rezonit
                 quantity: 1
                 id: quest-location-2-pet-case-stage-2-reward-1
             parents:
@@ -323,6 +323,30 @@ simulator:
             nodeSettings:
               <<: *nodeSettings
               pos: [832, 400]
+              texture:
+                type: texture
+                path: simulator:textures/menu/menu_pet.png
+          - id: location-2-pet-case-stage-3
+            displayName: 'i18n.simulator.alien.quest.name_with_rank|!|i18n.simulator.alien.quest.names.name_6|!|III'
+            description: 'i18n.simulator.alien.quest.objective_with_amount|!|i18n.simulator.alien.quest.actions.action_0|!|1'
+            requirements:
+              - id: quest-location-2-pet-case-stage-2-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - pet2
+                  - donate-pet2
+                lootBoxId: pet2
+                count: 1
+            rewards:
+              - type: donate
+                productId: loot-box-x3-open
+                count: 1
+                id: quest-location-2-pet-case-stage-3-reward-1
+            parents:
+              - location-2-pet-case-stage-2
+            nodeSettings:
+              <<: *nodeSettings
+              pos: [ 832, 400 ]
               texture:
                 type: texture
                 path: simulator:textures/menu/menu_pet.png
