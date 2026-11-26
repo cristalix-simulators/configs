@@ -850,7 +850,7 @@ wada:
           - key: tamer-pack
             limit: 1
             name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.tamer_pack.name'
-            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.tamer_pack.description|!|${simulator.donate.prices.pet-slot-1.1}|!|${simulator.donate.prices.pet-slot-2.1}|!|${simulator.donate.prices.game-object-sorter.1}'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.tamer_pack.description|!|${simulator.donate.prices.pet-slot-1.1}|!|${simulator.donate.prices.pet-slot-2.1}|!|${simulator.donate.prices.patron-slot.1}'
             tags:
             - ${simulator.donate.tags.value}
             display: ${simulator.donate.displays.tamer-pack}
@@ -863,6 +863,60 @@ wada:
               description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.pet_slot_2.description'
               display: ${simulator.donate.displays.pet-slot-2}
               amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.patron_slot.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.patron_slot.description'
+              display: ${simulator.donate.displays.patron-slot}
+              amount: 1
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.tamer-pack.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: elf-workshop-pack
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.elf_workshop_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.elf_workshop_pack.description|!|${simulator.donate.prices.tireless-elves.1}|!|${simulator.donate.prices.offline-elf-income.1}'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.elf-workshop-pack}
+            content:
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.tireless_elves.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.tireless_elves.description'
+              display: ${simulator.donate.displays.tireless-elves}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_elf_income.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_elf_income.description'
+              display: ${simulator.donate.displays.offline-elf-income}
+              amount: 1
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.elf-workshop-pack.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: recycling-pack
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.recycling_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.recycling_pack.description|!|${simulator.donate.prices.recycler-speed-x2.1}|!|${simulator.donate.prices.offline-processing.1}|!|${simulator.donate.prices.game-object-sorter.1}'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.recycling-pack}
+            content:
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.description'
+              display: ${simulator.donate.displays.recycler-speed-x2}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_processing.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_processing.description'
+              display: ${simulator.donate.displays.offline-processing}
+              amount: 1
             - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.game_object_sorter.name'
               description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.game_object_sorter.description'
               display: ${simulator.donate.displays.game-object-sorter}
@@ -871,7 +925,7 @@ wada:
               type: dynamic
               price:
                 donate:
-                  '1': ${simulator.donate.prices.tamer-pack.1}
+                  '1': ${simulator.donate.prices.recycling-pack.1}
             amount:
               type: dropDown
               amounts: [ 1 ]

@@ -133,7 +133,11 @@ simulator:
       factory-pack:
         '1': 949
       tamer-pack:
-        '1': 1099
+        '1': 1149
+      elf-workshop-pack:
+        '1': 899
+      recycling-pack:
+        '1': 749
       infinite-sleigh-fuel:
         '1': 699
       fast-nature-respawn:
@@ -289,9 +293,15 @@ simulator:
       tamer-pack:
         type: texture
         path: ${simulator.storage}/new-year/donate/packs/tamer-pack.png
+      elf-workshop-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/elf-workshop-pack.png
+      recycling-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/recycling-pack.png
       infinite-sleigh-fuel:
         type: texture
-        path: ${simulator.storage}/new-year/donate/perks/angel-wings.png
+        path: ${simulator.storage}/new-year/donate/perks/full-tank.png
       fast-nature-respawn:
         type: texture
         path: ${simulator.storage}/new-year/donate/perks/fast-nature-respawn.png
@@ -668,7 +678,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.santa-pack.1}
       category: GAME_ITEM
-      humanDescription: "Набор: бездонный бак, постоянный заказчик и ивентовый сборщик"
+      humanDescription: "Набор: полный бак, постоянный заказчик и ивентовый сборщик"
     - id: gardener-pack
       limit: 1
       display: ${simulator.donate.displays.gardener-pack}
@@ -696,14 +706,28 @@ simulator:
       price:
         '1': ${simulator.donate.prices.tamer-pack.1}
       category: GAME_ITEM
-      humanDescription: "Набор: слот питомца I, слот питомца II и снежный сортировщик"
+      humanDescription: "Набор: слот питомца I, слот питомца II и слот покровителя"
+    - id: elf-workshop-pack
+      limit: 1
+      display: ${simulator.donate.displays.elf-workshop-pack}
+      price:
+        '1': ${simulator.donate.prices.elf-workshop-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: неутомимые эльфы и офлайн-работа эльфов"
+    - id: recycling-pack
+      limit: 1
+      display: ${simulator.donate.displays.recycling-pack}
+      price:
+        '1': ${simulator.donate.prices.recycling-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: быстрая переработка, офлайн переработка и снежный сортировщик"
     - id: infinite-sleigh-fuel
       limit: 1
       display: ${simulator.donate.displays.infinite-sleigh-fuel}
       price:
         '1': ${simulator.donate.prices.infinite-sleigh-fuel.1}
       category: GAME_ITEM
-      humanDescription: "Бездонный бак: полеты на санях без расхода топлива и заправки до конца сезона"
+      humanDescription: "Полный бак: полеты на санях без расхода топлива и заправки до конца сезона"
     - id: fast-nature-respawn
       limit: 1
       display: ${simulator.donate.displays.fast-nature-respawn}
@@ -874,4 +898,15 @@ simulator:
         products:
           pet-slot-1: 1
           pet-slot-2: 1
+          patron-slot: 1
+
+      - id: elf-workshop-pack
+        products:
+          tireless-elves: 1
+          offline-elf-income: 1
+
+      - id: recycling-pack
+        products:
+          recycler-speed-x2: 1
+          offline-processing: 1
           game-object-sorter: 1
