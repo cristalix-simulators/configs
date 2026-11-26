@@ -124,6 +124,16 @@ simulator:
         '1': 749
       advanced-pack:
         '1': 1049
+      santa-pack:
+        '1': 949
+      gardener-pack:
+        '1': 999
+      lumberjack-pack:
+        '1': 1099
+      factory-pack:
+        '1': 949
+      tamer-pack:
+        '1': 1099
       infinite-sleigh-fuel:
         '1': 699
       fast-nature-respawn:
@@ -264,6 +274,21 @@ simulator:
       advanced-pack:
         type: texture
         path: ${simulator.storage}/new-year/donate/packs/advanced-pack.png
+      santa-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/santa-pack.png
+      gardener-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/gardener-pack.png
+      lumberjack-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/lumberjack-pack.png
+      factory-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/factory-pack.png
+      tamer-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/tamer-pack.png
       infinite-sleigh-fuel:
         type: texture
         path: ${simulator.storage}/new-year/donate/perks/angel-wings.png
@@ -637,6 +662,41 @@ simulator:
         '1': ${simulator.donate.prices.advanced-pack.1}
       category: GAME_ITEM
       humanDescription: Набор открытия кейсов x5, быстрого и автоматического открытия
+    - id: santa-pack
+      limit: 1
+      display: ${simulator.donate.displays.santa-pack}
+      price:
+        '1': ${simulator.donate.prices.santa-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: бездонный бак, постоянный заказчик и ивентовый сборщик"
+    - id: gardener-pack
+      limit: 1
+      display: ${simulator.donate.displays.gardener-pack}
+      price:
+        '1': ${simulator.donate.prices.gardener-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: легендарные ножницы, удача цветовода и быстрое восстановление природы"
+    - id: lumberjack-pack
+      limit: 1
+      display: ${simulator.donate.displays.lumberjack-pack}
+      price:
+        '1': ${simulator.donate.prices.lumberjack-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: легендарный топор, быстрое восстановление природы и быстрая переработка"
+    - id: factory-pack
+      limit: 1
+      display: ${simulator.donate.displays.factory-pack}
+      price:
+        '1': ${simulator.donate.prices.factory-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: быстрая переработка, офлайн переработка и офлайн-работа эльфов"
+    - id: tamer-pack
+      limit: 1
+      display: ${simulator.donate.displays.tamer-pack}
+      price:
+        '1': ${simulator.donate.prices.tamer-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: слот питомца I, слот питомца II и снежный сортировщик"
     - id: infinite-sleigh-fuel
       limit: 1
       display: ${simulator.donate.displays.infinite-sleigh-fuel}
@@ -785,3 +845,33 @@ simulator:
           global-production-booster: 1
           global-harvest-speed-booster: 1
           global-snowflake-booster: 1
+
+      - id: santa-pack
+        products:
+          infinite-sleigh-fuel: 1
+          fast-order-refresh: 1
+          auto-event-gift-collection: 1
+
+      - id: gardener-pack
+        products:
+          legendary-shears: 1
+          rare-flower-luck: 1
+          fast-nature-respawn: 1
+
+      - id: lumberjack-pack
+        products:
+          legendary-axe: 1
+          fast-nature-respawn: 1
+          recycler-speed-x2: 1
+
+      - id: factory-pack
+        products:
+          recycler-speed-x2: 1
+          offline-processing: 1
+          offline-elf-income: 1
+
+      - id: tamer-pack
+        products:
+          pet-slot-1: 1
+          pet-slot-2: 1
+          game-object-sorter: 1
