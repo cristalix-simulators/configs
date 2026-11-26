@@ -705,6 +705,20 @@ wada:
               type: dropDown
               amounts: [ 1 ]
             rarityColor: [ 210, 154, 55, 255 ]
+          - key: gift-inventory-donate-slots
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.gift_inventory_donate_slots.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.gift_inventory_donate_slots.description'
+            display: ${simulator.donate.displays.gift-inventory-donate-slots}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.gift-inventory-donate-slots.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
         banners:
         - tags:
           - ${simulator.donate.tags.value}
