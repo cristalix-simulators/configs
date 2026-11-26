@@ -180,7 +180,7 @@ simulator:
         path: ${simulator.storage}/new-year/donate/upgrades/toy-inventory-plus100.png
       gift-inventory-donate-slots:
         type: texture
-        path: ${simulator.storage}/new-year/donate/upgrades/gift-inventory-x2.png
+        path: ${simulator.storage}/new-year/donate/upgrades/roomy-gift-sack.png
       legendary-shears:
         type: model
         path: bedrock/tools/peppermint_shears.model
@@ -389,6 +389,13 @@ simulator:
         '1': ${simulator.donate.prices.inventory-donate-slots.1}
       category: GAME_ITEM
       humanDescription: "Добавляет по 100 мест для игрушек, питомцев и аур"
+      limit: 1
+    - id: gift-inventory-donate-slots
+      display: ${simulator.donate.displays.gift-inventory-donate-slots}
+      price:
+        '1': ${simulator.donate.prices.gift-inventory-donate-slots.1}
+      category: GAME_ITEM
+      humanDescription: "Удваивает вместимость мешка для готовых подарков"
       limit: 1
     - id: loot-box-fast-open
       display: ${simulator.donate.displays.loot-box-fast-open}
