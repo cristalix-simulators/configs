@@ -691,22 +691,20 @@ wada:
             - 154
             - 55
             - 255
-        - name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.name'
-          items:
-            - key: inventory-donate-slots
-              limit: 1
-              name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.inventory_donate_slots.name'
-              description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.inventory_donate_slots.description'
-              display: ${simulator.donate.displays.inventory-donate-slots}
+          - key: inventory-donate-slots
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.inventory_donate_slots.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.inventory_donate_slots.description'
+            display: ${simulator.donate.displays.inventory-donate-slots}
+            price:
+              type: dynamic
               price:
-                type: dynamic
-                price:
-                  donate:
-                    '1': ${simulator.donate.prices.inventory-donate-slots.1}
-              amount:
-                type: dropDown
-                amounts: [ 1 ]
-              rarityColor: [ 210, 154, 55, 255 ]
+                donate:
+                  '1': ${simulator.donate.prices.inventory-donate-slots.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
         banners:
         - tags:
           - ${simulator.donate.tags.value}
