@@ -542,98 +542,6 @@ simulator:
                 metadataValue: patron
             explanation: 'i18n.simulator.new_year.guide.stages.patrons.requirements.1.explanation'
         next:
-          - stage: pet-case
-
-      - id: pet-case
-        displayName: 'i18n.simulator.new_year.guide.stages.pet_case.display_name'
-        relativeTutorials:
-          - lootboxes
-        requirements:
-          - requirement:
-              type: talk-with-npc
-              id: talk-nye-pet-case
-              npcKey: guide-11
-              dialog:
-                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
-                dialogLines:
-                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.dialog_lines.0.text'
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                postClickDialogLines:
-                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                answerOptions:
-                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.answer_options.0.text'
-            hints:
-              - type: entity
-                handlerId: entity
-                showPathArrow: true
-                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
-                objectKey: guide-11
-            explanation: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.explanation'
-          - requirement:
-              type: open-loot-box
-              id: nye-open-first-pet-case
-              lootBoxIds:
-                - lb-pet1
-              count: 1
-            hints:
-              - type: location
-                handlerId: location
-                text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.1.hints.location.text'
-                point: lb-pet1
-                size: [1.5, 2, 1.5]
-                showPathArrow: false
-            explanation: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.1.explanation'
-        next:
-          - stage: awakening
-
-      - id: awakening
-        displayName: 'i18n.simulator.new_year.guide.stages.awakening.display_name'
-        relativeTutorials:
-          - awakening
-        requirements:
-          - requirement:
-              type: talk-with-npc
-              id: talk-nye-awakening
-              npcKey: guide-12
-              dialog:
-                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
-                dialogLines:
-                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.dialog_lines.0.text'
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                postClickDialogLines:
-                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
-                    dialogIcon: TEXT
-                    iconValue: ' '
-                answerOptions:
-                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.answer_options.0.text'
-            hints:
-              - type: entity
-                handlerId: entity
-                showPathArrow: true
-                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
-                objectKey: guide-12
-            explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.explanation'
-          - requirement:
-              type: awake-object
-              id: nye-awake-first-pet
-              objectType: pet
-              count: 1
-              countFailures: true
-            hints:
-              - type: entity
-                handlerId: entity
-                showPathArrow: true
-                text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.hints.entity.text'
-                metadataValue: awakening
-            explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.explanation'
-        next:
           - stage: quests
 
       - id: quests
@@ -849,6 +757,141 @@ simulator:
                 text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-17
             explanation: 'i18n.simulator.new_year.guide.stages.elves.requirements.0.explanation'
+        next:
+          - stage: rebirth
+
+      - id: rebirth
+        displayName: 'i18n.simulator.new_year.guide.stages.rebirth.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-rebirth
+              npcKey: guide-18
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.rebirth.dialog'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.rebirth.answer'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-18
+            explanation: 'i18n.simulator.new_year.guide.stages.rebirth.talk_explanation'
+          - requirement:
+              type: reborn
+              id: nye-first-rebirth
+              times: 1
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.rebirth.open_menu'
+                metadataValue: rebirth
+              - type: element
+                handlerId: rebirth-menu
+                sequenceId: rebirth-menu
+            explanation: 'i18n.simulator.new_year.guide.stages.rebirth.reborn_explanation'
+        next:
+          - stage: pet-case
+
+      - id: pet-case
+        displayName: 'i18n.simulator.new_year.guide.stages.pet_case.display_name'
+        relativeTutorials:
+          - lootboxes
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-pet-case
+              npcKey: guide-11
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-11
+            explanation: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.0.explanation'
+          - requirement:
+              type: open-loot-box
+              id: nye-open-first-pet-case
+              lootBoxIds:
+                - lb-pet1
+                - lb-dpet1
+              count: 1
+            hints:
+              - type: location
+                handlerId: location
+                text: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.1.hints.location.text'
+                point: lb-pet1
+                size: [1.5, 2, 1.5]
+                showPathArrow: true
+              - type: element
+                handlerId: loot-box
+                sequenceId: loot-box-menu
+            explanation: 'i18n.simulator.new_year.guide.stages.pet_case.requirements.1.explanation'
+        next:
+          - stage: awakening
+
+      - id: awakening
+        displayName: 'i18n.simulator.new_year.guide.stages.awakening.display_name'
+        relativeTutorials:
+          - awakening
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-awakening
+              npcKey: guide-12
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-12
+            explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.0.explanation'
+          - requirement:
+              type: awake-object
+              id: nye-awake-first-pet
+              objectType: pet
+              count: 1
+              countFailures: true
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.hints.entity.text'
+                metadataValue: awakening
+            explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.explanation'
         next:
           - stage: finale
 
