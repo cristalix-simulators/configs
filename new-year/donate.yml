@@ -415,12 +415,14 @@ simulator:
       category: GAME_ITEM
       humanDescription: Пять случайных подарков максимальной открытой локации. Выдаются сразу после покупки
     - id: legendary-shears
+      limit: 1
       display: ${simulator.donate.displays.legendary-shears}
       price:
         '1': ${simulator.donate.prices.legendary-shears.1}
       category: GAME_ITEM
       humanDescription: Легендарные праздничные ножницы
     - id: legendary-axe
+      limit: 1
       price:
         '1': ${simulator.donate.prices.legendary-axe.1}
       category: GAME_ITEM
@@ -746,6 +748,11 @@ simulator:
       category: GAME_ITEM
       humanDescription: "Добавляет один уровень боевого пропуска"
     bundles:
+      - id: legendary-tool-pack
+        products:
+          legendary-axe: 1
+          legendary-shears: 1
+
       - id: starter-pack
         products:
           extra-energy: 1
