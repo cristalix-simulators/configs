@@ -632,6 +632,45 @@ simulator:
                 showPathArrow: true
             explanation: 'i18n.simulator.new_year.guide.stages.event_gifts.requirements.1.explanation'
         next:
+          - stage: artifacts
+
+      - id: artifacts
+        displayName: Артефакты
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-artifacts
+              npcKey: guide-15
+              dialog:
+                title: Рейн
+                dialogLines:
+                  - text: "Во время §aрубки деревьев§r и §aсбора цветов§r тебе могут выпадать артефакты с полезными характеристиками"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: "Артефакты могут увеличивать доход, ускорять добычу и давать другие бонусы. Посмотри характеристики найденного артефакта в инвентаре"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Чтобы получить бонусы, §aактивируй артефакт§r. Просто хранить его в инвентаре недостаточно"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Одновременно можно использовать до §a4 артефактов§r. Выбирай те, чьи характеристики полезны тебе сейчас"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: "Если пока ничего не нашел - продолжай добычу. Искать артефакт специально для завершения обучения не нужно"
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: "Понятно"
+            hints:
+              - type: entity
+                handlerId: entity
+                objectKey: guide-15
+                showPathArrow: true
+                showWaypointArrow: false
+                showMarker: false
+            explanation: "Узнай об артефактах: они выпадают при добыче и дают бонусы после активации"
+        next:
           - stage: important-npcs
 
       - id: important-npcs
