@@ -635,33 +635,33 @@ simulator:
           - stage: artifacts
 
       - id: artifacts
-        displayName: Артефакты
+        displayName: 'i18n.simulator.new_year.artifact.guide.name'
         requirements:
           - requirement:
               type: talk-with-npc
               id: talk-nye-artifacts
               npcKey: guide-15
               dialog:
-                title: Рейн
+                title: 'i18n.simulator.new_year.artifact.guide.title'
                 dialogLines:
-                  - text: "Во время §aрубки деревьев§r и §aсбора цветов§r тебе могут выпадать артефакты с полезными характеристиками"
+                  - text: 'i18n.simulator.new_year.artifact.guide.intro'
                     dialogIcon: TEXT
                     iconValue: ' '
                 postClickDialogLines:
-                  - text: "Артефакты могут увеличивать доход, ускорять добычу и давать другие бонусы. Посмотри характеристики найденного артефакта в инвентаре"
+                  - text: 'i18n.simulator.new_year.artifact.guide.bonuses'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Чтобы получить бонусы, §aактивируй артефакт§r. Просто хранить его в инвентаре недостаточно"
+                  - text: 'i18n.simulator.new_year.artifact.guide.equip'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Одновременно можно использовать до §a4 артефактов§r. Выбирай те, чьи характеристики полезны тебе сейчас"
+                  - text: 'i18n.simulator.new_year.artifact.guide.limit'
                     dialogIcon: TEXT
                     iconValue: ' '
-                  - text: "Если пока ничего не нашел - продолжай добычу. Искать артефакт специально для завершения обучения не нужно"
+                  - text: 'i18n.simulator.new_year.artifact.guide.continue'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
-                  - text: "Понятно"
+                  - text: 'i18n.simulator.new_year.artifact.guide.answer'
             hints:
               - type: entity
                 handlerId: entity
@@ -669,7 +669,7 @@ simulator:
                 showPathArrow: true
                 showWaypointArrow: false
                 showMarker: false
-            explanation: "Узнай об артефактах: они выпадают при добыче и дают бонусы после активации"
+            explanation: 'i18n.simulator.new_year.artifact.guide.explanation'
         next:
           - stage: important-npcs
 
