@@ -7,7 +7,8 @@ newYear:
     maxLayers: 5
     # Number of complete mining cycles per snow layer.
     healthPerLayer: 2
-    hardness: 0.35
+    # One full break takes hardness * 30 server ticks.
+    hardness: 0.8
     reach: 4
     respawnDelay: PT3S
     moneyPerLayer: 1
