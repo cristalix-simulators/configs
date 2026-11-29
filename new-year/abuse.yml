@@ -9,6 +9,14 @@ simulator:
     # Donate product of one roulette spin, must exist in donate.yml products.
     donateProductId: abuse-roulette
 
+    # Roulette animation length: the rolled abuse starts when it is over (0 = start at once).
+    rollDuration: PT6S
+
+    # Arena abuses: wait this long after registration closes for the first arena to start,
+    # and give up on an arena that never reports its end after this long (service side).
+    arenaStartGrace: PT1M
+    arenaMaxDuration: PT30M
+
     startPermission: simulator.abuse.start
     stopPermission: simulator.abuse.stop
 
@@ -19,7 +27,6 @@ simulator:
 
     abuses:
       - id: money-x3
-        type: GLOBAL
         weight: 50
         duration: PT10M
         displayName: 'i18n.simulator.new_year.abuse.abuses.money_x3.display_name'
@@ -29,7 +36,6 @@ simulator:
           income-bonus: 3.0
 
       - id: production-x2
-        type: GLOBAL
         weight: 50
         duration: PT10M
         displayName: 'i18n.simulator.new_year.abuse.abuses.production_x2.display_name'
@@ -37,3 +43,13 @@ simulator:
         color: ORANGE
         modifiers:
           production-bonus: 2.0
+
+      # Arena abuse: opens registration of an event from event.yml, players join it
+      # through the usual event portal/menu. The event registration window replaces duration.
+      # - id: boss-fight
+      #   type: ARENA
+      #   eventId: boss-fight
+      #   weight: 20
+      #   displayName: 'i18n.simulator.new_year.abuse.abuses.boss_fight.display_name'
+      #   description: 'i18n.simulator.new_year.abuse.abuses.boss_fight.description'
+      #   color: RED
