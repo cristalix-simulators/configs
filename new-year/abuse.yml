@@ -1,0 +1,39 @@
+simulator:
+  abuse:
+    enabled: true
+
+    # Pause after any abuse ends before the next one may start.
+    cooldown: PT30M
+    # Paid roulette spins waiting for the cooldown to pass.
+    maxQueue: 5
+    # Donate product of one roulette spin, must exist in donate.yml products.
+    donateProductId: abuse-roulette
+
+    startPermission: simulator.abuse.start
+    stopPermission: simulator.abuse.stop
+
+    ownerName: 'i18n.simulator.new_year.abuse.owner_name'
+    startedMessage: 'i18n.simulator.new_year.abuse.started'
+    endedMessage: 'i18n.simulator.new_year.abuse.ended'
+    queueFullMessage: 'i18n.simulator.new_year.abuse.queue_full'
+
+    abuses:
+      - id: money-x3
+        type: GLOBAL
+        weight: 50
+        duration: PT10M
+        displayName: 'i18n.simulator.new_year.abuse.abuses.money_x3.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.money_x3.description'
+        color: ORANGE
+        modifiers:
+          income-bonus: 3.0
+
+      - id: production-x2
+        type: GLOBAL
+        weight: 50
+        duration: PT10M
+        displayName: 'i18n.simulator.new_year.abuse.abuses.production_x2.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.production_x2.description'
+        color: ORANGE
+        modifiers:
+          production-bonus: 2.0
