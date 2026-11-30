@@ -1,7 +1,7 @@
 newYear:
   snowSumo:
     # Off until the arena map exists. An arena abuse with eventId equal to arenaId opens the registration.
-    enabled: false
+    enabled: true
     arenaId: snow-sumo
 
     # The arena map in the map service. It needs the point "sumo-center": the middle of the platform, where a player
@@ -62,6 +62,8 @@ newYear:
 
     registeredMessage: 'i18n.simulator.new_year.snow_sumo.registered'
     unregisteredMessage: 'i18n.simulator.new_year.snow_sumo.unregistered'
+    closedMessage: 'i18n.simulator.new_year.snow_sumo.closed'
+    fullMessage: 'i18n.simulator.new_year.snow_sumo.full'
     notEnoughPlayersMessage: 'i18n.simulator.new_year.snow_sumo.not_enough_players'
     shrinkWarningMessage: 'i18n.simulator.new_year.snow_sumo.shrink_warning'
     shrinkMessage: 'i18n.simulator.new_year.snow_sumo.shrink'
