@@ -45,6 +45,9 @@ newYear:
     spectatorHeight: 8
     minPlayersToEnd: 2
 
+    # A fall is credited to whoever hit the faller with a snowball within this time.
+    lastHitWindow: pt8s
+
     # Rewards by place, 1 is the winner. Same format as the rewards of the fortune wheel.
     rewards:
       '1':
@@ -67,4 +70,5 @@ newYear:
     shrinkWarningMessage: 'i18n.simulator.new_year.snow_sumo.shrink_warning'
     shrinkMessage: 'i18n.simulator.new_year.snow_sumo.shrink'
     eliminatedMessage: 'i18n.simulator.new_year.snow_sumo.eliminated'
+    eliminatedByMessage: 'i18n.simulator.new_year.snow_sumo.eliminated_by'
     winnerMessage: 'i18n.simulator.new_year.snow_sumo.winner'
