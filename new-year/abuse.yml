@@ -12,6 +12,11 @@ newYear:
     # Roulette animation length: the rolled abuse starts when it is over (0 = start at once).
     rollDuration: PT6S
 
+    # Arena abuses: wait this long after the registration closes for the first arena game to start,
+    # and give up on an arena that never reports its end after this long.
+    arenaStartGrace: PT1M
+    arenaMaxDuration: PT30M
+
     startPermission: simulator.abuse.start
     stopPermission: simulator.abuse.stop
 
@@ -38,3 +43,15 @@ newYear:
         color: ORANGE
         modifiers:
           production-bonus: 2.0
+
+      # Arena abuse: opens a registration, players join with the key from the popup. eventId is the arenaId of
+      # snowSumo.yml. The weight is 0 until the arena map exists, so the roulette never rolls it;
+      # /abuse start snow-sumo works anyway.
+      - id: snow-sumo
+        type: ARENA
+        eventId: snow-sumo
+        registration: PT45S
+        weight: 0
+        displayName: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.description'
+        color: RED
