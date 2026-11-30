@@ -464,6 +464,7 @@ simulator:
       category: GAME_ITEM
       humanDescription: Открытие пяти новогодних кейсов одновременно
     - id: gift-sack
+      limit: -1
       display: ${simulator.donate.displays.gift-sack}
       price:
         '1': ${simulator.donate.prices.gift-sack.1}
@@ -754,7 +755,8 @@ simulator:
         '1': ${simulator.donate.prices.rare-flower-luck.1}
       category: GAME_ITEM
       humanDescription: Повышенный шанс появления редких цветов
-    - id: awakening-crystal
+    - id: rezonit
+      limit: -1
       display: ${simulator.donate.displays.awakening-crystal}
       price:
         '1': ${simulator.donate.prices.awakening-crystal.1}

@@ -12,31 +12,21 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 4
+        stats: &pet-common-stats
+          count: {min: 1, max: 2}
           stats:
             - type: percent
               name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.02, max: 0.035}
             - type: percent
               name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.02, max: 0.035}
             - type: percent
               name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.015, max: 0.02625}
             - type: percent
               name: speed
-              value:
-                min: 0.02
-                max: 0.05
+              value: {min: 0.007, max: 0.01225}
 
       - name: little-christmas-tree
         displayName: 'i18n.simulator.new_year.pet.pets.little_christmas_tree.display_name'
@@ -48,31 +38,7 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 4
-          stats:
-            - type: percent
-              name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: speed
-              value:
-                min: 0.02
-                max: 0.05
+        stats: *pet-common-stats
 
       - name: scarf-duck
         displayName: 'i18n.simulator.new_year.pet.pets.scarf_duck.display_name'
@@ -84,31 +50,7 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 4
-          stats:
-            - type: percent
-              name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: speed
-              value:
-                min: 0.02
-                max: 0.05
+        stats: *pet-common-stats
 
       - name: little-santa
         displayName: 'i18n.simulator.new_year.pet.pets.little_santa.display_name'
@@ -120,31 +62,7 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: COMMON
-        stats:
-          count:
-            min: 1
-            max: 4
-          stats:
-            - type: percent
-              name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: speed
-              value:
-                min: 0.02
-                max: 0.05
+        stats: *pet-common-stats
 
       - name: sergeant-santa
         displayName: 'i18n.simulator.new_year.pet.pets.sergeant_santa.display_name'
@@ -156,31 +74,21 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 4
+        stats: &pet-rare-stats
+          count: {min: 2, max: 2}
           stats:
             - type: percent
               name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.04, max: 0.055}
             - type: percent
               name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.04, max: 0.055}
             - type: percent
               name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.03, max: 0.04125}
             - type: percent
               name: speed
-              value:
-                min: 0.02
-                max: 0.05
+              value: {min: 0.014, max: 0.01925}
 
       - name: festive-fox
         displayName: 'i18n.simulator.new_year.pet.pets.festive_fox.display_name'
@@ -192,31 +100,7 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 4
-          stats:
-            - type: percent
-              name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: speed
-              value:
-                min: 0.02
-                max: 0.05
+        stats: *pet-rare-stats
 
       - name: little-grinch
         displayName: 'i18n.simulator.new_year.pet.pets.little_grinch.display_name'
@@ -228,31 +112,7 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: RARE
-        stats:
-          count:
-            min: 1
-            max: 4
-          stats:
-            - type: percent
-              name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: speed
-              value:
-                min: 0.02
-                max: 0.05
+        stats: *pet-rare-stats
 
       - name: living-gift
         displayName: 'i18n.simulator.new_year.pet.pets.living_gift.display_name'
@@ -264,31 +124,21 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 4
+        stats: &pet-epic-stats
+          count: {min: 2, max: 3}
           stats:
             - type: percent
               name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.06, max: 0.08}
             - type: percent
               name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.06, max: 0.08}
             - type: percent
               name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.045, max: 0.06}
             - type: percent
               name: speed
-              value:
-                min: 0.02
-                max: 0.05
+              value: {min: 0.021, max: 0.028}
 
       - name: snow-golem
         displayName: 'i18n.simulator.new_year.pet.pets.snow_golem.display_name'
@@ -300,31 +150,7 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: EPIC
-        stats:
-          count:
-            min: 1
-            max: 4
-          stats:
-            - type: percent
-              name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
-            - type: percent
-              name: speed
-              value:
-                min: 0.02
-                max: 0.05
+        stats: *pet-epic-stats
 
       - name: ice-spirit
         displayName: 'i18n.simulator.new_year.pet.pets.ice_spirit.display_name'
@@ -336,31 +162,21 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: LEGENDARY
-        stats:
-          count:
-            min: 1
-            max: 4
+        stats: &pet-legendary-stats
+          count: {min: 3, max: 3}
           stats:
             - type: percent
               name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.09, max: 0.12}
             - type: percent
               name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.09, max: 0.12}
             - type: percent
               name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.0675, max: 0.09}
             - type: percent
               name: speed
-              value:
-                min: 0.02
-                max: 0.05
+              value: {min: 0.0315, max: 0.042}
 
       - name: snowman-in-hat
         displayName: 'i18n.simulator.new_year.pet.pets.snowman_in_hat.display_name'
@@ -372,31 +188,21 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: MYTHIC
-        stats:
-          count:
-            min: 1
-            max: 4
+        stats: &pet-mythic-stats
+          count: {min: 3, max: 4}
           stats:
             - type: percent
               name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.13, max: 0.16}
             - type: percent
               name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.13, max: 0.16}
             - type: percent
               name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.0975, max: 0.12}
             - type: percent
               name: speed
-              value:
-                min: 0.02
-                max: 0.05
+              value: {min: 0.0455, max: 0.056}
 
       - name: winter-snowman
         displayName: 'i18n.simulator.new_year.patron.patrons.ice_dragon.display_name'
@@ -408,28 +214,18 @@ simulator:
           baseSize: 20
           pos: [-0.25, -2, 1]
         rarity: SECRET
-        stats:
-          count:
-            min: 1
-            max: 4
+        stats: &pet-secret-stats
+          count: {min: 4, max: 4}
           stats:
             - type: percent
               name: income-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.17, max: 0.21}
             - type: percent
               name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.17, max: 0.21}
             - type: percent
               name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.1
+              value: {min: 0.1275, max: 0.1575}
             - type: percent
               name: speed
-              value:
-                min: 0.02
-                max: 0.05
+              value: {min: 0.0595, max: 0.0735}

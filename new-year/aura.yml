@@ -11,34 +11,21 @@ simulator:
           fps: 16
           hash: ba0e41ec96882728a82153725f34339436e0a56e
         rarity: COMMON
-        stats: &new-year-aura-stats
-          count:
-            min: 1
-            max: 4
+        stats: &aura-common-stats
+          count: {min: 1, max: 2}
           stats:
             - type: percent
               name: income-bonus
-              value:
-                min: 0.05
-                max: 0.10
-
+              value: {min: 0.04, max: 0.065}
             - type: percent
               name: snowflake-bonus
-              value:
-                min: 0.05
-                max: 0.10
-
+              value: {min: 0.04, max: 0.065}
             - type: percent
               name: harvest-speed
-              value:
-                min: 0.05
-                max: 0.10
-
+              value: {min: 0.03, max: 0.04875}
             - type: percent
               name: speed
-              value:
-                min: 0.02
-                max: 0.05
+              value: {min: 0.014, max: 0.02275}
 
       # Aura gallery 004
       - name: polar-star
@@ -49,8 +36,22 @@ simulator:
           frames: 64
           fps: 16
           hash: b282995d7ce82f48769fdefd5b9bff3a4268dc03
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: RARE
+        stats: &aura-rare-stats
+          count: {min: 2, max: 2}
+          stats:
+            - type: percent
+              name: income-bonus
+              value: {min: 0.07, max: 0.1}
+            - type: percent
+              name: snowflake-bonus
+              value: {min: 0.07, max: 0.1}
+            - type: percent
+              name: harvest-speed
+              value: {min: 0.0525, max: 0.075}
+            - type: percent
+              name: speed
+              value: {min: 0.0245, max: 0.035}
 
       # Aura gallery 006
       - name: ice-crown
@@ -61,8 +62,22 @@ simulator:
           frames: 64
           fps: 16
           hash: feb2e18bca6216e83ba69ee7abc6840e82418707
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: LEGENDARY
+        stats: &aura-legendary-stats
+          count: {min: 3, max: 3}
+          stats:
+            - type: percent
+              name: income-bonus
+              value: {min: 0.15, max: 0.19}
+            - type: percent
+              name: snowflake-bonus
+              value: {min: 0.15, max: 0.19}
+            - type: percent
+              name: harvest-speed
+              value: {min: 0.1125, max: 0.1425}
+            - type: percent
+              name: speed
+              value: {min: 0.0525, max: 0.0665}
 
       # Aura gallery 007
       - name: frozen-lake
@@ -74,7 +89,7 @@ simulator:
           fps: 16
           hash: 6ae33d5f34138725889ae69ad4f032146bf3d402
         rarity: COMMON
-        stats: *new-year-aura-stats
+        stats: *aura-common-stats
 
       # Aura gallery 008
       - name: icicle-wheel
@@ -86,7 +101,7 @@ simulator:
           fps: 16
           hash: d66254f33b07fe1c46de46584dd6fec696756798
         rarity: COMMON
-        stats: *new-year-aura-stats
+        stats: *aura-common-stats
 
       # Aura gallery 024
       - name: comet-wishes
@@ -97,8 +112,8 @@ simulator:
           frames: 64
           fps: 16
           hash: 9a848821f698a1176ca5481edcd73083e102f0b1
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: RARE
+        stats: *aura-rare-stats
 
       # Aura gallery 028
       - name: ice-palace
@@ -109,8 +124,22 @@ simulator:
           frames: 64
           fps: 16
           hash: 328c4e6f67806ad0f391115829a55d3d02685c44
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: EPIC
+        stats: &aura-epic-stats
+          count: {min: 2, max: 3}
+          stats:
+            - type: percent
+              name: income-bonus
+              value: {min: 0.11, max: 0.14}
+            - type: percent
+              name: snowflake-bonus
+              value: {min: 0.11, max: 0.14}
+            - type: percent
+              name: harvest-speed
+              value: {min: 0.0825, max: 0.105}
+            - type: percent
+              name: speed
+              value: {min: 0.0385, max: 0.049}
 
       # Aura gallery 029
       - name: festive-confetti
@@ -122,7 +151,7 @@ simulator:
           fps: 16
           hash: a2e98e7653771ce91ed7370e803178a33d2c34af
         rarity: COMMON
-        stats: *new-year-aura-stats
+        stats: *aura-common-stats
 
       # Aura gallery 035
       - name: glacier-lotus
@@ -133,8 +162,8 @@ simulator:
           frames: 64
           fps: 16
           hash: f43ea9c79516d9daa61bde8bc088988628abd1f3
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: EPIC
+        stats: *aura-epic-stats
 
       # Aura gallery 036
       - name: snow-spiral-stair
@@ -145,8 +174,8 @@ simulator:
           frames: 64
           fps: 16
           hash: a1f6d6c84fddf7df4f19e1520ea800a3b45c9194
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: RARE
+        stats: *aura-rare-stats
 
       # Aura gallery 038
       - name: frost-butterfly
@@ -157,8 +186,8 @@ simulator:
           frames: 64
           fps: 16
           hash: 26a7f60c61d011d2a89d0e8ec11ab5abc6ec2347
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: RARE
+        stats: *aura-rare-stats
 
       # Aura gallery 040
       - name: iceberg-cluster
@@ -169,8 +198,8 @@ simulator:
           frames: 64
           fps: 16
           hash: fbd0765fa295672fd47dd6e8c866350297449734
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: RARE
+        stats: *aura-rare-stats
 
       # Aura gallery 046
       - name: frozen-roots
@@ -182,7 +211,7 @@ simulator:
           fps: 16
           hash: 72eda406f7530a9932884b0e042e893ee4c2d67d
         rarity: COMMON
-        stats: *new-year-aura-stats
+        stats: *aura-common-stats
 
       # Aura gallery 049
       - name: frozen-tide
@@ -193,8 +222,8 @@ simulator:
           frames: 64
           fps: 16
           hash: 1d6af4ca88c9f72531af1a7bbdcf0e08dad9a975
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: RARE
+        stats: *aura-rare-stats
 
       # Aura gallery 050
       - name: winter-sun
@@ -205,8 +234,8 @@ simulator:
           frames: 64
           fps: 16
           hash: 3e60f0025a336b335dbcb461e94873a73b115619
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: EPIC
+        stats: *aura-epic-stats
 
       # Aura gallery 063
       - name: ribbon-diamonds
@@ -218,7 +247,7 @@ simulator:
           fps: 16
           hash: 8b98ecb9420fe8e78065d397fec9dc22596c16ff
         rarity: COMMON
-        stats: *new-year-aura-stats
+        stats: *aura-common-stats
 
       # Aura gallery 064
       - name: glass-teardrops
@@ -230,7 +259,7 @@ simulator:
           fps: 16
           hash: 8df8dd88adf9872f8bc5e4baab88f76d8f2eb632
         rarity: COMMON
-        stats: *new-year-aura-stats
+        stats: *aura-common-stats
 
       # Aura gallery 069
       - name: frost-lace
@@ -241,8 +270,8 @@ simulator:
           frames: 64
           fps: 16
           hash: b71c0bb2d65c994cc54941cb2cfc6a95e6983065
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: RARE
+        stats: *aura-rare-stats
 
       # Aura gallery 070
       - name: tree-topper
@@ -254,7 +283,7 @@ simulator:
           fps: 16
           hash: 6f6be3a7503404f51b95dc17fbf28983b01af04e
         rarity: COMMON
-        stats: *new-year-aura-stats
+        stats: *aura-common-stats
 
       # Aura gallery 075
       - name: spool-of-wishes
@@ -266,7 +295,7 @@ simulator:
           fps: 16
           hash: 9a8205d6ae7ef37488dbdf34ec2aa28196b77b49
         rarity: COMMON
-        stats: *new-year-aura-stats
+        stats: *aura-common-stats
 
       # Aura gallery 077
       - name: music-box
@@ -277,8 +306,8 @@ simulator:
           frames: 64
           fps: 16
           hash: f53151c5b6cff491929ec4b9ffc8f4c0b2f6b4f7
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: RARE
+        stats: *aura-rare-stats
 
       # Aura gallery 084
       - name: winter-starfall
@@ -289,8 +318,8 @@ simulator:
           frames: 64
           fps: 16
           hash: 67c12d296710512763debfb0be0b420d9578cbe8
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: LEGENDARY
+        stats: *aura-legendary-stats
 
       # Aura gallery 086
       - name: seven-wishes
@@ -301,8 +330,8 @@ simulator:
           frames: 64
           fps: 16
           hash: 475a54be16a289c85e75334e9800290abeaae748
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: EPIC
+        stats: *aura-epic-stats
 
       # Aura gallery 088
       - name: winter-nebula
@@ -313,8 +342,22 @@ simulator:
           frames: 64
           fps: 16
           hash: 81f2c41a0f202624c60ce9486e06c892c5df7836
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: MYTHIC
+        stats: &aura-mythic-stats
+          count: {min: 3, max: 4}
+          stats:
+            - type: percent
+              name: income-bonus
+              value: {min: 0.2, max: 0.25}
+            - type: percent
+              name: snowflake-bonus
+              value: {min: 0.2, max: 0.25}
+            - type: percent
+              name: harvest-speed
+              value: {min: 0.15, max: 0.1875}
+            - type: percent
+              name: speed
+              value: {min: 0.07, max: 0.0875}
 
       # Aura gallery 090
       - name: north-portal
@@ -325,8 +368,8 @@ simulator:
           frames: 64
           fps: 16
           hash: d3228d22bbddb8d4ace51b319a67e9d98c86d7a8
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: LEGENDARY
+        stats: *aura-legendary-stats
 
       # Aura gallery 094
       - name: confetti-vortex
@@ -337,8 +380,8 @@ simulator:
           frames: 64
           fps: 16
           hash: 18dcf24a50d731afa4bdcfcbb102ead1444b7670
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: EPIC
+        stats: *aura-epic-stats
 
       # Aura gallery 096
       - name: golden-hourglass
@@ -349,8 +392,8 @@ simulator:
           frames: 64
           fps: 16
           hash: a0a1a3b597945069ca72432dbf69298b3cbed03e
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: LEGENDARY
+        stats: *aura-legendary-stats
 
       # Aura gallery 098
       - name: festive-mandala
@@ -361,8 +404,8 @@ simulator:
           frames: 64
           fps: 16
           hash: 6800f4e824a34464c4a07da33cd858adb330b2bb
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: EPIC
+        stats: *aura-epic-stats
 
       # Aura gallery 099
       - name: winter-heart
@@ -373,8 +416,8 @@ simulator:
           frames: 64
           fps: 16
           hash: 5602791d8f51178b5658af343a057a362d201e68
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: MYTHIC
+        stats: *aura-mythic-stats
 
       # Aura gallery 100
       - name: hundred-wishes-tree
@@ -385,8 +428,22 @@ simulator:
           frames: 64
           fps: 16
           hash: f23f240014b8936e06c7f5e473faba0410efcc95
-        rarity: COMMON
-        stats: *new-year-aura-stats
+        rarity: SECRET
+        stats: &aura-secret-stats
+          count: {min: 4, max: 4}
+          stats:
+            - type: percent
+              name: income-bonus
+              value: {min: 0.26, max: 0.32}
+            - type: percent
+              name: snowflake-bonus
+              value: {min: 0.26, max: 0.32}
+            - type: percent
+              name: harvest-speed
+              value: {min: 0.195, max: 0.24}
+            - type: percent
+              name: speed
+              value: {min: 0.091, max: 0.112}
 
       - name: winter-laureate
         displayName: 'i18n.simulator.new_year.aura.auras.winter_laureate.display_name'
@@ -396,5 +453,5 @@ simulator:
           frames: 64
           fps: 16
           hash: f23f240014b8936e06c7f5e473faba0410efcc95
-        rarity: LEGENDARY
-        stats: *new-year-aura-stats
+        rarity: SECRET
+        stats: *aura-secret-stats
