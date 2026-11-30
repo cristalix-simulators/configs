@@ -355,20 +355,6 @@ wada:
               type: dropDown
               amounts: [1, 5, 10]
             rarityColor: *id009
-          - key: abuse-roulette
-            limit: -1
-            name: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.abuse_roulette.name'
-            description: 'i18n.simulator.new_year.donate_menu.settings.categories.2.items.abuse_roulette.description'
-            tags:
-            - ${simulator.donate.tags.new}
-            display: ${simulator.donate.displays.abuse-roulette}
-            price:
-              type: dynamic
-              price:
-                donate:
-                  '1': ${simulator.donate.prices.abuse-roulette.1}
-            amount: *id003
-            rarityColor: *id009
           - key: local-booster-pack
             content:
             - title: 'i18n.simulator.new_year.booster.boosters.local_profit_booster.display_name'
@@ -733,6 +719,24 @@ wada:
               type: dropDown
               amounts: [ 1 ]
             rarityColor: [ 210, 154, 55, 255 ]
+          - key: abuse-roulette
+            limit: -1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.abuse_roulette.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.abuse_roulette.description'
+            tags:
+            - ${simulator.donate.tags.new}
+            display: ${simulator.donate.displays.abuse-roulette}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.abuse-roulette.1}
+            amount: *id003
+            rarityColor:
+            - 238
+            - 244
+            - 255
+            - 255
         - name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.name'
           items:
           - key: santa-pack
