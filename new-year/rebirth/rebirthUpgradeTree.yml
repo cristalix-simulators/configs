@@ -662,6 +662,39 @@ wada:
             description: '§a+2% §7к скорости восстановления энергии заданий эльфов'
             iconTexture: ${simulator.storage}/new-year/upgrade/icons/elves.png?v=55fd60f6c493
             iconScale: 0.7
+          - nodeId: '108'
+            rankCosts: [8]
+            kind: KEYSTONE
+            pos: [0, -700]
+            size: 88
+            maxRank: 1
+            parents: ['103']
+            title: Мастер доставки
+            description: '§a+12% §7к доходу от доставки'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/gift-income.png?v=dde99f56a3c4
+            iconScale: 0.7
+          - nodeId: '208'
+            rankCosts: [7]
+            kind: KEYSTONE
+            pos: [606, -350]
+            size: 88
+            maxRank: 1
+            parents: ['203']
+            title: Мастер снежинок
+            description: '§a+14% §7к получаемым снежинкам'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/snowflakes.png?v=c9be8dea0f3e
+            iconScale: 0.7
+          - nodeId: '308'
+            rankCosts: [8]
+            kind: KEYSTONE
+            pos: [606, 350]
+            size: 88
+            maxRank: 1
+            parents: ['303']
+            title: Мастер сбора
+            description: '§a+16% §7к скорости сбора'
+            iconTexture: ${simulator.storage}/new-year/upgrade/icons/harvest-speed.png?v=483fde6bd7e1
+            iconScale: 0.7
         buttons:
           - buttonId: reset
             label: 'i18n.simulator.new_year.talent.talent_trees.rebirth_tree.buttons.0.label'
