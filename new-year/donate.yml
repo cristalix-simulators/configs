@@ -36,6 +36,8 @@ simulator:
     prices:
       patron-key:
         '1': 149
+      abuse-roulette:
+        '1': 349
       patron-slot:
         '1': 599
       upgrade-tree-reset:
@@ -317,6 +319,10 @@ simulator:
       tireless-elves:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/tireless-elves.png
+      # Placeholder icon, to be replaced.
+      abuse-roulette:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-x2.png
       extra-energy:
         type: texture
         path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-x2.png
@@ -396,6 +402,14 @@ simulator:
       category: LOOT_BOX
       allowBonuses: false
       humanDescription: Ключ призыва покровителя
+      limit: -1
+    - id: abuse-roulette
+      display: ${simulator.donate.displays.abuse-roulette}
+      price:
+        '1': ${simulator.donate.prices.abuse-roulette.1}
+      category: LOOT_BOX
+      allowBonuses: false
+      humanDescription: Запуск случайного абьюза для всех игроков
       limit: -1
     - id: patron-slot
       display: ${simulator.donate.displays.patron-slot}
@@ -790,6 +804,7 @@ simulator:
         '1': ${simulator.donate.prices.fast-order-refresh.1}
       category: GAME_ITEM
       humanDescription: Ускоренное появление новых предложений заказов
+      limit: 1
     - id: offline-processing
       display: ${simulator.donate.displays.offline-processing}
       price:
