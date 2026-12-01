@@ -34,6 +34,7 @@ newYear:
         color: ORANGE
         modifiers:
           income-bonus: 3.0
+        rollBanner: ${simulator.storage}/new-year/abuse/strips/money-x3.png?v=93f591854758
 
       - id: production-x2
         weight: 50
@@ -43,6 +44,7 @@ newYear:
         color: ORANGE
         modifiers:
           production-bonus: 2.0
+        rollBanner: ${simulator.storage}/new-year/abuse/strips/production-x2.png?v=c4b80f044658
 
       # Arena abuse: opens a registration, players join with the key from the popup. eventId is the arenaId of
       # snowSumo.yml. The weight is 0 until the arena map exists, so the roulette never rolls it;
@@ -55,5 +57,5 @@ newYear:
         displayName: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.display_name'
         description: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.description'
         color: RED
-        banner: ${simulator.storage}/new-year/abuse/banners/snow-sumo.png
-        rollBanner: ${simulator.storage}/new-year/abuse/roll/snow-sumo.png
+        banner: ${simulator.storage}/new-year/abuse/sumo.png?v=3f59f38b0bb6
+        rollBanner: ${simulator.storage}/new-year/abuse/strips/snow-sumo.png?v=bdf71035b10b
