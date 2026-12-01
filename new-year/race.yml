@@ -53,40 +53,48 @@ newYear:
     # The same ring does not count again for this long.
     passCooldown: pt8s
 
-    # The players fly with the ordinary flight of the game: W, A, S, D, space up, shift down. The server sets how fast
-    # (blocks per second). The flight is the same for everybody: stats and upgrades of the players do not count.
+    # The sleigh is flown with the keys, with the camera of the gift delivery: A and D turn it, W and S make it faster or
+    # slower, space climbs, shift dives. Speeds are blocks per second, turn rates degrees per second. The flight is the
+    # same for everybody: stats and upgrades of the players do not count.
     cruiseSpeed: 16
-    # A boost starts at boostSpeed and dies down to cruiseSpeed over boostSeconds.
+    # A boost starts at boostSpeed and dies down to cruiseSpeed over boostSeconds. The boosted sleigh turns only
+    # boostTurnFactor of the normal rate: it is faster but harder to steer.
     boostSpeed: 34
     boostSeconds: 1.4
+    turnRate: 100
+    boostTurnFactor: 0.45
+    maxPitch: 40
     startBoostCharges: 3
     maxBoostCharges: 5
-    # The key of the boost, a code of org.lwjgl.input.Keyboard (33 is F). The player can bind another one in the controls.
+    # The key of the boost, a code of org.lwjgl.input.Keyboard (33 is F).
     boostKey: 33
+    # What the server accepts from the client: a report that moves the sleigh faster than boostSpeed times this is shortened.
+    speedTolerance: 1.8
 
-    # Models of the sleigh, of a ring and of the ring to fly through next, drawn by entities. versionNbt: bedrockModel takes
-    # any model. The ring stands upright and looks along the flight through it.
+    # Models of the sleigh, of a ring and of the ring to fly through next, drawn by entities. The entity engine needs a
+    # root bone Body and a child bone Head in a model: the *_entity.model files are the models with them added.
     sleighModel:
-      path: bedrock/sleighs/christmas_santa_sled_java.model
+      path: bedrock/sleighs/race_sleigh_entity.model
       animation: idle
       scale: 1
-      versionNbt: bedrockModel
     ringModel:
-      path: bedrock/decorations/race_ring.model
+      path: bedrock/decorations/race_ring_entity.model
       animation: idle
       scale: 2
-      versionNbt: bedrockModel
     # Drawn for that player only, a little larger than the ring under it.
     nextRingModel:
-      path: bedrock/decorations/race_ring_next.model
+      path: bedrock/decorations/race_ring_next_entity.model
       animation: idle
       scale: 2
-      versionNbt: bedrockModel
     # The middle of the ring is this high above the origin of the model, in model units (the same for both models).
     ringCenterPixels: 48
     # Turn the models if they face the wrong way, in degrees.
     ringYawOffset: 0
-    sleighYawOffset: 0
+    sleighYawOffset: 180
+    # Where the sleigh stands in relation to the rider, in blocks: right, up, forward along the way they face.
+    # The rider sits in it: the sleigh is a bit above and behind. If it hides the rider or the rider floats above it,
+    # this is what to change.
+    sleighOffset: [0, 0.75, -0.5625]
 
     # Sounds and particles: sparks and a sound when a ring is passed, a trail during the boost, ticks on the countdown.
     effects: true
