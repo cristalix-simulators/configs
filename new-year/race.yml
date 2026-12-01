@@ -1,0 +1,101 @@
+newYear:
+  race:
+    # Off until the arena map exists. An arena abuse with eventId equal to arenaId opens the registration.
+    enabled: true
+    arenaId: sleigh-race
+
+    # The arena map in the map service. It must be open space. It needs:
+    #   zone  race-arena  - a box: the flight area, the rings are made to fit in it, a sleigh that leaves it is turned back;
+    #   point race-spawn  - the middle of the start grid, on the platform (players stand on it);
+    #   zone  race-start  - a polygon around the platform: every block in it disappears when the countdown ends.
+    world:
+      map:
+        group: NewYearEve
+        name: race
+      constantTime: 0
+    arenaZone: race-arena
+    spawnPoint: race-spawn
+    startZone: race-start
+
+    # Players stand on the platform in rows of spawnColumns, spawnSpacing blocks apart.
+    spawnColumns: 4
+    spawnSpacing: 3
+
+    minPlayers: 2
+    # Nobody can register when this many are on the list. The start platform must have room for all of them
+    # (spawnColumns, spawnSpacing).
+    maxPlayers: 16
+    # Wait on the platform before the start: nobody can move.
+    prepareDuration: pt10s
+    # The race also ends when this time is over, the best score wins.
+    gameDuration: pt4m
+    endDuration: pt8s
+    # The first player to get this many points wins.
+    targetScore: 30
+
+    # The rings: a closed loop in the middle of race-arena, generated again for every race. Rings never disappear.
+    # The loop stays loopMargin blocks short of the walls of the zone and goes up and down by up to heightWave.
+    ringCount: 18
+    loopMargin: 12
+    heightWave: 7
+    # The size of a ring on the screen is fixed by its model, so keep both values equal to the radius of the model.
+    ringRadius: 4.5
+    minRingRadius: 4.5
+    # Every n-th ring is gold (0 = none).
+    goldEvery: 5
+    ringPoints: 1
+    goldPoints: 3
+    # A pass this close to the middle of the ring (0..1) gives a boost charge, a gold ring gives one more.
+    centerQuality: 0.7
+    centerBoostGain: 1
+    goldBoostGain: 1
+    # The same ring does not count again for this long.
+    passCooldown: pt8s
+
+    # The flight is the same for everybody: stats and upgrades of the players do not count. Blocks per second and
+    # degrees per second.
+    cruiseSpeed: 16
+    boostSpeed: 34
+    boostSeconds: 1.4
+    turnRate: 110
+    # During the boost the sleigh turns only this much of the normal rate.
+    boostTurnFactor: 0.4
+    maxPitch: 50
+    startBoostCharges: 3
+    maxBoostCharges: 5
+    speedTolerance: 1.8
+
+    # The model of a ring. Without it the rings are drawn with particles, which is only a stand-in for testing.
+    # ringModel:
+    #   type: model
+    #   path: bedrock/race/ring.model
+    #   texturePath: texture_1
+    #   scale: 1
+    # Turns the model if it faces the wrong way in its file.
+    ringYawOffset: 0
+
+    rewards:
+      '1':
+        - type: game-object
+          name: money
+          quantity: 1000
+      '2':
+        - type: game-object
+          name: money
+          quantity: 500
+      '3':
+        - type: game-object
+          name: money
+          quantity: 250
+
+    closedMessage: 'i18n.simulator.new_year.race.closed'
+    fullMessage: 'i18n.simulator.new_year.race.full'
+    unavailableMessage: 'i18n.simulator.new_year.race.unavailable'
+    notEnoughPlayersMessage: 'i18n.simulator.new_year.race.not_enough_players'
+    winnerMessage: 'i18n.simulator.new_year.race.winner'
+
+    resultsMessage: 'i18n.simulator.new_year.race.results'
+    resultsHeaderMessage: 'i18n.simulator.new_year.race.results_header'
+    resultsPlaceMessage: 'i18n.simulator.new_year.race.results_place'
+    resultsYouMessage: 'i18n.simulator.new_year.race.results_you'
+    resultsDuration: pt10s
