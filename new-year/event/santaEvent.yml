@@ -21,6 +21,14 @@ newYear:
       targetUpdateInterval: PT5M
       # Extra gifts required for each online player in the bag's world.
       targetPerPlayer: 1
+      # Contribution points per gift. Missing rarities contribute one point.
+      giftWeights:
+        COMMON: 1
+        RARE: 1
+        EPIC: 2
+        LEGENDARY: 3
+        MYTHIC: 4
+        SECRET: 5
 
     flight:
       modelDisplay:
