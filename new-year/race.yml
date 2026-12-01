@@ -53,40 +53,40 @@ newYear:
     # The same ring does not count again for this long.
     passCooldown: pt8s
 
-    # The flight is the same for everybody: stats and upgrades of the players do not count. Blocks per second and
-    # degrees per second.
+    # The players fly with the ordinary flight of the game: W, A, S, D, space up, shift down. The server sets how fast
+    # (blocks per second). The flight is the same for everybody: stats and upgrades of the players do not count.
     cruiseSpeed: 16
+    # A boost starts at boostSpeed and dies down to cruiseSpeed over boostSeconds.
     boostSpeed: 34
     boostSeconds: 1.4
-    turnRate: 110
-    # During the boost the sleigh turns only this much of the normal rate.
-    boostTurnFactor: 0.4
-    maxPitch: 50
     startBoostCharges: 3
     maxBoostCharges: 5
-    speedTolerance: 1.8
+    # The key of the boost, a code of org.lwjgl.input.Keyboard (33 is F). The player can bind another one in the controls.
+    boostKey: 33
 
-    # The model of a ring. Without it the rings are drawn with particles, which is only a stand-in for testing.
-    # The ring stands upright and the model looks along the flight through it.
+    # Models of the sleigh, of a ring and of the ring to fly through next, drawn by entities. versionNbt: bedrockModel takes
+    # any model. The ring stands upright and looks along the flight through it.
+    sleighModel:
+      path: bedrock/sleighs/christmas_santa_sled_java.model
+      animation: idle
+      scale: 1
+      versionNbt: bedrockModel
     ringModel:
       path: bedrock/decorations/race_ring.model
       animation: idle
       scale: 2
-      baseSize: 16
-      pos: [0, 0, 0]
-      rotation: [0, 0, 0]
-    # The ring a player should fly through next, drawn like this instead of the ordinary one, for that player only.
+      versionNbt: bedrockModel
+    # Drawn for that player only, a little larger than the ring under it.
     nextRingModel:
       path: bedrock/decorations/race_ring_next.model
       animation: idle
       scale: 2
-      baseSize: 16
-      pos: [0, 0, 0]
-      rotation: [0, 0, 0]
+      versionNbt: bedrockModel
     # The middle of the ring is this high above the origin of the model, in model units (the same for both models).
     ringCenterPixels: 48
-    # Turns the models if they face the wrong way.
+    # Turn the models if they face the wrong way, in degrees.
     ringYawOffset: 0
+    sleighYawOffset: 0
 
     # Sounds and particles: sparks and a sound when a ring is passed, a trail during the boost, ticks on the countdown.
     effects: true
