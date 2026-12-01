@@ -14,10 +14,21 @@ newYear:
 
       minScale: 1
       maxScale: 2
-      progressOffsetY: 2.5
+      progressOffsetY: 2.8
       interactionDistance: 4
       launchDuration: PT3S
-      respawnDelay: PT60S
+      respawnDelay: PT20M
+      targetUpdateInterval: PT5M
+      # Extra gifts required for each online player in the bag's world.
+      targetPerPlayer: 1
+      # Contribution points per gift. Missing rarities contribute one point.
+      giftWeights:
+        COMMON: 1
+        RARE: 1
+        EPIC: 2
+        LEGENDARY: 3
+        MYTHIC: 4
+        SECRET: 5
 
     flight:
       modelDisplay:
@@ -64,7 +75,7 @@ newYear:
       horizontalScatter: 3
       interactionDistance: 3
       landingSelectionAttempts: 20
-      maxPerPlayerPerCycle: 20
+      maxPerPlayerPerCycle: 3
 
       pickupMode: RIGHT_CLICK
 
@@ -76,7 +87,7 @@ newYear:
     locations:
       - worldId: '1'
         bagPoint: santa-bag-1
-        target: 3
+        target: 8
 
         flightArea:
           firstCornerPoint: san-ar-a-1
@@ -92,7 +103,7 @@ newYear:
 
       - worldId: '2'
         bagPoint: santa-bag-2
-        target: 3
+        target: 8
 
         flightArea:
           firstCornerPoint: san-ar-a-2
@@ -108,7 +119,7 @@ newYear:
 
       - worldId: '3'
         bagPoint: santa-bag-3
-        target: 3
+        target: 8
 
         flightArea:
           firstCornerPoint: san-ar-a-3

@@ -81,12 +81,15 @@ simulator:
           - pet
 
         probabilities:
-          COMMON: 0.5
-          RARE: 0.5
-          EPIC: 0.5
-          LEGENDARY: 0.5
-          MYTHIC: 0.5
-          SECRET: 0.5
+          COMMON: 0.85
+          RARE: 0.85
+          EPIC: 0.85
+          LEGENDARY: 0.85
+          MYTHIC: 0.85
+          SECRET: 0.85
+
+        successProbabilityReductionPerLevel: 0.05
+        minProbability: 0.05
 
         upgradePercents:
           COMMON: 0.1
@@ -96,5 +99,3 @@ simulator:
           MYTHIC: 0.1
           SECRET: 0.1
 
-        paymentResources:
-          money: 100

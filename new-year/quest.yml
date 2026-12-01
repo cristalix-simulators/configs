@@ -157,6 +157,11 @@ simulator:
                 id: ny-l1-05-reward-1
                 name: rezonit
                 quantity: 2
+              - type: donate
+                id: ny-l1-05-patron-key
+                productId: patron-key
+                count: 1
+                display: ${simulator.donate.displays.patron-key}
             parents:
               - ny-l1-04
             nodeSettings:
@@ -336,12 +341,17 @@ simulator:
                 type: open-loot-box
                 lootBoxIds:
                   - lb-aura1
+                  - lb-pet1
                 count: 3
             rewards:
               - type: game-object
                 id: ny-l1-12-reward-1
                 name: rezonit
                 quantity: 3
+              - type: game-object
+                id: ny-l1-12-free-aura
+                name: frost-rosette
+                quantity: 1
             parents:
               - ny-l1-11
             nodeSettings:
@@ -422,10 +432,9 @@ simulator:
                 branchId: location-1
                 quantity: 14
             rewards:
-              - type: game-object
+              - type: perk
                 id: ny-l1-15-reward-1
                 name: loot-box-x3-open
-                quantity: 1
                 display:
                   type: texture
                   path: ${simulator.storage}/new-year/quest/v1/icons/triple-open.png
@@ -564,6 +573,11 @@ simulator:
                 id: ny-l2-05-reward-1
                 name: rezonit
                 quantity: 3
+              - type: donate
+                id: ny-l2-05-patron-key
+                productId: patron-key
+                count: 1
+                display: ${simulator.donate.displays.patron-key}
             parents:
               - ny-l2-04
             nodeSettings:
@@ -743,12 +757,17 @@ simulator:
                 type: open-loot-box
                 lootBoxIds:
                   - lb-aura2
+                  - lb-pet2
                 count: 5
             rewards:
               - type: game-object
                 id: ny-l2-12-reward-1
                 name: rezonit
                 quantity: 5
+              - type: game-object
+                id: ny-l2-12-free-aura
+                name: polar-star
+                quantity: 1
             parents:
               - ny-l2-11
             nodeSettings:
@@ -971,6 +990,11 @@ simulator:
                 id: ny-l3-05-reward-1
                 name: rezonit
                 quantity: 5
+              - type: donate
+                id: ny-l3-05-patron-key
+                productId: patron-key
+                count: 1
+                display: ${simulator.donate.displays.patron-key}
             parents:
               - ny-l3-04
             nodeSettings:
@@ -1150,12 +1174,17 @@ simulator:
                 type: open-loot-box
                 lootBoxIds:
                   - lb-aura3
+                  - lb-pet3
                 count: 10
             rewards:
               - type: game-object
                 id: ny-l3-12-reward-1
                 name: rezonit
                 quantity: 7
+              - type: game-object
+                id: ny-l3-12-free-aura
+                name: glacier-lotus
+                quantity: 1
             parents:
               - ny-l3-11
             nodeSettings:

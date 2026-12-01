@@ -1,0 +1,74 @@
+newYear:
+  abuse:
+    enabled: true
+
+    # Pause after any abuse ends before the next one may start.
+    cooldown: PT30M
+    # Paid roulette spins waiting for the cooldown to pass.
+    maxQueue: 5
+    # Donate product of one roulette spin, must exist in donate.yml products.
+    donateProductId: abuse-roulette
+
+    # Roulette animation length: the rolled abuse starts when it is over (0 = start at once).
+    rollDuration: PT6S
+
+    # Arena abuses: wait this long after the registration closes for the first arena game to start,
+    # and give up on an arena that never reports its end after this long.
+    arenaStartGrace: PT1M
+    arenaMaxDuration: PT30M
+
+    startPermission: simulator.abuse.start
+    stopPermission: simulator.abuse.stop
+
+    ownerName: 'i18n.simulator.new_year.abuse.owner_name'
+    startedMessage: 'i18n.simulator.new_year.abuse.started'
+    endedMessage: 'i18n.simulator.new_year.abuse.ended'
+    queueFullMessage: 'i18n.simulator.new_year.abuse.queue_full'
+
+    abuses:
+      - id: money-x3
+        weight: 50
+        duration: PT10M
+        displayName: 'i18n.simulator.new_year.abuse.abuses.money_x3.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.money_x3.description'
+        color: ORANGE
+        modifiers:
+          income-bonus: 3.0
+        rollBanner: simulator:textures/abuse/strips/money-x3.png
+
+      - id: production-x2
+        weight: 50
+        duration: PT10M
+        displayName: 'i18n.simulator.new_year.abuse.abuses.production_x2.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.production_x2.description'
+        color: ORANGE
+        modifiers:
+          production-bonus: 2.0
+        rollBanner: simulator:textures/abuse/strips/production-x2.png
+
+      # Arena abuse: opens a registration, players join with the key from the popup. eventId is the arenaId of
+      # snowSumo.yml. The weight is 0 until the arena map exists, so the roulette never rolls it;
+      # /abuse start snow-sumo works anyway.
+      - id: snow-sumo
+        type: ARENA
+        eventId: snow-sumo
+        registration: PT45S
+        weight: 0
+        displayName: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.description'
+        color: RED
+        banner: simulator:textures/abuse/sumo.png
+        rollBanner: simulator:textures/abuse/strips/snow-sumo.png
+
+      # Arena abuse: the sleigh race. eventId is the arenaId of race.yml. The weight is 0 until the arena map
+      # exists; /abuse start sleigh-race works anyway.
+      - id: sleigh-race
+        type: ARENA
+        eventId: sleigh-race
+        registration: PT45S
+        weight: 0
+        displayName: 'i18n.simulator.new_year.abuse.abuses.sleigh_race.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.sleigh_race.description'
+        color: BLUE
+        banner: simulator:textures/abuse/race.png
+        rollBanner: simulator:textures/abuse/strips/sleigh-race.png

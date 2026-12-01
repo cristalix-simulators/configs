@@ -125,6 +125,7 @@ wada:
             - 194
             - 255
           - key: gift-sack
+            limit: -1
             name: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.gift_sack.name'
             description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.gift_sack.description'
             tags:
@@ -202,7 +203,8 @@ wada:
                   '1': ${simulator.donate.prices.pet-slot-2.1}
             amount: *id003
             rarityColor: *id004
-          - key: awakening-crystal
+          - key: rezonit
+            limit: -1
             name: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.crystal.title'
             description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.awakening_crystal.description'
             tags:
@@ -691,22 +693,263 @@ wada:
             - 154
             - 55
             - 255
+          - key: inventory-donate-slots
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.inventory_donate_slots.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.inventory_donate_slots.description'
+            display: ${simulator.donate.displays.inventory-donate-slots}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.inventory-donate-slots.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: gift-inventory-donate-slots
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.gift_inventory_donate_slots.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.gift_inventory_donate_slots.description'
+            display: ${simulator.donate.displays.gift-inventory-donate-slots}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.gift-inventory-donate-slots.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: abuse-roulette
+            limit: -1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.abuse_roulette.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.abuse_roulette.description'
+            tags:
+            - ${simulator.donate.tags.new}
+            display: ${simulator.donate.displays.abuse-roulette}
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.abuse-roulette.1}
+            amount: *id003
+            rarityColor:
+            - 238
+            - 244
+            - 255
+            - 255
         - name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.name'
           items:
-            - key: inventory-donate-slots
-              limit: 1
-              name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.inventory_donate_slots.name'
-              description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.inventory_donate_slots.description'
-              display: ${simulator.donate.displays.inventory-donate-slots}
+          - key: santa-pack
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.santa_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.santa_pack.description|!|${simulator.donate.prices.infinite-sleigh-fuel.1}|!|${simulator.donate.prices.fast-order-refresh.1}|!|${simulator.donate.prices.auto-event-gift-collection.1}'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.santa-pack}
+            content:
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.infinite_sleigh_fuel.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.infinite_sleigh_fuel.description'
+              display: ${simulator.donate.displays.infinite-sleigh-fuel}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.fast_order_refresh.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.fast_order_refresh.description'
+              display: ${simulator.donate.displays.fast-order-refresh}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.auto_event_gift_collection.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.auto_event_gift_collection.description'
+              display: ${simulator.donate.displays.auto-event-gift-collection}
+              amount: 1
+            price:
+              type: dynamic
               price:
-                type: dynamic
-                price:
-                  donate:
-                    '1': ${simulator.donate.prices.inventory-donate-slots.1}
-              amount:
-                type: dropDown
-                amounts: [ 1 ]
-              rarityColor: [ 210, 154, 55, 255 ]
+                donate:
+                  '1': ${simulator.donate.prices.santa-pack.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: gardener-pack
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.gardener_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.gardener_pack.description|!|${simulator.donate.prices.legendary-shears.1}|!|${simulator.donate.prices.rare-flower-luck.1}|!|${simulator.donate.prices.fast-nature-respawn.1}'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.gardener-pack}
+            content:
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_shears.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_shears.description'
+              display: ${simulator.donate.displays.legendary-shears}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.rare_flower_luck.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.rare_flower_luck.description'
+              display: ${simulator.donate.displays.rare-flower-luck}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.fast_nature_respawn.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.fast_nature_respawn.description'
+              display: ${simulator.donate.displays.fast-nature-respawn}
+              amount: 1
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.gardener-pack.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: lumberjack-pack
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.lumberjack_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.lumberjack_pack.description|!|${simulator.donate.prices.legendary-axe.1}|!|${simulator.donate.prices.fast-nature-respawn.1}|!|${simulator.donate.prices.recycler-speed-x2.1}'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.lumberjack-pack}
+            content:
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_axe.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.0.items.legendary_axe.description'
+              display:
+                type: bukkit-item
+                itemStack:
+                  material: DIAMOND_AXE
+                  unbreakable: true
+                  nbt:
+                    nye: axe_donate
+                    NoEquipped: '1'
+                    CanDestroy:
+                    - minecraft:log
+                    - minecraft:log2
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.fast_nature_respawn.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.4.items.fast_nature_respawn.description'
+              display: ${simulator.donate.displays.fast-nature-respawn}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.description'
+              display: ${simulator.donate.displays.recycler-speed-x2}
+              amount: 1
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.lumberjack-pack.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: factory-pack
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.factory_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.factory_pack.description|!|${simulator.donate.prices.recycler-speed-x2.1}|!|${simulator.donate.prices.offline-processing.1}|!|${simulator.donate.prices.offline-elf-income.1}'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.factory-pack}
+            content:
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.description'
+              display: ${simulator.donate.displays.recycler-speed-x2}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_processing.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_processing.description'
+              display: ${simulator.donate.displays.offline-processing}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_elf_income.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_elf_income.description'
+              display: ${simulator.donate.displays.offline-elf-income}
+              amount: 1
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.factory-pack.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: tamer-pack
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.tamer_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.tamer_pack.description|!|${simulator.donate.prices.pet-slot-1.1}|!|${simulator.donate.prices.pet-slot-2.1}|!|${simulator.donate.prices.patron-slot.1}'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.tamer-pack}
+            content:
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.pet_slot_1.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.pet_slot_1.description'
+              display: ${simulator.donate.displays.pet-slot-1}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.pet_slot_2.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.pet_slot_2.description'
+              display: ${simulator.donate.displays.pet-slot-2}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.patron_slot.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.1.items.patron_slot.description'
+              display: ${simulator.donate.displays.patron-slot}
+              amount: 1
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.tamer-pack.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: elf-workshop-pack
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.elf_workshop_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.elf_workshop_pack.description|!|${simulator.donate.prices.tireless-elves.1}|!|${simulator.donate.prices.offline-elf-income.1}'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.elf-workshop-pack}
+            content:
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.tireless_elves.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.tireless_elves.description'
+              display: ${simulator.donate.displays.tireless-elves}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_elf_income.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_elf_income.description'
+              display: ${simulator.donate.displays.offline-elf-income}
+              amount: 1
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.elf-workshop-pack.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
+          - key: recycling-pack
+            limit: 1
+            name: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.recycling_pack.name'
+            description: 'i18n.simulator.new_year.donate_menu.settings.categories.5.items.recycling_pack.description|!|${simulator.donate.prices.recycler-speed-x2.1}|!|${simulator.donate.prices.offline-processing.1}|!|${simulator.donate.prices.game-object-sorter.1}'
+            tags:
+            - ${simulator.donate.tags.value}
+            display: ${simulator.donate.displays.recycling-pack}
+            content:
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.recycler_speed_x2.description'
+              display: ${simulator.donate.displays.recycler-speed-x2}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_processing.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.offline_processing.description'
+              display: ${simulator.donate.displays.offline-processing}
+              amount: 1
+            - title: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.game_object_sorter.name'
+              description: 'i18n.simulator.new_year.donate_menu.settings.categories.3.items.game_object_sorter.description'
+              display: ${simulator.donate.displays.game-object-sorter}
+              amount: 1
+            price:
+              type: dynamic
+              price:
+                donate:
+                  '1': ${simulator.donate.prices.recycling-pack.1}
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
+            rarityColor: [ 210, 154, 55, 255 ]
         banners:
         - tags:
           - ${simulator.donate.tags.value}

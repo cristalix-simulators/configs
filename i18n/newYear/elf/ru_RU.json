@@ -2,6 +2,11 @@
   "simulator": {
     "new_year": {
       "elf": {
+        "menu_tutorial": {
+          "places": "@color@Выберите рабочее место эльфа. Места распределены по локациям и видам работы.",
+          "worker": "@color@Здесь можно нанять эльфа, поставить его на паузу и посмотреть, как идёт работа.",
+          "energy": "@color@Эльфы расходуют общий запас энергии. Когда он заканчивается, они ждут восстановления."
+        },
         "elf_menu": {
           "snowflakes_zero": "Снежинки: 0",
           "working_zero": "Работают: 0",
@@ -79,13 +84,13 @@
           "max_reached": "Достигнут максимум",
           "max_level_tooltip": "Максимальный уровень\n§7Все уровни этого улучшения уже приобретены.",
           "upgrade_for": "Улучшить за  %a",
-          "upgrade_value_change": "%a  →  §a%a",
+          "upgrade_value_change": "%a    §a%a",
           "upgrade_value_max": "%a · макс.",
           "resume_work": "Продолжить работу",
           "pause_work": "Приостановить работу",
           "hire_confirm": "Нанять §a«%a» §rза  %a?",
           "open_and_hire_confirm": "%a?\nЗдесь можно будет нанять §a«%a» §rза  %a?",
-          "upgrade_confirm": "Улучшить «%a»?\n%a → %a\nЦена  %a",
+          "upgrade_confirm": "Улучшить «%a»?\n%a  %a\nЦена  %a",
           "process_free_space": "Процесс: §eосвободите место для подарков",
           "process_waiting": "Процесс: §7ожидание",
           "process_going": "Процесс: §fидет к ресурсу",
@@ -124,7 +129,8 @@
           "offline_report_header": "§bОфлайн-работа эльфов\n",
           "offline_report_empty": "\n§7Новые ресурсы не добыты.",
           "offline_report_line": "\n§f%a §a%a",
-          "offline_report_gifts": "Подарки §7(%a ур.)"
+          "offline_report_item": "%a §7(%a ур.)",
+          "offline_report_gifts": "Подарки"
         },
         "elf_visual_service": {
           "to_tree": "дереву",

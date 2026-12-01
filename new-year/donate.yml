@@ -36,32 +36,34 @@ simulator:
     prices:
       patron-key:
         '1': 149
+      abuse-roulette:
+        '1': 349
       patron-slot:
-        '1': 499
+        '1': 599
       upgrade-tree-reset:
         '1': 149
       pet-slot-1:
-        '1': 499
+        '1': 449
       pet-slot-2:
         '1': 599
       gift-storage-donate-slots:
         '1': 249
       inventory-donate-slots:
-        '1': 349
+        '1': 399
       gift-inventory-donate-slots:
         '1': 299
       loot-box-fast-open:
-        '1': 499
+        '1': 549
       loot-box-auto-open:
         '1': 499
       loot-box-x5-open:
-        '1': 399
+        '1': 499
       gift-sack:
         '1': 99
       legendary-shears:
-        '1': 399
+        '1': 499
       legendary-axe:
-        '1': 399
+        '1': 499
       toy-machine-l1:
         '1': 199
       toy-machine-l2:
@@ -119,37 +121,51 @@ simulator:
         '5': 965
         '10': 1890
       legendary-tool-pack:
-        '1': 649
+        '1': 879
       starter-pack:
         '1': 749
       advanced-pack:
         '1': 1049
+      santa-pack:
+        '1': 949
+      gardener-pack:
+        '1': 999
+      lumberjack-pack:
+        '1': 1099
+      factory-pack:
+        '1': 949
+      tamer-pack:
+        '1': 1149
+      elf-workshop-pack:
+        '1': 899
+      recycling-pack:
+        '1': 749
       infinite-sleigh-fuel:
         '1': 699
       fast-nature-respawn:
         '1': 499
       rare-flower-luck:
-        '1': 249
+        '1': 299
       awakening-crystal:
         '1': 49
         '5': 238
         '10': 465
       pet-protection-catalyst:
-        '1': 69
-        '5': 334
-        '10': 655
+        '1': 79
+        '5': 383
+        '10': 750
       tireless-elves:
         '1': 699
       extra-energy:
-        '1': 299
+        '1': 349
       fast-energy-recovery:
-        '1': 299
+        '1': 349
       extra-elf-slot:
-        '1': 399
+        '1': 599
       elf-skin:
         '1': 399
       fast-order-refresh:
-        '1': 199
+        '1': 249
       offline-processing:
         '1': 299
       recycler-speed-x2:
@@ -180,7 +196,7 @@ simulator:
         path: ${simulator.storage}/new-year/donate/upgrades/toy-inventory-plus100.png
       gift-inventory-donate-slots:
         type: texture
-        path: ${simulator.storage}/new-year/donate/upgrades/gift-inventory-x2.png
+        path: ${simulator.storage}/new-year/donate/upgrades/roomy-gift-sack.png
       legendary-shears:
         type: model
         path: bedrock/tools/peppermint_shears.model
@@ -209,10 +225,10 @@ simulator:
         path: ${simulator.storage}/new-year/donate/cases/loot-box-fast-open.png
       loot-box-auto-open:
         type: texture
-        path: ${simulator.storage}/new-year/donate/cases/loot-box-auto-open.png
+        path: ${simulator.storage}/new-year/donate/cases/loot-box-auto-open.png?t=1
       loot-box-x5-open:
         type: texture
-        path: ${simulator.storage}/new-year/donate/cases/loot-box-x5-open.png
+        path: ${simulator.storage}/new-year/donate/cases/loot-box-x5-open.png?t=1
       gift-sack:
         type: texture
         path: ${simulator.storage}/new-year/donate/cases/gift-sack.png
@@ -264,9 +280,30 @@ simulator:
       advanced-pack:
         type: texture
         path: ${simulator.storage}/new-year/donate/packs/advanced-pack.png
+      santa-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/santa-pack.png
+      gardener-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/gardener-pack.png
+      lumberjack-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/lumberjack-pack.png
+      factory-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/factory-pack.png
+      tamer-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/tamer-pack.png
+      elf-workshop-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/elf-workshop-pack.png
+      recycling-pack:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/packs/recycling-pack.png
       infinite-sleigh-fuel:
         type: texture
-        path: ${simulator.storage}/new-year/donate/perks/angel-wings.png
+        path: ${simulator.storage}/new-year/donate/perks/full-tank.png
       fast-nature-respawn:
         type: texture
         path: ${simulator.storage}/new-year/donate/perks/fast-nature-respawn.png
@@ -282,6 +319,9 @@ simulator:
       tireless-elves:
         type: texture
         path: ${simulator.storage}/new-year/donate/workshop/tireless-elves.png
+      abuse-roulette:
+        type: texture
+        path: ${simulator.storage}/new-year/donate/events/abuse-roulette.png
       extra-energy:
         type: texture
         path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-x2.png
@@ -290,7 +330,7 @@ simulator:
         path: ${simulator.storage}/new-year/donate/upgrades/elf-energy-recovery.png
       extra-elf-slot:
         type: texture
-        path: ${simulator.storage}/new-year/donate/upgrades/elf-slot.png
+        path: ${simulator.storage}/new-year/donate/upgrades/elf-slot.png?t=1
       elf-skin:
         type: model
         path: bedrock/npcs/elf6.model
@@ -362,6 +402,14 @@ simulator:
       allowBonuses: false
       humanDescription: Ключ призыва покровителя
       limit: -1
+    - id: abuse-roulette
+      display: ${simulator.donate.displays.abuse-roulette}
+      price:
+        '1': ${simulator.donate.prices.abuse-roulette.1}
+      category: LOOT_BOX
+      allowBonuses: false
+      humanDescription: Праздничный переполох - случайное событие для всех игроков
+      limit: -1
     - id: patron-slot
       display: ${simulator.donate.displays.patron-slot}
       price:
@@ -390,6 +438,13 @@ simulator:
       category: GAME_ITEM
       humanDescription: "Добавляет по 100 мест для игрушек, питомцев и аур"
       limit: 1
+    - id: gift-inventory-donate-slots
+      display: ${simulator.donate.displays.gift-inventory-donate-slots}
+      price:
+        '1': ${simulator.donate.prices.gift-inventory-donate-slots.1}
+      category: GAME_ITEM
+      humanDescription: "Удваивает вместимость мешка для готовых подарков"
+      limit: 1
     - id: loot-box-fast-open
       display: ${simulator.donate.displays.loot-box-fast-open}
       price:
@@ -409,18 +464,21 @@ simulator:
       category: GAME_ITEM
       humanDescription: Открытие пяти новогодних кейсов одновременно
     - id: gift-sack
+      limit: -1
       display: ${simulator.donate.displays.gift-sack}
       price:
         '1': ${simulator.donate.prices.gift-sack.1}
       category: GAME_ITEM
       humanDescription: Пять случайных подарков максимальной открытой локации. Выдаются сразу после покупки
     - id: legendary-shears
+      limit: 1
       display: ${simulator.donate.displays.legendary-shears}
       price:
         '1': ${simulator.donate.prices.legendary-shears.1}
       category: GAME_ITEM
       humanDescription: Легендарные праздничные ножницы
     - id: legendary-axe
+      limit: 1
       price:
         '1': ${simulator.donate.prices.legendary-axe.1}
       category: GAME_ITEM
@@ -540,7 +598,7 @@ simulator:
       price:
         '1': ${simulator.donate.prices.game-object-sorter.1}
       category: GAME_ITEM
-      humanDescription: Сортировка питомцев по редкости и характеристикам
+      humanDescription: 'i18n.simulator.new_year.artifact.sorter_description'
       limit: 1
     - id: offline-elf-income
       display: ${simulator.donate.displays.offline-elf-income}
@@ -628,13 +686,62 @@ simulator:
         '1': ${simulator.donate.prices.advanced-pack.1}
       category: GAME_ITEM
       humanDescription: Набор открытия кейсов x5, быстрого и автоматического открытия
+    - id: santa-pack
+      limit: 1
+      display: ${simulator.donate.displays.santa-pack}
+      price:
+        '1': ${simulator.donate.prices.santa-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: полный бак, постоянный заказчик и ивентовый сборщик"
+    - id: gardener-pack
+      limit: 1
+      display: ${simulator.donate.displays.gardener-pack}
+      price:
+        '1': ${simulator.donate.prices.gardener-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: легендарные ножницы, удача цветовода и быстрое восстановление природы"
+    - id: lumberjack-pack
+      limit: 1
+      display: ${simulator.donate.displays.lumberjack-pack}
+      price:
+        '1': ${simulator.donate.prices.lumberjack-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: легендарный топор, быстрое восстановление природы и быстрая переработка"
+    - id: factory-pack
+      limit: 1
+      display: ${simulator.donate.displays.factory-pack}
+      price:
+        '1': ${simulator.donate.prices.factory-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: быстрая переработка, офлайн переработка и офлайн-работа эльфов"
+    - id: tamer-pack
+      limit: 1
+      display: ${simulator.donate.displays.tamer-pack}
+      price:
+        '1': ${simulator.donate.prices.tamer-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: слот питомца I, слот питомца II и слот покровителя"
+    - id: elf-workshop-pack
+      limit: 1
+      display: ${simulator.donate.displays.elf-workshop-pack}
+      price:
+        '1': ${simulator.donate.prices.elf-workshop-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: неутомимые эльфы и офлайн-работа эльфов"
+    - id: recycling-pack
+      limit: 1
+      display: ${simulator.donate.displays.recycling-pack}
+      price:
+        '1': ${simulator.donate.prices.recycling-pack.1}
+      category: GAME_ITEM
+      humanDescription: "Набор: быстрая переработка, офлайн переработка и снежный сортировщик"
     - id: infinite-sleigh-fuel
       limit: 1
       display: ${simulator.donate.displays.infinite-sleigh-fuel}
       price:
         '1': ${simulator.donate.prices.infinite-sleigh-fuel.1}
       category: GAME_ITEM
-      humanDescription: "Бездонный бак: полеты на санях без расхода топлива и заправки до конца сезона"
+      humanDescription: "Полный бак: полеты на санях без расхода топлива и заправки до конца сезона"
     - id: fast-nature-respawn
       limit: 1
       display: ${simulator.donate.displays.fast-nature-respawn}
@@ -648,7 +755,8 @@ simulator:
         '1': ${simulator.donate.prices.rare-flower-luck.1}
       category: GAME_ITEM
       humanDescription: Повышенный шанс появления редких цветов
-    - id: awakening-crystal
+    - id: rezonit
+      limit: -1
       display: ${simulator.donate.displays.awakening-crystal}
       price:
         '1': ${simulator.donate.prices.awakening-crystal.1}
@@ -677,13 +785,13 @@ simulator:
       price:
         '1': ${simulator.donate.prices.extra-energy.1}
       category: GAME_ITEM
-      humanDescription: Увеличенный запас энергии для заданий эльфов
+      humanDescription: Увеличенный запас энергии эльфов
     - id: fast-energy-recovery
       display: ${simulator.donate.displays.fast-energy-recovery}
       price:
         '1': ${simulator.donate.prices.fast-energy-recovery.1}
       category: GAME_ITEM
-      humanDescription: Ускоренное восстановление энергии заданий
+      humanDescription: Ускоренное восстановление энергии эльфов
     - id: extra-elf-slot
       display: ${simulator.donate.displays.extra-elf-slot}
       price:
@@ -697,6 +805,7 @@ simulator:
         '1': ${simulator.donate.prices.fast-order-refresh.1}
       category: GAME_ITEM
       humanDescription: Ускоренное появление новых предложений заказов
+      limit: 1
     - id: offline-processing
       display: ${simulator.donate.displays.offline-processing}
       price:
@@ -746,6 +855,11 @@ simulator:
       category: GAME_ITEM
       humanDescription: "Добавляет один уровень боевого пропуска"
     bundles:
+      - id: legendary-tool-pack
+        products:
+          legendary-axe: 1
+          legendary-shears: 1
+
       - id: starter-pack
         products:
           extra-energy: 1
@@ -771,3 +885,44 @@ simulator:
           global-production-booster: 1
           global-harvest-speed-booster: 1
           global-snowflake-booster: 1
+
+      - id: santa-pack
+        products:
+          infinite-sleigh-fuel: 1
+          fast-order-refresh: 1
+          auto-event-gift-collection: 1
+
+      - id: gardener-pack
+        products:
+          legendary-shears: 1
+          rare-flower-luck: 1
+          fast-nature-respawn: 1
+
+      - id: lumberjack-pack
+        products:
+          legendary-axe: 1
+          fast-nature-respawn: 1
+          recycler-speed-x2: 1
+
+      - id: factory-pack
+        products:
+          recycler-speed-x2: 1
+          offline-processing: 1
+          offline-elf-income: 1
+
+      - id: tamer-pack
+        products:
+          pet-slot-1: 1
+          pet-slot-2: 1
+          patron-slot: 1
+
+      - id: elf-workshop-pack
+        products:
+          tireless-elves: 1
+          offline-elf-income: 1
+
+      - id: recycling-pack
+        products:
+          recycler-speed-x2: 1
+          offline-processing: 1
+          game-object-sorter: 1

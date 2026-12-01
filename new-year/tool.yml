@@ -3,6 +3,7 @@ newYear:
     defaultTools:
       shears: regular-shears
       axe: regular-axe
+      shovel: snow-shovel
 
     tools:
       - name: regular-shears
@@ -21,6 +22,29 @@ newYear:
             unbreakable: true
 
         upgrades:
+          artifact-drop:
+            displayName: 'i18n.simulator.new_year.artifact.upgrade.name'
+            description: 'i18n.simulator.new_year.artifact.upgrade.description'
+            format: PERCENT
+            initialValue: 0.01
+            levels:
+              - level: 1
+                value: 0.015
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.02
+                cost:
+                  money: 5000
+              - level: 3
+                value: 0.03
+                cost:
+                  money: 15000
+              - level: 4
+                value: 0.04
+                cost:
+                  money: 50000
+
           attack-speed:
             displayName: 'i18n.simulator.new_year.tool.tools.regular_shears.upgrades.attack_speed.display_name'
             description: 'i18n.simulator.new_year.tool.tools.regular_shears.upgrades.attack_speed.description'
@@ -139,6 +163,29 @@ newYear:
             unbreakable: true
 
         upgrades:
+          artifact-drop:
+            displayName: 'i18n.simulator.new_year.artifact.upgrade.name'
+            description: 'i18n.simulator.new_year.artifact.upgrade.description'
+            format: PERCENT
+            initialValue: 0.001
+            levels:
+              - level: 1
+                value: 0.0015
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.002
+                cost:
+                  money: 5000
+              - level: 3
+                value: 0.003
+                cost:
+                  money: 15000
+              - level: 4
+                value: 0.004
+                cost:
+                  money: 50000
+
           efficiency:
             displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
             description: 'i18n.simulator.new_year.tool.tools.regular_axe.upgrades.efficiency.description'
@@ -239,6 +286,29 @@ newYear:
             unbreakable: true
 
         upgrades:
+          artifact-drop:
+            displayName: 'i18n.simulator.new_year.artifact.upgrade.name'
+            description: 'i18n.simulator.new_year.artifact.upgrade.description'
+            format: PERCENT
+            initialValue: 0.02
+            levels:
+              - level: 1
+                value: 0.025
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.03
+                cost:
+                  money: 5000
+              - level: 3
+                value: 0.04
+                cost:
+                  money: 15000
+              - level: 4
+                value: 0.05
+                cost:
+                  money: 50000
+
           attack-speed:
             displayName: 'i18n.simulator.new_year.tool.tools.regular_shears.upgrades.attack_speed.display_name'
             description: 'i18n.simulator.new_year.tool.tools.regular_shears.upgrades.attack_speed.description'
@@ -328,6 +398,29 @@ newYear:
             unbreakable: true
 
         upgrades:
+          artifact-drop:
+            displayName: 'i18n.simulator.new_year.artifact.upgrade.name'
+            description: 'i18n.simulator.new_year.artifact.upgrade.description'
+            format: PERCENT
+            initialValue: 0.002
+            levels:
+              - level: 1
+                value: 0.0025
+                cost:
+                  money: 1000
+              - level: 2
+                value: 0.003
+                cost:
+                  money: 5000
+              - level: 3
+                value: 0.004
+                cost:
+                  money: 15000
+              - level: 4
+                value: 0.005
+                cost:
+                  money: 50000
+
           efficiency:
             displayName: 'i18n.simulator.new_year.elf.locations.0.sections.wood.upgrades.efficiency.display_name'
             description: 'i18n.simulator.new_year.tool.tools.regular_axe.upgrades.efficiency.description'
@@ -372,3 +465,17 @@ newYear:
                 value: 2.5
                 cost:
                   money: 5000
+
+      - name: snow-shovel
+        category: shovel
+        displayName: 'i18n.simulator.new_year.snow.shovel.name'
+        description: 'i18n.simulator.new_year.snow.shovel.description'
+        itemDisplay:
+          type: bukkit-item
+          itemStack:
+            material: WOOD_SPADE
+            nbt:
+              nye: snow-shovel
+              NoEquipped: "1"
+            unbreakable: true
+        upgrades: {}

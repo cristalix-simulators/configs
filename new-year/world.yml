@@ -93,6 +93,10 @@ simulator:
               path: ${simulator.storage}/new-year/npc/heads/npc_upgrade2.png
 
       - id: '2'
+        requirements:
+          - id: ny-world-2-access
+            type: rebirth
+            value: 20
         displayName: 'i18n.simulator.new_year.quest.branches.location_2.display_name'
         description: 'i18n.simulator.new_year.world.worlds.2.description'
         previewTexture:
@@ -115,6 +119,10 @@ simulator:
             id: npc2-upgrade2
 
       - id: '3'
+        requirements:
+          - id: ny-world-3-access
+            type: rebirth
+            value: 47
         displayName: 'i18n.simulator.new_year.quest.branches.location_3.display_name'
         description: 'i18n.simulator.new_year.world.worlds.3.description'
         previewTexture:
