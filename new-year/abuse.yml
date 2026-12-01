@@ -34,6 +34,7 @@ newYear:
         color: ORANGE
         modifiers:
           income-bonus: 3.0
+        rollBanner: simulator:textures/abuse/strips/money-x3.png
 
       - id: production-x2
         weight: 50
@@ -43,6 +44,7 @@ newYear:
         color: ORANGE
         modifiers:
           production-bonus: 2.0
+        rollBanner: simulator:textures/abuse/strips/production-x2.png
 
       # Arena abuse: opens a registration, players join with the key from the popup. eventId is the arenaId of
       # snowSumo.yml. The weight is 0 until the arena map exists, so the roulette never rolls it;
@@ -55,5 +57,18 @@ newYear:
         displayName: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.display_name'
         description: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.description'
         color: RED
-        banner: ${simulator.storage}/new-year/abuse/banners/snow-sumo.png
-        rollBanner: ${simulator.storage}/new-year/abuse/roll/snow-sumo.png
+        banner: simulator:textures/abuse/sumo.png
+        rollBanner: simulator:textures/abuse/strips/snow-sumo.png
+
+      # Arena abuse: the sleigh race. eventId is the arenaId of race.yml. The weight is 0 until the arena map
+      # exists; /abuse start sleigh-race works anyway.
+      - id: sleigh-race
+        type: ARENA
+        eventId: sleigh-race
+        registration: PT45S
+        weight: 0
+        displayName: 'i18n.simulator.new_year.abuse.abuses.sleigh_race.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.sleigh_race.description'
+        color: BLUE
+        banner: simulator:textures/abuse/race.png
+        rollBanner: simulator:textures/abuse/strips/sleigh-race.png

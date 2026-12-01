@@ -464,6 +464,7 @@ simulator:
       category: GAME_ITEM
       humanDescription: Открытие пяти новогодних кейсов одновременно
     - id: gift-sack
+      limit: -1
       display: ${simulator.donate.displays.gift-sack}
       price:
         '1': ${simulator.donate.prices.gift-sack.1}
@@ -754,7 +755,8 @@ simulator:
         '1': ${simulator.donate.prices.rare-flower-luck.1}
       category: GAME_ITEM
       humanDescription: Повышенный шанс появления редких цветов
-    - id: awakening-crystal
+    - id: rezonit
+      limit: -1
       display: ${simulator.donate.displays.awakening-crystal}
       price:
         '1': ${simulator.donate.prices.awakening-crystal.1}
@@ -783,13 +785,13 @@ simulator:
       price:
         '1': ${simulator.donate.prices.extra-energy.1}
       category: GAME_ITEM
-      humanDescription: Увеличенный запас энергии для заданий эльфов
+      humanDescription: Увеличенный запас энергии эльфов
     - id: fast-energy-recovery
       display: ${simulator.donate.displays.fast-energy-recovery}
       price:
         '1': ${simulator.donate.prices.fast-energy-recovery.1}
       category: GAME_ITEM
-      humanDescription: Ускоренное восстановление энергии заданий
+      humanDescription: Ускоренное восстановление энергии эльфов
     - id: extra-elf-slot
       display: ${simulator.donate.displays.extra-elf-slot}
       price:

@@ -1,0 +1,126 @@
+newYear:
+  race:
+    # Off until the arena map exists. An arena abuse with eventId equal to arenaId opens the registration.
+    enabled: true
+    arenaId: sleigh-race
+
+    # The arena map in the map service. It must be open space. It needs:
+    #   zone  race-arena  - a box: the flight area, the rings are made to fit in it, a sleigh that leaves it is turned back;
+    #   point race-spawn  - the middle of the start grid, on the platform (players stand on it);
+    #   zone  race-start  - a polygon around the platform: every block in it disappears when the countdown ends.
+    world:
+      map:
+        group: NewYearEve
+        name: formula1
+      constantTime: 0
+    arenaZone: race-arena
+    spawnPoint: race-spawn
+    startZone: race-start
+
+    # Players stand on the platform in rows of spawnColumns, spawnSpacing blocks apart.
+    spawnColumns: 4
+    spawnSpacing: 3
+
+    minPlayers: 2
+    # Nobody can register when this many are on the list. The start platform must have room for all of them
+    # (spawnColumns, spawnSpacing).
+    maxPlayers: 16
+    # Wait on the platform before the start: nobody can move.
+    prepareDuration: pt10s
+    # The race also ends when this time is over, the best score wins.
+    gameDuration: pt4m
+    endDuration: pt8s
+    # The first player to get this many points wins.
+    targetScore: 30
+
+    # The rings: a closed loop in the middle of race-arena, generated again for every race. Rings never disappear.
+    # The loop stays loopMargin blocks short of the walls of the zone and goes up and down by up to heightWave.
+    ringCount: 18
+    loopMargin: 12
+    heightWave: 7
+    # The size of a ring on the screen is fixed by its model: the hole of race_ring.model is about 2.07 blocks wide
+    # in radius at scale 1, so with scale 2 below it is 4.1. Keep both values equal to the hole of the model.
+    ringRadius: 4.1
+    minRingRadius: 4.1
+    # Every n-th ring is gold (0 = none).
+    goldEvery: 5
+    ringPoints: 1
+    goldPoints: 3
+    # A pass this close to the middle of the ring (0..1) gives a boost charge, a gold ring gives one more.
+    centerQuality: 0.7
+    centerBoostGain: 1
+    goldBoostGain: 1
+    # The same ring does not count again for this long.
+    passCooldown: pt8s
+
+    # The sleigh is flown with the keys, with the camera of the gift delivery: A and D turn it, W and S make it faster or
+    # slower, space climbs, shift dives. Speeds are blocks per second, turn rates degrees per second. The flight is the
+    # same for everybody: stats and upgrades of the players do not count.
+    cruiseSpeed: 16
+    # A boost starts at boostSpeed and dies down to cruiseSpeed over boostSeconds. The boosted sleigh turns only
+    # boostTurnFactor of the normal rate: it is faster but harder to steer.
+    boostSpeed: 34
+    boostSeconds: 1.4
+    turnRate: 100
+    boostTurnFactor: 0.45
+    maxPitch: 40
+    startBoostCharges: 3
+    maxBoostCharges: 5
+    # The key of the boost, a code of org.lwjgl.input.Keyboard (33 is F).
+    boostKey: 33
+    # What the server accepts from the client: a report that moves the sleigh faster than boostSpeed times this is shortened.
+    speedTolerance: 1.8
+
+    # Models of the sleigh, of a ring and of the ring to fly through next, drawn by entities. The entity engine needs a
+    # root bone Body and a child bone Head in a model: the *_entity.model files are the models with them added.
+    sleighModel:
+      path: bedrock/sleighs/race_sleigh_entity.model
+      animation: idle
+      scale: 1
+    ringModel:
+      path: bedrock/decorations/race_ring_entity.model
+      animation: idle
+      scale: 2
+    # Drawn for that player only, a little larger than the ring under it.
+    nextRingModel:
+      path: bedrock/decorations/race_ring_next_entity.model
+      animation: idle
+      scale: 2
+    # The middle of the ring is this high above the origin of the model, in model units (the same for both models).
+    ringCenterPixels: 48
+    # Turn the models if they face the wrong way, in degrees.
+    ringYawOffset: 0
+    sleighYawOffset: 180
+    # Where the sleigh stands in relation to the rider, in blocks: right, up, forward along the way they face.
+    # The rider sits in it: the sleigh is a bit above and behind. If it hides the rider or the rider floats above it,
+    # this is what to change.
+    sleighOffset: [0, 0.75, -0.5625]
+
+    # Sounds and particles: sparks and a sound when a ring is passed, a trail during the boost, ticks on the countdown.
+    effects: true
+
+    rewards:
+      '1':
+        - type: game-object
+          name: money
+          quantity: 1000
+      '2':
+        - type: game-object
+          name: money
+          quantity: 500
+      '3':
+        - type: game-object
+          name: money
+          quantity: 250
+
+    closedMessage: 'i18n.simulator.new_year.race.closed'
+    fullMessage: 'i18n.simulator.new_year.race.full'
+    unavailableMessage: 'i18n.simulator.new_year.race.unavailable'
+    notEnoughPlayersMessage: 'i18n.simulator.new_year.race.not_enough_players'
+    winnerMessage: 'i18n.simulator.new_year.race.winner'
+
+    resultsMessage: 'i18n.simulator.new_year.race.results'
+    resultsHeaderMessage: 'i18n.simulator.new_year.race.results_header'
+    resultsPlaceMessage: 'i18n.simulator.new_year.race.results_place'
+    resultsYouMessage: 'i18n.simulator.new_year.race.results_you'
+    resultsDuration: pt10s

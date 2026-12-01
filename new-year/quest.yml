@@ -432,10 +432,9 @@ simulator:
                 branchId: location-1
                 quantity: 14
             rewards:
-              - type: game-object
+              - type: perk
                 id: ny-l1-15-reward-1
                 name: loot-box-x3-open
-                quantity: 1
                 display:
                   type: texture
                   path: ${simulator.storage}/new-year/quest/v1/icons/triple-open.png
@@ -765,6 +764,10 @@ simulator:
                 id: ny-l2-12-reward-1
                 name: rezonit
                 quantity: 5
+              - type: game-object
+                id: ny-l2-12-free-aura
+                name: polar-star
+                quantity: 1
             parents:
               - ny-l2-11
             nodeSettings:
@@ -1178,6 +1181,10 @@ simulator:
                 id: ny-l3-12-reward-1
                 name: rezonit
                 quantity: 7
+              - type: game-object
+                id: ny-l3-12-free-aura
+                name: glacier-lotus
+                quantity: 1
             parents:
               - ny-l3-11
             nodeSettings:
