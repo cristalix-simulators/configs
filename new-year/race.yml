@@ -5,7 +5,7 @@ newYear:
     arenaId: sleigh-race
 
     # The arena map in the map service. It must be open space. It needs:
-    #   zone  race-arena  - a box: the flight area, the rings are made to fit in it, a sleigh that leaves it is turned back;
+    #   zone  race-arena  - a box: the flight area, the rings are made to fit in it, a sleigh does not go past it, and crashes into the blocks inside it;
     #   point race-spawn  - the middle of the start grid, on the platform (players stand on it);
     #   zone  race-start  - a polygon around the platform: every block in it disappears when the countdown ends.
     world:
@@ -37,8 +37,8 @@ newYear:
     # The loop stays loopMargin blocks short of the walls of the zone and goes up and down by up to heightWave.
     # No ring is closer than this to the start, in blocks.
     spawnClearance: 40
-    ringCount: 18
-    loopMargin: 12
+    ringCount: 14
+    loopMargin: 8
     heightWave: 7
     # The size of a ring on the screen is fixed by its model: the hole of race_ring.model is about 2.07 blocks wide
     # in radius at scale 1, so with scale 2 below it is 4.1. Keep both values equal to the hole of the model.
@@ -78,9 +78,6 @@ newYear:
     # the screen.
     arrowAnchor: TOP_LEFT
     arrowOffset: [8, 90]
-    # A ribbon of running arrows lies this many blocks before the next ring and ends in it: it shows the side the ring is
-    # flown through. 0 means no ribbon.
-    entryLength: 16
 
     # Models of a ring and of the ring to fly through next, drawn by the client. The next ring takes the place of the
     # ordinary one. The sleighs are the ones of the gift delivery.
