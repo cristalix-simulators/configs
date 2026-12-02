@@ -41,6 +41,24 @@ newYear:
     snowballs: 16
     throwCooldownTicks: 6
 
+    # The dash: right click with the feather in the second slot.
+    dashCooldown: pt6s
+    dashStrength: 1.9
+    dashVertical: 0.2
+
+    # A bonus appears on the platform at a random place: the first after bonusFirstDelay, then every bonusInterval,
+    # while fewer than bonusMaxActive lie there, and it vanishes after bonusLifetime. Kinds: POWER (harder snowballs),
+    # SPEED, SHIELD (less knockback taken), BARRAGE (no pause between throws).
+    bonusInterval: pt12s
+    bonusFirstDelay: pt8s
+    bonusMaxActive: 3
+    bonusLifetime: pt25s
+    bonuses: [POWER, SPEED, SHIELD, BARRAGE]
+    bonusDuration: pt10s
+    powerKnockbackMultiplier: 1.8
+    shieldKnockbackMultiplier: 0.35
+    speedAmplifier: 1
+
     spectatorHeight: 8
     minPlayersToEnd: 2
 
@@ -70,6 +88,13 @@ newYear:
     eliminatedMessage: 'i18n.simulator.new_year.snow_sumo.eliminated'
     eliminatedByMessage: 'i18n.simulator.new_year.snow_sumo.eliminated_by'
     winnerMessage: 'i18n.simulator.new_year.snow_sumo.winner'
+    bonusSpawnedMessage: 'i18n.simulator.new_year.snow_sumo.bonus_spawned'
+    dashHintMessage: 'i18n.simulator.new_year.snow_sumo.dash_hint'
+    bonusMessages:
+      POWER: 'i18n.simulator.new_year.snow_sumo.bonus_power'
+      SPEED: 'i18n.simulator.new_year.snow_sumo.bonus_speed'
+      SHIELD: 'i18n.simulator.new_year.snow_sumo.bonus_shield'
+      BARRAGE: 'i18n.simulator.new_year.snow_sumo.bonus_barrage'
 
     resultsMessage: 'i18n.simulator.new_year.snow_sumo.results'
     resultsHeaderMessage: 'i18n.simulator.new_year.snow_sumo.results_header'
