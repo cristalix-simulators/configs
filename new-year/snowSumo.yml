@@ -34,11 +34,11 @@ newYear:
     # Thickness of the platform below the standing level, and extra blocks above it removed on a shrink.
     platformDepth: 2
     platformHeight: 0
-    fallDepth: 6
+    fallDepth: 10
 
     # Snowball knockback.
-    knockbackHorizontal: 1.6
-    knockbackVertical: 0.45
+    knockbackHorizontal: 1.1
+    knockbackVertical: 0.35
     snowballs: 16
     throwCooldownTicks: 6
 
@@ -56,6 +56,9 @@ newYear:
     bonusLifetime: pt25s
     bonuses: [POWER, SPEED, SHIELD, BARRAGE]
     bonusDuration: pt10s
+    # The icons of the bonuses (above the head of who has one, and next to the hotbar), by kind: a path of a texture, for
+    # example 'textures/gui/bonus_power.png'. A kind without a texture is a colored square.
+    bonusTextures: {}
     powerKnockbackMultiplier: 1.8
     shieldKnockbackMultiplier: 0.35
     speedAmplifier: 1
