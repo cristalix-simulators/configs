@@ -23,23 +23,49 @@ newYear:
     gameDuration: pt5m
     endDuration: pt5s
 
-    # The platform shrinks by shrinkStep every shrinkInterval down to minRadius.
+    # The platform starts to shrink shrinkDelay after the start and smoothly gets to minRadius after shrinkDuration more:
+    # fast at first, then slower (the higher shrinkPower, the more it slows down; 1 is even).
     # radius is in blocks from the center point and must match the map. 0 measures it from the map.
     radius: 0
     minRadius: 3
-    shrinkStep: 2
-    shrinkInterval: pt15s
-    shrinkWarning: pt5s
+    shrinkDelay: pt15s
+    shrinkDuration: pt3m
+    shrinkPower: 2
     # Thickness of the platform below the standing level, and extra blocks above it removed on a shrink.
     platformDepth: 2
     platformHeight: 0
-    fallDepth: 6
+    fallDepth: 10
 
     # Snowball knockback.
-    knockbackHorizontal: 1.6
-    knockbackVertical: 0.45
+    knockbackHorizontal: 1.1
+    knockbackVertical: 0.35
     snowballs: 16
     throwCooldownTicks: 6
+
+    # The dash: a key in the controls of the client.
+    dashCooldown: pt6s
+    dashStrength: 1.9
+    dashVertical: 0.2
+
+    # A bonus appears on the platform at a random place: the first after bonusFirstDelay, then every bonusInterval,
+    # while fewer than bonusMaxActive lie there, and it vanishes after bonusLifetime. Kinds: POWER (harder snowballs),
+    # SPEED, SHIELD (less knockback taken), BARRAGE (no pause between throws).
+    bonusInterval: pt12s
+    bonusFirstDelay: pt8s
+    bonusMaxActive: 3
+    bonusLifetime: pt25s
+    bonuses: [POWER, SPEED, SHIELD, BARRAGE]
+    bonusDuration: pt10s
+    # The icons of the bonuses (above the head of who has one, and next to the hotbar), by kind: a path of a texture, for
+    # example 'textures/gui/bonus_power.png'. A kind without a texture is a colored square.
+    bonusTextures:
+      POWER: simulator:textures/sumo/bonus/power.png
+      SPEED: simulator:textures/sumo/bonus/speed.png
+      SHIELD: simulator:textures/sumo/bonus/shield.png
+      BARRAGE: simulator:textures/sumo/bonus/barrage.png
+    powerKnockbackMultiplier: 1.8
+    shieldKnockbackMultiplier: 0.35
+    speedAmplifier: 1
 
     spectatorHeight: 8
     minPlayersToEnd: 2
@@ -65,11 +91,17 @@ newYear:
     closedMessage: 'i18n.simulator.new_year.snow_sumo.closed'
     unavailableMessage: 'i18n.simulator.new_year.snow_sumo.unavailable'
     notEnoughPlayersMessage: 'i18n.simulator.new_year.snow_sumo.not_enough_players'
-    shrinkWarningMessage: 'i18n.simulator.new_year.snow_sumo.shrink_warning'
     shrinkMessage: 'i18n.simulator.new_year.snow_sumo.shrink'
     eliminatedMessage: 'i18n.simulator.new_year.snow_sumo.eliminated'
     eliminatedByMessage: 'i18n.simulator.new_year.snow_sumo.eliminated_by'
     winnerMessage: 'i18n.simulator.new_year.snow_sumo.winner'
+    bonusSpawnedMessage: 'i18n.simulator.new_year.snow_sumo.bonus_spawned'
+    dashHintMessage: 'i18n.simulator.new_year.snow_sumo.dash_hint'
+    bonusMessages:
+      POWER: 'i18n.simulator.new_year.snow_sumo.bonus_power'
+      SPEED: 'i18n.simulator.new_year.snow_sumo.bonus_speed'
+      SHIELD: 'i18n.simulator.new_year.snow_sumo.bonus_shield'
+      BARRAGE: 'i18n.simulator.new_year.snow_sumo.bonus_barrage'
 
     resultsMessage: 'i18n.simulator.new_year.snow_sumo.results'
     resultsHeaderMessage: 'i18n.simulator.new_year.snow_sumo.results_header'
