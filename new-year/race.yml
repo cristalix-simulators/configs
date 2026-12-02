@@ -37,6 +37,9 @@ newYear:
     # The loop stays loopMargin blocks short of the walls of the zone and goes up and down by up to heightWave.
     # No ring is closer than this to the start, in blocks.
     spawnClearance: 40
+    # The shape of the loop is chosen at random for every race from these: ELLIPSE, ROUNDED_SQUARE, FIGURE_EIGHT,
+    # TREFOIL, ROLLER_COASTER. Leave one for the same shape every time.
+    shapes: [ELLIPSE, ROUNDED_SQUARE, FIGURE_EIGHT, TREFOIL, ROLLER_COASTER]
     ringCount: 14
     loopMargin: 8
     heightWave: 7
@@ -44,14 +47,11 @@ newYear:
     # in radius at scale 1, so with scale 2 below it is 4.1. Keep both values equal to the hole of the model.
     ringRadius: 4.1
     minRingRadius: 4.1
-    # Every n-th ring is gold (0 = none).
-    goldEvery: 5
+    # After this many rings in a row flown through in order, the next ring of the player is gold (0 = never). A ring
+    # flown through out of order ends the streak.
+    goldStreak: 5
     ringPoints: 1
     goldPoints: 3
-    # A pass this close to the middle of the ring (0..1) gives a boost charge, a gold ring gives one more.
-    centerQuality: 0.7
-    centerBoostGain: 1
-    goldBoostGain: 1
     # The same ring does not count again for this long.
     passCooldown: pt8s
 
@@ -66,8 +66,8 @@ newYear:
     turnRate: 100
     boostTurnFactor: 0.45
     maxPitch: 40
-    startBoostCharges: 3
-    maxBoostCharges: 5
+    # The boost can be used again this many seconds after it was used.
+    boostCooldownSeconds: 5
     # The key of the boost, a code of org.lwjgl.input.Keyboard (33 is F).
     boostKey: 33
     # What the server accepts from the client: a report that moves the sleigh faster than boostSpeed times this is shortened.
@@ -88,6 +88,11 @@ newYear:
     # Shown instead of the ordinary ring, for the player whose next ring it is.
     nextRingModel:
       path: bedrock/decorations/race_ring_next_entity.model
+      animation: idle
+      scale: 2
+    # Shown instead of the next ring while it is gold.
+    goldRingModel:
+      path: bedrock/decorations/race_ring_entity.model
       animation: idle
       scale: 2
     # The middle of the ring is this high above the origin of the model, in model units (the same for both models).
