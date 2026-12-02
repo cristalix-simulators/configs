@@ -35,6 +35,8 @@ newYear:
 
     # The rings: a closed loop in the middle of race-arena, generated again for every race. Rings never disappear.
     # The loop stays loopMargin blocks short of the walls of the zone and goes up and down by up to heightWave.
+    # No ring is closer than this to the start, in blocks.
+    spawnClearance: 40
     ringCount: 18
     loopMargin: 12
     heightWave: 7
@@ -76,6 +78,9 @@ newYear:
     # the screen.
     arrowAnchor: TOP_LEFT
     arrowOffset: [8, 90]
+    # A ribbon of running arrows lies this many blocks before the next ring and ends in it: it shows the side the ring is
+    # flown through. 0 means no ribbon.
+    entryLength: 16
 
     # Models of a ring and of the ring to fly through next, drawn by the client. The next ring takes the place of the
     # ordinary one. The sleighs are the ones of the gift delivery.
