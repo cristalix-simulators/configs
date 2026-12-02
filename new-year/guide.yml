@@ -76,6 +76,9 @@ wada:
       - <<: *nye-guide-stage
         location: guide-18-npc1
         key: guide-18
+      - <<: *nye-guide-stage
+        location: guide-19-npc1
+        key: guide-19
 
 simulator:
   guide:
@@ -940,7 +943,7 @@ simulator:
           - requirement:
               type: talk-with-npc
               id: talk-nye-snow
-              npcKey: guide-18
+              npcKey: guide-19
               dialog:
                 title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
                 dialogLines:
@@ -961,7 +964,7 @@ simulator:
                 handlerId: entity
                 showPathArrow: true
                 text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
-                objectKey: guide-18
+                objectKey: guide-19
             explanation: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.explanation'
         next:
           - stage: finale
