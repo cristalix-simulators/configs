@@ -71,17 +71,16 @@ newYear:
     # What the server accepts from the client: a report that moves the sleigh faster than boostSpeed times this is shortened.
     speedTolerance: 1.8
 
-    # Models of the sleigh, of a ring and of the ring to fly through next, drawn by entities. The entity engine needs a
-    # root bone Body and a child bone Head in a model: the *_entity.model files are the models with them added.
-    sleighModel:
-      path: bedrock/sleighs/race_sleigh_entity.model
-      animation: idle
-      scale: 1
+    # The key that shows or hides the other sleighs, a code of org.lwjgl.input.Keyboard (35 is H).
+    toggleKey: 35
+
+    # Models of a ring and of the ring to fly through next, drawn by the client. The next ring takes the place of the
+    # ordinary one. The sleighs are the ones of the gift delivery.
     ringModel:
       path: bedrock/decorations/race_ring_entity.model
       animation: idle
       scale: 2
-    # Drawn for that player only, a little larger than the ring under it.
+    # Shown instead of the ordinary ring, for the player whose next ring it is.
     nextRingModel:
       path: bedrock/decorations/race_ring_next_entity.model
       animation: idle
@@ -90,11 +89,6 @@ newYear:
     ringCenterPixels: 48
     # Turn the models if they face the wrong way, in degrees.
     ringYawOffset: 0
-    sleighYawOffset: 180
-    # Where the sleigh stands in relation to the rider, in blocks: right, up, forward along the way they face.
-    # The rider sits in it: the sleigh is a bit above and behind. If it hides the rider or the rider floats above it,
-    # this is what to change.
-    sleighOffset: [0, 0.75, -0.5625]
 
     # Sounds and particles: sparks and a sound when a ring is passed, a trail during the boost, ticks on the countdown.
     effects: true
