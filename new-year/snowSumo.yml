@@ -58,7 +58,11 @@ newYear:
     bonusDuration: pt10s
     # The icons of the bonuses (above the head of who has one, and next to the hotbar), by kind: a path of a texture, for
     # example 'textures/gui/bonus_power.png'. A kind without a texture is a colored square.
-    bonusTextures: {}
+    bonusTextures:
+      POWER: simulator:textures/sumo/bonus/power.png
+      SPEED: simulator:textures/sumo/bonus/speed.png
+      SHIELD: simulator:textures/sumo/bonus/shield.png
+      BARRAGE: simulator:textures/sumo/bonus/barrage.png
     powerKnockbackMultiplier: 1.8
     shieldKnockbackMultiplier: 0.35
     speedAmplifier: 1
