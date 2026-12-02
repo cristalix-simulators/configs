@@ -71,8 +71,11 @@ newYear:
     # What the server accepts from the client: a report that moves the sleigh faster than boostSpeed times this is shortened.
     speedTolerance: 1.8
 
-    # The key that shows or hides the other sleighs, a code of org.lwjgl.input.Keyboard (35 is H).
-    toggleKey: 35
+    # The arrow on the screen that points at the next ring (the waypoint arrow of Wada). Its text is localized. It sits
+    # at arrowAnchor (TOP_LEFT, TOP or TOP_RIGHT), moved by arrowOffset pixels, so it can be put under the top table of
+    # the screen.
+    arrowAnchor: TOP_LEFT
+    arrowOffset: [8, 90]
 
     # Models of a ring and of the ring to fly through next, drawn by the client. The next ring takes the place of the
     # ordinary one. The sleighs are the ones of the gift delivery.
