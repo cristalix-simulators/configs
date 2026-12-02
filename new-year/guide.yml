@@ -932,6 +932,38 @@ simulator:
                 metadataValue: awakening
             explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.explanation'
         next:
+          - stage: snow
+
+      - id: snow
+        displayName: 'i18n.simulator.new_year.guide.stages.snow.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-snow
+              npcKey: guide-18
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-18
+            explanation: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.explanation'
+        next:
           - stage: finale
 
       - id: finale
