@@ -23,13 +23,14 @@ newYear:
     gameDuration: pt5m
     endDuration: pt5s
 
-    # The platform shrinks by shrinkStep every shrinkInterval down to minRadius.
+    # The platform starts to shrink shrinkDelay after the start and smoothly gets to minRadius after shrinkDuration more:
+    # fast at first, then slower (the higher shrinkPower, the more it slows down; 1 is even).
     # radius is in blocks from the center point and must match the map. 0 measures it from the map.
     radius: 0
     minRadius: 3
-    shrinkStep: 2
-    shrinkInterval: pt15s
-    shrinkWarning: pt5s
+    shrinkDelay: pt15s
+    shrinkDuration: pt3m
+    shrinkPower: 2
     # Thickness of the platform below the standing level, and extra blocks above it removed on a shrink.
     platformDepth: 2
     platformHeight: 0
@@ -83,7 +84,6 @@ newYear:
     closedMessage: 'i18n.simulator.new_year.snow_sumo.closed'
     unavailableMessage: 'i18n.simulator.new_year.snow_sumo.unavailable'
     notEnoughPlayersMessage: 'i18n.simulator.new_year.snow_sumo.not_enough_players'
-    shrinkWarningMessage: 'i18n.simulator.new_year.snow_sumo.shrink_warning'
     shrinkMessage: 'i18n.simulator.new_year.snow_sumo.shrink'
     eliminatedMessage: 'i18n.simulator.new_year.snow_sumo.eliminated'
     eliminatedByMessage: 'i18n.simulator.new_year.snow_sumo.eliminated_by'

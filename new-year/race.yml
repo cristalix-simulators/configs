@@ -77,6 +77,12 @@ newYear:
     arrowAnchor: TOP_LEFT
     arrowOffset: [8, 90]
 
+    # The camera: cameraHeight above the sleigh, cameraDistance behind it, looking at a point cameraFocus above it.
+    # A higher cameraFocus makes the view flatter, the sleigh sits lower on the screen and more of the way is seen.
+    cameraHeight: 3.5
+    cameraDistance: 10
+    cameraFocus: 2.5
+
     # Models of a ring and of the ring to fly through next, drawn by the client. The next ring takes the place of the
     # ordinary one. The sleighs are the ones of the gift delivery.
     ringModel:
