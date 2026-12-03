@@ -77,7 +77,7 @@ newYear:
       modelYaw: 180
       minHealth: 1400
       healthPerPlayer: 350
-      # The part snowballs hit: a cylinder, its middle hitboxForward in front of the hydra point.
+      # The hitbox of the body: a box 2 * hitboxRadius wide, its middle hitboxForward in front of the hydra point.
       hitboxRadius: 5
       hitboxHeight: 11
       hitboxForward: 2
@@ -85,7 +85,7 @@ newYear:
       leftHead: [1.2, 6.3, 10.2]
       midHead: [0, 12, 7]
       rightHead: [-1.2, 4, 11.4]
-      # The heads while the hydra rests: snowballs hit them too, this close.
+      # The heads while the hydra rests: each has a hitbox of its own, 2 * headHitRadius wide and high.
       leftHeadRest: [3.1, 9.7, 6.6]
       midHeadRest: [0, 9.7, 7.5]
       rightHeadRest: [-3, 9.6, 6.4]
