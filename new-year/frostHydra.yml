@@ -1,0 +1,149 @@
+newYear:
+  frostHydra:
+    # The fight against the frost hydra. An arena abuse with eventId equal to arenaId opens the registration.
+    enabled: true
+    arenaId: frost-hydra
+
+    # The arena map in the map service. Points: hydra-spawn (the hydra, its yaw is where it looks),
+    # hydra-player-spawn (the players, on the floor of the arena) and hydra-lantern-1..3 (the warm lanterns).
+    world:
+      map:
+        group: NewYearEve
+        name: hydra
+      constantTime: 18000
+    hydraPoint: hydra-spawn
+    playerSpawnPoint: hydra-player-spawn
+    lanternPoints: [hydra-lantern-1, hydra-lantern-2, hydra-lantern-3]
+    spawnSpread: 1.5
+    minPlayers: 1
+    # Radius of the arena around the hydra: lines of the attacks end there, gifts fall inside.
+    arenaRadius: 30
+    fallDepth: 10
+
+    fightDuration: pt6m
+    defeatDuration: pt5s
+
+    boss:
+      model:
+        path: bedrock/boss/frost_hydra.model
+        scale: 0.4
+        animation: spawn
+      minHealth: 1400
+      healthPerPlayer: 350
+      # The part snowballs hit: a cylinder, its middle hitboxForward in front of the hydra point.
+      hitboxRadius: 5
+      hitboxHeight: 11
+      hitboxForward: 2
+      # The mouths: to the left of the hydra, up, forward, in blocks. They match the scale 0.4.
+      leftHead: [1.6, 6.4, 9.6]
+      midHead: [0, 5.6, 10.4]
+      rightHead: [-1.6, 4.8, 10.8]
+      labelHeight: 13
+      secondPhaseHealth: 0.65
+      thirdPhaseHealth: 0.3
+      firstPhasePause: pt4s
+      secondPhasePause: pt3s
+      thirdPhasePause: pt2.5s
+
+    snowballs:
+      stack: 16
+      cooldownTicks: 6
+      damage: 1
+      volleyDamage: 3
+      stunMultiplier: 2
+      shieldMultiplier: 0.5
+
+    frost:
+      limit: 100
+      decayPerSecond: 5
+      lanternDecayPerSecond: 25
+      lanternRadius: 3
+      frozenDuration: pt5s
+      thawHits: 5
+      thawedFrost: 40
+      thawedImmunity: pt3s
+      lanternOutDuration: pt20s
+
+    gifts:
+      healthStep: 0.1
+      minHydraDistance: 5
+      lifetime: pt20s
+      buffDuration: pt8s
+      sledAmplifier: 1
+
+    # size is a radius, or the width of a line; frost is the frostbite it adds.
+    attacks:
+      snowball: {size: 4, frost: 40}
+      snowballKnockback: 0.9
+      snowballLift: 0.4
+      driftDuration: pt6s
+      driftRadius: 3
+      snowballInterruptHits: 4
+      snowballStun: pt3s
+      icicle: {size: 1.5, frost: 35}
+      snowman: {size: 3, frost: 50}
+      snowmanLimit: 3
+      snowmanMinion:
+        model:
+          path: bedrock/decorations/christmas_snowman.model
+          animation: idle
+        hits: 6
+        speed: 0.25
+        minSpawnDistance: 6
+        maxSpawnDistance: 12
+        lifetime: pt6s
+      breathRadius: 14
+      breathPull: 0.3
+      breathMouthRadius: 4
+      breathFrostPerSecond: 25
+      icicleRain: {size: 1.5, frost: 20}
+      elfMinion:
+        model:
+          path: bedrock/npcs/elf3.model
+          animation: walk
+        hits: 10
+        speed: 0.15
+        minSpawnDistance: 4
+        maxSpawnDistance: 6
+      elfBase: 2
+      elfPlayersPer: 4
+      elfLimit: 8
+      elfKeepDistance: 6
+      elfThrowInterval: pt2s
+      elfShardFrost: 10
+      elvesCooldown: pt45s
+      cross: {size: 2, frost: 45}
+      iceLineDuration: pt6s
+      crossCooldown: pt40s
+      meteor: {size: 4, frost: 60}
+      meteorCooldown: pt25s
+      absoluteZeroInterruptHits: 7
+      absoluteZeroStun: pt6s
+      absoluteZeroGifts: 2
+      absoluteZeroCooldown: pt40s
+
+    score:
+      hydraHit: 1
+      thaw: 15
+      minionKill: 10
+      interrupt: 25
+      minimum: 50
+
+    # The amounts are a placeholder. Same format as the rewards of the fortune wheel.
+    participationRewards:
+      - type: game-object
+        name: money
+        quantity: 500
+    rewards:
+      '1':
+        - type: game-object
+          name: money
+          quantity: 1500
+      '2':
+        - type: game-object
+          name: money
+          quantity: 1000
+      '3':
+        - type: game-object
+          name: money
+          quantity: 500

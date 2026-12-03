@@ -60,6 +60,19 @@ newYear:
         banner: simulator:textures/abuse/sumo.png
         rollBanner: simulator:textures/abuse/strips/snow-sumo.png
 
+      # Arena abuse: the frost hydra boss. eventId is the arenaId of frostHydra.yml. The weight is 0 until the arena map
+      # exists; /abuse start frost-hydra works anyway.
+      - id: frost-hydra
+        type: ARENA
+        eventId: frost-hydra
+        registration: PT45S
+        weight: 0
+        displayName: 'i18n.simulator.new_year.abuse.abuses.frost_hydra.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.frost_hydra.description'
+        color: AQUA
+        banner: simulator:textures/abuse/boss.png
+        rollBanner: simulator:textures/abuse/strips/boss.png
+
       # Arena abuse: the sleigh race. eventId is the arenaId of race.yml. The weight is 0 until the arena map
       # exists; /abuse start sleigh-race works anyway.
       - id: sleigh-race
