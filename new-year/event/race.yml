@@ -5,6 +5,24 @@ newYear:
     enabled: true
     eventId: sleigh-race
 
+    # The vanilla HUD that is hidden on the arena realm.
+    wada:
+      indicator:
+        disabled:
+          - HEALTH
+          - EXP
+          - HUNGER
+          - ARMOR
+          - VEHICLE
+          - HOT_BAR
+          - AIR_BAR
+          - POTIONS
+          - BOSS_BAR
+          - ITEM_NAME
+          - INVENTORY_RECIPE_BOOK
+          - INVENTORY_POTION_EFFECTS
+          - SPECTATOR_MENU
+
     # Nobody can register when this many players are on the list of a server. One race takes this many at most, more
     # players are split into several races. The start platform must have room for all of them.
     maxPlayers: 16

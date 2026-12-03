@@ -5,6 +5,24 @@ newYear:
     enabled: true
     eventId: snow-sumo
 
+    # The vanilla HUD that is hidden on the arena realm.
+    wada:
+      indicator:
+        disabled:
+          - HEALTH
+          - EXP
+          - HUNGER
+          - ARMOR
+          - VEHICLE
+          - HOT_BAR
+          - AIR_BAR
+          - POTIONS
+          - BOSS_BAR
+          - ITEM_NAME
+          - INVENTORY_RECIPE_BOOK
+          - INVENTORY_POTION_EFFECTS
+          - SPECTATOR_MENU
+
     # Rewards by place, 1 is the winner. Same format as the rewards of the fortune wheel.
     rewards:
       '1':
