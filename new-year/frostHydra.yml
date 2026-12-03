@@ -43,12 +43,11 @@ newYear:
       midHeadRest: [0, 9.7, 7.5]
       rightHeadRest: [-3, 9.6, 6.4]
       headHitRadius: 2.2
-      labelHeight: 14
       secondPhaseHealth: 0.65
       thirdPhaseHealth: 0.3
-      firstPhasePause: pt4s
-      secondPhasePause: pt3s
-      thirdPhasePause: pt2.5s
+      firstPhasePause: pt2.4s
+      secondPhasePause: pt2s
+      thirdPhasePause: pt1.6s
 
     snowballs:
       stack: 16
@@ -60,11 +59,14 @@ newYear:
 
     frost:
       limit: 100
-      decayPerSecond: 5
-      lanternDecayPerSecond: 25
+      decayPerSecond: 2
+      lanternDecayPerSecond: 14
       lanternRadius: 3
-      frozenDuration: pt5s
-      thawHits: 5
+      # A frozen player is set free by team mates who sneak within reviveRadius for reviveDuration (two of them are
+      # twice as fast). Alone the ice melts after frozenDuration. When everybody is frozen the fight is lost.
+      frozenDuration: pt30s
+      reviveDuration: pt4s
+      reviveRadius: 2.5
       thawedFrost: 40
       thawedImmunity: pt3s
       lanternOutDuration: pt20s
@@ -81,15 +83,15 @@ newYear:
 
     # size is a radius, or the width of a line; frost is the frostbite it adds.
     attacks:
-      snowball: {size: 4, frost: 40}
+      snowball: {size: 4.5, frost: 55}
       snowballKnockback: 0.9
       snowballLift: 0.4
       driftDuration: pt6s
       driftRadius: 3
       snowballInterruptHits: 4
       snowballStun: pt3s
-      icicle: {size: 1.5, frost: 35}
-      snowman: {size: 3, frost: 50}
+      icicle: {size: 2, frost: 45}
+      snowman: {size: 3.5, frost: 60}
       snowmanLimit: 3
       snowmanMinion:
         model:
@@ -106,8 +108,8 @@ newYear:
       breathRadius: 14
       breathPull: 0.22
       breathMouthRadius: 4
-      breathFrostPerSecond: 25
-      icicleRain: {size: 1.5, frost: 20}
+      breathFrostPerSecond: 40
+      icicleRain: {size: 2, frost: 30}
       elfMinion:
         model:
           path: bedrock/npcs/elf3.model
@@ -123,12 +125,20 @@ newYear:
       elfLimit: 8
       elfKeepDistance: 6
       elfThrowInterval: pt2s
-      elfShardFrost: 10
+      elfShardFrost: 15
       elvesCooldown: pt45s
-      cross: {size: 2, frost: 45}
+      # A ring that runs over the floor, a jump goes over it. size is its width, speed is blocks a tick.
+      shockwave: {size: 1.4, frost: 40}
+      shockwaveSpeed: 0.55
+      shockwaveKnockback: 0.8
+      # Icicles fall on players all the time, this often by phase.
+      firstPhaseStorm: pt5s
+      secondPhaseStorm: pt3.5s
+      thirdPhaseStorm: pt2s
+      cross: {size: 2.5, frost: 60}
       iceLineDuration: pt6s
       crossCooldown: pt40s
-      meteor: {size: 4, frost: 60}
+      meteor: {size: 4.5, frost: 70}
       meteorCooldown: pt25s
       absoluteZeroInterruptHits: 7
       absoluteZeroStun: pt6s
@@ -137,7 +147,7 @@ newYear:
 
     score:
       hydraHit: 1
-      thaw: 15
+      revive: 25
       minionKill: 10
       interrupt: 25
       minimum: 50
