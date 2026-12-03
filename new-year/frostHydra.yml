@@ -5,14 +5,14 @@ newYear:
     arenaId: frost-hydra
 
     # The arena map in the map service. Points: hydra-spawn (the hydra, its yaw is where it looks),
-    # hydra-player-spawn (the players, on the floor of the arena) and hydra-lantern-1..3 (the warm lanterns).
+    # spawn (the players, on the floor of the arena) and hydra-lantern-1..3 (the warm lanterns).
     world:
       map:
         group: NewYearEve
         name: hydra
       constantTime: 18000
     hydraPoint: hydra-spawn
-    playerSpawnPoint: hydra-player-spawn
+    playerSpawnPoint: spawn
     lanternPoints: [hydra-lantern-1, hydra-lantern-2, hydra-lantern-3]
     spawnSpread: 1.5
     minPlayers: 1

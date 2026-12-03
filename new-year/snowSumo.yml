@@ -5,14 +5,14 @@ newYear:
     arenaId: snow-sumo
 
     # The arena map in the map service. It needs the point "sumo-center": the middle of the platform, where a player
-    # stands on it (the platform blocks are right below this Y). The point "sumo-spawn" is optional, everybody
-    # waits for the start there; without it the center is used.
+    # stands on it (the platform blocks are right below this Y). The point "spawn" is where everybody
+    # waits for the start.
     world:
       map:
         group: NewYearEve
         name: sumo
       constantTime: 0
-    spawnPoint: sumo-spawn
+    spawnPoint: spawn
     # Players are spread by up to this many blocks around the spawn.
     spawnSpread: 1.5
     centerPoint: sumo-center

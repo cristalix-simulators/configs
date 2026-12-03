@@ -6,7 +6,7 @@ newYear:
 
     # The arena map in the map service. It must be open space. It needs:
     #   zone  race-arena  - a box: the flight area, the rings are made to fit in it, a sleigh does not go past it, and crashes into the blocks inside it;
-    #   point race-spawn  - the middle of the start grid, on the platform (players stand on it);
+    #   point spawn       - the middle of the start grid, on the platform (players stand on it);
     #   zone  race-start  - a polygon around the platform: every block in it disappears when the countdown ends.
     world:
       map:
@@ -14,7 +14,7 @@ newYear:
         name: formula1
       constantTime: 0
     arenaZone: race-arena
-    spawnPoint: race-spawn
+    spawnPoint: spawn
     startZone: race-start
 
     # Players stand on the platform in rows of spawnColumns, spawnSpacing blocks apart.
