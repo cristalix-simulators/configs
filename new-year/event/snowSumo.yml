@@ -1,8 +1,31 @@
 newYear:
   snowSumo:
-    # Off until the arena map exists. An arena abuse with eventId equal to arenaId opens the registration.
+    # One file for both sides: the game servers take the registration, the winners and the rewards, the arena realm
+    # takes the game. An arena abuse with the same eventId opens the registration.
     enabled: true
-    arenaId: snow-sumo
+    eventId: snow-sumo
+
+    # Rewards by place, 1 is the winner. Same format as the rewards of the fortune wheel.
+    rewards:
+      '1':
+        - type: game-object
+          name: money
+          quantity: 1000
+      '2':
+        - type: game-object
+          name: money
+          quantity: 500
+      '3':
+        - type: game-object
+          name: money
+          quantity: 250
+
+    closedMessage: 'i18n.simulator.new_year.snow_sumo.closed'
+    unavailableMessage: 'i18n.simulator.new_year.snow_sumo.unavailable'
+    notEnoughPlayersMessage: 'i18n.simulator.new_year.snow_sumo.not_enough_players'
+
+    # How long the arena waits for players who are still on their way.
+    arrivalTimeout: pt20s
 
     # The arena map in the map service. It needs the point "sumo-center": the middle of the platform, where a player
     # stands on it (the platform blocks are right below this Y). The point "spawn" is where everybody
@@ -16,8 +39,6 @@ newYear:
     # Players are spread by up to this many blocks around the spawn.
     spawnSpread: 1.5
     centerPoint: spawn
-
-    minPlayers: 2
     # Wait at the spawn before the start: players can move, but have no snowballs yet.
     prepareDuration: pt10s
     gameDuration: pt5m
@@ -72,25 +93,6 @@ newYear:
 
     # A fall is credited to whoever hit the faller with a snowball within this time.
     lastHitWindow: pt8s
-
-    # Rewards by place, 1 is the winner. Same format as the rewards of the fortune wheel.
-    rewards:
-      '1':
-        - type: game-object
-          name: money
-          quantity: 1000
-      '2':
-        - type: game-object
-          name: money
-          quantity: 500
-      '3':
-        - type: game-object
-          name: money
-          quantity: 250
-
-    closedMessage: 'i18n.simulator.new_year.snow_sumo.closed'
-    unavailableMessage: 'i18n.simulator.new_year.snow_sumo.unavailable'
-    notEnoughPlayersMessage: 'i18n.simulator.new_year.snow_sumo.not_enough_players'
     shrinkMessage: 'i18n.simulator.new_year.snow_sumo.shrink'
     eliminatedMessage: 'i18n.simulator.new_year.snow_sumo.eliminated'
     eliminatedByMessage: 'i18n.simulator.new_year.snow_sumo.eliminated_by'

@@ -46,12 +46,13 @@ newYear:
           production-bonus: 2.0
         rollBanner: simulator:textures/abuse/strips/production-x2.png
 
-      # Arena abuse: opens a registration, players join with the key from the popup. eventId is the arenaId of
-      # snowSumo.yml. The weight is 0 until the arena map exists, so the roulette never rolls it;
+      # Arena abuse: opens a registration, players join with the key from the popup. eventId is the eventId of
+      # snowSumo.yml, the game runs on the arena realm. The weight is 0 until the arena map exists, so the roulette never rolls it;
       # /abuse start snow-sumo works anyway.
       - id: snow-sumo
         type: ARENA
         eventId: snow-sumo
+        minPlayers: 2
         registration: PT15S
         weight: 0
         displayName: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.display_name'
