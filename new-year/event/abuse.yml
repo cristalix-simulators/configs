@@ -47,7 +47,7 @@ newYear:
         rollBanner: simulator:textures/abuse/strips/production-x2.png
 
       # Arena abuse: opens a registration, players join with the key from the popup. eventId is the eventId of
-      # snowSumo.yml, the game runs on the arena realm. The weight is 0 until the arena map exists, so the roulette never rolls it;
+      # snowSumo.yml, the game runs on the arena realm. minPlayers counts the players of all servers. The weight is 0 until the arena map exists, so the roulette never rolls it;
       # /abuse start snow-sumo works anyway.
       - id: snow-sumo
         type: ARENA
@@ -61,11 +61,12 @@ newYear:
         banner: simulator:textures/abuse/sumo.png
         rollBanner: simulator:textures/abuse/strips/snow-sumo.png
 
-      # Arena abuse: the frost hydra boss. eventId is the arenaId of frostHydra.yml. The weight is 0 until the arena map
+      # Arena abuse: the frost hydra boss. eventId is the eventId of frostHydra.yml. The weight is 0 until the arena map
       # exists; /abuse start frost-hydra works anyway.
       - id: frost-hydra
         type: ARENA
         eventId: frost-hydra
+        minPlayers: 1
         registration: PT45S
         weight: 0
         displayName: 'i18n.simulator.new_year.abuse.abuses.frost_hydra.display_name'
@@ -74,11 +75,12 @@ newYear:
         banner: simulator:textures/abuse/boss.png
         rollBanner: simulator:textures/abuse/strips/boss.png
 
-      # Arena abuse: the sleigh race. eventId is the arenaId of race.yml. The weight is 0 until the arena map
+      # Arena abuse: the sleigh race. eventId is the eventId of race.yml. The weight is 0 until the arena map
       # exists; /abuse start sleigh-race works anyway.
       - id: sleigh-race
         type: ARENA
         eventId: sleigh-race
+        minPlayers: 2
         registration: PT15S
         weight: 0
         displayName: 'i18n.simulator.new_year.abuse.abuses.sleigh_race.display_name'
