@@ -55,6 +55,8 @@ newYear:
         path: bedrock/boss/frost_hydra.model
         scale: 0.4
         animation: spawn
+      # Degrees added to the yaw of the hydra for the model to look that way.
+      modelYaw: 180
       minHealth: 1400
       healthPerPlayer: 350
       # The part snowballs hit: a cylinder, its middle hitboxForward in front of the hydra point.
@@ -117,6 +119,9 @@ newYear:
       driftRadius: 3
       snowballInterruptHits: 4
       snowballStun: pt3s
+      # A ball at every player at once, and splashScatter more of them around for every phase.
+      splash: {size: 3.5, frost: 35}
+      splashScatter: 4
       icicle: {size: 2, frost: 45}
       snowman: {size: 3.5, frost: 60}
       snowmanLimit: 3
@@ -153,7 +158,7 @@ newYear:
       elfKeepDistance: 6
       elfThrowInterval: pt2s
       elfShardFrost: 15
-      elvesCooldown: pt45s
+      elvesCooldown: pt15s
       # A ring that runs over the floor, a jump goes over it. size is its width, speed is blocks a tick.
       shockwave: {size: 1.4, frost: 40}
       shockwaveSpeed: 0.55
