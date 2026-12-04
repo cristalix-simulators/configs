@@ -67,10 +67,10 @@ newYear:
     spawnSpacing: 3
 
     # Wait on the platform before the start: nobody can move.
-    prepareDuration: pt10s
+    prepareDuration: pt15s
     # The race also ends when this time is over, the best score wins.
     gameDuration: pt4m
-    endDuration: pt8s
+    endDuration: pt10s
     # The first player to get this many points wins.
     targetScore: 30
 
@@ -139,13 +139,8 @@ newYear:
     # Turn the models if they face the wrong way, in degrees.
     ringYawOffset: 0
 
-    # Sounds and particles: sparks and a sound when a ring is passed, a trail during the boost, ticks on the countdown.
+    # Sounds and particles: sparks and a sound when a ring is passed, a trail during the boost.
     effects: true
 
     winnerMessage: 'i18n.simulator.new_year.race.winner'
 
-    resultsMessage: 'i18n.simulator.new_year.race.results'
-    resultsHeaderMessage: 'i18n.simulator.new_year.race.results_header'
-    resultsPlaceMessage: 'i18n.simulator.new_year.race.results_place'
-    resultsYouMessage: 'i18n.simulator.new_year.race.results_you'
-    resultsDuration: pt10s

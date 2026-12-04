@@ -56,10 +56,11 @@ newYear:
     # Players are spread by up to this many blocks around the spawn.
     spawnSpread: 1.5
     centerPoint: spawn
-    # Wait at the spawn before the start: players can move, but have no snowballs yet.
-    prepareDuration: pt10s
+    # How long the players read the briefing after they arrived.
+    prepareDuration: pt15s
     gameDuration: pt5m
-    endDuration: pt5s
+    # Pause with the results before the players go back.
+    endDuration: pt10s
 
     # A square wall around the center point closes in: radius is the distance in blocks from the center to its side at
     # the start. It starts to move shrinkDelay after the start and gets to minRadius after shrinkDuration more: fast at
@@ -118,15 +119,9 @@ newYear:
     eliminatedByMessage: 'i18n.simulator.new_year.snow_sumo.eliminated_by'
     winnerMessage: 'i18n.simulator.new_year.snow_sumo.winner'
     bonusSpawnedMessage: 'i18n.simulator.new_year.snow_sumo.bonus_spawned'
-    dashHintMessage: 'i18n.simulator.new_year.snow_sumo.dash_hint'
     bonusMessages:
       POWER: 'i18n.simulator.new_year.snow_sumo.bonus_power'
       SPEED: 'i18n.simulator.new_year.snow_sumo.bonus_speed'
       SHIELD: 'i18n.simulator.new_year.snow_sumo.bonus_shield'
       BARRAGE: 'i18n.simulator.new_year.snow_sumo.bonus_barrage'
 
-    resultsMessage: 'i18n.simulator.new_year.snow_sumo.results'
-    resultsHeaderMessage: 'i18n.simulator.new_year.snow_sumo.results_header'
-    resultsPlaceMessage: 'i18n.simulator.new_year.snow_sumo.results_place'
-    resultsYouMessage: 'i18n.simulator.new_year.snow_sumo.results_you'
-    resultsDuration: pt10s
