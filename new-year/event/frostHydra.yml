@@ -61,8 +61,10 @@ newYear:
     playerSpawnPoint: spawn
     lanternPoints: [hydra-lantern-1, hydra-lantern-2, hydra-lantern-3]
     spawnSpread: 1.5
-    # Radius of the arena around the hydra: lines of the attacks end there, gifts fall inside.
-    arenaRadius: 30
+    # Radius of the arena around the hydra: lines of the attacks and waves end there, gifts fall inside. Walls at least
+    # 2 blocks high protect who stands up to 4 blocks behind them from waves, breath, lines and blasts, not from what
+    # falls from above.
+    arenaRadius: 35
     fallDepth: 10
 
     fightDuration: pt6m
