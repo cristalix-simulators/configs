@@ -67,10 +67,10 @@ newYear:
     spawnSpacing: 3
 
     # Wait on the platform before the start: nobody can move.
-    prepareDuration: pt10s
+    prepareDuration: pt15s
     # The race also ends when this time is over, the best score wins.
     gameDuration: pt4m
-    endDuration: pt8s
+    endDuration: pt10s
     # The first player to get this many points wins.
     targetScore: 30
 
@@ -112,12 +112,6 @@ newYear:
     # What the server accepts from the client: a report that moves the sleigh faster than boostSpeed times this is shortened.
     speedTolerance: 1.8
 
-    # The arrow on the screen that points at the next ring (the waypoint arrow of Wada). Its text is localized. It sits
-    # at arrowAnchor (TOP_LEFT, TOP or TOP_RIGHT), moved by arrowOffset pixels, so it can be put under the top table of
-    # the screen.
-    arrowAnchor: TOP_LEFT
-    arrowOffset: [8, 90]
-
     # The camera: cameraHeight above the sleigh, cameraDistance behind it, looking at a point cameraFocus above it.
     # A higher cameraFocus makes the view flatter, the sleigh sits lower on the screen and more of the way is seen.
     cameraHeight: 3.5
@@ -145,13 +139,8 @@ newYear:
     # Turn the models if they face the wrong way, in degrees.
     ringYawOffset: 0
 
-    # Sounds and particles: sparks and a sound when a ring is passed, a trail during the boost, ticks on the countdown.
+    # Sounds and particles: sparks and a sound when a ring is passed, a trail during the boost.
     effects: true
 
     winnerMessage: 'i18n.simulator.new_year.race.winner'
 
-    resultsMessage: 'i18n.simulator.new_year.race.results'
-    resultsHeaderMessage: 'i18n.simulator.new_year.race.results_header'
-    resultsPlaceMessage: 'i18n.simulator.new_year.race.results_place'
-    resultsYouMessage: 'i18n.simulator.new_year.race.results_you'
-    resultsDuration: pt10s

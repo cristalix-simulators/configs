@@ -61,13 +61,20 @@ newYear:
     playerSpawnPoint: spawn
     lanternPoints: [hydra-lantern-1, hydra-lantern-2, hydra-lantern-3]
     spawnSpread: 1.5
-    # Radius of the arena around the hydra: lines of the attacks end there, gifts fall inside.
-    arenaRadius: 30
+    # Radius of the arena around the hydra: lines of the attacks and waves end there, gifts fall inside. Walls at least
+    # 2 blocks high protect who stands up to 4 blocks behind them from waves, breath, lines and blasts, not from what
+    # falls from above.
+    arenaRadius: 35
     fallDepth: 10
+
+    # How long the players read the briefing before the fight, and the pause with the results after it.
+    prepareDuration: pt15s
+    endDuration: pt10s
 
     fightDuration: pt6m
     defeatDuration: pt5s
 
+    # TEMPORARY, eased for testing. The balance values are in the comments, put them back before the release.
     boss:
       model:
         path: bedrock/boss/frost_hydra.model
@@ -75,8 +82,8 @@ newYear:
         animation: spawn
       # Degrees added to the yaw of the hydra for the model to look that way.
       modelYaw: 180
-      minHealth: 1400
-      healthPerPlayer: 350
+      minHealth: 250 # 1400
+      healthPerPlayer: 80 # 350
       # The hitbox of the body: a box 2 * hitboxRadius wide, its middle hitboxForward in front of the hydra point.
       hitboxRadius: 5
       hitboxHeight: 11
@@ -92,9 +99,9 @@ newYear:
       headHitRadius: 2.2
       secondPhaseHealth: 0.65
       thirdPhaseHealth: 0.3
-      firstPhasePause: pt2.4s
-      secondPhasePause: pt2s
-      thirdPhasePause: pt1.6s
+      firstPhasePause: pt4s # pt2.4s
+      secondPhasePause: pt3.5s # pt2s
+      thirdPhasePause: pt3s # pt1.6s
 
     snowballs:
       stack: 16
@@ -105,13 +112,13 @@ newYear:
       shieldMultiplier: 0.5
 
     frost:
-      limit: 100
-      decayPerSecond: 2
+      limit: 300 # 100
+      decayPerSecond: 10 # 2
       lanternDecayPerSecond: 14
       lanternRadius: 3
       # A frozen player is set free by team mates who sneak within reviveRadius for reviveDuration (two of them are
       # twice as fast). Alone the ice melts after frozenDuration. When everybody is frozen the fight is lost.
-      frozenDuration: pt30s
+      frozenDuration: pt8s # pt30s
       reviveDuration: pt4s
       reviveRadius: 2.5
       thawedFrost: 40
@@ -182,9 +189,9 @@ newYear:
       shockwaveSpeed: 0.55
       shockwaveKnockback: 0.8
       # Icicles fall on players all the time, this often by phase.
-      firstPhaseStorm: pt5s
-      secondPhaseStorm: pt3.5s
-      thirdPhaseStorm: pt2s
+      firstPhaseStorm: pt10s # pt5s
+      secondPhaseStorm: pt8s # pt3.5s
+      thirdPhaseStorm: pt6s # pt2s
       cross: {size: 2.5, frost: 60}
       iceLineDuration: pt6s
       crossCooldown: pt40s

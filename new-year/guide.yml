@@ -957,6 +957,9 @@ simulator:
                   - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
                     dialogIcon: TEXT
                     iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.post_click_dialog_lines.2.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
                 answerOptions:
                   - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
@@ -966,6 +969,13 @@ simulator:
                 text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
                 objectKey: guide-19
             explanation: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.explanation'
+          - requirement:
+              type: nye-guide-action
+              id: nye-dig-first-snow-artifact
+              statistic: nye:guide-snow-artifacts
+              displayName: 'i18n.simulator.new_year.guide.stages.snow.requirements.1.requirement.display_name'
+              value: 1
+            explanation: 'i18n.simulator.new_year.guide.stages.snow.requirements.1.explanation'
         next:
           - stage: finale
 
