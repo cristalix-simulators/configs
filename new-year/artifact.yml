@@ -1,4 +1,4 @@
-# One drop roll per successful wood hit or fully harvested flower.
+# One drop roll per successful wood hit, fully harvested flower or fully cleared snow pile.
 # Upgrade artifact-drop controls drop chance; luck improves rarity and stat quality.
 newYear:
   artifact:
@@ -7,6 +7,8 @@ newYear:
     treeFinalHitRarityMultiplier: 2.0
     bloomChanceMultiplier: 3.0
     bloomRarityMultiplier: 2.0
+    # Chance per fully cleared snow pile, no tool upgrade changes it.
+    snowDropChance: 0.001
     # Rarity weights are multiplied by this factor raised to the artifact rarity rank.
     # This improves rarity after a successful drop roll; artifact-drop still controls that roll.
     flowerRarityMultipliers:
