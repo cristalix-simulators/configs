@@ -17,7 +17,9 @@ newYear:
       altitude: 14
       obstacleClearance: 3
       windowMillis: 3000
-      timingToleranceMillis: 200
+      # The highest ping, in both directions together, at which a press of the drop key is still judged by the moment
+      # the player saw. A window without a press closes this much later.
+      maxLatencyMillis: 1500
       targetWidth: 0.18
       maximumFlightSeconds: 180
       cameraHeight: 7.5

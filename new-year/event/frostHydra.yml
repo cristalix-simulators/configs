@@ -1,0 +1,203 @@
+newYear:
+  frostHydra:
+    # One file for both sides: the game servers take the registration and the rewards, the arena realm takes the fight.
+    # An arena abuse with the same eventId opens the registration, minPlayers is set there.
+    enabled: true
+    eventId: frost-hydra
+
+    # The vanilla HUD that is hidden on the arena realm.
+    wada:
+      indicator:
+        disabled:
+          - HEALTH
+          - EXP
+          - HUNGER
+          - ARMOR
+          - VEHICLE
+          - HOT_BAR
+          - AIR_BAR
+          - POTIONS
+          - BOSS_BAR
+          - ITEM_NAME
+          - INVENTORY_RECIPE_BOOK
+          - INVENTORY_POTION_EFFECTS
+          - SPECTATOR_MENU
+
+    # The amounts are a placeholder. Same format as the rewards of the fortune wheel. Participation needs the minimum
+    # of points, see score.
+    participationRewards:
+      - type: game-object
+        name: money
+        quantity: 500
+    rewards:
+      '1':
+        - type: game-object
+          name: money
+          quantity: 1500
+      '2':
+        - type: game-object
+          name: money
+          quantity: 1000
+      '3':
+        - type: game-object
+          name: money
+          quantity: 500
+
+    closedMessage: 'i18n.simulator.new_year.frost_hydra.closed'
+    unavailableMessage: 'i18n.simulator.new_year.frost_hydra.unavailable'
+    notEnoughPlayersMessage: 'i18n.simulator.new_year.frost_hydra.not_enough_players'
+
+    # How long the arena waits for players who are still on their way.
+    arrivalTimeout: pt20s
+
+    # The arena map in the map service. Points: hydra-spawn (the hydra, its yaw is where it looks),
+    # spawn (the players, on the floor of the arena) and hydra-lantern-1..3 (the warm lanterns).
+    world:
+      map:
+        group: NewYearEve
+        name: boss
+      constantTime: 18000
+    hydraPoint: hydra-spawn
+    playerSpawnPoint: spawn
+    lanternPoints: [hydra-lantern-1, hydra-lantern-2, hydra-lantern-3]
+    spawnSpread: 1.5
+    # Radius of the arena around the hydra: lines of the attacks end there, gifts fall inside.
+    arenaRadius: 30
+    fallDepth: 10
+
+    fightDuration: pt6m
+    defeatDuration: pt5s
+
+    boss:
+      model:
+        path: bedrock/boss/frost_hydra.model
+        scale: 0.4
+        animation: spawn
+      # Degrees added to the yaw of the hydra for the model to look that way.
+      modelYaw: 180
+      minHealth: 1400
+      healthPerPlayer: 350
+      # The hitbox of the body: a box 2 * hitboxRadius wide, its middle hitboxForward in front of the hydra point.
+      hitboxRadius: 5
+      hitboxHeight: 11
+      hitboxForward: 2
+      # The mouths: to the left of the hydra, up, forward, in blocks. They match the scale 0.4.
+      leftHead: [1.2, 6.3, 10.2]
+      midHead: [0, 12, 7]
+      rightHead: [-1.2, 4, 11.4]
+      # The heads while the hydra rests: each has a hitbox of its own, 2 * headHitRadius wide and high.
+      leftHeadRest: [3.1, 9.7, 6.6]
+      midHeadRest: [0, 9.7, 7.5]
+      rightHeadRest: [-3, 9.6, 6.4]
+      headHitRadius: 2.2
+      secondPhaseHealth: 0.65
+      thirdPhaseHealth: 0.3
+      firstPhasePause: pt2.4s
+      secondPhasePause: pt2s
+      thirdPhasePause: pt1.6s
+
+    snowballs:
+      stack: 16
+      cooldownTicks: 6
+      damage: 1
+      volleyDamage: 3
+      stunMultiplier: 2
+      shieldMultiplier: 0.5
+
+    frost:
+      limit: 100
+      decayPerSecond: 2
+      lanternDecayPerSecond: 14
+      lanternRadius: 3
+      # A frozen player is set free by team mates who sneak within reviveRadius for reviveDuration (two of them are
+      # twice as fast). Alone the ice melts after frozenDuration. When everybody is frozen the fight is lost.
+      frozenDuration: pt30s
+      reviveDuration: pt4s
+      reviveRadius: 2.5
+      thawedFrost: 40
+      thawedImmunity: pt3s
+      lanternOutDuration: pt20s
+
+    gifts:
+      healthStep: 0.1
+      minHydraDistance: 9
+      # A gift also falls by itself about this often, while fewer than maxActive lie on the arena.
+      interval: pt20s
+      maxActive: 3
+      lifetime: pt20s
+      buffDuration: pt8s
+      sledAmplifier: 1
+
+    # size is a radius, or the width of a line; frost is the frostbite it adds.
+    attacks:
+      snowball: {size: 4.5, frost: 55}
+      snowballKnockback: 0.9
+      snowballLift: 0.4
+      driftDuration: pt6s
+      driftRadius: 3
+      snowballInterruptHits: 4
+      snowballStun: pt3s
+      # A ball at every player at once, and splashScatter more of them around for every phase.
+      splash: {size: 3.5, frost: 35}
+      splashScatter: 4
+      icicle: {size: 2, frost: 45}
+      snowman: {size: 3.5, frost: 60}
+      snowmanLimit: 3
+      snowmanMinion:
+        model:
+          path: bedrock/decorations/christmas_snowman.model
+          animation: idle
+        # Snowballs it takes to blow it up before it gets to a player.
+        hits: 6
+        hitRadius: 1.3
+        hitHeight: 2.4
+        speed: 0.12
+        minSpawnDistance: 9
+        maxSpawnDistance: 14
+        lifetime: pt10s
+      breathRadius: 14
+      breathPull: 0.22
+      breathMouthRadius: 4
+      breathFrostPerSecond: 40
+      icicleRain: {size: 2, frost: 30}
+      elfMinion:
+        model:
+          path: bedrock/npcs/elf3.model
+          animation: walk
+        hits: 10
+        hitRadius: 1
+        hitHeight: 2
+        speed: 0.15
+        minSpawnDistance: 8
+        maxSpawnDistance: 11
+      elfBase: 2
+      elfPlayersPer: 4
+      elfLimit: 8
+      elfKeepDistance: 6
+      elfThrowInterval: pt2s
+      elfShardFrost: 15
+      elvesCooldown: pt15s
+      # A ring that runs over the floor, a jump goes over it. size is its width, speed is blocks a tick.
+      shockwave: {size: 1.4, frost: 40}
+      shockwaveSpeed: 0.55
+      shockwaveKnockback: 0.8
+      # Icicles fall on players all the time, this often by phase.
+      firstPhaseStorm: pt5s
+      secondPhaseStorm: pt3.5s
+      thirdPhaseStorm: pt2s
+      cross: {size: 2.5, frost: 60}
+      iceLineDuration: pt6s
+      crossCooldown: pt40s
+      meteor: {size: 4.5, frost: 70}
+      meteorCooldown: pt25s
+      absoluteZeroInterruptHits: 7
+      absoluteZeroStun: pt6s
+      absoluteZeroGifts: 2
+      absoluteZeroCooldown: pt40s
+
+    score:
+      hydraHit: 1
+      revive: 25
+      minionKill: 10
+      interrupt: 25
+      minimum: 50
