@@ -45,9 +45,8 @@ newYear:
     # How long the arena waits for players who are still on their way.
     arrivalTimeout: pt20s
 
-    # The arena map in the map service. It needs the point "sumo-center": the middle of the platform, where a player
-    # stands on it (the platform blocks are right below this Y). The point "spawn" is where everybody
-    # waits for the start.
+    # The arena map in the map service: built by hand, with holes and buildings, the game does not change it. The point
+    # "spawn" is where everybody waits for the start and the center of the zone. Holes must go deeper than fallDepth.
     world:
       map:
         group: NewYearEve
@@ -62,17 +61,15 @@ newYear:
     gameDuration: pt5m
     endDuration: pt5s
 
-    # The platform starts to shrink shrinkDelay after the start and smoothly gets to minRadius after shrinkDuration more:
-    # fast at first, then slower (the higher shrinkPower, the more it slows down; 1 is even).
-    # radius is in blocks from the center point and must match the map. 0 measures it from the map.
-    radius: 0
+    # A square wall around the center point closes in: radius is the distance in blocks from the center to its side at
+    # the start. It starts to move shrinkDelay after the start and gets to minRadius after shrinkDuration more: fast at
+    # first, then slower (the higher shrinkPower, the more it slows down; 1 is even). The speed changes every shrinkStep.
+    radius: 31
     minRadius: 3
     shrinkDelay: pt15s
     shrinkDuration: pt3m
+    shrinkStep: pt5s
     shrinkPower: 2
-    # Thickness of the platform below the standing level, and extra blocks above it removed on a shrink.
-    platformDepth: 2
-    platformHeight: 0
     fallDepth: 10
 
     # Snowball knockback.
@@ -81,18 +78,23 @@ newYear:
     snowballs: 16
     throwCooldownTicks: 6
 
-    # The dash: a left click with a snowball, pushes where the player looks. dashVertical is added upwards.
+    # The dash: a left click with a snowball, pushes where the player looks with this power. So that it carries
+    # about as far up as along the ground, the upward part is multiplied by dashVerticalScale, and a dash from the ground
+    # goes up at least with dashGroundLift.
     dashCooldown: pt6s
-    dashStrength: 1.9
-    dashVertical: 0.2
+    dashPower: 0.85
+    dashVerticalScale: 0.95
+    dashGroundLift: 0.35
 
-    # A bonus appears on the platform at a random place: the first after bonusFirstDelay, then every bonusInterval,
+    # A bonus appears on the ground at a random place: the first after bonusFirstDelay, then every bonusInterval,
     # while fewer than bonusMaxActive lie there, and it vanishes after bonusLifetime. Kinds: POWER (harder snowballs),
     # SPEED, SHIELD (less knockback taken), BARRAGE (no pause between throws).
     bonusInterval: pt12s
     bonusFirstDelay: pt8s
     bonusMaxActive: 3
     bonusLifetime: pt25s
+    # How far from the center bonuses appear, as a part of the current radius of the wall.
+    bonusSpread: 0.6
     bonuses: [POWER, SPEED, SHIELD, BARRAGE]
     bonusDuration: pt10s
     # The icons of the bonuses (above the head of who has one, and next to the hotbar), by kind: a path of a texture, for
