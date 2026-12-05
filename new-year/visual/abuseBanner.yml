@@ -1,7 +1,8 @@
 newYear:
   abuseBanner:
     enabled: true
-    # Map point of the banner: it is the middle of the plate with the item, its yaw is where the banner faces.
-    location: abuse-banner
+    # Map points of the banners, one on every location: a point is the middle of the plate with the item, its yaw is
+    # where the banner faces.
+    locations: [ abuse-banner-1, abuse-banner-2, abuse-banner-3 ]
     price: ${simulator.donate.prices.abuse-roulette.1}
     display: ${simulator.donate.displays.abuse-roulette}
