@@ -4,10 +4,9 @@ newYear:
 
     # Pause after any abuse ends before the next one may start.
     cooldown: PT30M
-    # Paid roulette spins waiting for the cooldown to pass.
-    maxQueue: 5
-    # Donate product of one roulette spin, must exist in donate.yml products.
+    # Donate product and inventory icon of the roulette item.
     donateProductId: abuse-roulette
+    itemTexture: ${simulator.donate.displays.abuse-roulette.path}
 
     # Roulette animation length: the rolled abuse starts when it is over (0 = start at once).
     rollDuration: PT6S
@@ -23,7 +22,6 @@ newYear:
     ownerName: 'i18n.simulator.new_year.abuse.owner_name'
     startedMessage: 'i18n.simulator.new_year.abuse.started'
     endedMessage: 'i18n.simulator.new_year.abuse.ended'
-    queueFullMessage: 'i18n.simulator.new_year.abuse.queue_full'
 
     abuses:
       - id: money-x3
@@ -87,4 +85,4 @@ newYear:
         description: 'i18n.simulator.new_year.abuse.abuses.sleigh_race.description'
         color: BLUE
         banner: simulator:textures/abuse/race.png
-        rollBanner: simulator:textures/abuse/strips/sleigh-race.png
+        rollBanner: simulator:textures/abuse/strips/race.png
