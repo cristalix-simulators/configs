@@ -1,0 +1,149 @@
+wada:
+  worldText:
+    worldTexts:
+      - key: lb-event3
+        location: t-event3
+        text: ${simulator.lootBox.event.text}
+
+simulator:
+  lootBox:
+    lootBoxes:
+      - id: lb-event3
+        display: ${simulator.lootBox.event.display}
+
+        menuDisplay:
+          size: [ 32, 32 ]
+          pos: [ 68, 12, 0 ]
+          rotation: [ 0, 210, 0 ]
+          scale: 0.9
+
+        location: lb-event3
+        textKey: lb-event3
+        currency: event-case
+        price:
+          '1': 1
+          '3': 3
+          '5': 5
+        rewards:
+          - gameObjectId: awakening-protection-catalyst
+            probability: 0.400000
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: sergeant-santa
+            probability: 0.061833
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: festive-fox
+            probability: 0.061833
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: little-grinch
+            probability: 0.061833
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: living-gift
+            probability: 0.056000
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: snow-golem
+            probability: 0.056000
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: ice-spirit
+            probability: 0.042000
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: snowman-in-hat
+            probability: 0.009450
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
+          - gameObjectId: winter-snowman
+            probability: 0.001050
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
+          - gameObjectId: frost-rosette
+            probability: 0.011945
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: polar-star
+            probability: 0.009687
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: ice-crown
+            probability: 0.004250
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: frozen-lake
+            probability: 0.011945
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: icicle-wheel
+            probability: 0.011945
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: comet-wishes
+            probability: 0.009687
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: ice-palace
+            probability: 0.007292
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: festive-confetti
+            probability: 0.011945
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: glacier-lotus
+            probability: 0.007292
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: snow-spiral-stair
+            probability: 0.009687
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: frost-butterfly
+            probability: 0.009687
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: iceberg-cluster
+            probability: 0.009687
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: frozen-roots
+            probability: 0.011945
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: frozen-tide
+            probability: 0.009687
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: winter-sun
+            probability: 0.007292
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: ribbon-diamonds
+            probability: 0.011945
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: glass-teardrops
+            probability: 0.011945
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: frost-lace
+            probability: 0.009687
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: tree-topper
+            probability: 0.011944
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: spool-of-wishes
+            probability: 0.011944
+            onDropSound: ${simulator.lootBox.dropSounds.common}
+          - gameObjectId: music-box
+            probability: 0.009687
+            onDropSound: ${simulator.lootBox.dropSounds.rare}
+          - gameObjectId: winter-starfall
+            probability: 0.004250
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: seven-wishes
+            probability: 0.007292
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: winter-nebula
+            probability: 0.001875
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
+          - gameObjectId: north-portal
+            probability: 0.004250
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: confetti-vortex
+            probability: 0.007292
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: golden-hourglass
+            probability: 0.004250
+            onDropSound: ${simulator.lootBox.dropSounds.legendary}
+          - gameObjectId: festive-mandala
+            probability: 0.007292
+            onDropSound: ${simulator.lootBox.dropSounds.epic}
+          - gameObjectId: winter-heart
+            probability: 0.001875
+            onDropSound: ${simulator.lootBox.dropSounds.mythic}
+          - gameObjectId: hundred-wishes-tree
+            probability: 0.000500
+            onDropSound: ${simulator.lootBox.dropSounds.secret}
+        settings:
+          title: ${simulator.lootBox.event.title}
+          enableBan: ${simulator.lootBox.settings.enableBan}
+          enableDropHide: ${simulator.lootBox.settings.enableDropHide}
+          options: ${simulator.lootBox.settings.options}
