@@ -24,24 +24,49 @@ newYear:
           - SPECTATOR_MENU
 
     # The amounts are a placeholder. Same format as the rewards of the fortune wheel. Participation needs the minimum
-    # of points, see score.
+    # of points, see score, and gives shards of the key of the event chest.
     participationRewards:
       - type: game-object
         name: money
         quantity: 500
+      - type: game-object
+        name: event-case-shard
+        quantity: 3
+    # Rewards by place, 1 is the winner: a key of the event chest for the winner, a chance of it for the next
+    # two. Same format as the rewards of the fortune wheel.
     rewards:
       '1':
         - type: game-object
+          name: event-case
+          quantity: 1
+        - type: game-object
           name: money
           quantity: 1500
+        - type: game-object
+          name: rezonit
+          quantity: 3
       '2':
+        - type: game-object
+          name: event-case
+          quantity: 1
+          probability: 0.4
         - type: game-object
           name: money
           quantity: 1000
+        - type: game-object
+          name: rezonit
+          quantity: 2
       '3':
+        - type: game-object
+          name: event-case
+          quantity: 1
+          probability: 0.2
         - type: game-object
           name: money
           quantity: 500
+        - type: game-object
+          name: rezonit
+          quantity: 1
 
     closedMessage: 'i18n.simulator.new_year.frost_hydra.closed'
     unavailableMessage: 'i18n.simulator.new_year.frost_hydra.unavailable'
@@ -81,22 +106,16 @@ newYear:
         scale: 0.4
         animation: spawn
       # Degrees added to the yaw of the hydra for the model to look that way.
-      modelYaw: 180
+      modelYaw: 0
       minHealth: 250 # 1400
       healthPerPlayer: 80 # 350
-      # The hitbox of the body: a box 2 * hitboxRadius wide, its middle hitboxForward in front of the hydra point.
-      hitboxRadius: 5
-      hitboxHeight: 11
-      hitboxForward: 2
+      # The hitbox: a box 2 * hitboxRadius wide around the hydra point, big enough for the heads. See it with F3+B.
+      hitboxRadius: 7
+      hitboxHeight: 12
       # The mouths: to the left of the hydra, up, forward, in blocks. They match the scale 0.4.
       leftHead: [1.2, 6.3, 10.2]
       midHead: [0, 12, 7]
       rightHead: [-1.2, 4, 11.4]
-      # The heads while the hydra rests: each has a hitbox of its own, 2 * headHitRadius wide and high.
-      leftHeadRest: [3.1, 9.7, 6.6]
-      midHeadRest: [0, 9.7, 7.5]
-      rightHeadRest: [-3, 9.6, 6.4]
-      headHitRadius: 2.2
       secondPhaseHealth: 0.65
       thirdPhaseHealth: 0.3
       firstPhasePause: pt4s # pt2.4s

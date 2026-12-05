@@ -31,9 +31,45 @@ simulator:
         displayName: 'i18n.simulator.new_year.resource.resources.event_case.display_name'
         description: 'i18n.simulator.new_year.resource.resources.event_case.description'
         textureDisplay:
-          path: ${simulator.storage}/new-year/donate/cases/event-case.png
+          path: ${simulator.storage}/new-year/donate/keys/event-key.png
         textDisplay:
-          text: 
+          text: 
+        shortFormat: false
+
+      - name: event-case-shard
+        displayName: 'i18n.simulator.new_year.resource.resources.event_case_shard.display_name'
+        description: 'i18n.simulator.new_year.resource.resources.event_case_shard.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/keys/event-key-shard.png
+        textDisplay:
+          text: 
+        shortFormat: false
+
+      - name: aura-key
+        displayName: 'i18n.simulator.new_year.resource.resources.aura_key.display_name'
+        description: 'i18n.simulator.new_year.resource.resources.aura_key.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/keys/aura-key.png
+        textDisplay:
+          text: 
+        shortFormat: false
+
+      - name: patron-summon-key
+        displayName: 'i18n.simulator.new_year.resource.resources.patron_summon_key.display_name'
+        description: 'i18n.simulator.new_year.resource.resources.patron_summon_key.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/keys/patron-key.png
+        textDisplay:
+          text: ${simulator.donate.displays.patron-key.text}
+        shortFormat: false
+
+      - name: patron-fragment
+        displayName: 'i18n.simulator.new_year.resource.resources.patron_fragment.display_name'
+        description: 'i18n.simulator.new_year.resource.resources.patron_fragment.description'
+        textureDisplay:
+          path: ${simulator.storage}/new-year/donate/keys/patron-shard.png
+        textDisplay:
+          text: 
         shortFormat: false
 
     initialResources:
@@ -41,3 +77,7 @@ simulator:
       snowflakes: 0
       rezonit: 0
       event-case: 0
+      event-case-shard: 0
+      aura-key: 0
+      patron-summon-key: 0
+      patron-fragment: 0
