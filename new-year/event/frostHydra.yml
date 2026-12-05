@@ -106,22 +106,16 @@ newYear:
         scale: 0.4
         animation: spawn
       # Degrees added to the yaw of the hydra for the model to look that way.
-      modelYaw: 180
+      modelYaw: 0
       minHealth: 250 # 1400
       healthPerPlayer: 80 # 350
-      # The hitbox of the body: a box 2 * hitboxRadius wide, its middle hitboxForward in front of the hydra point.
-      hitboxRadius: 5
-      hitboxHeight: 11
-      hitboxForward: 2
+      # The hitbox: a box 2 * hitboxRadius wide around the hydra point, big enough for the heads. See it with F3+B.
+      hitboxRadius: 7
+      hitboxHeight: 12
       # The mouths: to the left of the hydra, up, forward, in blocks. They match the scale 0.4.
       leftHead: [1.2, 6.3, 10.2]
       midHead: [0, 12, 7]
       rightHead: [-1.2, 4, 11.4]
-      # The heads while the hydra rests: each has a hitbox of its own, 2 * headHitRadius wide and high.
-      leftHeadRest: [3.1, 9.7, 6.6]
-      midHeadRest: [0, 9.7, 7.5]
-      rightHeadRest: [-3, 9.6, 6.4]
-      headHitRadius: 2.2
       secondPhaseHealth: 0.65
       thirdPhaseHealth: 0.3
       firstPhasePause: pt4s # pt2.4s
