@@ -27,16 +27,40 @@ newYear:
     # players are split into several races. The start platform must have room for all of them.
     maxPlayers: 16
 
+    # Everybody who took part gets shards of the key of the event chest.
+    participationRewards:
+      - type: game-object
+        name: event-case-shard
+        quantity: 2
+    # Rewards by place, 1 is the winner: a key of the event chest for the winner, a chance of it for the next
+    # two. Same format as the rewards of the fortune wheel.
     rewards:
       '1':
         - type: game-object
+          name: event-case
+          quantity: 1
+        - type: game-object
           name: money
           quantity: 1000
+        - type: game-object
+          name: rezonit
+          quantity: 2
       '2':
+        - type: game-object
+          name: event-case
+          quantity: 1
+          probability: 0.35
         - type: game-object
           name: money
           quantity: 500
+        - type: game-object
+          name: rezonit
+          quantity: 1
       '3':
+        - type: game-object
+          name: event-case
+          quantity: 1
+          probability: 0.15
         - type: game-object
           name: money
           quantity: 250

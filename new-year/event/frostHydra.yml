@@ -24,24 +24,49 @@ newYear:
           - SPECTATOR_MENU
 
     # The amounts are a placeholder. Same format as the rewards of the fortune wheel. Participation needs the minimum
-    # of points, see score.
+    # of points, see score, and gives shards of the key of the event chest.
     participationRewards:
       - type: game-object
         name: money
         quantity: 500
+      - type: game-object
+        name: event-case-shard
+        quantity: 3
+    # Rewards by place, 1 is the winner: a key of the event chest for the winner, a chance of it for the next
+    # two. Same format as the rewards of the fortune wheel.
     rewards:
       '1':
         - type: game-object
+          name: event-case
+          quantity: 1
+        - type: game-object
           name: money
           quantity: 1500
+        - type: game-object
+          name: rezonit
+          quantity: 3
       '2':
+        - type: game-object
+          name: event-case
+          quantity: 1
+          probability: 0.4
         - type: game-object
           name: money
           quantity: 1000
+        - type: game-object
+          name: rezonit
+          quantity: 2
       '3':
+        - type: game-object
+          name: event-case
+          quantity: 1
+          probability: 0.2
         - type: game-object
           name: money
           quantity: 500
+        - type: game-object
+          name: rezonit
+          quantity: 1
 
     closedMessage: 'i18n.simulator.new_year.frost_hydra.closed'
     unavailableMessage: 'i18n.simulator.new_year.frost_hydra.unavailable'
