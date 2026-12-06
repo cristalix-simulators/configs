@@ -166,6 +166,16 @@ newYear:
       lifetime: pt20s
       buffDuration: pt8s
       sledAmplifier: 1
+      # The frostbite goes this many times faster with the warmth buff, the pause between snowballs with the flurry buff.
+      warmthDecayMultiplier: 4
+      flurryCooldownTicks: 1
+      # The picture of every buff, a texture of the resource pack (assets/simulator/textures/hydra/buff/).
+      buffTextures:
+        SWEATER: simulator:textures/hydra/buff/sweater.png
+        VOLLEY: simulator:textures/hydra/buff/volley.png
+        SLED: simulator:textures/hydra/buff/sled.png
+        WARMTH: simulator:textures/hydra/buff/warmth.png
+        FLURRY: simulator:textures/hydra/buff/flurry.png
 
     # size is a radius, or the width of a line; frost is the frostbite it adds.
     attacks:
