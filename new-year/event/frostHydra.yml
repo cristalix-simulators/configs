@@ -114,6 +114,10 @@ newYear:
       # The hitbox: a box 2 * hitboxRadius wide around the hydra point, big enough for the heads. See it with F3+B.
       hitboxRadius: 7
       hitboxHeight: 12
+      # Every head has a small hitbox of its own, a cube 2 * headHitboxRadius wide around its mouth: a snowball that
+      # hits it does headDamageMultiplier times the damage.
+      headHitboxRadius: 1.6
+      headDamageMultiplier: 2
       # The mouths: to the left of the hydra, up, forward, in blocks. They match the scale 0.4.
       leftHead: [1.2, 6.3, 10.2]
       midHead: [0, 12, 7]
