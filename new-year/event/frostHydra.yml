@@ -88,6 +88,10 @@ newYear:
       - hydra-lantern-1
       - hydra-lantern-2
       - hydra-lantern-3
+    # The model that stands on every lantern point, its animations are idle (burning) and out.
+    lanternModel:
+      path: bedrock/decorations/hydra_lantern.model
+      animation: idle
     spawnSpread: 1.5
     # Radius of the arena around the hydra: lines of the attacks and waves end there, gifts fall inside. Walls at least
     # 2 blocks high protect who stands up to 4 blocks behind them from waves, breath, lines and blasts, not from what
@@ -165,6 +169,21 @@ newYear:
 
     # size is a radius, or the width of a line; frost is the frostbite it adds.
     attacks:
+      # How long the hydra roars and gathers snow before each attack, so the players can see it coming. An attack that
+      # is not listed starts at once. The names: SNOWBALL, ICICLE_SHOT, SNOWMAN_BOMB, SHOCKWAVE, SNOW_SPLASH,
+      # ICE_ELVES, ICE_CROSS, FROST_BREATH, ICICLE_RAIN, ICE_METEOR, ABSOLUTE_ZERO.
+      leadIn:
+        SNOWBALL: pt1.5s
+        ICICLE_SHOT: pt1.5s
+        SNOWMAN_BOMB: pt2s
+        SHOCKWAVE: pt2s
+        SNOW_SPLASH: pt2s
+        ICE_ELVES: pt2s
+        ICE_CROSS: pt1s
+        FROST_BREATH: pt1.5s
+        ICICLE_RAIN: pt1.5s
+        ICE_METEOR: pt1s
+        ABSOLUTE_ZERO: pt0s
       snowball: {size: 4.5, frost: 55}
       snowballKnockback: 0.9
       snowballLift: 0.4
