@@ -22,6 +22,7 @@ simulator:
           - simulator.clear-data
           - simulator.item
           - simulator.start-event
+          - simulator.abuse.start
       - name: GAME_DEVELOPER
         fullName: Game Developer
         prefix: Dev
@@ -67,6 +68,7 @@ profiles:
       permission:
         globalPermissions:
           - simulator.start-event
+          - simulator.abuse.start
           - simulator.fake
           - simulator.add-resource
           - simulator.clear-data
@@ -79,6 +81,7 @@ profiles:
       permission:
         globalPermissions:
           - simulator.start-event
+          - simulator.abuse.start
           - simulator.fake
           - simulator.add-resource
           - simulator.clear-data
