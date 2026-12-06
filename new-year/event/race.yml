@@ -73,18 +73,18 @@ newYear:
     # How long the arena waits for players who are still on their way.
     arrivalTimeout: pt20s
 
-    # The arena map in the map service. It must be open space. It needs:
+    # The arena map in the map service. It needs:
     #   zone  race-arena  - a box: the flight area, the rings are made to fit in it, a sleigh does not go past it, and crashes into the blocks inside it;
     #   point spawn       - the middle of the start grid, on the platform (players stand on it);
-    #   zone  race-start  - a polygon around the platform: every block in it disappears when the countdown ends.
     world:
       map:
         group: NewYearEve
         name: formula1
       constantTime: 0
+    # Zones whose name starts with this mark buildings: no ring is put in or next to them.
+    noRingZonePrefix: race-no-rgs
     arenaZone: race-arena
     spawnPoint: spawn
-    startZone: race-start
 
     # Players stand on the platform in rows of spawnColumns, spawnSpacing blocks apart.
     spawnColumns: 4

@@ -69,7 +69,8 @@ newYear:
     arrivalTimeout: pt20s
 
     # The arena map in the map service: built by hand, with holes and buildings, the game does not change it. The point
-    # "spawn" is where everybody waits for the start and the center of the zone. Holes must go deeper than fallDepth.
+    # "spawn" is where everybody waits for the start, its height is the standing level. The cube zone "sumo-zone" is the
+    # play area: the wall starts at its side, a player below its bottom is out.
     world:
       map:
         group: NewYearEve
@@ -78,23 +79,21 @@ newYear:
     spawnPoint: spawn
     # Players are spread by up to this many blocks around the spawn.
     spawnSpread: 1.5
-    centerPoint: spawn
+    zone: sumo-zone
     # How long the players read the briefing after they arrived.
     prepareDuration: pt15s
     gameDuration: pt5m
     # Pause with the results before the players go back.
     endDuration: pt10s
 
-    # A square wall around the center point closes in: radius is the distance in blocks from the center to its side at
-    # the start. It starts to move shrinkDelay after the start and gets to minRadius after shrinkDuration more: fast at
+    # A square wall around the center of the zone closes in from the side of the zone to minRadius, the distance in blocks
+    # from the center to its side. It starts to move shrinkDelay after the start and gets to minRadius after shrinkDuration more: fast at
     # first, then slower (the higher shrinkPower, the more it slows down; 1 is even). The speed changes every shrinkStep.
-    radius: 31
     minRadius: 3
     shrinkDelay: pt15s
     shrinkDuration: pt3m
     shrinkStep: pt5s
     shrinkPower: 2
-    fallDepth: 10
 
     # Snowball knockback.
     knockbackHorizontal: 1.1
@@ -119,6 +118,8 @@ newYear:
     bonusLifetime: pt25s
     # How far from the center bonuses appear, as a part of the current radius of the wall.
     bonusSpread: 0.6
+    # Bonuses lie on blocks at most this many blocks above or below the standing level (never on trees).
+    bonusHeightReach: 2
     bonuses: [POWER, SPEED, SHIELD, BARRAGE]
     bonusDuration: pt10s
     # The icons of the bonuses (above the head of who has one, and next to the hotbar), by kind: a path of a texture, for
