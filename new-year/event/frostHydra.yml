@@ -84,7 +84,14 @@ newYear:
       constantTime: 18000
     hydraPoint: hydra-spawn
     playerSpawnPoint: spawn
-    lanternPoints: [hydra-lantern-1, hydra-lantern-2, hydra-lantern-3]
+    lanternPoints:
+      - hydra-lantern-1
+      - hydra-lantern-2
+      - hydra-lantern-3
+    # The model that stands on every lantern point, its animations are idle (burning) and out.
+    lanternModel:
+      path: bedrock/decorations/hydra_lantern.model
+      animation: idle
     spawnSpread: 1.5
     # Radius of the arena around the hydra: lines of the attacks and waves end there, gifts fall inside. Walls at least
     # 2 blocks high protect who stands up to 4 blocks behind them from waves, breath, lines and blasts, not from what
@@ -94,6 +101,8 @@ newYear:
 
     # How long the players read the briefing before the fight, and the pause with the results after it.
     prepareDuration: pt15s
+    # The countdown after the briefing is closed: a bar at the top of the screen.
+    launchDuration: pt5s
     endDuration: pt10s
 
     fightDuration: pt6m
@@ -112,6 +121,10 @@ newYear:
       # The hitbox: a box 2 * hitboxRadius wide around the hydra point, big enough for the heads. See it with F3+B.
       hitboxRadius: 7
       hitboxHeight: 12
+      # Every head has a small hitbox of its own, a cube 2 * headHitboxRadius wide around its mouth: a snowball that
+      # hits it does headDamageMultiplier times the damage.
+      headHitboxRadius: 1.6
+      headDamageMultiplier: 2
       # The mouths: to the left of the hydra, up, forward, in blocks. They match the scale 0.4.
       leftHead: [1.2, 6.3, 10.2]
       midHead: [0, 12, 7]
@@ -156,6 +169,21 @@ newYear:
 
     # size is a radius, or the width of a line; frost is the frostbite it adds.
     attacks:
+      # How long the hydra roars and gathers snow before each attack, so the players can see it coming. An attack that
+      # is not listed starts at once. The names: SNOWBALL, ICICLE_SHOT, SNOWMAN_BOMB, SHOCKWAVE, SNOW_SPLASH,
+      # ICE_ELVES, ICE_CROSS, FROST_BREATH, ICICLE_RAIN, ICE_METEOR, ABSOLUTE_ZERO.
+      leadIn:
+        SNOWBALL: pt1.5s
+        ICICLE_SHOT: pt1.5s
+        SNOWMAN_BOMB: pt2s
+        SHOCKWAVE: pt2s
+        SNOW_SPLASH: pt2s
+        ICE_ELVES: pt2s
+        ICE_CROSS: pt1s
+        FROST_BREATH: pt1.5s
+        ICICLE_RAIN: pt1.5s
+        ICE_METEOR: pt1s
+        ABSOLUTE_ZERO: pt0s
       snowball: {size: 4.5, frost: 55}
       snowballKnockback: 0.9
       snowballLift: 0.4

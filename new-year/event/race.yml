@@ -81,8 +81,6 @@ newYear:
         group: NewYearEve
         name: formula1
       constantTime: 0
-    # Zones whose name starts with this mark buildings: no ring is put in or next to them.
-    noRingZonePrefix: race-no-rgs
     arenaZone: race-arena
     spawnPoint: spawn
 
@@ -92,21 +90,27 @@ newYear:
 
     # Wait on the platform before the start: nobody can move.
     prepareDuration: pt15s
+    # The countdown after the briefing is closed: a bar at the top of the screen.
+    launchDuration: pt5s
     # The race also ends when this time is over, the best score wins.
     gameDuration: pt4m
     endDuration: pt10s
     # The first player to get this many points wins.
     targetScore: 30
 
-    # The rings: a closed loop in the middle of race-arena, generated again for every race. Rings never disappear.
-    # The loop stays loopMargin blocks short of the walls of the zone and goes up and down by up to heightWave.
+    # The rings: a closed loop inside race-arena, generated again for every race. Rings never disappear. The rings of
+    # the loop are about ringSpacing blocks apart (the loop is made smaller for that and put near the start), it flies
+    # loopHeight blocks above the start and goes up and down by up to heightWave. No ring is put into blocks, the
+    # track is made again somewhere else when it cannot be helped. The loop stays loopMargin blocks short of the walls.
     # No ring is closer than this to the start, in blocks.
     spawnClearance: 40
     # The shape of the loop is chosen at random for every race from these: ELLIPSE, ROUNDED_SQUARE, FIGURE_EIGHT,
     # TREFOIL, ROLLER_COASTER. Leave one for the same shape every time.
     shapes: [ELLIPSE, ROUNDED_SQUARE, FIGURE_EIGHT, TREFOIL, ROLLER_COASTER]
     ringCount: 14
+    ringSpacing: 24
     loopMargin: 8
+    loopHeight: 10
     heightWave: 7
     # The size of a ring on the screen is fixed by its model: the hole of race_ring.model is about 2.07 blocks wide
     # in radius at scale 1, so with scale 2 below it is 4.1. Keep both values equal to the hole of the model.
