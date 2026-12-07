@@ -42,6 +42,11 @@ newYear:
         pos: [0, 0, 0]
         rotation: [0, 180, 0]
 
+    # The chimney of the first gift of the guide. It must be one of the chimneys below.
+    guideTarget:
+      worldId: '1'
+      chimneyId: house-1
+
     chimneys:
       - id: house-1
         worldId: '1'
@@ -138,21 +143,3 @@ newYear:
       - id: house-14
         worldId: '3'
         point: chim-house-14
-
-    throwing:
-      chargeTicks: 16
-      minSpeed: 0.35
-      maxSpeed: 1.05
-      gravity: 0.035
-      maxFlightTicks: 60
-      hitRadius: 0.8
-      perfectRadius: 0.35
-      comboBonusPerHit: 0.05
-      maxCombo: 5
-    orders:
-      enabled: true
-      minIntervalSeconds: 45
-      maxIntervalSeconds: 90
-      durationSeconds: 60
-      minBonus: 0.50
-      maxBonus: 1.50
