@@ -23,17 +23,14 @@ newYear:
           - INVENTORY_POTION_EFFECTS
           - SPECTATOR_MENU
 
-    # The amounts are a placeholder. Same format as the rewards of the fortune wheel. Participation needs the minimum
-    # of points, see score, and gives shards of the key of the event chest.
+    # The server awards participation at the configured score threshold, including on defeat.
     participationRewards:
-      - type: game-object
-        name: money
-        quantity: 500
       - type: game-object
         name: event-case-shard
         quantity: 3
-    # Rewards by place, 1 is the winner: a key of the event chest for the winner, a chance of it for the next
-    # two. Same format as the rewards of the fortune wheel.
+      - type: game-object
+        name: rezonit
+        quantity: 1
     rewards:
       '1':
         - type: game-object
@@ -41,10 +38,10 @@ newYear:
           quantity: 1
         - type: game-object
           name: money
-          quantity: 1500
+          percent: 12
         - type: game-object
           name: rezonit
-          quantity: 3
+          quantity: 4
       '2':
         - type: game-object
           name: event-case
@@ -52,10 +49,10 @@ newYear:
           probability: 0.4
         - type: game-object
           name: money
-          quantity: 1000
+          percent: 8
         - type: game-object
           name: rezonit
-          quantity: 2
+          quantity: 3
       '3':
         - type: game-object
           name: event-case
@@ -63,10 +60,10 @@ newYear:
           probability: 0.2
         - type: game-object
           name: money
-          quantity: 500
+          percent: 4
         - type: game-object
           name: rezonit
-          quantity: 1
+          quantity: 2
 
     closedMessage: 'i18n.simulator.new_year.frost_hydra.closed'
     unavailableMessage: 'i18n.simulator.new_year.frost_hydra.unavailable'
