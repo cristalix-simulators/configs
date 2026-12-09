@@ -32,6 +32,16 @@ newYear:
       fastOrdersPerkId: fast-order-refresh
       fastOrdersMultiplier: 2
       fuelCapacity: 100
+      # Tank upgrade: each level sets the fuel capacity, bought in this order.
+      capacityUpgrades:
+        - {value: 150, cost: 8000}
+        - {value: 200, cost: 30000}
+        - {value: 300, cost: 100000}
+      # Fuel use upgrade: each level sets the share of the base fuel use per block, bought in this order.
+      efficiencyUpgrades:
+        - {value: 0.9, cost: 10000}
+        - {value: 0.8, cost: 40000}
+        - {value: 0.7, cost: 120000}
       fuelPerWood: 10
       fuelPerBlock: 0.02
       blocksPerSecond: 10
