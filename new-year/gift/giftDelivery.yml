@@ -4,10 +4,31 @@ newYear:
       stationPoint: sleigh
       requireNearStation: false
       enabled: true
-      maximumOrders: 3
+      # Order slots before upgrades. Each upgrade raises them to its slots for its cost in money.
+      orderSlots: 3
+      slotUpgrades:
+        - {slots: 4, cost: 5000}
+        - {slots: 5, cost: 20000}
+        - {slots: 6, cost: 60000}
       minimumOrderSeconds: 300
       maximumOrderSeconds: 600
+      # Extra pay of a regular order (a gift of a rarity) and of a named one (also a toy inside the gift).
       orderBonus: 0.30
+      namedOrderBonus: 0.60
+      namedOrderChance: 0.35
+      # Extra pay of each met star. An order has at least one star: the toy rarity (regular orders only),
+      # the lowest toy condition or the lowest toy weight. Each is rolled by its chance.
+      starBonus: 0.15
+      toyRarityStarChance: 0.5
+      conditionStarChance: 0.5
+      weightStarChance: 0.5
+      starConditions: [WORN, EXCELLENT]
+      minimumStarWeight: 0.6
+      maximumStarWeight: 1.2
+      # A flight with orders adds extra pay for each order delivered before in it, up to the maximum.
+      # Handing an order in at the sleigh pays the order without it.
+      flightBonusPerDelivery: 0.10
+      maximumFlightBonus: 0.50
       fastOrdersPerkId: fast-order-refresh
       fastOrdersMultiplier: 2
       fuelCapacity: 100
