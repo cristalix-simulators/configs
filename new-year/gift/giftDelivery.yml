@@ -4,13 +4,57 @@ newYear:
       stationPoint: sleigh
       requireNearStation: false
       enabled: true
-      maximumOrders: 3
+      # Order slots before upgrades. Each upgrade raises them to its slots for its cost in money.
+      orderSlots: 3
+      slotUpgrades:
+        - {slots: 4, cost: 5000}
+        - {slots: 5, cost: 20000}
+        - {slots: 6, cost: 60000}
       minimumOrderSeconds: 300
       maximumOrderSeconds: 600
+      # Extra pay of a regular order (a gift of a rarity) and of a named one (also a toy inside the gift).
       orderBonus: 0.30
+      namedOrderBonus: 0.60
+      namedOrderChance: 0.35
+      # Extra pay of each met star. An order has at least one star: the toy rarity (regular orders only),
+      # the lowest toy condition or the lowest toy weight. Each is rolled by its chance.
+      starBonus: 0.15
+      toyRarityStarChance: 0.5
+      conditionStarChance: 0.5
+      weightStarChance: 0.5
+      starConditions: [WORN, EXCELLENT]
+      minimumStarWeight: 0.6
+      maximumStarWeight: 1.2
+      # A flight with orders adds extra pay for each order delivered before in it, up to the maximum.
+      # Handing an order in at the sleigh pays the order without it.
+      flightBonusPerDelivery: 0.10
+      regularFlightBonus: 0.10
+      # Gifts handed in at the sleigh without a flight pay this share of their price.
+      handInShare: 0.7
+      maximumFlightBonus: 0.50
       fastOrdersPerkId: fast-order-refresh
       fastOrdersMultiplier: 2
       fuelCapacity: 100
+      # Tank upgrade: each level sets the fuel capacity, bought in this order.
+      capacityUpgrades:
+        - {value: 150, cost: 8000}
+        - {value: 200, cost: 30000}
+        - {value: 300, cost: 100000}
+      # Fuel use upgrade: each level sets the share of the base fuel use per block, bought in this order.
+      efficiencyUpgrades:
+        - {value: 0.9, cost: 10000}
+        - {value: 0.8, cost: 40000}
+        - {value: 0.7, cost: 120000}
+      # Speed upgrade: each level sets the multiplier of the flight speed, bought in this order.
+      speedUpgrades:
+        - {value: 1.1, cost: 12000}
+        - {value: 1.2, cost: 45000}
+        - {value: 1.35, cost: 140000}
+      # Drop zone upgrade: each level sets the multiplier of the target width, bought in this order.
+      precisionUpgrades:
+        - {value: 1.2, cost: 9000}
+        - {value: 1.4, cost: 35000}
+        - {value: 1.6, cost: 110000}
       fuelPerWood: 10
       fuelPerBlock: 0.02
       blocksPerSecond: 10

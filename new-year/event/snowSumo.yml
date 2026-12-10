@@ -23,43 +23,197 @@ newYear:
           - INVENTORY_POTION_EFFECTS
           - SPECTATOR_MENU
 
-    # Everybody who took part gets shards of the key of the event chest.
-    participationRewards:
-      - type: game-object
-        name: event-case-shard
-        quantity: 2
-    # Rewards by place, 1 is the winner: a key of the event chest for the winner, a chance of it for the next
-    # two. Same format as the rewards of the fortune wheel.
+    # This arena reports places for finishers. Pay the base shards once through the place table.
+    participationRewards: []
     rewards:
       '1':
+        - type: game-object
+          name: event-case-shard
+          quantity: 2
         - type: game-object
           name: event-case
           quantity: 1
         - type: game-object
           name: money
-          quantity: 1000
+          percent: 8
         - type: game-object
           name: rezonit
-          quantity: 2
+          quantity: 3
       '2':
+        - type: game-object
+          name: event-case-shard
+          quantity: 2
         - type: game-object
           name: event-case
           quantity: 1
           probability: 0.35
         - type: game-object
           name: money
-          quantity: 500
+          percent: 5
         - type: game-object
           name: rezonit
-          quantity: 1
+          quantity: 2
       '3':
+        - type: game-object
+          name: event-case-shard
+          quantity: 2
         - type: game-object
           name: event-case
           quantity: 1
           probability: 0.15
         - type: game-object
           name: money
-          quantity: 250
+          percent: 3
+        - type: game-object
+          name: rezonit
+          quantity: 1
+      '4': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '5': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '6': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '7': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '8': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '9': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '10': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '11': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '12': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '13': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '14': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '15': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '16': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '17': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '18': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '19': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '20': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '21': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '22': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '23': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '24': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '25': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '26': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '27': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '28': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '29': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '30': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '31': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '32': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '33': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '34': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '35': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '36': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '37': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '38': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '39': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '40': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '41': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '42': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '43': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '44': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '45': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '46': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '47': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '48': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '49': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '50': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '51': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '52': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '53': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '54': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '55': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '56': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '57': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '58': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '59': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '60': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '61': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '62': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '63': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '64': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '65': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '66': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '67': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '68': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '69': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '70': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '71': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '72': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '73': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '74': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '75': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '76': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '77': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '78': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '79': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '80': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '81': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '82': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '83': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '84': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '85': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '86': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '87': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '88': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '89': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '90': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '91': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '92': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '93': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '94': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '95': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '96': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '97': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '98': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '99': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '100': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '101': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '102': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '103': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '104': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '105': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '106': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '107': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '108': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '109': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '110': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '111': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '112': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '113': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '114': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '115': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '116': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '117': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '118': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '119': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '120': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '121': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '122': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '123': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '124': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '125': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '126': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '127': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '128': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '129': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '130': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '131': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '132': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '133': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '134': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '135': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '136': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '137': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '138': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '139': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '140': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '141': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '142': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '143': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '144': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '145': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '146': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '147': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '148': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '149': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '150': [{type: game-object, name: event-case-shard, quantity: 2}]
 
     closedMessage: 'i18n.simulator.new_year.snow_sumo.closed'
     unavailableMessage: 'i18n.simulator.new_year.snow_sumo.unavailable'
