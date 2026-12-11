@@ -429,12 +429,14 @@ simulator:
                 path: ${simulator.storage}/new-year/quest/v1/icons/mastery.png
           - id: ny-l1-15
             displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_15.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_15.description'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_15.description|!|1000'
             requirements:
               - id: ny-l1-15-requirement-1
-                type: complete-quest
-                branchId: location-1
-                quantity: 14
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet1
+                  - lb-dpet1
+                count: 1000
             rewards:
               - type: perk
                 id: ny-l1-15-reward-1
@@ -455,6 +457,291 @@ simulator:
               texture:
                 type: texture
                 path: ${simulator.storage}/new-year/quest/v1/icons/triple-open.png
+          - id: ny-l1-16
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_16.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_16.description|!|600'
+            requirements:
+              - id: ny-l1-16-requirement-1
+                type: collect-resource
+                resourceName: snowflakes
+                value: 600
+            rewards:
+              - type: stat
+                id: ny-l1-16-reward-1
+                stat:
+                  type: percent
+                  name: snowflake-bonus
+                  value: 0.1
+            parents:
+              - ny-l1-01
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-576, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/snowflakes.png
+          - id: ny-l1-17
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_17.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_17.description|!|30 000'
+            requirements:
+              - id: ny-l1-17-requirement-1
+                type: collect-resource
+                resourceName: money
+                value: 30000
+            rewards:
+              - type: stat
+                id: ny-l1-17-reward-1
+                stat:
+                  type: percent
+                  name: income-bonus
+                  value: 0.1
+            parents:
+              - ny-l1-16
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-288, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/money.png
+          - id: ny-l1-18
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_18.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_18.description|!|1 500'
+            requirements:
+              - id: ny-l1-18-requirement-1
+                type: collect-resource
+                resourceName: snowflakes
+                value: 1500
+            rewards:
+              - type: stat
+                id: ny-l1-18-reward-1
+                stat:
+                  type: percent
+                  name: harvest-speed
+                  value: 0.04
+            parents:
+              - ny-l1-17
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [0, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/snowflakes.png
+          - id: ny-l1-19
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_19.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_19.description|!|70 000'
+            requirements:
+              - id: ny-l1-19-requirement-1
+                type: collect-resource
+                resourceName: money
+                value: 70000
+            rewards:
+              - type: stat
+                id: ny-l1-19-reward-1
+                stat:
+                  type: percent
+                  name: production-bonus
+                  value: 0.04
+            parents:
+              - ny-l1-18
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [288, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/money.png
+          - id: ny-l1-20
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_20.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_20.description|!|1'
+            requirements:
+              - id: ny-l1-20-requirement-1
+                type: reborn
+                times: 1
+            rewards:
+              - type: stat
+                id: ny-l1-20-reward-1
+                stat:
+                  type: percent
+                  name: processing-speed
+                  value: 0.04
+            parents:
+              - ny-l1-19
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [576, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/upgrade/icons/winter-heart.png?v=caecffbf6ce7
+          - id: ny-l1-21
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_21.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_21.description|!|15'
+            requirements:
+              - id: ny-l1-21-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet1
+                  - lb-dpet1
+                count: 15
+            rewards:
+              - type: stat
+                id: ny-l1-21-reward-1
+                stat:
+                  type: percent
+                  name: speed
+                  value: 0.02
+            parents:
+              - ny-l1-01
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-576, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
+          - id: ny-l1-22
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_22.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_22.description|!|5'
+            requirements:
+              - id: ny-l1-22-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-aura1
+                count: 5
+            rewards:
+              - type: stat
+                id: ny-l1-22-reward-1
+                stat:
+                  type: percent
+                  name: energy-recovery
+                  value: 0.04
+            parents:
+              - ny-l1-21
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-288, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
+          - id: ny-l1-23
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_23.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_23.description|!|3'
+            requirements:
+              - id: ny-l1-23-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 3
+            rewards:
+              - type: stat
+                id: ny-l1-23-reward-1
+                stat:
+                  type: percent
+                  name: paper-production-speed
+                  value: 0.04
+            parents:
+              - ny-l1-22
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [0, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
+          - id: ny-l1-24
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_24.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_24.description|!|50'
+            requirements:
+              - id: ny-l1-24-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet1
+                  - lb-dpet1
+                count: 50
+            rewards:
+              - type: stat
+                id: ny-l1-24-reward-1
+                stat:
+                  type: percent
+                  name: sleigh-speed
+                  value: 0.03
+            parents:
+              - ny-l1-23
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [288, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
+          - id: ny-l1-25
+            displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_25.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_25.description|!|15'
+            requirements:
+              - id: ny-l1-25-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-aura1
+                count: 15
+            rewards:
+              - type: stat
+                id: ny-l1-25-reward-1
+                stat:
+                  type: percent
+                  name: sleigh-order-bonus
+                  value: 0.03
+            parents:
+              - ny-l1-24
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [576, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
       - id: location-2
         displayName: 'i18n.simulator.new_year.quest.branches.location_2.display_name'
         requirements:
@@ -875,6 +1162,291 @@ simulator:
               texture:
                 type: texture
                 path: ${simulator.storage}/new-year/quest/v1/icons/patron-slot.png
+          - id: ny-l2-16
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_16.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_16.description|!|10 000'
+            requirements:
+              - id: ny-l2-16-requirement-1
+                type: collect-resource
+                resourceName: snowflakes
+                value: 10000
+            rewards:
+              - type: stat
+                id: ny-l2-16-reward-1
+                stat:
+                  type: percent
+                  name: snowflake-bonus
+                  value: 0.15
+            parents:
+              - ny-l2-01
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-576, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/snowflakes.png
+          - id: ny-l2-17
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_17.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_17.description|!|4 000 000'
+            requirements:
+              - id: ny-l2-17-requirement-1
+                type: collect-resource
+                resourceName: money
+                value: 4000000
+            rewards:
+              - type: stat
+                id: ny-l2-17-reward-1
+                stat:
+                  type: percent
+                  name: income-bonus
+                  value: 0.15
+            parents:
+              - ny-l2-16
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-288, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/money.png
+          - id: ny-l2-18
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_18.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_18.description|!|25 000'
+            requirements:
+              - id: ny-l2-18-requirement-1
+                type: collect-resource
+                resourceName: snowflakes
+                value: 25000
+            rewards:
+              - type: stat
+                id: ny-l2-18-reward-1
+                stat:
+                  type: percent
+                  name: harvest-speed
+                  value: 0.06
+            parents:
+              - ny-l2-17
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [0, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/snowflakes.png
+          - id: ny-l2-19
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_19.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_19.description|!|10 000 000'
+            requirements:
+              - id: ny-l2-19-requirement-1
+                type: collect-resource
+                resourceName: money
+                value: 10000000
+            rewards:
+              - type: stat
+                id: ny-l2-19-reward-1
+                stat:
+                  type: percent
+                  name: production-bonus
+                  value: 0.06
+            parents:
+              - ny-l2-18
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [288, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/money.png
+          - id: ny-l2-20
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_20.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_20.description|!|2'
+            requirements:
+              - id: ny-l2-20-requirement-1
+                type: reborn
+                times: 2
+            rewards:
+              - type: stat
+                id: ny-l2-20-reward-1
+                stat:
+                  type: percent
+                  name: processing-speed
+                  value: 0.06
+            parents:
+              - ny-l2-19
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [576, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/upgrade/icons/winter-heart.png?v=caecffbf6ce7
+          - id: ny-l2-21
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_21.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_21.description|!|30'
+            requirements:
+              - id: ny-l2-21-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet2
+                  - lb-dpet2
+                count: 30
+            rewards:
+              - type: stat
+                id: ny-l2-21-reward-1
+                stat:
+                  type: percent
+                  name: speed
+                  value: 0.03
+            parents:
+              - ny-l2-01
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-576, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
+          - id: ny-l2-22
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_22.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_22.description|!|10'
+            requirements:
+              - id: ny-l2-22-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-aura2
+                count: 10
+            rewards:
+              - type: stat
+                id: ny-l2-22-reward-1
+                stat:
+                  type: percent
+                  name: energy-recovery
+                  value: 0.06
+            parents:
+              - ny-l2-21
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-288, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
+          - id: ny-l2-23
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_23.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_23.description|!|5'
+            requirements:
+              - id: ny-l2-23-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 5
+            rewards:
+              - type: stat
+                id: ny-l2-23-reward-1
+                stat:
+                  type: percent
+                  name: paper-production-speed
+                  value: 0.06
+            parents:
+              - ny-l2-22
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [0, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
+          - id: ny-l2-24
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_24.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_24.description|!|100'
+            requirements:
+              - id: ny-l2-24-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet2
+                  - lb-dpet2
+                count: 100
+            rewards:
+              - type: stat
+                id: ny-l2-24-reward-1
+                stat:
+                  type: percent
+                  name: sleigh-speed
+                  value: 0.04
+            parents:
+              - ny-l2-23
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [288, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
+          - id: ny-l2-25
+            displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_25.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_25.description|!|30'
+            requirements:
+              - id: ny-l2-25-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-aura2
+                count: 30
+            rewards:
+              - type: stat
+                id: ny-l2-25-reward-1
+                stat:
+                  type: percent
+                  name: sleigh-order-bonus
+                  value: 0.04
+            parents:
+              - ny-l2-24
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [576, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
       - id: location-3
         displayName: 'i18n.simulator.new_year.quest.branches.location_3.display_name'
         requirements:
@@ -1295,3 +1867,288 @@ simulator:
               texture:
                 type: texture
                 path: ${simulator.storage}/new-year/quest/v1/icons/pet-slot.png
+          - id: ny-l3-16
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_16.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_16.description|!|75 000'
+            requirements:
+              - id: ny-l3-16-requirement-1
+                type: collect-resource
+                resourceName: snowflakes
+                value: 75000
+            rewards:
+              - type: stat
+                id: ny-l3-16-reward-1
+                stat:
+                  type: percent
+                  name: snowflake-bonus
+                  value: 0.2
+            parents:
+              - ny-l3-01
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-576, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/snowflakes.png
+          - id: ny-l3-17
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_17.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_17.description|!|20 000 000'
+            requirements:
+              - id: ny-l3-17-requirement-1
+                type: collect-resource
+                resourceName: money
+                value: 20000000
+            rewards:
+              - type: stat
+                id: ny-l3-17-reward-1
+                stat:
+                  type: percent
+                  name: income-bonus
+                  value: 0.2
+            parents:
+              - ny-l3-16
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-288, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/money.png
+          - id: ny-l3-18
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_18.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_18.description|!|180 000'
+            requirements:
+              - id: ny-l3-18-requirement-1
+                type: collect-resource
+                resourceName: snowflakes
+                value: 180000
+            rewards:
+              - type: stat
+                id: ny-l3-18-reward-1
+                stat:
+                  type: percent
+                  name: harvest-speed
+                  value: 0.08
+            parents:
+              - ny-l3-17
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [0, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/snowflakes.png
+          - id: ny-l3-19
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_19.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_19.description|!|50 000 000'
+            requirements:
+              - id: ny-l3-19-requirement-1
+                type: collect-resource
+                resourceName: money
+                value: 50000000
+            rewards:
+              - type: stat
+                id: ny-l3-19-reward-1
+                stat:
+                  type: percent
+                  name: production-bonus
+                  value: 0.08
+            parents:
+              - ny-l3-18
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [288, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/money.png
+          - id: ny-l3-20
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_20.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_20.description|!|3'
+            requirements:
+              - id: ny-l3-20-requirement-1
+                type: reborn
+                times: 3
+            rewards:
+              - type: stat
+                id: ny-l3-20-reward-1
+                stat:
+                  type: percent
+                  name: processing-speed
+                  value: 0.08
+            parents:
+              - ny-l3-19
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [576, -576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/upgrade/icons/winter-heart.png?v=caecffbf6ce7
+          - id: ny-l3-21
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_21.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_21.description|!|50'
+            requirements:
+              - id: ny-l3-21-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet3
+                  - lb-dpet3
+                count: 50
+            rewards:
+              - type: stat
+                id: ny-l3-21-reward-1
+                stat:
+                  type: percent
+                  name: speed
+                  value: 0.04
+            parents:
+              - ny-l3-01
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-576, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
+          - id: ny-l3-22
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_22.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_22.description|!|15'
+            requirements:
+              - id: ny-l3-22-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-aura3
+                count: 15
+            rewards:
+              - type: stat
+                id: ny-l3-22-reward-1
+                stat:
+                  type: percent
+                  name: energy-recovery
+                  value: 0.08
+            parents:
+              - ny-l3-21
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [-288, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
+          - id: ny-l3-23
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_23.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_23.description|!|8'
+            requirements:
+              - id: ny-l3-23-requirement-1
+                type: awake-object
+                objectType: pet
+                count: 8
+            rewards:
+              - type: stat
+                id: ny-l3-23-reward-1
+                stat:
+                  type: percent
+                  name: paper-production-speed
+                  value: 0.08
+            parents:
+              - ny-l3-22
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [0, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
+          - id: ny-l3-24
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_24.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_24.description|!|150'
+            requirements:
+              - id: ny-l3-24-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet3
+                  - lb-dpet3
+                count: 150
+            rewards:
+              - type: stat
+                id: ny-l3-24-reward-1
+                stat:
+                  type: percent
+                  name: sleigh-speed
+                  value: 0.05
+            parents:
+              - ny-l3-23
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [288, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
+          - id: ny-l3-25
+            displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_25.display_name'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_25.description|!|50'
+            requirements:
+              - id: ny-l3-25-requirement-1
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-aura3
+                count: 50
+            rewards:
+              - type: stat
+                id: ny-l3-25-reward-1
+                stat:
+                  type: percent
+                  name: sleigh-order-bonus
+                  value: 0.05
+            parents:
+              - ny-l3-24
+            nodeSettings:
+              size: [128, 128]
+              locked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-locked.png
+              excluded: ${simulator.storage}/new-year/quest/v1/frames/snowflake-excluded.png
+              available: ${simulator.storage}/new-year/quest/v1/frames/snowflake-available.png
+              affordable: ${simulator.storage}/new-year/quest/v1/frames/snowflake-affordable.png
+              unlocked: ${simulator.storage}/new-year/quest/v1/frames/snowflake-unlocked.png
+              pos: [576, 576]
+              texture:
+                type: texture
+                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
