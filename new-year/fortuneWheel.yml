@@ -10,52 +10,84 @@ newYear:
         animationDuration: PT5S
 
         sections:
-          - id: money-small
-            title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|100'
-            weight: 30
+          - id: profit-booster
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.profit_booster.title'
+            weight: 16
             rewards:
               - type: game-object
-                name: money
-                quantity: 100
+                name: local-profit-booster
+                quantity: 1
 
-          - id: money-large
-            title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|300'
-            weight: 10
+          - id: production-booster
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.production_booster.title'
+            weight: 14
             rewards:
               - type: game-object
-                name: money
-                quantity: 300
+                name: local-production-booster
+                quantity: 1
 
-          - id: paper
-            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.paper.title'
-            weight: 25
-            rewards:
-              - type: game-object
-                name: paper
-                quantity: 32
-
-          - id: paint
-            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.paint.title'
-            weight: 20
-            rewards:
-              - type: game-object
-                name: common-paint
-                quantity: 12
-
-          - id: wrapping-paper
-            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.wrapping_paper.title'
+          - id: harvest-booster
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.harvest_booster.title'
             weight: 12
             rewards:
               - type: game-object
-                name: common-wrapping-paper
-                quantity: 24
+                name: local-harvest-speed-booster
+                quantity: 1
+
+          - id: snowflake-booster
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.snowflake_booster.title'
+            weight: 12
+            rewards:
+              - type: game-object
+                name: local-snowflake-booster
+                quantity: 1
+
+          - id: profit-boosters
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.profit_boosters.title'
+            weight: 6
+            rewards:
+              - type: game-object
+                name: local-profit-booster
+                quantity: 2
+
+          - id: snowflake-boosters
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.snowflake_boosters.title'
+            weight: 5
+            rewards:
+              - type: game-object
+                name: local-snowflake-booster
+                quantity: 2
 
           - id: crystal
             title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.crystal.title'
-            weight: 3
+            weight: 15
             rewards:
               - type: game-object
                 name: rezonit
+                quantity: 1
+
+          - id: crystals
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.crystals.title'
+            weight: 10
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 2
+
+          - id: crystals-large
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.crystals_large.title'
+            weight: 4
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 4
+
+          - id: protection
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.hourly.sections.protection.title'
+            weight: 6
+            rewards:
+              - type: game-object
+                name: awakening-protection-catalyst
                 quantity: 1
 
       daily:
@@ -65,69 +97,82 @@ newYear:
         animationDuration: PT6S
 
         sections:
-          - id: money
-            title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|10%'
-            weight: 25
-            rewards:
-              - type: game-object
-                name: money
-                percent: 10
-
-          - id: snowflakes
-            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.snowflakes.title'
-            weight: 20
-            rewards:
-              - type: game-object
-                name: snowflakes
-                quantity: 30
-
-          - id: materials
-            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.materials.title'
-            weight: 20
-            rewards:
-              - type: game-object
-                name: paper
-                quantity: 160
-              - type: game-object
-                name: common-paint
-                quantity: 32
-
-          - id: income-booster
-            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.income_booster.title'
-            weight: 10
+          - id: profit-boosters
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.profit_boosters.title'
+            weight: 14
             rewards:
               - type: game-object
                 name: local-profit-booster
-                quantity: 1
+                quantity: 2
 
-          - id: production-booster
-            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.production_booster.title'
-            weight: 10
+          - id: production-boosters
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.production_boosters.title'
+            weight: 12
             rewards:
               - type: game-object
                 name: local-production-booster
-                quantity: 1
+                quantity: 2
+
+          - id: harvest-boosters
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.harvest_boosters.title'
+            weight: 10
+            rewards:
+              - type: game-object
+                name: local-harvest-speed-booster
+                quantity: 2
+
+          - id: snowflake-boosters
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.snowflake_boosters.title'
+            weight: 10
+            rewards:
+              - type: game-object
+                name: local-snowflake-booster
+                quantity: 2
+
+          - id: profit-boosters-large
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.profit_boosters_large.title'
+            weight: 4
+            rewards:
+              - type: game-object
+                name: local-profit-booster
+                quantity: 4
 
           - id: crystals
             title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.crystals.title'
-            weight: 8
+            weight: 16
             rewards:
               - type: game-object
                 name: rezonit
                 quantity: 3
 
-          - id: protection
-            title: 'i18n.simulator.new_year.awakening.protection_catalyst.display_name'
+          - id: crystals-large
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.crystals_large.title'
+            weight: 8
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 6
+
+          - id: crystals-jackpot
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.crystals_jackpot.title'
             weight: 2
+            rewards:
+              - type: game-object
+                name: rezonit
+                quantity: 15
+
+          - id: protection
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.protection.title'
+            weight: 10
             rewards:
               - type: game-object
                 name: awakening-protection-catalyst
                 quantity: 1
 
-          - id: money-jackpot
-            title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|25%'
-            weight: 5
+          - id: aura-key
+            title: 'i18n.simulator.new_year.fortune_wheel.wheels.daily.sections.aura_key.title'
+            weight: 2
             rewards:
               - type: game-object
-                name: money
-                percent: 25
+                name: aura-key
+                quantity: 1

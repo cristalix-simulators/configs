@@ -5,16 +5,24 @@ simulator:
         displayName: 'i18n.simulator.new_year.battle_pass.quest_categories.hourly.display_name'
         updateInterval: PT1H
         quests:
-          - xpReward: 25
+          - xpReward: 20
             requirement:
-              type: resource
-              id: ny-bp-hourly-money
-              resourceName: money
-              value: 1200
+              type: play-time
+              id: ny-bp-hourly-play
+              minutes: 20
 
-          - xpReward: 25
+          - xpReward: 20
             requirement:
-              type: resource
-              id: ny-bp-hourly-snowflakes
-              resourceName: snowflakes
-              value: 5
+              type: play-time
+              id: ny-bp-hourly-play-long
+              minutes: 45
+
+          - xpReward: 20
+            requirement:
+              type: open-loot-box
+              id: ny-bp-hourly-boxes
+              lootBoxIds:
+                - lb-pet1
+                - lb-pet2
+                - lb-pet3
+              count: 1

@@ -2,14 +2,15 @@ newYear:
   giftDelivery:
     sleigh:
       stationPoint: sleigh
-      requireNearStation: false
       enabled: true
       # Order slots before upgrades. Each upgrade raises them to its slots for its cost in money.
       orderSlots: 3
       slotUpgrades:
-        - {slots: 4, cost: 5000}
-        - {slots: 5, cost: 20000}
-        - {slots: 6, cost: 60000}
+        - {slots: 4, cost: 100}
+        - {slots: 5, cost: 1190}
+        - {slots: 6, cost: 14100}
+        - {slots: 7, cost: 168000}
+        - {slots: 8, cost: 2000000}
       minimumOrderSeconds: 300
       maximumOrderSeconds: 600
       # Extra pay of a regular order (a gift of a rarity) and of a named one (also a toy inside the gift).
@@ -37,24 +38,44 @@ newYear:
       fuelCapacity: 100
       # Tank upgrade: each level sets the fuel capacity, bought in this order.
       capacityUpgrades:
-        - {value: 150, cost: 8000}
-        - {value: 200, cost: 30000}
-        - {value: 300, cost: 100000}
+        - {value: 125, cost: 25}
+        - {value: 150, cost: 125}
+        - {value: 180, cost: 629}
+        - {value: 215, cost: 3160}
+        - {value: 255, cost: 15800}
+        - {value: 300, cost: 79500}
+        - {value: 350, cost: 399000}
+        - {value: 400, cost: 2000000}
       # Fuel use upgrade: each level sets the share of the base fuel use per block, bought in this order.
       efficiencyUpgrades:
-        - {value: 0.9, cost: 10000}
-        - {value: 0.8, cost: 40000}
-        - {value: 0.7, cost: 120000}
+        - {value: 0.95, cost: 25}
+        - {value: 0.9, cost: 125}
+        - {value: 0.85, cost: 629}
+        - {value: 0.8, cost: 3160}
+        - {value: 0.75, cost: 15800}
+        - {value: 0.7, cost: 79500}
+        - {value: 0.65, cost: 399000}
+        - {value: 0.6, cost: 2000000}
       # Speed upgrade: each level sets the multiplier of the flight speed, bought in this order.
       speedUpgrades:
-        - {value: 1.1, cost: 12000}
-        - {value: 1.2, cost: 45000}
-        - {value: 1.35, cost: 140000}
+        - {value: 1.05, cost: 25}
+        - {value: 1.1, cost: 125}
+        - {value: 1.15, cost: 629}
+        - {value: 1.2, cost: 3160}
+        - {value: 1.27, cost: 15800}
+        - {value: 1.35, cost: 79500}
+        - {value: 1.42, cost: 399000}
+        - {value: 1.5, cost: 2000000}
       # Drop zone upgrade: each level sets the multiplier of the target width, bought in this order.
       precisionUpgrades:
-        - {value: 1.2, cost: 9000}
-        - {value: 1.4, cost: 35000}
-        - {value: 1.6, cost: 110000}
+        - {value: 1.1, cost: 25}
+        - {value: 1.2, cost: 125}
+        - {value: 1.3, cost: 629}
+        - {value: 1.4, cost: 3160}
+        - {value: 1.5, cost: 15800}
+        - {value: 1.6, cost: 79500}
+        - {value: 1.7, cost: 399000}
+        - {value: 1.8, cost: 2000000}
       fuelPerWood: 10
       fuelPerBlock: 0.02
       blocksPerSecond: 10

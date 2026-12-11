@@ -12,101 +12,1282 @@ simulator:
         color: '#ffd700ff'
 
     levels:
-      - requiredXp: 1800
+      - requiredXp: 500
         rewardType: DIRECT
         rewards:
           - reward:
               type: game-object
-              id: ny-bp-free-1-money
-              name: money
-              quantity: 100
+              id: ny-bp-free-1-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/resource/money.png
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
               scale: 1.0
             quality: *ny-bp-common
             tooltip:
-              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|100'
-              description: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.description'
-
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
-              id: ny-bp-premium-1-money
-              name: money
-              quantity: 200
+              id: ny-bp-premium-1-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 2
             icon:
               type: textured
-              texture: simulator:textures/resource/money.png
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
               scale: 1.0
             quality: *ny-bp-premium
             tooltip:
-              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|200'
-              description: 'i18n.simulator.new_year.battle_pass.levels.0.premium_rewards.0.tooltip.description'
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
 
-      - requiredXp: 3000
+      - requiredXp: 500
         rewardType: DIRECT
         rewards:
           - reward:
               type: game-object
-              id: ny-bp-free-2-money
-              name: money
-              quantity: 300
+              id: ny-bp-free-2-local-profit-booster
+              name: local-profit-booster
+              quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/resource/money.png
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
               scale: 1.0
             quality: *ny-bp-common
             tooltip:
-              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|300'
-              description: 'i18n.simulator.new_year.battle_pass.levels.1.rewards.0.tooltip.description'
-
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
-              id: ny-bp-premium-2-money
-              name: money
-              quantity: 600
+              id: ny-bp-premium-2-local-profit-booster
+              name: local-profit-booster
+              quantity: 2
             icon:
               type: textured
-              texture: simulator:textures/resource/money.png
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
               scale: 1.0
             quality: *ny-bp-premium
             tooltip:
-              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|600'
-              description: 'i18n.simulator.new_year.battle_pass.levels.1.premium_rewards.0.tooltip.description'
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
 
-      - requiredXp: 100
+      - requiredXp: 500
         rewardType: DIRECT
         rewards:
           - reward:
               type: game-object
-              id: ny-bp-free-3-money
-              name: money
-              quantity: 500
+              id: ny-bp-free-3-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 1
             icon:
               type: textured
-              texture: simulator:textures/resource/money.png
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
               scale: 1.0
             quality: *ny-bp-common
             tooltip:
-              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|500'
-              description: 'i18n.simulator.new_year.battle_pass.levels.2.rewards.0.tooltip.description'
-
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
         premiumRewardType: DIRECT
         premiumRewards:
           - reward:
               type: game-object
-              id: ny-bp-premium-3-money
-              name: money
-              quantity: 1000
+              id: ny-bp-premium-3-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 2
             icon:
               type: textured
-              texture: simulator:textures/resource/money.png
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
               scale: 1.0
             quality: *ny-bp-premium
             tooltip:
-              title: 'i18n.simulator.new_year.battle_pass.levels.0.rewards.0.tooltip.title|!|1000'
-              description: 'i18n.simulator.new_year.battle_pass.levels.2.premium_rewards.0.tooltip.description'
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-4-local-production-booster
+              name: local-production-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-4-local-production-booster
+              name: local-production-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-5-rezonit
+              name: rezonit
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-5-rezonit
+              name: rezonit
+              quantity: 3
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.title|!|3'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-6-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-6-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-7-local-profit-booster
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-7-local-profit-booster
+              name: local-profit-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-8-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-8-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-9-local-production-booster
+              name: local-production-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-9-local-production-booster
+              name: local-production-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-10-awakening-protection-catalyst
+              name: awakening-protection-catalyst
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/pet-protection-catalyst.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.awakening_protection_catalyst.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.awakening_protection_catalyst.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-10-aura-key
+              name: aura-key
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/keys/aura-key.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.aura_key.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.aura_key.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-11-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-11-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-12-local-profit-booster
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-12-local-profit-booster
+              name: local-profit-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-13-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-13-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-14-local-production-booster
+              name: local-production-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-14-local-production-booster
+              name: local-production-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-15-rezonit
+              name: rezonit
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-15-rezonit
+              name: rezonit
+              quantity: 4
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.title|!|4'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-16-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-16-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-17-local-profit-booster
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-17-local-profit-booster
+              name: local-profit-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-18-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-18-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-19-local-production-booster
+              name: local-production-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-19-local-production-booster
+              name: local-production-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-20-awakening-protection-catalyst
+              name: awakening-protection-catalyst
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/pet-protection-catalyst.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.awakening_protection_catalyst.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.awakening_protection_catalyst.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-20-patron-summon-key
+              name: patron-summon-key
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/keys/patron-key.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.patron_summon_key.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.patron_summon_key.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-21-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-21-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-22-local-profit-booster
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-22-local-profit-booster
+              name: local-profit-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-23-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-23-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-24-local-production-booster
+              name: local-production-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-24-local-production-booster
+              name: local-production-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-25-rezonit
+              name: rezonit
+              quantity: 3
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.title|!|3'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-25-donate-pet-key
+              name: donate-pet-key
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/keys/donate-pet-key.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.donate_pet_key.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.donate_pet_key.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-26-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-26-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-27-local-profit-booster
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-27-local-profit-booster
+              name: local-profit-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-28-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-28-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-29-local-production-booster
+              name: local-production-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-29-local-production-booster
+              name: local-production-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-30-awakening-protection-catalyst
+              name: awakening-protection-catalyst
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/pet-protection-catalyst.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.awakening_protection_catalyst.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.awakening_protection_catalyst.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-30-aura-key
+              name: aura-key
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/keys/aura-key.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.aura_key.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.aura_key.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-31-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-31-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-32-local-profit-booster
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-32-local-profit-booster
+              name: local-profit-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-33-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-33-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-34-local-production-booster
+              name: local-production-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-34-local-production-booster
+              name: local-production-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-35-rezonit
+              name: rezonit
+              quantity: 4
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.title|!|4'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-35-rezonit
+              name: rezonit
+              quantity: 6
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/pets/awakening-crystal.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.title|!|6'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.rezonit.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-36-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-36-local-snowflake-booster
+              name: local-snowflake-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-snowflake-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_snowflake_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-37-local-profit-booster
+              name: local-profit-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-37-local-profit-booster
+              name: local-profit-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/profit-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_profit_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-38-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-38-local-harvest-speed-booster
+              name: local-harvest-speed-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.donate.displays.local-harvest-speed-booster.path}
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_harvest_speed_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-39-local-production-booster
+              name: local-production-booster
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-39-local-production-booster
+              name: local-production-booster
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/boosters/production-booster.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.local_production_booster.description'
+
+      - requiredXp: 500
+        rewardType: DIRECT
+        rewards:
+          - reward:
+              type: game-object
+              id: ny-bp-free-40-aura-key
+              name: aura-key
+              quantity: 1
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/keys/aura-key.png
+              scale: 1.0
+            quality: *ny-bp-common
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.aura_key.title|!|1'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.aura_key.description'
+        premiumRewardType: DIRECT
+        premiumRewards:
+          - reward:
+              type: game-object
+              id: ny-bp-premium-40-patron-summon-key
+              name: patron-summon-key
+              quantity: 2
+            icon:
+              type: textured
+              texture: ${simulator.storage}/new-year/donate/keys/patron-key.png
+              scale: 1.0
+            quality: *ny-bp-premium
+            tooltip:
+              title: 'i18n.simulator.new_year.battle_pass.rewards.patron_summon_key.title|!|2'
+              description: 'i18n.simulator.new_year.battle_pass.rewards.patron_summon_key.description'
