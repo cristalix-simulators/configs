@@ -628,13 +628,12 @@ simulator:
                 path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
           - id: ny-l1-22
             displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_22.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_22.description|!|5'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_22.description|!|3'
             requirements:
               - id: ny-l1-22-requirement-1
-                type: open-loot-box
-                lootBoxIds:
-                  - lb-aura1
-                count: 5
+                type: awake-object
+                objectType: pet
+                count: 3
             rewards:
               - type: stat
                 id: ny-l1-22-reward-1
@@ -654,15 +653,17 @@ simulator:
               pos: [-288, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
           - id: ny-l1-23
             displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_23.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_23.description|!|3'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_23.description|!|50'
             requirements:
               - id: ny-l1-23-requirement-1
-                type: awake-object
-                objectType: pet
-                count: 3
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet1
+                  - lb-dpet1
+                count: 50
             rewards:
               - type: stat
                 id: ny-l1-23-reward-1
@@ -682,17 +683,15 @@ simulator:
               pos: [0, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
           - id: ny-l1-24
             displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_24.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_24.description|!|50'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_24.description|!|6'
             requirements:
               - id: ny-l1-24-requirement-1
-                type: open-loot-box
-                lootBoxIds:
-                  - lb-pet1
-                  - lb-dpet1
-                count: 50
+                type: awake-object
+                objectType: pet
+                count: 6
             rewards:
               - type: stat
                 id: ny-l1-24-reward-1
@@ -712,16 +711,17 @@ simulator:
               pos: [288, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
           - id: ny-l1-25
             displayName: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_25.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_25.description|!|15'
+            description: 'i18n.simulator.new_year.quest.branches.location_1.quests.ny_l1_25.description|!|120'
             requirements:
               - id: ny-l1-25-requirement-1
                 type: open-loot-box
                 lootBoxIds:
-                  - lb-aura1
-                count: 15
+                  - lb-pet1
+                  - lb-dpet1
+                count: 120
             rewards:
               - type: stat
                 id: ny-l1-25-reward-1
@@ -741,7 +741,7 @@ simulator:
               pos: [576, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
       - id: location-2
         displayName: 'i18n.simulator.new_year.quest.branches.location_2.display_name'
         requirements:
@@ -1333,13 +1333,12 @@ simulator:
                 path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
           - id: ny-l2-22
             displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_22.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_22.description|!|10'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_22.description|!|5'
             requirements:
               - id: ny-l2-22-requirement-1
-                type: open-loot-box
-                lootBoxIds:
-                  - lb-aura2
-                count: 10
+                type: awake-object
+                objectType: pet
+                count: 5
             rewards:
               - type: stat
                 id: ny-l2-22-reward-1
@@ -1359,15 +1358,17 @@ simulator:
               pos: [-288, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
           - id: ny-l2-23
             displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_23.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_23.description|!|5'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_23.description|!|100'
             requirements:
               - id: ny-l2-23-requirement-1
-                type: awake-object
-                objectType: pet
-                count: 5
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet2
+                  - lb-dpet2
+                count: 100
             rewards:
               - type: stat
                 id: ny-l2-23-reward-1
@@ -1387,17 +1388,15 @@ simulator:
               pos: [0, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
           - id: ny-l2-24
             displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_24.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_24.description|!|100'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_24.description|!|10'
             requirements:
               - id: ny-l2-24-requirement-1
-                type: open-loot-box
-                lootBoxIds:
-                  - lb-pet2
-                  - lb-dpet2
-                count: 100
+                type: awake-object
+                objectType: pet
+                count: 10
             rewards:
               - type: stat
                 id: ny-l2-24-reward-1
@@ -1417,16 +1416,17 @@ simulator:
               pos: [288, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
           - id: ny-l2-25
             displayName: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_25.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_25.description|!|30'
+            description: 'i18n.simulator.new_year.quest.branches.location_2.quests.ny_l2_25.description|!|250'
             requirements:
               - id: ny-l2-25-requirement-1
                 type: open-loot-box
                 lootBoxIds:
-                  - lb-aura2
-                count: 30
+                  - lb-pet2
+                  - lb-dpet2
+                count: 250
             rewards:
               - type: stat
                 id: ny-l2-25-reward-1
@@ -1446,7 +1446,7 @@ simulator:
               pos: [576, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
       - id: location-3
         displayName: 'i18n.simulator.new_year.quest.branches.location_3.display_name'
         requirements:
@@ -2038,13 +2038,12 @@ simulator:
                 path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
           - id: ny-l3-22
             displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_22.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_22.description|!|15'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_22.description|!|8'
             requirements:
               - id: ny-l3-22-requirement-1
-                type: open-loot-box
-                lootBoxIds:
-                  - lb-aura3
-                count: 15
+                type: awake-object
+                objectType: pet
+                count: 8
             rewards:
               - type: stat
                 id: ny-l3-22-reward-1
@@ -2064,15 +2063,17 @@ simulator:
               pos: [-288, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
           - id: ny-l3-23
             displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_23.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_23.description|!|8'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_23.description|!|150'
             requirements:
               - id: ny-l3-23-requirement-1
-                type: awake-object
-                objectType: pet
-                count: 8
+                type: open-loot-box
+                lootBoxIds:
+                  - lb-pet3
+                  - lb-dpet3
+                count: 150
             rewards:
               - type: stat
                 id: ny-l3-23-reward-1
@@ -2092,17 +2093,15 @@ simulator:
               pos: [0, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
           - id: ny-l3-24
             displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_24.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_24.description|!|150'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_24.description|!|15'
             requirements:
               - id: ny-l3-24-requirement-1
-                type: open-loot-box
-                lootBoxIds:
-                  - lb-pet3
-                  - lb-dpet3
-                count: 150
+                type: awake-object
+                objectType: pet
+                count: 15
             rewards:
               - type: stat
                 id: ny-l3-24-reward-1
@@ -2122,16 +2121,17 @@ simulator:
               pos: [288, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/awakening.png
           - id: ny-l3-25
             displayName: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_25.display_name'
-            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_25.description|!|50'
+            description: 'i18n.simulator.new_year.quest.branches.location_3.quests.ny_l3_25.description|!|400'
             requirements:
               - id: ny-l3-25-requirement-1
                 type: open-loot-box
                 lootBoxIds:
-                  - lb-aura3
-                count: 50
+                  - lb-pet3
+                  - lb-dpet3
+                count: 400
             rewards:
               - type: stat
                 id: ny-l3-25-reward-1
@@ -2151,4 +2151,4 @@ simulator:
               pos: [576, 576]
               texture:
                 type: texture
-                path: ${simulator.storage}/new-year/quest/v1/icons/aura-chest.png
+                path: ${simulator.storage}/new-year/quest/v1/icons/pet-chest.png
