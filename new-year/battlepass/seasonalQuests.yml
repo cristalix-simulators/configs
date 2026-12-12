@@ -4,16 +4,42 @@ simulator:
       - id: seasonal
         displayName: 'i18n.simulator.new_year.battle_pass.quest_categories.seasonal.display_name'
         quests:
-          - xpReward: 100
+          - xpReward: 500
             requirement:
-              type: resource
-              id: ny-bp-seasonal-money
-              resourceName: money
-              value: 5000
+              type: reborn
+              id: ny-bp-seasonal-reborn-30
+              times: 30
 
-          - xpReward: 100
+          - xpReward: 500
             requirement:
-              type: resource
-              id: ny-bp-seasonal-snowflakes
-              resourceName: snowflakes
-              value: 50
+              type: reborn
+              id: ny-bp-seasonal-reborn-75
+              times: 75
+
+          - xpReward: 500
+            requirement:
+              type: reborn
+              id: ny-bp-seasonal-reborn-150
+              times: 150
+
+          - xpReward: 500
+            requirement:
+              type: play-time
+              id: ny-bp-seasonal-play
+              minutes: 1200
+
+          - xpReward: 500
+            requirement:
+              type: play-time
+              id: ny-bp-seasonal-play-long
+              minutes: 3000
+
+          - xpReward: 500
+            requirement:
+              type: open-loot-box
+              id: ny-bp-seasonal-boxes
+              lootBoxIds:
+                - lb-pet1
+                - lb-pet2
+                - lb-pet3
+              count: 100

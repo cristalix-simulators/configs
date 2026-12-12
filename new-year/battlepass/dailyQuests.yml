@@ -7,14 +7,28 @@ simulator:
         quests:
           - xpReward: 100
             requirement:
-              type: resource
-              id: ny-bp-daily-money
-              resourceName: money
-              value: 1500
+              type: play-time
+              id: ny-bp-daily-play
+              minutes: 60
 
           - xpReward: 100
             requirement:
-              type: resource
-              id: ny-bp-daily-snowflakes
-              resourceName: snowflakes
-              value: 10
+              type: play-time
+              id: ny-bp-daily-play-long
+              minutes: 150
+
+          - xpReward: 100
+            requirement:
+              type: reborn
+              id: ny-bp-daily-reborn
+              times: 1
+
+          - xpReward: 100
+            requirement:
+              type: open-loot-box
+              id: ny-bp-daily-boxes
+              lootBoxIds:
+                - lb-pet1
+                - lb-pet2
+                - lb-pet3
+              count: 5
