@@ -1,0 +1,26 @@
+newYear:
+  snowfall:
+    # Worlds without snow, by id.
+    disabledWorlds: []
+    # How many flakes fall around the camera at once.
+    flakes: 900
+    # The snow fills a cylinder around the camera: radius and full height, in blocks.
+    radius: 24
+    height: 24
+    # The size of a flake, in blocks.
+    minSize: 0.05
+    maxSize: 0.1
+    # How fast a flake falls, in blocks per second.
+    minFallSpeed: 1.2
+    maxFallSpeed: 2.2
+    # How far a flake sways to the side, in blocks, and how many times a second.
+    swayAmplitude: 0.3
+    swayFrequency: 0.5
+    # The wind that carries every flake, in blocks per second along the world axes.
+    windX: 0.25
+    windZ: 0.1
+    # The opacity of a flake near the camera; it fades out to the edge of the snow.
+    alpha: 0.85
+    # Blocks the snow falls through as if there were none, such as the barriers above a map.
+    ignoredBlocks:
+      - minecraft:barrier

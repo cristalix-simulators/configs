@@ -1,0 +1,307 @@
+newYear:
+  snowSumo:
+    # One file for both sides: the game servers take the registration, the winners and the rewards, the arena realm
+    # takes the game. An arena abuse with the same eventId opens the registration.
+    enabled: true
+    eventId: snow-sumo
+
+    # The vanilla HUD that is hidden on the arena realm.
+    wada:
+      indicator:
+        disabled:
+          - HEALTH
+          - EXP
+          - HUNGER
+          - ARMOR
+          - VEHICLE
+          - HOT_BAR
+          - AIR_BAR
+          - POTIONS
+          - BOSS_BAR
+          - ITEM_NAME
+          - INVENTORY_RECIPE_BOOK
+          - INVENTORY_POTION_EFFECTS
+          - SPECTATOR_MENU
+
+    # This arena reports places for finishers. Pay the base shards once through the place table.
+    participationRewards: []
+    rewards:
+      '1':
+        - type: game-object
+          name: event-case-shard
+          quantity: 2
+        - type: game-object
+          name: event-case
+          quantity: 1
+        - type: game-object
+          name: money
+          percent: 8
+        - type: game-object
+          name: rezonit
+          quantity: 3
+      '2':
+        - type: game-object
+          name: event-case-shard
+          quantity: 2
+        - type: game-object
+          name: event-case
+          quantity: 1
+          probability: 0.35
+        - type: game-object
+          name: money
+          percent: 5
+        - type: game-object
+          name: rezonit
+          quantity: 2
+      '3':
+        - type: game-object
+          name: event-case-shard
+          quantity: 2
+        - type: game-object
+          name: event-case
+          quantity: 1
+          probability: 0.15
+        - type: game-object
+          name: money
+          percent: 3
+        - type: game-object
+          name: rezonit
+          quantity: 1
+      '4': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '5': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '6': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '7': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '8': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '9': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '10': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '11': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '12': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '13': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '14': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '15': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '16': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '17': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '18': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '19': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '20': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '21': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '22': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '23': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '24': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '25': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '26': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '27': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '28': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '29': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '30': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '31': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '32': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '33': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '34': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '35': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '36': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '37': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '38': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '39': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '40': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '41': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '42': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '43': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '44': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '45': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '46': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '47': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '48': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '49': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '50': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '51': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '52': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '53': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '54': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '55': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '56': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '57': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '58': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '59': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '60': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '61': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '62': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '63': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '64': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '65': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '66': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '67': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '68': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '69': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '70': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '71': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '72': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '73': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '74': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '75': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '76': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '77': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '78': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '79': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '80': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '81': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '82': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '83': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '84': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '85': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '86': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '87': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '88': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '89': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '90': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '91': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '92': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '93': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '94': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '95': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '96': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '97': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '98': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '99': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '100': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '101': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '102': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '103': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '104': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '105': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '106': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '107': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '108': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '109': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '110': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '111': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '112': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '113': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '114': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '115': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '116': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '117': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '118': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '119': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '120': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '121': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '122': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '123': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '124': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '125': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '126': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '127': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '128': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '129': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '130': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '131': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '132': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '133': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '134': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '135': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '136': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '137': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '138': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '139': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '140': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '141': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '142': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '143': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '144': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '145': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '146': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '147': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '148': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '149': [{type: game-object, name: event-case-shard, quantity: 2}]
+      '150': [{type: game-object, name: event-case-shard, quantity: 2}]
+
+    closedMessage: 'i18n.simulator.new_year.snow_sumo.closed'
+    unavailableMessage: 'i18n.simulator.new_year.snow_sumo.unavailable'
+    notEnoughPlayersMessage: 'i18n.simulator.new_year.snow_sumo.not_enough_players'
+
+    # How long the arena waits for players who are still on their way.
+    arrivalTimeout: pt20s
+
+    # The arena map in the map service: built by hand, with holes and buildings, the game does not change it. The point
+    # "spawn" is where everybody waits for the start, its height is the standing level. The cube zone "sumo-zone" is the
+    # play area: the wall starts at its side, a player below its bottom is out.
+    world:
+      map:
+        group: NewYearEve
+        name: sumo
+      constantTime: 0
+    spawnPoint: spawn
+    # Players are spread by up to this many blocks around the spawn.
+    spawnSpread: 1.5
+    zone: sumo-zone
+    # How long the players read the briefing after they arrived.
+    prepareDuration: pt15s
+    # The countdown after the briefing is closed: a bar at the top of the screen.
+    launchDuration: pt5s
+    gameDuration: pt5m
+    # Pause with the results before the players go back.
+    endDuration: pt10s
+
+    # A square wall around the center of the zone closes in from the side of the zone to minRadius, the distance in blocks
+    # from the center to its side. It starts to move shrinkDelay after the start and gets to minRadius after shrinkDuration more: fast at
+    # first, then slower (the higher shrinkPower, the more it slows down; 1 is even). The speed changes every shrinkStep.
+    minRadius: 3
+    shrinkDelay: pt15s
+    shrinkDuration: pt3m
+    shrinkStep: pt5s
+    shrinkPower: 2
+
+    # Snowball knockback.
+    knockbackHorizontal: 1.1
+    knockbackVertical: 0.35
+    snowballs: 16
+    throwCooldownTicks: 6
+
+    # The dash: a key of the player (R by default), pushes where the player looks with this power. So that it carries
+    # about as far up as along the ground, the upward part is multiplied by dashVerticalScale, and a dash from the ground
+    # goes up at least with dashGroundLift.
+    dashCooldown: pt6s
+    dashPower: 0.85
+    dashVerticalScale: 0.95
+    dashGroundLift: 0.35
+
+    # A bonus appears on the ground at a random place: the first after bonusFirstDelay, then every bonusInterval,
+    # while fewer than bonusMaxActive lie there, and it vanishes after bonusLifetime. Kinds: POWER (harder snowballs),
+    # SPEED, SHIELD (less knockback taken), BARRAGE (no pause between throws).
+    bonusInterval: pt12s
+    bonusFirstDelay: pt8s
+    bonusMaxActive: 3
+    bonusLifetime: pt25s
+    # How far from the center bonuses appear, as a part of the current radius of the wall.
+    bonusSpread: 0.6
+    # Bonuses lie on blocks at most this many blocks above or below the standing level.
+    bonusHeightReach: 5
+    bonuses: [POWER, SPEED, SHIELD, BARRAGE]
+    bonusDuration: pt10s
+    # The icons of the bonuses (above the head of who has one, and next to the hotbar), by kind: a path of a texture, for
+    # example 'textures/gui/bonus_power.png'. A kind without a texture is a colored square.
+    bonusTextures:
+      POWER: simulator:textures/sumo/bonus/power.png
+      SPEED: simulator:textures/sumo/bonus/speed.png
+      SHIELD: simulator:textures/sumo/bonus/shield.png
+      BARRAGE: simulator:textures/sumo/bonus/barrage.png
+    powerKnockbackMultiplier: 1.8
+    shieldKnockbackMultiplier: 0.35
+    speedAmplifier: 1
+
+    spectatorHeight: 8
+    minPlayersToEnd: 2
+
+    # A fall is credited to whoever hit the faller with a snowball within this time.
+    lastHitWindow: pt8s
+    shrinkMessage: 'i18n.simulator.new_year.snow_sumo.shrink'
+    eliminatedMessage: 'i18n.simulator.new_year.snow_sumo.eliminated'
+    eliminatedByMessage: 'i18n.simulator.new_year.snow_sumo.eliminated_by'
+    winnerMessage: 'i18n.simulator.new_year.snow_sumo.winner'
+    bonusSpawnedMessage: 'i18n.simulator.new_year.snow_sumo.bonus_spawned'
+    bonusMessages:
+      POWER: 'i18n.simulator.new_year.snow_sumo.bonus_power'
+      SPEED: 'i18n.simulator.new_year.snow_sumo.bonus_speed'
+      SHIELD: 'i18n.simulator.new_year.snow_sumo.bonus_shield'
+      BARRAGE: 'i18n.simulator.new_year.snow_sumo.bonus_barrage'
+

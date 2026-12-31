@@ -4,10 +4,9 @@ newYear:
 
     # Pause after any abuse ends before the next one may start.
     cooldown: PT30M
-    # Paid roulette spins waiting for the cooldown to pass.
-    maxQueue: 5
-    # Donate product of one roulette spin, must exist in donate.yml products.
+    # Donate product and inventory icon of the roulette item.
     donateProductId: abuse-roulette
+    itemTexture: ${simulator.donate.displays.abuse-roulette.path}
 
     # Roulette animation length: the rolled abuse starts when it is over (0 = start at once).
     rollDuration: PT6S
@@ -23,7 +22,6 @@ newYear:
     ownerName: 'i18n.simulator.new_year.abuse.owner_name'
     startedMessage: 'i18n.simulator.new_year.abuse.started'
     endedMessage: 'i18n.simulator.new_year.abuse.ended'
-    queueFullMessage: 'i18n.simulator.new_year.abuse.queue_full'
 
     abuses:
       - id: money-x3
@@ -35,6 +33,7 @@ newYear:
         modifiers:
           income-bonus: 3.0
         rollBanner: simulator:textures/abuse/strips/money-x3.png
+        rollSound: abuse_roll_money_x3.ogg
 
       - id: production-x2
         weight: 50
@@ -45,30 +44,50 @@ newYear:
         modifiers:
           production-bonus: 2.0
         rollBanner: simulator:textures/abuse/strips/production-x2.png
+        rollSound: abuse_roll_production_x2.ogg
 
-      # Arena abuse: opens a registration, players join with the key from the popup. eventId is the arenaId of
-      # snowSumo.yml. The weight is 0 until the arena map exists, so the roulette never rolls it;
+      # Arena abuse: opens a registration, players join with the key from the popup. eventId is the eventId of
+      # snowSumo.yml, the game runs on the arena realm. minPlayers counts the players of all servers. The weight is 0 until the arena map exists, so the roulette never rolls it;
       # /abuse start snow-sumo works anyway.
       - id: snow-sumo
         type: ARENA
         eventId: snow-sumo
-        registration: PT45S
+        minPlayers: 2
+        registration: PT15S
         weight: 0
         displayName: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.display_name'
         description: 'i18n.simulator.new_year.abuse.abuses.snow_sumo.description'
         color: RED
         banner: simulator:textures/abuse/sumo.png
         rollBanner: simulator:textures/abuse/strips/snow-sumo.png
+        rollSound: abuse_roll_snow_sumo.ogg
 
-      # Arena abuse: the sleigh race. eventId is the arenaId of race.yml. The weight is 0 until the arena map
+      # Arena abuse: the frost hydra boss. eventId is the eventId of frostHydra.yml. The weight is 0 until the arena map
+      # exists; /abuse start frost-hydra works anyway.
+      - id: frost-hydra
+        type: ARENA
+        eventId: frost-hydra
+        minPlayers: 1
+        registration: PT15S
+        weight: 0
+        displayName: 'i18n.simulator.new_year.abuse.abuses.frost_hydra.display_name'
+        description: 'i18n.simulator.new_year.abuse.abuses.frost_hydra.description'
+        color: AQUA
+        banner: simulator:textures/abuse/boss.png
+        rollBanner: simulator:textures/abuse/strips/boss.png
+        rollSound: abuse_roll_frost_hydra.ogg
+
+      # Arena abuse: the sleigh race. eventId is the eventId of race.yml. The weight is 0 until the arena map
       # exists; /abuse start sleigh-race works anyway.
       - id: sleigh-race
         type: ARENA
         eventId: sleigh-race
-        registration: PT45S
+        minPlayers: 2
+        registration: PT15S
         weight: 0
         displayName: 'i18n.simulator.new_year.abuse.abuses.sleigh_race.display_name'
         description: 'i18n.simulator.new_year.abuse.abuses.sleigh_race.description'
         color: BLUE
         banner: simulator:textures/abuse/race.png
-        rollBanner: simulator:textures/abuse/strips/sleigh-race.png
+        rollBanner: simulator:textures/abuse/strips/race.png
+        rollSound: abuse_roll_sleigh_race.ogg

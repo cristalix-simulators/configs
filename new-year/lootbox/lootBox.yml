@@ -58,7 +58,7 @@ simulator:
 
     pet:
       text: 'i18n.simulator.new_year.loot_box.pet.text'
-      title: 'i18n.simulator.new_year.guide.stages.pet_case.display_name'
+      title: 'Кейс с питомцами'
       display:
         type: bukkit-item
         itemStack:
@@ -68,7 +68,7 @@ simulator:
 
     donatePet:
       text: 'i18n.simulator.new_year.loot_box.donate_pet.text'
-      title: 'i18n.simulator.new_year.loot_box.donate_pet.title'
+      title: 'Донатный кейс'
       display:
         type: bukkit-item
         itemStack:
@@ -78,10 +78,20 @@ simulator:
 
     aura:
       text: 'i18n.simulator.new_year.loot_box.aura.text'
-      title: 'i18n.simulator.new_year.loot_box.aura.title'
+      title: 'Кейс с аурами'
       display:
         type: bukkit-item
         itemStack:
           material: CLAY_BALL
           nbt:
             bedrockModel: bedrock/chests/chest_aura.model
+
+    event:
+      text: 'i18n.simulator.new_year.loot_box.event.text'
+      title: 'Ивентовый кейс'
+      display:
+        type: bukkit-item
+        itemStack:
+          material: CLAY_BALL
+          nbt:
+            bedrockModel: bedrock/chests/aurion_chest.model

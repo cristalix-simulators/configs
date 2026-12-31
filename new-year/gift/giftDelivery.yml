@@ -2,22 +2,89 @@ newYear:
   giftDelivery:
     sleigh:
       stationPoint: sleigh
-      requireNearStation: false
       enabled: true
-      maximumOrders: 3
+      # Order slots before upgrades. Each upgrade raises them to its slots for its cost in money.
+      orderSlots: 3
+      slotUpgrades:
+        - {slots: 4, cost: 100}
+        - {slots: 5, cost: 1190}
+        - {slots: 6, cost: 14100}
+        - {slots: 7, cost: 168000}
+        - {slots: 8, cost: 2000000}
       minimumOrderSeconds: 300
       maximumOrderSeconds: 600
+      # Extra pay of a regular order (a gift of a rarity) and of a named one (also a toy inside the gift).
       orderBonus: 0.30
+      namedOrderBonus: 0.60
+      namedOrderChance: 0.35
+      # Extra pay of each met star. An order has at least one star: the toy rarity (regular orders only),
+      # the lowest toy condition or the lowest toy weight. Each is rolled by its chance.
+      starBonus: 0.15
+      toyRarityStarChance: 0.5
+      conditionStarChance: 0.5
+      weightStarChance: 0.5
+      starConditions: [WORN, EXCELLENT]
+      minimumStarWeight: 0.6
+      maximumStarWeight: 1.2
+      # A flight with orders adds extra pay for each order delivered before in it, up to the maximum.
+      # Handing an order in at the sleigh pays the order without it.
+      flightBonusPerDelivery: 0.10
+      regularFlightBonus: 0.10
+      # Gifts handed in at the sleigh without a flight pay this share of their price.
+      handInShare: 0.7
+      maximumFlightBonus: 0.50
       fastOrdersPerkId: fast-order-refresh
       fastOrdersMultiplier: 2
       fuelCapacity: 100
+      # Tank upgrade: each level sets the fuel capacity, bought in this order.
+      capacityUpgrades:
+        - {value: 125, cost: 25}
+        - {value: 150, cost: 125}
+        - {value: 180, cost: 629}
+        - {value: 215, cost: 3160}
+        - {value: 255, cost: 15800}
+        - {value: 300, cost: 79500}
+        - {value: 350, cost: 399000}
+        - {value: 400, cost: 2000000}
+      # Fuel use upgrade: each level sets the share of the base fuel use per block, bought in this order.
+      efficiencyUpgrades:
+        - {value: 0.95, cost: 25}
+        - {value: 0.9, cost: 125}
+        - {value: 0.85, cost: 629}
+        - {value: 0.8, cost: 3160}
+        - {value: 0.75, cost: 15800}
+        - {value: 0.7, cost: 79500}
+        - {value: 0.65, cost: 399000}
+        - {value: 0.6, cost: 2000000}
+      # Speed upgrade: each level sets the multiplier of the flight speed, bought in this order.
+      speedUpgrades:
+        - {value: 1.05, cost: 25}
+        - {value: 1.1, cost: 125}
+        - {value: 1.15, cost: 629}
+        - {value: 1.2, cost: 3160}
+        - {value: 1.27, cost: 15800}
+        - {value: 1.35, cost: 79500}
+        - {value: 1.42, cost: 399000}
+        - {value: 1.5, cost: 2000000}
+      # Drop zone upgrade: each level sets the multiplier of the target width, bought in this order.
+      precisionUpgrades:
+        - {value: 1.1, cost: 25}
+        - {value: 1.2, cost: 125}
+        - {value: 1.3, cost: 629}
+        - {value: 1.4, cost: 3160}
+        - {value: 1.5, cost: 15800}
+        - {value: 1.6, cost: 79500}
+        - {value: 1.7, cost: 399000}
+        - {value: 1.8, cost: 2000000}
       fuelPerWood: 10
       fuelPerBlock: 0.02
       blocksPerSecond: 10
       altitude: 14
       obstacleClearance: 3
       windowMillis: 3000
-      timingToleranceMillis: 200
+      # The highest ping, in both directions together, at which a press of the drop key is still judged by the moment
+      # the player saw. A window without a press closes this much later.
+      maxLatencyMillis: 1500
       targetWidth: 0.18
       maximumFlightSeconds: 180
       cameraHeight: 7.5
@@ -34,11 +101,16 @@ newYear:
       stationModel:
         path: bedrock/sleighs/christmas_santa_sled_java.model
         animation: idle
-        scale: 1
+        scale: 1.5
         baseSize: 32
-        size: [3, 2, 4]
+        size: [3, 2, 5]
         pos: [0, 0, 0]
         rotation: [0, 180, 0]
+
+    # The chimney of the first gift of the guide. It must be one of the chimneys below.
+    guideTarget:
+      worldId: '1'
+      chimneyId: house-1
 
     chimneys:
       - id: house-1
@@ -136,21 +208,3 @@ newYear:
       - id: house-14
         worldId: '3'
         point: chim-house-14
-
-    throwing:
-      chargeTicks: 16
-      minSpeed: 0.35
-      maxSpeed: 1.05
-      gravity: 0.035
-      maxFlightTicks: 60
-      hitRadius: 0.8
-      perfectRadius: 0.35
-      comboBonusPerHit: 0.05
-      maxCombo: 5
-    orders:
-      enabled: true
-      minIntervalSeconds: 45
-      maxIntervalSeconds: 90
-      durationSeconds: 60
-      minBonus: 0.50
-      maxBonus: 1.50

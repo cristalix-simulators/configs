@@ -7,8 +7,8 @@ wada:
         modelResourcePath: bedrock/npcs/npc_rain.model
         modelVersion: bedrockModel2
         currentModelAnimationId: animation.rain.idle
-        hitboxWidth: 1.2
-        hitboxHeight: 2.2
+        hitboxWidth: 0.84
+        hitboxHeight: 2.03
         customName: 'i18n.simulator.new_year.npc.label|!|i18n.simulator.new_year.npc.names.guide|!|i18n.simulator.new_year.npc.roles.guide'
         metadata:
           worldEntity: guide-npc
@@ -76,6 +76,9 @@ wada:
       - <<: *nye-guide-stage
         location: guide-18-npc1
         key: guide-18
+      - <<: *nye-guide-stage
+        location: guide-19-npc1
+        key: guide-19
 
 simulator:
   guide:
@@ -448,6 +451,7 @@ simulator:
           - day-night
           - sleigh-flight
           - delivery-markers
+          - delivery-orders
         requirements:
           - requirement:
               type: talk-with-npc
@@ -475,6 +479,9 @@ simulator:
                   - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.4.text'
                     dialogIcon: TEXT
                     iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.post_click_dialog_lines.5.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
                 answerOptions:
                   - text: 'i18n.simulator.new_year.guide.stages.gift_delivery.requirements.0.requirement.dialog.answer_options.0.text'
             hints:
@@ -487,8 +494,6 @@ simulator:
           - requirement:
               type: nye-deliver-guide-gift
               id: nye-deliver-first-gift
-              worldId: '1'
-              chimneyId: house-1
               sleighHint:
                 type: location
                 handlerId: location
@@ -520,6 +525,9 @@ simulator:
                     dialogIcon: TEXT
                     iconValue: ' '
                   - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.patrons.requirements.0.requirement.dialog.post_click_dialog_lines.2.text'
                     dialogIcon: TEXT
                     iconValue: ' '
                 answerOptions:
@@ -842,6 +850,7 @@ simulator:
         displayName: 'i18n.simulator.new_year.guide.stages.pet_case.display_name'
         relativeTutorials:
           - lootboxes
+          - event-case
         requirements:
           - requirement:
               type: talk-with-npc
@@ -931,6 +940,48 @@ simulator:
                 text: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.hints.entity.text'
                 metadataValue: awakening
             explanation: 'i18n.simulator.new_year.guide.stages.awakening.requirements.1.explanation'
+        next:
+          - stage: snow
+
+      - id: snow
+        displayName: 'i18n.simulator.new_year.guide.stages.snow.display_name'
+        requirements:
+          - requirement:
+              type: talk-with-npc
+              id: talk-nye-snow
+              npcKey: guide-19
+              dialog:
+                title: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.requirement.dialog.title'
+                dialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                postClickDialogLines:
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.post_click_dialog_lines.0.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.post_click_dialog_lines.1.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.post_click_dialog_lines.2.text'
+                    dialogIcon: TEXT
+                    iconValue: ' '
+                answerOptions:
+                  - text: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.requirement.dialog.answer_options.0.text'
+            hints:
+              - type: entity
+                handlerId: entity
+                showPathArrow: true
+                text: 'i18n.simulator.new_year.guide.stages.introduction.requirements.0.hints.entity.text'
+                objectKey: guide-19
+            explanation: 'i18n.simulator.new_year.guide.stages.snow.requirements.0.explanation'
+          - requirement:
+              type: nye-guide-action
+              id: nye-dig-first-snow-artifact
+              statistic: nye:guide-snow-artifacts
+              displayName: 'i18n.simulator.new_year.guide.stages.snow.requirements.1.requirement.display_name'
+              value: 1
+            explanation: 'i18n.simulator.new_year.guide.stages.snow.requirements.1.explanation'
         next:
           - stage: finale
 

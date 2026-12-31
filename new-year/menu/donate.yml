@@ -733,7 +733,9 @@ wada:
               price:
                 donate:
                   '1': ${simulator.donate.prices.abuse-roulette.1}
-            amount: *id003
+            amount:
+              type: dropDown
+              amounts: [ 1 ]
             rarityColor:
             - 238
             - 244
@@ -954,7 +956,7 @@ wada:
         - tags:
           - ${simulator.donate.tags.value}
           image: ${simulator.storage}/new-year/locations/1.png
-          type: 'i18n.simulator.new_year.donate_menu.settings.categories.1.name'
+          type: 'i18n.simulator.new_year.donate_menu.settings.banners.0.type'
           title: 'i18n.simulator.new_year.donate_menu.settings.banners.0.title'
           description: 'i18n.simulator.new_year.donate_menu.settings.banners.0.description'
           clickAction: OPEN_ITEM
@@ -962,7 +964,7 @@ wada:
         - tags:
           - ${simulator.donate.tags.exclusive}
           image: ${simulator.storage}/new-year/locations/2.png
-          type: 'i18n.simulator.new_year.donate_menu.settings.categories.1.name'
+          type: 'i18n.simulator.new_year.donate_menu.settings.banners.1.type'
           title: 'i18n.simulator.new_year.donate_menu.settings.banners.1.title'
           description: 'i18n.simulator.new_year.donate_menu.settings.banners.1.description'
           clickAction: OPEN_ITEM
@@ -970,7 +972,7 @@ wada:
         - tags:
           - ${simulator.donate.tags.new}
           image: ${simulator.storage}/new-year/locations/3.png
-          type: 'i18n.simulator.new_year.donate_menu.settings.categories.1.name'
+          type: 'i18n.simulator.new_year.donate_menu.settings.banners.2.type'
           title: 'i18n.simulator.new_year.donate_menu.settings.banners.2.title'
           description: 'i18n.simulator.new_year.donate_menu.settings.banners.2.description'
           clickAction: OPEN_ITEM

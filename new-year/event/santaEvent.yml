@@ -18,9 +18,9 @@ newYear:
       interactionDistance: 4
       launchDuration: PT3S
       respawnDelay: PT20M
-      targetUpdateInterval: PT5M
+      targetUpdateInterval: PT2M
       # Extra gifts required for each online player in the bag's world.
-      targetPerPlayer: 1
+      targetPerPlayer: 2
       # Contribution points per gift. Missing rarities contribute one point.
       giftWeights:
         COMMON: 1
@@ -75,7 +75,8 @@ newYear:
       horizontalScatter: 3
       interactionDistance: 3
       landingSelectionAttempts: 20
-      maxPerPlayerPerCycle: 3
+      # Total gifts distributed among contributors according to their credited points.
+      giftsPerFlight: 4
 
       pickupMode: RIGHT_CLICK
 
@@ -87,7 +88,7 @@ newYear:
     locations:
       - worldId: '1'
         bagPoint: santa-bag-1
-        target: 8
+        target: 6
 
         flightArea:
           firstCornerPoint: san-ar-a-1
@@ -99,11 +100,11 @@ newYear:
           minHeightAboveGround: 12
           maxHeightAboveGround: 18
 
-        rewardPool: location-1
+        rewardPool: santa
 
       - worldId: '2'
         bagPoint: santa-bag-2
-        target: 8
+        target: 12
 
         flightArea:
           firstCornerPoint: san-ar-a-2
@@ -115,11 +116,11 @@ newYear:
           minHeightAboveGround: 12
           maxHeightAboveGround: 18
 
-        rewardPool: location-2
+        rewardPool: santa
 
       - worldId: '3'
         bagPoint: santa-bag-3
-        target: 8
+        target: 20
 
         flightArea:
           firstCornerPoint: san-ar-a-3
@@ -131,154 +132,52 @@ newYear:
           minHeightAboveGround: 12
           maxHeightAboveGround: 18
 
-        rewardPool: location-3
+        rewardPool: santa
 
     rewardPools:
-      location-1:
+      santa:
         entries:
-          - id: money-small
-            weight: 30
-            rewards:
-              - type: game-object
-                name: money
-                quantity: 100
-
-          - id: money-large
-            weight: 10
-            rewards:
-              - type: game-object
-                name: money
-                quantity: 300
-
-          - id: wrapping-paper
-            weight: 10
-            rewards:
-              - type: game-object
-                name: common-wrapping-paper
-                quantity: 24
-
-          - id: paint
+          - id: profit-booster
             weight: 20
             rewards:
               - type: game-object
-                name: common-paint
-                quantity: 12
+                name: local-profit-booster
+                quantity: 1
 
-          - id: paper
-            weight: 20
+          - id: production-booster
+            weight: 18
             rewards:
               - type: game-object
-                name: paper
-                quantity: 32
+                name: local-production-booster
+                quantity: 1
+
+          - id: harvest-booster
+            weight: 14
+            rewards:
+              - type: game-object
+                name: local-harvest-speed-booster
+                quantity: 1
+
+          - id: snowflake-booster
+            weight: 14
+            rewards:
+              - type: game-object
+                name: local-snowflake-booster
+                quantity: 1
 
           - id: awakening-crystal
-            weight: 8
+            weight: 20
             rewards:
               - type: game-object
                 name: rezonit
                 quantity: 1
 
-          - id: protection-catalyst
-            weight: 2
-            rewards:
-              - type: game-object
-                name: awakening-protection-catalyst
-                quantity: 1
-
-      location-2:
-        entries:
-          - id: money-small
-            weight: 30
-            rewards:
-              - type: game-object
-                name: money
-                quantity: 500
-
-          - id: money-large
-            weight: 10
-            rewards:
-              - type: game-object
-                name: money
-                quantity: 1500
-
-          - id: wrapping-paper
-            weight: 10
-            rewards:
-              - type: game-object
-                name: rare-wrapping-paper
-                quantity: 24
-
-          - id: paint
-            weight: 20
-            rewards:
-              - type: game-object
-                name: rare-paint
-                quantity: 12
-
-          - id: paper
-            weight: 20
-            rewards:
-              - type: game-object
-                name: paper
-                quantity: 32
-
-          - id: awakening-crystal
+          - id: awakening-crystals
             weight: 8
             rewards:
               - type: game-object
                 name: rezonit
-                quantity: 1
-
-          - id: protection-catalyst
-            weight: 2
-            rewards:
-              - type: game-object
-                name: awakening-protection-catalyst
-                quantity: 1
-
-      location-3:
-        entries:
-          - id: money-small
-            weight: 30
-            rewards:
-              - type: game-object
-                name: money
-                quantity: 500
-
-          - id: money-large
-            weight: 10
-            rewards:
-              - type: game-object
-                name: money
-                quantity: 1500
-
-          - id: wrapping-paper
-            weight: 10
-            rewards:
-              - type: game-object
-                name: rare-wrapping-paper
-                quantity: 24
-
-          - id: paint
-            weight: 20
-            rewards:
-              - type: game-object
-                name: rare-paint
-                quantity: 12
-
-          - id: paper
-            weight: 20
-            rewards:
-              - type: game-object
-                name: paper
-                quantity: 32
-
-          - id: awakening-crystal
-            weight: 8
-            rewards:
-              - type: game-object
-                name: rezonit
-                quantity: 1
+                quantity: 2
 
           - id: protection-catalyst
             weight: 2
